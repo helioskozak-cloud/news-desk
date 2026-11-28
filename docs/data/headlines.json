@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T21:11:12.686731+00:00",
+ "generated": "2026-11-28T21:16:02.930119+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -46,6 +46,22 @@
     "AMZN"
    ],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "e4663fb637a8",
+   "title": "Merck: 3 Key Takeaways for Long-Term Investors",
+   "link": "https://www.nasdaq.com/articles/merck-3-key-takeaways-long-term-investors",
+   "summary": "Key PointsThird-quarter revenue rose 5% year over year to $18.1 billion.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-11-28T21:02:59+00:00",
+   "tickers": [
+    "MRK"
+   ],
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -123,6 +139,22 @@
    "tag_v": 2
   },
   {
+   "id": "1f392ee4ac17",
+   "title": "Amazon Has Never Paid a Dividend. That's Exactly Why I'd Own It for the Next Decade.",
+   "link": "https://www.nasdaq.com/articles/amazon-has-never-paid-dividend-thats-exactly-why-id-own-it-next-decade",
+   "summary": "Key PointsAmazon has never paid a dividend.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-11-28T21:00:02+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "type": "dividend",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
    "id": "64ca1b16e7f4",
    "title": "Argentina’s bid to stop UK oil activity near Falklands rejected by international court",
    "link": "https://www.investing.com/news/stock-market-news/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands-5054314",
@@ -133,6 +165,34 @@
    "published": "2026-11-28T20:54:18+00:00",
    "tickers": [],
    "type": "fda",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "bdf24996b802",
+   "title": "UFP Industries: 3 Key Takeaways for Long-Term Investors",
+   "link": "https://www.nasdaq.com/articles/ufp-industries-3-key-takeaways-long-term-investors",
+   "summary": "Key PointsNet sales grew 11% year over year to $1.73 billion.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-11-28T20:53:22+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "2205f1d3cd8a",
+   "title": "Mid-America: 3 Key Takeaways for Long-Term Investors",
+   "link": "https://www.nasdaq.com/articles/mid-america-3-key-takeaways-long-term-investors",
+   "summary": "Key PointsYear-to-date apartment absorption exceeded new supply deliveries across core markets.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-11-28T20:53:18+00:00",
+   "tickers": [],
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -1456,20 +1516,6 @@
    "tag_v": 2
   },
   {
-   "id": "13b9ff58ff9b",
-   "title": "Music - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9FQWF3bmRaX2NPTlZiaFhIZ2JhTFVUYXdDcjZnRWMzT2RHQkRVbzJLSlZZQ0VXSmY4Nk5HS2lYZzRvQQ?oc=5",
-   "summary": "Music&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-11-28T15:48:44+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "08af2adc14e2",
    "title": "How income annuities can turn retirement savings into a guaranteed paycheck for life",
    "link": "https://www.thestreet.com/personal-finance/income-annuities-spia-dia-qlac-retirement-paycheck-stephen-parrish",
@@ -1526,6 +1572,20 @@
    "published": "2026-11-28T15:34:01+00:00",
    "tickers": [],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "13b9ff58ff9b",
+   "title": "Music - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9FQWF3bmRaX2NPTlZiaFhIZ2JhTFVUYXdDcjZnRWMzT2RHQkRVbzJLSlZZQ0VXSmY4Nk5HS2lYZzRvQQ?oc=5",
+   "summary": "Music&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-11-28T15:33:59+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8804,64 +8864,6 @@
    "type": "earnings",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "14dde3458c51",
-   "title": "Sports Betting and the Way We Make Money",
-   "link": "https://www.nasdaq.com/articles/sports-betting-and-way-we-make-money",
-   "summary": "In this episode of Motley Fool Rule Breaker Investing, Motley Fool co-founder David Gardner explores the world of sports betting, discussing the money made, the influence wielded by celebrities, and the legacy left behind.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-11-27T19:44:23+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "4ff4f134c84c",
-   "title": "Thanksgiving storm knocks out power, disrupts flights on US East Coast",
-   "link": "https://www.investing.com/news/commodities-news/thanksgiving-storm-knocks-out-power-disrupts-flights-on-us-east-coast-5052706",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-11-27T19:42:20+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "7ddc4d488ca8",
-   "title": "Cocoa Prices Edge Up to 3-Week Highs on Supply Woes",
-   "link": "https://www.nasdaq.com/articles/cocoa-prices-edge-3-week-highs-supply-woes",
-   "summary": "March ICE NY cocoa (CCH27 ) is up +64 (+1.18%) today, and ICE London cocoa #7 (CAZ26 ) is up +58 (+1.44%). Cocoa prices extended this week’s rally today and posted 3-week highs amid reduced cocoa shipments from the Ivory Coast. Ivory Coast government data on Monday showed farmers delivered...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-11-27T19:41:38+00:00",
-   "tickers": [
-    "ICE"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "14b47ff70327",
-   "title": "Cotton Post Gains in Pre-Thanksgiving Trade",
-   "link": "https://www.nasdaq.com/articles/cotton-post-gains-pre-thanksgiving-trade",
-   "summary": "Cotton futures saw buying heading into the Thanksgiving break, with contracts up 38 to 95 points at the close. Crude oil was up $2.10 per barrel on the session to $84.15, with the US dollar index $0.094 lower on the day. The market will be closed on Thursday for Thanksgiving,...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-11-27T19:41:38+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8989,6 +8991,7 @@
   "GLW": "Corning",
   "IOT": "Samsara",
   "IVZ": "Invesco",
+  "MRK": "Merck &",
   "PCVX": "Vaxcyte",
   "ROL": "Rollins",
   "SNDK": "Sandisk",
