@@ -1,8 +1,25 @@
 {
- "generated": "2026-11-28T17:11:14.763685+00:00",
+ "generated": "2026-11-28T17:16:25.869841+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "f700059ffdd4",
+   "title": "Ford and Chevrolet make surprising Black Friday offers",
+   "link": "https://www.thestreet.com/automotive/ford-and-chevrolet-make-surprising-black-friday-offers",
+   "summary": "America's biggest pickup makers are offering interest-free financing and cash incentives.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-11-28T17:13:00+00:00",
+   "tickers": [
+    "GM",
+    "F"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "1664b7b59465",
    "title": "How to save money and shop local on Small Business Saturday",
@@ -8827,20 +8844,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "5f8a50bc0f52",
-   "title": "Wall Street ends higher as AI stocks rebound, Nasdaq leads gains",
-   "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-rise-in-holidaythinned-trade-tech-rebound-in-focus-5052775",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-11-27T18:21:02+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8910,6 +8913,7 @@
   "HPQ": "Hewlett-Packard",
   "DPZ": "Domino's Pizza",
   "ENPH": "Enphase Energy",
+  "GM": "General Motors",
   "KMB": "Kimberly-Clark",
   "META": "Meta Platforms",
   "MS": "Morgan Stanley",
@@ -8936,6 +8940,7 @@
   "SHOP": "Shopify Inc",
   "BA": "The Boeing",
   "BN": "Brookfield",
+  "F": "Ford Motor",
   "FICO": "Fair Isaac",
   "GEV": "GE Vernova",
   "PLUG": "Plug Power",
