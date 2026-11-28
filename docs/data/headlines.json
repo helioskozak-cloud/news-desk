@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T14:51:11.494958+00:00",
+ "generated": "2026-11-28T14:56:31.173761+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -73,6 +73,22 @@
    ],
    "type": "stocks",
    "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "a09d4bb9d57e",
+   "title": "A New Catalyst for Coinbase?",
+   "link": "https://www.nasdaq.com/articles/new-catalyst-coinbase",
+   "summary": "In this episode of Motley Fool Hidden Gems Investing, Motley Fool contributors Jon Quast, Matt Frankel, and Rachel Warren discuss:",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-11-28T14:20:02+00:00",
+   "tickers": [
+    "COIN"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -1121,6 +1137,20 @@
    "tag_v": 2
   },
   {
+   "id": "13b9ff58ff9b",
+   "title": "Music - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9FQWF3bmRaX2NPTlZiaFhIZ2JhTFVUYXdDcjZnRWMzT2RHQkRVbzJLSlZZQ0VXSmY4Nk5HS2lYZzRvQQ?oc=5",
+   "summary": "Music&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-11-28T10:39:20+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "dd03fe8ed2d4",
    "title": "Shopify Stock Is Down About 12% in 2026. Its Last Down Year Was 2022. History Says What Came Next.",
    "link": "https://www.nasdaq.com/articles/shopify-stock-down-about-12-2026-its-last-down-year-was-2022-history-says-what-came-next",
@@ -1358,20 +1388,6 @@
    "published": "2026-11-28T09:01:37+00:00",
    "tickers": [],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "13b9ff58ff9b",
-   "title": "Music - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9FQWF3bmRaX2NPTlZiaFhIZ2JhTFVUYXdDcjZnRWMzT2RHQkRVbzJLSlZZQ0VXSmY4Nk5HS2lYZzRvQQ?oc=5",
-   "summary": "Music&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-11-28T09:01:26+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8823,20 +8839,6 @@
    "type": "dividend",
    "sentiment": "positive",
    "tag_v": 2
-  },
-  {
-   "id": "35c2368da1a6",
-   "title": "Opko Health stock hits 52-week high at 1.86 USD",
-   "link": "https://www.investing.com/news/company-news/opko-health-stock-hits-52week-high-at-186-usd-93CH-5053758",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-11-27T17:45:37+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8898,6 +8900,7 @@
   "BG": "Bunge Global SA",
   "BRBR": "BellRing Brands",
   "CHDN": "Churchill Downs",
+  "COIN": "Coinbase Global",
   "CRML": "Critical Metals",
   "DECK": "Deckers Outdoor",
   "DIS": "The Walt Disney",
