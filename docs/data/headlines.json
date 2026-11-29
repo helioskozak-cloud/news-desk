@@ -1,8 +1,22 @@
 {
- "generated": "2026-11-29T16:46:02.790999+00:00",
+ "generated": "2026-11-29T16:51:06.541951+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "81ace7419be4",
+   "title": "Homeowners in seven states face a turning point in property tax battle",
+   "link": "https://www.thestreet.com/real-estate/property-tax-ballot-results-2027",
+   "summary": "November's ballot results may change what millions of Americans owe.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-11-29T16:47:00+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "506d7df96bd1",
    "title": "Dave Ramsey issues bold 401(k) advice; Fidelity, Suze Orman push back",
@@ -1694,6 +1708,24 @@
    "published": "2026-11-29T10:51:02+00:00",
    "tickers": [],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "dd51bfd6f991",
+   "title": "2 AI Infrastructure Stocks Worth a Second Look—and 1 Tech Stock to Approach With Caution",
+   "link": "https://www.marketbeat.com/articles/2-ai-infrastructure-stocks-worth-a-second-lookand-1-tech-stock-to-approach-with-caution/",
+   "summary": "Joel Litman sees buying opportunities in Comfort Systems USA and MasTec despite declines in their shares, while flagging accounting concerns at Quantum Computing.",
+   "source": "MarketBeat",
+   "category": "stocks",
+   "domain": "marketbeat.com",
+   "published": "2026-11-29T10:50:00+00:00",
+   "tickers": [
+    "FIX",
+    "QUBT",
+    "MTZ"
+   ],
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8813,39 +8845,6 @@
    "type": "macro",
    "sentiment": "positive",
    "tag_v": 2
-  },
-  {
-   "id": "2999d91a6c92",
-   "title": "Lupin Launches Generic Sitagliptin Tablets In U.S. After FDA Approval",
-   "link": "https://www.nasdaq.com/articles/lupin-launches-generic-sitagliptin-tablets-us-after-fda-approval",
-   "summary": "(RTTNews) - Lupin Limited announced the launch of Sitagliptin Tablets USP in 25 mg, 50 mg, and 100 mg strengths in the United States after receiving U.S. Food and Drug Administration (FDA) approval for its Abbreviated New Drug Application (ANDA).",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-11-28T01:20:25+00:00",
-   "tickers": [],
-   "type": "fda",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "9a0fb73bab9a",
-   "title": "Apple Is Beating the Rest of the &quot;Magnificent Seven&quot; in 2026. Can It Do It Again in 2027?",
-   "link": "https://www.nasdaq.com/articles/apple-beating-rest-magnificent-seven-2026-can-it-do-it-again-2027",
-   "summary": "Key PointsApple grew earnings 20% in fiscal 2026 while spending a fraction of what Amazon, Alphabet, and Meta plan on data centers.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-11-28T01:19:10+00:00",
-   "tickers": [
-    "GOOG",
-    "AMZN",
-    "AAPL",
-    "META"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8882,6 +8881,7 @@
   "PG": "The Procter & Gamble",
   "VOO": "Vanguard S&P 500 ETF",
   "ANF": "Abercrombie & Fitch",
+  "FIX": "Comfort Systems USA",
   "LULU": "lululemon athletica",
   "PAAS": "Pan American Silver",
   "SYF": "Synchrony Financial",
@@ -8976,6 +8976,7 @@
   "ABNB": "Airbnb",
   "KSS": "Kohl's",
   "M": "Macy's",
+  "MTZ": "MasTec",
   "PATH": "UiPath",
   "RMD": "ResMed",
   "SAP": "SAP SE",
