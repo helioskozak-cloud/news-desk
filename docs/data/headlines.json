@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T16:26:02.541460+00:00",
+ "generated": "2026-11-29T16:31:12.834567+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -18,6 +18,20 @@
     "AAPL"
    ],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "52b4e3e98a6b",
+   "title": "OPEC+ set to keep Q1 2027 oil output targets unchanged - Reuters",
+   "link": "https://www.investing.com/news/commodities-news/opec-set-to-keep-q1-2027-oil-output-targets-unchanged--reuters-5054554",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-11-29T16:06:46+00:00",
+   "tickers": [],
+   "type": "earnings",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8834,22 +8848,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "1a96183caa47",
-   "title": "Tyler Technologies executive sells $1.3 million in stock",
-   "link": "https://www.investing.com/news/insider-trading-news/tyler-technologies-executive-sells-13-million-in-stock-93CH-5054078",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-11-28T01:16:26+00:00",
-   "tickers": [
-    "TYL"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8894,7 +8892,6 @@
   "PANW": "Palo Alto Networks",
   "SCHW": "The Charles Schwab",
   "TPL": "Texas Pacific Land",
-  "TYL": "Tyler Technologies",
   "ES": "Eversource Energy",
   "FLY": "Firefly Aerospace",
   "GIL": "Gildan Activewear",
