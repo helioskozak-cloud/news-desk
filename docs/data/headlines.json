@@ -1,8 +1,24 @@
 {
- "generated": "2026-11-29T11:06:31.667245+00:00",
+ "generated": "2026-11-29T11:11:25.282634+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "97d68973c59b",
+   "title": "Postponed Macy's 100th Thanksgiving parade mostly the same, but now with LL Cool J and Gloria Gaynor - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeC1wZnNnelN2SjMyN0M3c1ByRU13Vmlsd2NlLWlxdzlDY04tRE5HRGZaNjhPNkFpSGNfa0VXdXp2em1maDdwb1huWjJrRlh5RGV5RG5JSy1icWUydXFlZ3V4U2hYM0JEeC1UVS04WEFmOEhROW8tRnkwTnE1cmpzYkMzTFhPVU10bktPZ05jS2luZ210SDVmRWNMSXJma2tMU2Z3?oc=5",
+   "summary": "Postponed Macy's 100th Thanksgiving parade mostly the same, but now with LL Cool J and Gloria Gaynor&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-11-29T11:05:40+00:00",
+   "tickers": [
+    "M"
+   ],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "81f1fcf83a69",
    "title": "Goldman Sachs flags 25 stocks in the crosshairs of hedge funds",
@@ -17,6 +33,22 @@
    ],
    "type": "stocks",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "46f3b4acc150",
+   "title": "SiTime stock fell 48% after InvestingPro flagged it as overvalued",
+   "link": "https://www.investing.com/news/investment-ideas/sitime-stock-fell-48-after-investingpro-flagged-it-as-overvalued-93CH-5054500",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-11-29T11:02:14+00:00",
+   "tickers": [
+    "SITM"
+   ],
+   "type": "markets",
+   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -6870,22 +6902,6 @@
    "tag_v": 2
   },
   {
-   "id": "97d68973c59b",
-   "title": "Postponed Macy's 100th Thanksgiving parade mostly the same, but now with LL Cool J and Gloria Gaynor - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeC1wZnNnelN2SjMyN0M3c1ByRU13Vmlsd2NlLWlxdzlDY04tRE5HRGZaNjhPNkFpSGNfa0VXdXp2em1maDdwb1huWjJrRlh5RGV5RG5JSy1icWUydXFlZ3V4U2hYM0JEeC1UVS04WEFmOEhROW8tRnkwTnE1cmpzYkMzTFhPVU10bktPZ05jS2luZ210SDVmRWNMSXJma2tMU2Z3?oc=5",
-   "summary": "Postponed Macy's 100th Thanksgiving parade mostly the same, but now with LL Cool J and Gloria Gaynor&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-11-28T01:28:00+00:00",
-   "tickers": [
-    "M"
-   ],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "2999d91a6c92",
    "title": "Lupin Launches Generic Sitagliptin Tablets In U.S. After FDA Approval",
    "link": "https://www.nasdaq.com/articles/lupin-launches-generic-sitagliptin-tablets-us-after-fda-approval",
@@ -8815,22 +8831,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "a9eecc3ef468",
-   "title": "State Street SPDR S&P 600 Small Cap Growth (SLYG) Shares Cross Above 200 DMA",
-   "link": "https://www.nasdaq.com/articles/state-street-spdr-sp-600-small-cap-growth-slyg-shares-cross-above-200-dma",
-   "summary": "In trading on Friday, shares of the State Street SPDR S&amp;P 600 Small Cap Growth ETF (Symbol: SLYG) crossed above their 200 day moving average of $108.57, changing hands as high as $108.66 per share. State Street SPDR S&amp;P 600 Small Cap Growth shares are currently trading",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-11-27T22:28:45+00:00",
-   "tickers": [
-    "STT"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8967,6 +8967,7 @@
   "PATH": "UiPath",
   "RMD": "ResMed",
   "SAP": "SAP SE",
+  "SITM": "SiTime",
   "AFL": "Aflac",
   "CHWY": "Chewy",
   "INTC": "Intel",
