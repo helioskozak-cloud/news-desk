@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T03:01:41.171265+00:00",
+ "generated": "2026-11-29T03:06:30.518496+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -11,27 +11,10 @@
    "source": "NASDAQ Stocks",
    "category": "stocks",
    "domain": "nasdaq.com",
-   "published": "2026-11-29T02:45:32+00:00",
+   "published": "2026-11-29T02:39:10+00:00",
    "tickers": [],
    "type": "stocks",
    "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "49a0dd7e6218",
-   "title": "Stocks Settle Sharply Higher as Chipmakers and AI Stocks Rebound",
-   "link": "https://www.nasdaq.com/articles/stocks-settle-sharply-higher-chipmakers-and-ai-stocks-rebound",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) closed up +1.60% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +1.18%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +2.61%. December E-mini S&amp;P futures (ESZ26 ) rose +1.57%, and December E-mini Nasdaq futures...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-11-29T02:45:32+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -273,6 +256,23 @@
    "published": "2026-11-29T01:30:00+00:00",
    "tickers": [
     "WMT"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "49a0dd7e6218",
+   "title": "Stocks Settle Sharply Higher as Chipmakers and AI Stocks Rebound",
+   "link": "https://www.nasdaq.com/articles/stocks-settle-sharply-higher-chipmakers-and-ai-stocks-rebound",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) closed up +1.60% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +1.18%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +2.61%. December E-mini S&amp;P futures (ESZ26 ) rose +1.57%, and December E-mini Nasdaq futures...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-11-29T01:25:15+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
    ],
    "type": "stocks",
    "sentiment": "neutral",
@@ -1127,6 +1127,20 @@
    "tickers": [],
    "type": "stocks",
    "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "e21b5a672e59",
+   "title": "NFL Injury Report - AP News",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQVcyX1ljWFRVT0lMSnpheWx1LUtHZ2trVjc3VjNsdjlaUU9FeFBJTVZybHZLV3o1WFVhRnRUSXE4TEJpNGtUa2lrSzFZV0pibm0tUHJiMm5tMURIb2E5RXNmYkJ0QlVqdEtyemIyZWRrLUJPcTdTT2dVZ2s0UlVRMTNCUzhKVmVETjNyOVYzYUNCTzZINjFpbWJDOFF0SVdiNnhVeXdB?oc=5",
+   "summary": "NFL Injury Report&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-11-28T21:18:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -5239,6 +5253,20 @@
    "tag_v": 2
   },
   {
+   "id": "ed83516eb49d",
+   "title": "While Aaron Rodgers defends himself by texting Al Michaels, the Steelers press on without him - AP News",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWkZYTWdqd2NSWnNyQTZUbGtRVGFWenB5VVZxMUNPZFp4OWZiUGZKZVFLbG45UkRiYTk5SE5FV01DMERZamxERDg5UTBoZzBubkQ3OHBMeEJSUmFNTVhzbzFhZlYtYXFCMVp4Y0d3UXE2alp4OUw4ZGZiWjkzZWVqdS1vWGRSSjFzelF5aERvcUljTE1iVFlKVGg3T0xvN0diR1NyS01Qaw?oc=5",
+   "summary": "While Aaron Rodgers defends himself by texting Al Michaels, the Steelers press on without him&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-11-28T03:19:16+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "b1a5aa3e4b4c",
    "title": "Eversource Energy CFO sells $196k in company shares",
    "link": "https://www.investing.com/news/insider-trading-news/eversource-energy-cfo-sells-196k-in-company-shares-93CH-5054122",
@@ -5540,20 +5568,6 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "ed83516eb49d",
-   "title": "While Aaron Rodgers defends himself by texting Al Michaels, the Steelers press on without him - AP News",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWkZYTWdqd2NSWnNyQTZUbGtRVGFWenB5VVZxMUNPZFp4OWZiUGZKZVFLbG45UkRiYTk5SE5FV01DMERZamxERDg5UTBoZzBubkQ3OHBMeEJSUmFNTVhzbzFhZlYtYXFCMVp4Y0d3UXE2alp4OUw4ZGZiWjkzZWVqdS1vWGRSSjFzelF5aERvcUljTE1iVFlKVGg3T0xvN0diR1NyS01Qaw?oc=5",
-   "summary": "While Aaron Rodgers defends himself by texting Al Michaels, the Steelers press on without him&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-11-28T02:13:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -8803,20 +8817,6 @@
    "id": "056f0ec564b5",
    "title": "Galleon Gold Announces Issuance of Shares for Interest Payment on Convertible Debentures | GGOXF Stock News",
    "link": "https://www.stocktitan.net/news/GGOXF/galleon-gold-announces-issuance-of-shares-for-interest-payment-on-j2lv9qy7f2ge.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-11-27T21:05:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "7ac55080fa61",
-   "title": "C-COM Announces Issuance of Stock Options | CYSNF Stock News",
-   "link": "https://www.stocktitan.net/news/CYSNF/c-com-announces-issuance-of-stock-12ujj2wmmxpc.html",
    "summary": "",
    "source": "Stock Titan",
    "category": "stocks",
