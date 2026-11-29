@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T18:56:14.171111+00:00",
+ "generated": "2026-11-29T19:01:06.074979+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -34,23 +34,6 @@
    "tag_v": 2
   },
   {
-   "id": "49a0dd7e6218",
-   "title": "Stocks Settle Sharply Higher as Chipmakers and AI Stocks Rebound",
-   "link": "https://www.nasdaq.com/articles/stocks-settle-sharply-higher-chipmakers-and-ai-stocks-rebound",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) closed up +1.60% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +1.18%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +2.61%. December E-mini S&amp;P futures (ESZ26 ) rose +1.57%, and December E-mini Nasdaq futures...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-11-29T18:43:42+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "5cb52fc74a56",
    "title": "Which strategies performed best and worst in Q3 2026?",
    "link": "https://www.investing.com/news/stock-market-news/which-strategies-performed-best-and-worst-in-q3-2026-5054618",
@@ -61,6 +44,23 @@
    "published": "2026-11-29T18:41:41+00:00",
    "tickers": [],
    "type": "earnings",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "49a0dd7e6218",
+   "title": "Stocks Settle Sharply Higher as Chipmakers and AI Stocks Rebound",
+   "link": "https://www.nasdaq.com/articles/stocks-settle-sharply-higher-chipmakers-and-ai-stocks-rebound",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) closed up +1.60% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +1.18%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +2.61%. December E-mini S&amp;P futures (ESZ26 ) rose +1.57%, and December E-mini Nasdaq futures...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-11-29T18:24:31+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -178,6 +178,20 @@
    ],
    "type": "markets",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "9dbd8b744d9b",
+   "title": "Spain votes in an election dominated by housing issues and potential far-right gains - AP News",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFBjanZhMmg5aS1PUmdub0NFWWNCSTh5MlRzMjdNTUYwMW5uRTVONUVwVDFXbE9tZUtBNWE1cHVIajlzdlI0Sy1aN0plQWM3TnBSRThBeHNpMjMyNEJqSGROV3pxc3JOSllhaTRKcUczM2dFRGdHX3g5UXlUNHRkWndFd3NtTjRna3lRaGJYN1Z3OS1mSE5kZ0otb2FqVU1kMS1zamNnNA?oc=5",
+   "summary": "Spain votes in an election dominated by housing issues and potential far-right gains&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-11-29T17:39:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -404,20 +418,6 @@
    ],
    "type": "stocks",
    "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "9dbd8b744d9b",
-   "title": "Spaniards vote in an election dominated by housing issues and potential far-right gains - AP News",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSFBjanZhMmg5aS1PUmdub0NFWWNCSTh5MlRzMjdNTUYwMW5uRTVONUVwVDFXbE9tZUtBNWE1cHVIajlzdlI0Sy1aN0plQWM3TnBSRThBeHNpMjMyNEJqSGROV3pxc3JOSllhaTRKcUczM2dFRGdHX3g5UXlUNHRkWndFd3NtTjRna3lRaGJYN1Z3OS1mSE5kZ0otb2FqVU1kMS1zamNnNA?oc=5",
-   "summary": "Spaniards vote in an election dominated by housing issues and potential far-right gains&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-11-29T16:51:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -700,6 +700,20 @@
    "tag_v": 2
   },
   {
+   "id": "e51d45485492",
+   "title": "Swiss voters approve easing arms export rules for Western partners - AP News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLXNxQktlQzBCUFNEMDUtamdtWmtQZTRxYk9ERWVoeWlqTHlaM0RmQkx0TmtpdGVXOXptZm9GUnRkSEpMOEp1Z3EtN2dyeGVqeFVtYTF3SDBoYUh3bmY0X08tUFo2N01LTk5PRFV4WXV3VHZEbWRZMHZkZ21IbmM2N1diZHBTUDhyUmVQV1V0S19WNk94SFB5ekxlRlNqem8?oc=5",
+   "summary": "Swiss voters approve easing arms export rules for Western partners&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-11-29T16:01:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
    "id": "e39668888f60",
    "title": "XRP Faces Rising Selling Pressure: Here Are the Key Levels to Watch",
    "link": "https://www.benzinga.com/crypto/cryptocurrency/26/11/63690191/xrp-faces-rising-selling-pressure-here-are-the-key-levels-to-watch",
@@ -722,6 +736,20 @@
    "category": "macro",
    "domain": "news.google.com",
    "published": "2026-11-29T15:55:25+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "75dc6668e89c",
+   "title": "Auburn shakes up CFP picture by upsetting Alabama. Washington takedown of Oregon helps Indiana, UCLA - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVmJ5TThzY2U2c3RkV05HRVk3SlBsLWNWbWJlVE0wN1JaU29sU3NjY2FwaEJKYmh5SDNpSnZTQVo2OFVpYmw2Skx4cF9KX29ZU3JuaTc4RnBTYnVWRjJyQjJtQTRzMHJDeWdaeVhad0o5VDhHTDJabm96Yi15NjkwdWNVNXJiNWFvSVE?oc=5",
+   "summary": "Auburn shakes up CFP picture by upsetting Alabama. Washington takedown of Oregon helps Indiana, UCLA&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-11-29T15:52:00+00:00",
    "tickers": [],
    "type": "macro",
    "sentiment": "neutral",
@@ -1442,20 +1470,6 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "e51d45485492",
-   "title": "Swiss voters on track to approve looser arms export rules, early results show - AP News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLXNxQktlQzBCUFNEMDUtamdtWmtQZTRxYk9ERWVoeWlqTHlaM0RmQkx0TmtpdGVXOXptZm9GUnRkSEpMOEp1Z3EtN2dyeGVqeFVtYTF3SDBoYUh3bmY0X08tUFo2N01LTk5PRFV4WXV3VHZEbWRZMHZkZ21IbmM2N1diZHBTUDhyUmVQV1V0S19WNk94SFB5ekxlRlNqem8?oc=5",
-   "summary": "Swiss voters on track to approve looser arms export rules, early results show&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-11-29T13:30:00+00:00",
-   "tickers": [],
-   "type": "earnings",
-   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -2980,20 +2994,6 @@
    "published": "2026-11-29T06:06:20+00:00",
    "tickers": [],
    "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "75dc6668e89c",
-   "title": "Auburn shakes up CFP picture by upsetting Alabama. Washington takedown of Oregon helps Indiana, UCLA - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVmJ5TThzY2U2c3RkV05HRVk3SlBsLWNWbWJlVE0wN1JaU29sU3NjY2FwaEJKYmh5SDNpSnZTQVo2OFVpYmw2Skx4cF9KX29ZU3JuaTc4RnBTYnVWRjJyQjJtQTRzMHJDeWdaeVhad0o5VDhHTDJabm96Yi15NjkwdWNVNXJiNWFvSVE?oc=5",
-   "summary": "Auburn shakes up CFP picture by upsetting Alabama. Washington takedown of Oregon helps Indiana, UCLA&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-11-29T06:04:00+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
