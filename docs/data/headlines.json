@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T12:26:23.522661+00:00",
+ "generated": "2026-11-29T12:31:37.320686+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -531,20 +531,6 @@
    "tag_v": 2
   },
   {
-   "id": "1926123fd402",
-   "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
-   "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-11-29T09:57:27+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "12f3ff904112",
    "title": "Amazon Stock Is Up 6% in November While the Nasdaq Is Down 5%. History Says What Followed the Other 7 Times.",
    "link": "https://www.nasdaq.com/articles/amazon-stock-6-november-while-nasdaq-down-5-history-says-what-followed-other-7-times",
@@ -659,6 +645,20 @@
    "category": "macro",
    "domain": "news.google.com",
    "published": "2026-11-29T09:05:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "1926123fd402",
+   "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
+   "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-11-29T08:59:21+00:00",
    "tickers": [],
    "type": "macro",
    "sentiment": "neutral",
@@ -5390,6 +5390,22 @@
    "tag_v": 2
   },
   {
+   "id": "158b37a9d0dd",
+   "title": "MarketBeat Week in Review - Nov. 23 - Nov. 27",
+   "link": "https://www.nasdaq.com/articles/marketbeat-week-review-nov-23-nov-27",
+   "summary": "The rollercoaster ride in stocks continued in a holiday-shortened trading week. The S&amp;P 500 and Nasdaq staged their best day since April 2025 on Monday, Nov. 23, after the surprise news that Jensen Huang was reinstated as CEO of NVIDIA. The rally didn't last. By Wednesday, AI st",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-11-28T12:00:00+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "4234b191c9fc",
    "title": "For the First Time in 4 Years, Up to 35 Million Social Security Retirees Will Receive a Rare &quot;Bonus,&quot; Courtesy of President Donald Trump",
    "link": "https://www.nasdaq.com/articles/first-time-4-years-35-million-social-security-retirees-will-receive-rare-bonus-courtesy",
@@ -8815,20 +8831,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "64b68246eb1b",
-   "title": "Icahn Enterprises increases executive salaries, updates employment terms",
-   "link": "https://www.investing.com/news/sec-filings/icahn-enterprises-increases-executive-salaries-updates-employment-terms-93CH-5053969",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-11-27T22:48:33+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8920,6 +8922,7 @@
   "UBS": "UBS Group AG",
   "GOOGL": "Google Cloud",
   "TSLA": "Supercharger",
+  "NVDA": "Grace Hopper",
   "CAT": "Caterpillar",
   "MORN": "Morningstar",
   "AAPL": "Apple Watch",
