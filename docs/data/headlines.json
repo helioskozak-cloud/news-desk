@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T15:16:08.772922+00:00",
+ "generated": "2026-11-29T15:21:02.094433+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -723,6 +723,20 @@
    "tag_v": 2
   },
   {
+   "id": "1926123fd402",
+   "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
+   "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-11-29T12:46:37+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "1062b504d068",
    "title": "Saudi Arabia stocks higher at close of trade; Tadawul All Share up 0.86%",
    "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-086-5054504",
@@ -989,20 +1003,6 @@
    "published": "2026-11-29T11:56:02+00:00",
    "tickers": [],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "1926123fd402",
-   "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
-   "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-11-29T11:55:07+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -5591,6 +5591,22 @@
    "tag_v": 2
   },
   {
+   "id": "fc9d311cab8b",
+   "title": "3 Leveraged ETFs Show How an 18% Chip Sell-Off Can Turn Into a Nearly 50% Loss",
+   "link": "https://www.nasdaq.com/articles/3-leveraged-etfs-show-how-18-chip-sell-can-turn-nearly-50-loss",
+   "summary": "The end of 2026 is shaping up to be highly volatile, particularly in the semiconductor and broader technology sectors, with a steady supply of headline-grabbing news sending shares bouncing back and forth. For the week ending Nov. 20, 2026, the VanEck Semiconductor ETF (NASDAQ:",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-11-28T15:05:00+00:00",
+   "tickers": [
+    "SMH"
+   ],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
    "id": "6a39323c3e18",
    "title": "Skechers slip-on sneakers are on sale for just $48 at Amazon",
    "link": "https://www.thestreet.com/deals/skechers-summits-dazzling-haze-amazon-black-friday-sale",
@@ -8840,20 +8856,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "2ea144ce83d0",
-   "title": "Sentinel Holdings Ltd. Announces Termination of Gladiator Solutions, Inc. Stock for Stock Acquisition and Settlement of Litigation",
-   "link": "https://www.nasdaq.com/articles/sentinel-holdings-ltd-announces-termination-gladiator-solutions-inc-stock-stock",
-   "summary": "Sentinel Holdings Ltd. announced that certain litigation revolving around the acquisition of Gladiator Solutions, Inc. by the Company through a stock-for-stock exchange Agreement on December 13, 2021, was settled on November 23, 2026, by the Company and certain other parties to t",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-11-28T00:28:49+00:00",
-   "tickers": [],
-   "type": "ma",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8876,6 +8878,7 @@
   "ICE": "Intercontinental Exchange",
   "JEF": "Jefferies Financial Group",
   "WMS": "Advanced Drainage Systems",
+  "SMH": "VanEck Semiconductor ETF",
   "GLUE": "Monte Rosa Therapeutics",
   "GS": "The Goldman Sachs Group",
   "AMD": "Advanced Micro Devices",
