@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T13:21:32.114371+00:00",
+ "generated": "2026-11-29T13:26:03.392314+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -539,6 +539,20 @@
    "tag_v": 2
   },
   {
+   "id": "1926123fd402",
+   "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
+   "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-11-29T11:01:27+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "13fd85e46d67",
    "title": "New California insurance commissioner has a bold plan for state-run wildfire insurance - AP News",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObHFwVEpiMXNjVDJreVZBZmdZX2FKVmxhdTVUcDVrNzRJNHpHRjNUOEpjMHo0dzBGZFFXdGhVRTVCNFRjOW05Wkx0OFlOMUNPODFXV0ppRVZFcVJMdDg2Tm9KNUtkNTBkdmRXd1NwRmluUHNfYzllcGk0RjVzeDN6akNnYWllc0dERUZjamVkaW1JLWU2enc5TFVhcXFWak5VMzFnSk9VaE5fX0g0YnFXYVc0THVTUEZScktF?oc=5",
@@ -843,20 +857,6 @@
    "tag_v": 2
   },
   {
-   "id": "1926123fd402",
-   "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
-   "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-11-29T09:57:27+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "12f3ff904112",
    "title": "Amazon Stock Is Up 6% in November While the Nasdaq Is Down 5%. History Says What Followed the Other 7 Times.",
    "link": "https://www.nasdaq.com/articles/amazon-stock-6-november-while-nasdaq-down-5-history-says-what-followed-other-7-times",
@@ -1105,6 +1105,22 @@
     "OKLO"
    ],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "b1fd550fabbc",
+   "title": "3 Under-the-Radar ETFs for 2027: Two Growth Plays and One Bet Against the Market",
+   "link": "https://www.marketbeat.com/articles/3-under-the-radar-etfs-for-2027-two-growth-plays-and-one-bet-against-the-market/",
+   "summary": "LFSC, PHO and DOG offer distinct 2027 ETF strategies, from biotech and water-resource growth catalysts to a tactical inverse hedge against Dow Jones weakness.",
+   "source": "MarketBeat",
+   "category": "stocks",
+   "domain": "marketbeat.com",
+   "published": "2026-11-29T07:25:00+00:00",
+   "tickers": [
+    "DOG"
+   ],
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8823,22 +8839,6 @@
    "type": "earnings",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "692727fc9c59",
-   "title": "Vaxcyte CEO Grant Pickering sells $2.27 million in common stock",
-   "link": "https://www.investing.com/news/insider-trading-news/vaxcyte-ceo-grant-pickering-sells-227-million-in-common-stock-93CH-5053993",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-11-27T23:16:10+00:00",
-   "tickers": [
-    "PCVX"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8865,6 +8865,7 @@
   "CMG": "Chipotle Mexican Grill",
   "CRSP": "CRISPR Therapeutics AG",
   "TQQQ": "ProShares UltraPro QQQ",
+  "DOG": "ProShares Short Dow30",
   "PLTR": "Palantir Technologies",
   "VOO": "Vanguard S&P 500 ETF",
   "ANF": "Abercrombie & Fitch",
@@ -8962,7 +8963,6 @@
   "GLW": "Corning",
   "IOT": "Samsara",
   "MRK": "Merck &",
-  "PCVX": "Vaxcyte",
   "PEP": "PepsiCo",
   "SNDK": "Sandisk",
   "TXT": "Textron",
