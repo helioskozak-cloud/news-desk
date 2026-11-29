@@ -1,8 +1,24 @@
 {
- "generated": "2026-11-29T00:32:48.318046+00:00",
+ "generated": "2026-11-29T00:36:30.566870+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "d9e2973e4b95",
+   "title": "Bank of America resets 2027 S&P 500 target after market pullback",
+   "link": "https://www.thestreet.com/investing/stocks/bank-of-america-resets-2027-sp-500-target-after-market-pullback",
+   "summary": "Major risks still cloud the road ahead.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-11-29T00:33:00+00:00",
+   "tickers": [
+    "BAC"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "0e2ce3e4da42",
    "title": "Horizon Kinetics buys Texas Pacific Land stock for $367",
@@ -31,22 +47,6 @@
    "tickers": [],
    "type": "stocks",
    "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "0e2ce3e4da42",
-   "title": "Horizon Kinetics buys Texas Pacific Land stock for $367",
-   "link": "https://www.investing.com/news/insider-trading-news/horizon-kinetics-buys-texas-pacific-land-stock-for-367-93CH-5054453",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-11-29T00:15:52+00:00",
-   "tickers": [
-    "TPL"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -8841,20 +8841,6 @@
    "type": "earnings",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "1ad1c5e2f53b",
-   "title": "Chief Operating Officer James C. Clancy to Lead Sales and Marketing Organizations | QMCO Stock News",
-   "link": "https://www.stocktitan.net/news/QMCO/chief-operating-officer-james-c-clancy-to-lead-sales-and-marketing-3r3u1rywslnq.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-11-27T20:20:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8916,6 +8902,7 @@
   "AGNC": "AGNC Investment",
   "AMLP": "Alerian MLP ETF",
   "ANET": "Arista Networks",
+  "BAC": "Bank of America",
   "BRBR": "BellRing Brands",
   "COIN": "Coinbase Global",
   "CRML": "Critical Metals",
