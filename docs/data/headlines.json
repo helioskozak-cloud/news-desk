@@ -1,19 +1,36 @@
 {
- "generated": "2026-11-29T02:56:28.785352+00:00",
+ "generated": "2026-11-29T03:01:41.171265+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
   {
-   "id": "4c074d31e4ff",
-   "title": "Many Americans finding inventive ways to save on grocery costs",
-   "link": "https://www.cbsnews.com/news/americans-inventive-ways-to-save-grocery-costs/",
-   "summary": "With grocery prices up about 33% between January 2019 and June 2026, many Americans are looking for new ways to save.",
-   "source": "CBS MoneyWatch",
-   "category": "macro",
-   "domain": "cbsnews.com",
-   "published": "2026-11-29T02:34:26+00:00",
+   "id": "ef335ba4528d",
+   "title": "Soybeans Rally on the Short Friday Session",
+   "link": "https://www.nasdaq.com/articles/soybeans-rally-short-friday-session",
+   "summary": "Soybeans shot higher on the hard 8:30 am CST open, with contracts 18 1/4 to 23 1/4 cents higher at Friday’s close, with the weekly gain at 45 ½ cents. The cmdtyView national average Cash Bean price was up 21 3/4 cents at $12.09 1/4. Soymeal futures rallied $3.80 to...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-11-29T02:45:32+00:00",
    "tickers": [],
-   "type": "macro",
+   "type": "stocks",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "49a0dd7e6218",
+   "title": "Stocks Settle Sharply Higher as Chipmakers and AI Stocks Rebound",
+   "link": "https://www.nasdaq.com/articles/stocks-settle-sharply-higher-chipmakers-and-ai-stocks-rebound",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) closed up +1.60% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +1.18%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +2.61%. December E-mini S&amp;P futures (ESZ26 ) rose +1.57%, and December E-mini Nasdaq futures...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-11-29T02:45:32+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -25,7 +42,7 @@
    "source": "NASDAQ Stocks",
    "category": "stocks",
    "domain": "nasdaq.com",
-   "published": "2026-11-29T02:32:45+00:00",
+   "published": "2026-11-29T02:39:09+00:00",
    "tickers": [],
    "type": "stocks",
    "sentiment": "positive",
@@ -39,11 +56,25 @@
    "source": "NASDAQ Stocks",
    "category": "stocks",
    "domain": "nasdaq.com",
-   "published": "2026-11-29T02:32:45+00:00",
+   "published": "2026-11-29T02:39:09+00:00",
    "tickers": [
     "ICE"
    ],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "4c074d31e4ff",
+   "title": "Many Americans finding inventive ways to save on grocery costs",
+   "link": "https://www.cbsnews.com/news/americans-inventive-ways-to-save-grocery-costs/",
+   "summary": "With grocery prices up about 33% between January 2019 and June 2026, many Americans are looking for new ways to save.",
+   "source": "CBS MoneyWatch",
+   "category": "macro",
+   "domain": "cbsnews.com",
+   "published": "2026-11-29T02:34:26+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -162,20 +193,6 @@
    "tag_v": 2
   },
   {
-   "id": "ef335ba4528d",
-   "title": "Soybeans Rally on the Short Friday Session",
-   "link": "https://www.nasdaq.com/articles/soybeans-rally-short-friday-session",
-   "summary": "Soybeans shot higher on the hard 8:30 am CST open, with contracts 18 1/4 to 23 1/4 cents higher at Friday’s close, with the weekly gain at 45 ½ cents. The cmdtyView national average Cash Bean price was up 21 3/4 cents at $12.09 1/4. Soymeal futures rallied $3.80 to...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-11-29T01:42:53+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
    "id": "1534b2533895",
    "title": "Cotton Rallies on the Short Friday Session",
    "link": "https://www.nasdaq.com/articles/cotton-rallies-short-friday-session",
@@ -256,23 +273,6 @@
    "published": "2026-11-29T01:30:00+00:00",
    "tickers": [
     "WMT"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "49a0dd7e6218",
-   "title": "Stocks Settle Sharply Higher as Chipmakers and AI Stocks Rebound",
-   "link": "https://www.nasdaq.com/articles/stocks-settle-sharply-higher-chipmakers-and-ai-stocks-rebound",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) closed up +1.60% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +1.18%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +2.61%. December E-mini S&amp;P futures (ESZ26 ) rose +1.57%, and December E-mini Nasdaq futures...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-11-29T01:25:15+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
    ],
    "type": "stocks",
    "sentiment": "neutral",
@@ -437,6 +437,20 @@
    "tag_v": 2
   },
   {
+   "id": "662ec79b50b1",
+   "title": "College football | Latest News & Updates - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBscF9PZzh5MHFsTGlQMzFZMkRHaDdBbmdwSFhoMGhRb0pwZzB2b2FDNXZNcUlLVnl6WlpTWFVsRXNmQlphSFd1WTdPSWQ0VUlr?oc=5",
+   "summary": "College football | Latest News & Updates&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-11-29T00:32:05+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "6ec879df4f46",
    "title": "Kaltura officer sells $13,489 in common stock",
    "link": "https://www.investing.com/news/insider-trading-news/kaltura-officer-sells-13489-in-common-stock-93CH-5054456",
@@ -447,20 +461,6 @@
    "published": "2026-11-29T00:30:58+00:00",
    "tickers": [],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "662ec79b50b1",
-   "title": "College football | Latest News & Updates - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBscF9PZzh5MHFsTGlQMzFZMkRHaDdBbmdwSFhoMGhRb0pwZzB2b2FDNXZNcUlLVnl6WlpTWFVsRXNmQlphSFd1WTdPSWQ0VUlr?oc=5",
-   "summary": "College football | Latest News & Updates&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-11-29T00:23:10+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -2406,6 +2406,20 @@
    "tag_v": 2
   },
   {
+   "id": "ef203059a482",
+   "title": "China - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE14cmpvQUJHVjlsSjVVdzJUM0J1eXhnTU1ZLVRkS1IzOGRsOGRwaG5ER2ZITExjOTJ2MjI3Qk94V3J5QQ?oc=5",
+   "summary": "China&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-11-28T16:58:14+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "1664b7b59465",
    "title": "How to save money and shop local on Small Business Saturday",
    "link": "https://www.cbsnews.com/video/how-to-save-money-and-shop-local-on-small-business-saturday/",
@@ -3032,20 +3046,6 @@
     "MS"
    ],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "ef203059a482",
-   "title": "China - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE14cmpvQUJHVjlsSjVVdzJUM0J1eXhnTU1ZLVRkS1IzOGRsOGRwaG5ER2ZITExjOTJ2MjI3Qk94V3J5QQ?oc=5",
-   "summary": "China&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-11-28T15:01:26+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -4237,20 +4237,6 @@
    "tag_v": 2
   },
   {
-   "id": "6127dd15f5c8",
-   "title": "How moneymaxxing can help you manage your finances - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORDJOcDlLSkowU1RkT1JsazE1d2Fwd0twNWJ0Y0szaEVGQWJETWRQUnVub2lNZDBWR2ZMRV82LU9KTFFoNVhrRHgzcGFrSWs1MkxBY05LY3FXSHNTU0FDcU1YVjV2eE1zWmNwZmNwb2M0XzVOQzFlMlNPUi1ORTRWMnpFU0NFOEtlbk5Qc1V5SFNhYjkyUFowQnN4VWk3TXRhd21B?oc=5",
-   "summary": "How moneymaxxing can help you manage your finances&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-11-28T10:19:59+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "2d4e3715679b",
    "title": "Prediction: Here's the Netflix Stock Price I Expect at the End of 2030",
    "link": "https://www.nasdaq.com/articles/prediction-heres-netflix-stock-price-i-expect-end-2030",
@@ -4280,6 +4266,20 @@
     "AMZN"
    ],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "6127dd15f5c8",
+   "title": "How moneymaxxing can help you manage your finances - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORDJOcDlLSkowU1RkT1JsazE1d2Fwd0twNWJ0Y0szaEVGQWJETWRQUnVub2lNZDBWR2ZMRV82LU9KTFFoNVhrRHgzcGFrSWs1MkxBY05LY3FXSHNTU0FDcU1YVjV2eE1zWmNwZmNwb2M0XzVOQzFlMlNPUi1ORTRWMnpFU0NFOEtlbk5Qc1V5SFNhYjkyUFowQnN4VWk3TXRhd21B?oc=5",
+   "summary": "How moneymaxxing can help you manage your finances&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-11-28T10:00:00+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
