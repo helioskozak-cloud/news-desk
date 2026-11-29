@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T17:43:49.013061+00:00",
+ "generated": "2026-11-29T17:46:07.636476+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -368,6 +368,20 @@
    "published": "2026-11-29T16:24:00+00:00",
    "tickers": [],
    "type": "guidance",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "7cb16e9108cb",
+   "title": "Kenya conservancy chief executive arrested over elephant tusks and lion skin - AP News",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVUxEdVBwaFdIQXdiTWswWVBEQlJoR2MxMFc3NWh0OUpKZ3VzY0wxNEVpa1lLWHFMYjUwb0NPN0hleWFkbG42OTFGdVNFbVlxN2p1RklqVmFjMDBlY0NOOHNkSnF0YXdveEVOOWVrc0tmN0s2c29INVF2MGpleVp5a2R5aDhHaF9rUksxRS1Kb203aUd1bHZ3cQ?oc=5",
+   "summary": "Kenya conservancy chief executive arrested over elephant tusks and lion skin&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-11-29T16:21:00+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -1801,6 +1815,22 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "5b40c078b557",
+   "title": "Builders FirstSource Is Cutting Costs, But Can It Outlast the Housing Slump?",
+   "link": "https://www.marketbeat.com/articles/builders-firstsource-is-cutting-costs-but-can-it-outlast-the-housing-slump/",
+   "summary": "Builders FirstSource set 2031 growth targets at its Investor Day, but weak housing starts, high mortgage rates, and falling margins are testing the company's long-term plan despite a Q3 earnings beat.",
+   "source": "MarketBeat",
+   "category": "stocks",
+   "domain": "marketbeat.com",
+   "published": "2026-11-29T11:45:00+00:00",
+   "tickers": [
+    "BLDR"
+   ],
+   "type": "stocks",
+   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -8823,34 +8853,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "8bcb9663ebf9",
-   "title": "Nvidia Stock Has Swung 5% or More in a Single Day 5 Times in November. Here's How Big a Position I Think Makes Sense.",
-   "link": "https://www.nasdaq.com/articles/nvidia-stock-has-swung-5-or-more-single-day-5-times-november-heres-how-big-position-i",
-   "summary": "Key PointsNvidia shares dropped about 27% in November through Nov. 25, while the S&amp;P 500 lost about 5%.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-11-28T03:13:02+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "4ea766730637",
-   "title": "RE Royalties Ltd. Q3 Loss Drops",
-   "link": "https://www.nasdaq.com/articles/re-royalties-ltd-q3-loss-drops",
-   "summary": "(RTTNews) - RE Royalties Ltd. (RE.V) announced Loss for third quarter of -C$0.300 million",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-11-28T03:12:25+00:00",
-   "tickers": [],
-   "type": "earnings",
-   "sentiment": "negative",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8882,6 +8884,7 @@
   "VZ": "Verizon Communications",
   "DOG": "ProShares Short Dow30",
   "PLTR": "Palantir Technologies",
+  "BLDR": "Builders FirstSource",
   "PG": "The Procter & Gamble",
   "VOO": "Vanguard S&P 500 ETF",
   "ANF": "Abercrombie & Fitch",
