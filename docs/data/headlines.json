@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T00:31:34.024894+00:00",
+ "generated": "2026-11-30T00:36:14.948973+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -28,6 +28,20 @@
    "published": "2026-11-30T00:30:00+00:00",
    "tickers": [],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "adcef0801d88",
+   "title": "Bipartisan concern over national security ahead of Jensen Huang's testimony",
+   "link": "https://www.cbsnews.com/video/bipartisan-concern-national-security-ahead-jensen-huangs-testimony/",
+   "summary": "Nvidia CEO Jensen Huang is scheduled to testify on Capitol Hill this week amid concerns over national security following reports that he had an affair with an alleged Chinese spy. Aaron Navarro reports.",
+   "source": "CBS MoneyWatch",
+   "category": "macro",
+   "domain": "cbsnews.com",
+   "published": "2026-11-30T00:27:28+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -778,6 +792,20 @@
    "tag_v": 2
   },
   {
+   "id": "d782a23f1a33",
+   "title": "Latest news - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VTmszLTZ2Z0NXaUtTRlVld2thUHQ0OXRaYXV0cGlMNGE1b1EyN3JoajJfeWR6ZEVESG5sLWd1dFpjZXZiUzlqb0ln?oc=5",
+   "summary": "Latest news&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-11-29T22:12:55+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "4fa2a36d7a09",
    "title": "Stellantis: 3 Key Takeaways for Long-Term Investors",
    "link": "https://www.nasdaq.com/articles/stellantis-3-key-takeaways-long-term-investors",
@@ -1043,20 +1071,6 @@
    "published": "2026-11-29T21:31:01+00:00",
    "tickers": [],
    "type": "ma",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "d782a23f1a33",
-   "title": "Latest news - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VTmszLTZ2Z0NXaUtTRlVld2thUHQ0OXRaYXV0cGlMNGE1b1EyN3JoajJfeWR6ZEVESG5sLWd1dFpjZXZiUzlqb0ln?oc=5",
-   "summary": "Latest news&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-11-29T21:23:43+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -3966,20 +3980,6 @@
    "tag_v": 2
   },
   {
-   "id": "13fd85e46d67",
-   "title": "New California insurance commissioner has a bold plan for state-run wildfire insurance - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObHFwVEpiMXNjVDJreVZBZmdZX2FKVmxhdTVUcDVrNzRJNHpHRjNUOEpjMHo0dzBGZFFXdGhVRTVCNFRjOW05Wkx0OFlOMUNPODFXV0ppRVZFcVJMdDg2Tm9KNUtkNTBkdmRXd1NwRmluUHNfYzllcGk0RjVzeDN6akNnYWllc0dERUZjamVkaW1JLWU2enc5TFVhcXFWak5VMzFnSk9VaE5fX0g0YnFXYVc0THVTUEZScktF?oc=5",
-   "summary": "New California insurance commissioner has a bold plan for state-run wildfire insurance&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-11-29T12:54:11+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "47a51f26ded6",
    "title": "GOOGL UPCOMING DEADLINE: Faruqi & Faruqi, LLP Reminds Alphabet Investors of Securities Class Action Lawsuit Deadline on November 30, 2026",
    "link": "https://www.prnewswire.com/news-releases/googl-upcoming-deadline-faruqi--faruqi-llp-reminds-alphabet-investors-of-securities-class-action-lawsuit-deadline-on-november-30-2026-302950018.html",
@@ -4487,6 +4487,20 @@
    ],
    "type": "markets",
    "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "13fd85e46d67",
+   "title": "New California insurance commissioner has a bold plan for state-run wildfire insurance - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObHFwVEpiMXNjVDJreVZBZmdZX2FKVmxhdTVUcDVrNzRJNHpHRjNUOEpjMHo0dzBGZFFXdGhVRTVCNFRjOW05Wkx0OFlOMUNPODFXV0ppRVZFcVJMdDg2Tm9KNUtkNTBkdmRXd1NwRmluUHNfYzllcGk0RjVzeDN6akNnYWllc0dERUZjamVkaW1JLWU2enc5TFVhcXFWak5VMzFnSk9VaE5fX0g0YnFXYVc0THVTUEZScktF?oc=5",
+   "summary": "New California insurance commissioner has a bold plan for state-run wildfire insurance&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-11-29T11:00:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -8803,22 +8817,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "10acc0287f63",
-   "title": "The Tech Market Correction Is Over, According to Morgan Stanley. Here Are 2 Crypto Stocks to Watch in 2027.",
-   "link": "https://www.nasdaq.com/articles/tech-market-correction-over-according-morgan-stanley-here-are-2-crypto-stocks-watch-2027",
-   "summary": "Key PointsCoinbase is expanding beyond crypto trading, with subscription and services revenue making up nearly half of net revenue in the third quarter.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-11-28T15:02:00+00:00",
-   "tickers": [
-    "MS"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8886,7 +8884,6 @@
   "GM": "General Motors",
   "HD": "The Home Depot",
   "META": "Meta Platforms",
-  "MS": "Morgan Stanley",
   "USAR": "USA Rare Earth",
   "EG": "Everest Group",
   "KO": "The Coca-Cola",
