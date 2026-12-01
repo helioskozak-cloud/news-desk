@@ -1,8 +1,41 @@
 {
- "generated": "2026-12-01T15:46:32.507907+00:00",
+ "generated": "2026-12-01T15:51:26.652361+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "64f4a66d4ee7",
+   "title": "Verizon quietly pursues billion-dollar acquisition of rival",
+   "link": "https://www.thestreet.com/retail/verizon-quietly-pursues-billion-dollar-acquisition-fidium",
+   "summary": "Verizon is looking to strengthen its competitive position as broadband rivals gain ground.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-01T15:47:00+00:00",
+   "tickers": [
+    "VZ"
+   ],
+   "type": "ma",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "e3d7c332dab9",
+   "title": "America's Test Kitchen Has Record-Breaking Thanksgiving Week",
+   "link": "https://www.prnewswire.com/news-releases/americas-test-kitchen-has-record-breaking-thanksgiving-week-302954175.html",
+   "summary": "Leading Culinary Media Brand Has A Very Happy Thanksgiving with Best-Ever Day and Week for Digital Subscriptions, and Prominent Presences on Apple, Netflix, ABC and PBS BOSTON, Dec. 1, 2026 /PRNewswire/ -- America's Test Kitchen (ATK), the iconic culinary media brand trusted by millions,...",
+   "source": "PR Newswire All",
+   "category": "press",
+   "domain": "prnewswire.com",
+   "published": "2026-12-01T15:47:00+00:00",
+   "tickers": [
+    "NFLX",
+    "AAPL"
+   ],
+   "type": "press",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "89513b4e2633",
    "title": "Walmart's 24-piece nonstick metal bakeware set comes with silicone baking accessories",
@@ -9009,36 +9042,6 @@
    "type": "stocks",
    "sentiment": "positive",
    "tag_v": 2
-  },
-  {
-   "id": "d248fbd8e24b",
-   "title": "Powerus Corporation Completes Delivery of 1,500 Drones Under Order Supporting U.S. Special Operations | PUSA Stock News",
-   "link": "https://www.stocktitan.net/news/PUSA/powerus-corporation-completes-delivery-of-1-500-drones-under-order-sw5fw1k31m2r.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-01T13:00:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "29e010146430",
-   "title": "Momentus Secures Launch Capacity on SEOPS Waymaker-1 Mission in 2028 | MNTS Stock News",
-   "link": "https://www.stocktitan.net/news/MNTS/momentus-secures-launch-capacity-on-seops-waymaker-1-mission-in-tn9im37137kk.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-01T13:00:00+00:00",
-   "tickers": [
-    "MNTS"
-   ],
-   "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9214,7 +9217,6 @@
   "ENTG": "Entegris",
   "EVR": "Evercore",
   "GOOG": "Alphabet",
-  "MNTS": "Momentus",
   "NI": "NiSource",
   "CMCSA": "Comcast",
   "FTV": "Fortive",
@@ -9228,6 +9230,7 @@
   "TRMB": "Trimble",
   "VTRS": "Viatris",
   "WMT": "Walmart",
+  "NFLX": "Netflix",
   "SPY": "SPY ETF",
   "NIO": "NIO Inc",
   "ABBV": "AbbVie",
