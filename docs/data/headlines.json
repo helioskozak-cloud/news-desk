@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T04:36:02.584067+00:00",
+ "generated": "2026-12-01T04:41:36.483663+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -26,6 +26,20 @@
    "category": "stocks",
    "domain": "nasdaq.com",
    "published": "2026-12-01T04:22:18+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "b5fd2f56c4bc",
+   "title": "Ibiden shares jump to two-week high after $1.1 billion GPU investment",
+   "link": "https://www.investing.com/news/stock-market-news/ibiden-shares-jump-to-twoweek-high-after-11-billion-gpu-investment-5057426",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-01T04:22:09+00:00",
    "tickers": [],
    "type": "stocks",
    "sentiment": "positive",
@@ -61,6 +75,80 @@
     "SMCI"
    ],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "6207aa753261",
+   "title": "Air New Zealand targets $600M earnings boost amid fuel cost pressure",
+   "link": "https://www.investing.com/news/stock-market-news/air-new-zealand-targets-600m-earnings-boost-amid-fuel-cost-pressure-93CH-5057425",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-01T04:19:13+00:00",
+   "tickers": [],
+   "type": "earnings",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "349cac20e072",
+   "title": "Li Auto deliveries jump 36% in Nov",
+   "link": "https://www.investing.com/news/stock-market-news/li-auto-deliveries-jump-36-in-nov-5057421",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-01T04:18:47+00:00",
+   "tickers": [
+    "LI"
+   ],
+   "type": "stocks",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "3a37b3b65a3e",
+   "title": "Qualys director Jeffrey P. Hank sells $185,440 in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/qualys-director-jeffrey-p-hank-sells-185440-in-common-stock-93CH-5057420",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-01T04:15:55+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "47a8e2cb4734",
+   "title": "agilon health chief legal officer sells $109,170 in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/agilon-health-chief-legal-officer-sells-109170-in-stock-93CH-5057419",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-01T04:15:47+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "19163bf31f12",
+   "title": "Applied Digital director sells $1.17M in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/applied-digital-director-sells-117m-in-common-stock-93CH-5057418",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-01T04:15:46+00:00",
+   "tickers": [
+    "APLD"
+   ],
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -7269,20 +7357,6 @@
    "tag_v": 2
   },
   {
-   "id": "eeb7a9b88e7e",
-   "title": "More gains for tech stocks send Wall Street to its first 2-day winning streak in 3 weeks - AP News",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdFR5T1daeTNONDl5dlFqX3NsMFJXOExocXhMbU9SYWRKY05lMklNYWlHaHNra0hyUUhIWFpwYzJuTS05RnFjOW5xc2NEcEV0dHZHbDR0WmwzTS1VaFlZcDJTcFc3QzZDWnRFM1hxRks2TlJYU1lIN2F1TUd3THFuWWZVVFM?oc=5",
-   "summary": "More gains for tech stocks send Wall Street to its first 2-day winning streak in 3 weeks&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-11-30T21:42:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
    "id": "950a7faf752f",
    "title": "Powerful 6.8 magnitude earthquake rocks southern Mexico, with no major damage reported - AP News",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcWNxYlVJdHhIM2h6bVJxM20wVVhLY25pYlRpbEdWYXVhSEF1RmRycm9rYXVzejV4bTNiMTdaZUJBb2RqSEk3NkNtVzQwdUtxM214NGF4NmpBWkhtNkFWem1iZUxoTDE4WWdXbEJwXzZWbXFuMnR3MUs2S3JGc0FlVnBGSF9KYnVBSktMbno3d1owcjFUWDU4?oc=5",
@@ -8781,78 +8855,6 @@
    "type": "markets",
    "sentiment": "positive",
    "tag_v": 2
-  },
-  {
-   "id": "3b7ae874605f",
-   "title": "NANO Nuclear secures reactor capacity for KRONOS MMR fuel testing",
-   "link": "https://www.investing.com/news/company-news/nano-nuclear-secures-reactor-capacity-for-kronos-mmr-fuel-testing-93CH-5056780",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-11-30T21:12:45+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "8b2a31c73297",
-   "title": "Progress Software names Loren Jarrett as CEO, Yogesh Gupta retires",
-   "link": "https://www.investing.com/news/company-news/progress-software-names-loren-jarrett-as-ceo-yogesh-gupta-retires-93CH-5056781",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-11-30T21:12:45+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "0fff777fde32",
-   "title": "Zenas BioPharma reports Phase 1 data for oral IL-17 drug ZB021",
-   "link": "https://www.investing.com/news/company-news/zenas-biopharma-reports-phase-1-data-for-oral-il17-drug-zb021-93CH-5056782",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-11-30T21:12:45+00:00",
-   "tickers": [],
-   "type": "fda",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "6971f47a5d10",
-   "title": "UI Makes Bullish Cross Above Critical Moving Average",
-   "link": "https://www.nasdaq.com/articles/ui-makes-bullish-cross-above-critical-moving-average",
-   "summary": "In trading on Monday, shares of Ubiquiti Inc (Symbol: UI) crossed above their 200 day moving average of $666.42, changing hands as high as $681.76 per share. Ubiquiti Inc shares are currently trading up about 2.4% on the day. The chart below shows the one year performance of U",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-11-30T21:11:01+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "d09aab2d2666",
-   "title": "Primo Brands Corporation Announces Closing of $700 Million Senior Notes Offering and Redemption in Full of 6.250% Senior Notes due 2029",
-   "link": "https://www.prnewswire.com/news-releases/primo-brands-corporation-announces-closing-of-700-million-senior-notes-offering-and-redemption-in-full-of-6-250-senior-notes-due-2029--302952610.html",
-   "summary": "TAMPA, Fla. and STAMFORD, Conn. , Nov. 30, 2026 /PRNewswire/ -- Primo Brands Corporation (NYSE: PRMB) (\"Primo Brands\" or the \"Company\") today announced the closing of the previously announced private offering of senior unsecured notes by its indirect, wholly owned subsidiaries, Primo...",
-   "source": "PR Newswire Fin",
-   "category": "press",
-   "domain": "prnewswire.com",
-   "published": "2026-11-30T21:10:00+00:00",
-   "tickers": [
-    "PRMB"
-   ],
-   "type": "offering",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8916,6 +8918,7 @@
   "UPST": "Upstart Holdings",
   "MARA": "Marathon Digital",
   "AFRM": "Affirm Holdings",
+  "APLD": "Applied Digital",
   "ARES": "Ares Management",
   "COIN": "Coinbase Global",
   "D": "Dominion Energy",
@@ -8936,7 +8939,6 @@
   "MSTR": "MicroStrategy",
   "IREN": "IREN Limited",
   "MELI": "MercadoLibre",
-  "PRMB": "Primo Brands",
   "R": "Ryder System",
   "STT": "State Street",
   "TM": "Toyota Motor",
