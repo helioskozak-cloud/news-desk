@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-01T23:06:19.074786+00:00",
+ "generated": "2026-12-01T23:11:03.499292+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "1f850aaa0946",
+   "title": "Warren Buffett, legendary investor and billionaire, dies at age 96",
+   "link": "https://www.cbsnews.com/news/warren-buffett-berkshire-hathaway-dies-age-96/",
+   "summary": "Warren Buffett was known for transforming Berkshire Hathaway into one of the world's most valuable companies.",
+   "source": "CBS MoneyWatch",
+   "category": "macro",
+   "domain": "cbsnews.com",
+   "published": "2026-12-01T23:08:00+00:00",
+   "tickers": [
+    "BRK-A"
+   ],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "7f2ed0b99ea6",
+   "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+   "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+   "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-01T23:07:56+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "376da6d43424",
    "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
@@ -18,17 +48,153 @@
    "tag_v": 2
   },
   {
-   "id": "7f2ed0b99ea6",
-   "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-   "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-   "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
-   "source": "CNBC Top",
+   "id": "f9efa5fa144a",
+   "title": "Spire Alabama issues $150 million in senior notes due 2036 at 5.87% interest",
+   "link": "https://www.investing.com/news/sec-filings/spire-alabama-issues-150-million-in-senior-notes-due-2036-at-587-interest-93CH-5059965",
+   "summary": "",
+   "source": "Investing.com",
    "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-01T23:01:49+00:00",
+   "domain": "investing.com",
+   "published": "2026-12-01T23:03:21+00:00",
    "tickers": [],
-   "type": "markets",
+   "type": "offering",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "7b5f2fee4214",
+   "title": "Nat-Gas Prices Jump as US Temperatures Cool",
+   "link": "https://www.nasdaq.com/articles/nat-gas-prices-jump-us-temperatures-cool",
+   "summary": "January Nymex natural gas (NGF27 ) closed up +0.102 (+3.02%) on Tuesday. Jan nat-gas prices jumped on Tuesday as short covering emerged following forecasts for colder US weather, potentially boosting heating demand for nat-gas. The Commodity Weather Group said Tuesday that forecasts turned colder for the southern and western US...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-01T23:03:03+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "230df3a65fd6",
+   "title": "Abundant Coffee Supplies Pressures Prices",
+   "link": "https://www.nasdaq.com/articles/abundant-coffee-supplies-pressures-prices",
+   "summary": "March arabica coffee (KCH26 ) closed down -4.75 (-1.77%) on Tuesday, and January ICE robusta coffee (RMF27 ) closed down -55 (-1.84%). Coffee prices retreated on Tuesday amid signs of abundant supplies. ICE arabica inventories rose to a 4.25-month high of 298,370 bags on Tuesday. Coffee prices are also under...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-01T23:03:03+00:00",
+   "tickers": [
+    "ICE"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "b1e75ae35f93",
+   "title": "Crude Oil Prices Soar on Global Supply Concerns",
+   "link": "https://www.nasdaq.com/articles/crude-oil-prices-soar-global-supply-concerns",
+   "summary": "January WTI crude oil (CLF27 ) closed up +4.01 (+4.87%) on Tuesday, and January RBOB gasoline (RBF27 ) closed up +0.1166 (+4.82%). Crude oil and gasoline rallied to 2-week highs on Tuesday and settled sharply higher. Global supply concerns boosted crude oil prices Tuesday amid ongoing attacks on shipping and...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-01T23:03:03+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "15294730a6c3",
+   "title": "Hogs Rallying on Tuesday",
+   "link": "https://www.nasdaq.com/articles/hogs-rallying-tuesday-0",
+   "summary": "Lean hog futures are rallying $2.15 to $2.90 so far on Tuesday. USDA’s national base hog price reported at $33.11 on Tuesday morning. The CME Lean Hog Index was down 47 cents on November 27 at $54.11. Managed money backed off of their bearish bet in lean hog features and...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-01T23:03:03+00:00",
+   "tickers": [
+    "CME"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "b0f2de130787",
+   "title": "Sugar Prices Fall as India Ramps Up Production",
+   "link": "https://www.nasdaq.com/articles/sugar-prices-fall-india-ramps-production",
+   "summary": "March NY world sugar #11 (SBH27 ) closed down -0.38 (-2.03%) on Tuesday, and March London ICE white sugar #5 (SWH27 ) closed down -7.70 (-1.47%). Sugar prices fell sharply on Tuesday as India ramps up sugar production. India’s Sugar & Bio-Energy Manufacturers Association (ISMA) reported Tuesday that India’s sugar...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-01T23:03:03+00:00",
+   "tickers": [
+    "ICE"
+   ],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "304660561449",
+   "title": "Corn Posting Midday Gains on Tuesday",
+   "link": "https://www.nasdaq.com/articles/corn-posting-midday-gains-tuesday-0",
+   "summary": "Corn futures are showing gains of 3 to 5 cents so far on Tuesday. There were 289 delivery notices against December overnight. The CmdtyView national average Cash Corn price is up 5 cents at $4.22 1/2. Strength in crude oil, up $3.66/barrel, is providing some support. The final Crop Progress...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-01T23:03:02+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "82fa81a671fc",
+   "title": "Sugar Prices Retreat as Production in India Increases",
+   "link": "https://www.nasdaq.com/articles/sugar-prices-retreat-production-india-increases",
+   "summary": "March NY world sugar #11 (SBH27 ) is down -0.35 (-1.87%) today, and March London ICE white sugar #5 (SWH27 ) is down -7.60 (-1.45%). Sugar prices are falling today as India ramps up sugar production. India’s Sugar & Bio-Energy Manufacturers Association (ISMA) reported today that India’s sugar production in...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-01T23:03:02+00:00",
+   "tickers": [
+    "ICE"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "e3c1fcca0c75",
+   "title": "Cattle Bouncing Back on Tuesday Trade",
+   "link": "https://www.nasdaq.com/articles/cattle-bouncing-back-tuesday-trade",
+   "summary": "Live cattle futures are up $1.37 to $1.65 at midday Cash trade has yet to get kicked off this week, following $222-222.50 Northern sales and $222-224 Southern business last week. Feeder Cattle futures are rallying back $4 to $5.22 on Tuesday. The CME Feeder Cattle Index was back up $2.70...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-01T23:03:02+00:00",
+   "tickers": [
+    "CME"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "1beff08a5606",
+   "title": "Earnings call transcript: Ooma tops Q3 2026 estimates, shares jump after hours",
+   "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-ooma-tops-q3-2026-estimates-shares-jump-after-hours-93CH-5059963",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-01T23:01:20+00:00",
+   "tickers": [],
+   "type": "earnings",
+   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -42,6 +208,36 @@
    "published": "2026-12-01T23:01:00+00:00",
    "tickers": [
     "BRK-A"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "1a6d11928b68",
+   "title": "Slb chief executive Olivier Le Peuch sells $1.26M in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/slb-chief-executive-olivier-le-peuch-sells-126m-in-company-stock-93CH-5059961",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-01T23:00:48+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "ac8c4b901f9e",
+   "title": "Conagra to reorganize into three units amid food industry shake-up",
+   "link": "https://www.investing.com/news/stock-market-news/conagra-to-reorganize-into-three-units-amid-food-industry-shakeup-5059960",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-01T23:00:39+00:00",
+   "tickers": [
+    "CAG"
    ],
    "type": "stocks",
    "sentiment": "neutral",
@@ -64,6 +260,231 @@
    "tag_v": 2
   },
   {
+   "id": "3cc29600abef",
+   "title": "Eagle Financial Services, Inc. and John Marshall Bancorp, Inc. Announce Receipt of Remaining Regulatory Approval for Merger",
+   "link": "https://www.nasdaq.com/articles/eagle-financial-services-inc-and-john-marshall-bancorp-inc-announce-receipt-remaining",
+   "summary": "Eagle Financial Services, Inc. and John Marshall Bancorp, Inc. jointly announced on December 1, 2026, that they have received approval from the Virginia Bureau of Financial Institutions, a division of Virginia State Corporation Commission, for their proposed merger. This represen",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-01T22:59:46+00:00",
+   "tickers": [],
+   "type": "ma",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "6cc40359ec2e",
+   "title": "Boston Scientific Corporation Completes Offerings of Senior Notes",
+   "link": "https://www.nasdaq.com/articles/boston-scientific-corporation-completes-offerings-senior-notes",
+   "summary": "Boston Scientific Corporation completed the previously announced offering of $3,000,000,000 aggregate principal amount of the Company's U.S. dollar-denominated senior notes, consisting of $1,000,000,000 in aggregate principal amount of 5.375% Senior Notes due 2029, $750,000,000 i",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-01T22:59:45+00:00",
+   "tickers": [
+    "BSX"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "bae00ecb9a85",
+   "title": "Ooma, Inc. Reports Fiscal Third Quarter 2027 Revenue of $86.1 million",
+   "link": "https://www.nasdaq.com/articles/ooma-inc-reports-fiscal-third-quarter-2027-revenue-861-million",
+   "summary": "Ooma, Inc. reported its financial results for the fiscal third quarter ended October 31, 2026, with total revenue reaching $86.1 million, representing a 27% increase year-over-year. Subscription and services revenue grew to $77.9 million from $62.0 million in the third quarter of",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-01T22:59:44+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "316222fc5342",
+   "title": "Rexford Industrial Realty updates code of conduct with administrative changes",
+   "link": "https://www.investing.com/news/sec-filings/rexford-industrial-realty-updates-code-of-conduct-with-administrative-changes-93CH-5059956",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-01T22:59:20+00:00",
+   "tickers": [
+    "REXR"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "5273870fb99e",
+   "title": "Cerence Q4 FY26 slides: stock surges on FY27 outlook despite EPS miss",
+   "link": "https://www.investing.com/news/company-news/cerence-q4-fy26-slides-stock-surges-on-fy27-outlook-despite-eps-miss-93CH-5059955",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-01T22:58:48+00:00",
+   "tickers": [],
+   "type": "earnings",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "8020664a6edc",
+   "title": "Marvell Q3 FY2027 slides: AI surge drives 52% revenue jump, shares dip",
+   "link": "https://www.investing.com/news/company-news/marvell-q3-fy2027-slides-ai-surge-drives-52-revenue-jump-shares-dip-93CH-5059954",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-01T22:58:29+00:00",
+   "tickers": [
+    "MRVL"
+   ],
+   "type": "earnings",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "34010a7ec640",
+   "title": "Earnings call transcript: Credo beats Q2 2027 estimates, shares slide",
+   "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-credo-beats-q2-2027-estimates-shares-slide-93CH-5059953",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-01T22:58:22+00:00",
+   "tickers": [
+    "CRDO"
+   ],
+   "type": "earnings",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "4557084f7673",
+   "title": "Coffee Prices Pressured Amid Signs of Abundant Supplies",
+   "link": "https://www.nasdaq.com/articles/coffee-prices-pressured-amid-signs-abundant-supplies",
+   "summary": "March arabica coffee (KCH26 ) is down -4.80 (-1.79%) today, and January ICE robusta coffee (RMF27 ) is down -48 (-1.61%). Coffee prices are sliding today amid signs of abundant supplies. ICE arabica inventories rose to a 4-month high of 293,883 bags on Monday. Coffee prices are also under pressure...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-01T22:56:37+00:00",
+   "tickers": [
+    "ICE"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "c781e2352973",
+   "title": "Stocks Rise as President Trump Floats US Stake in Nvidia",
+   "link": "https://www.nasdaq.com/articles/stocks-rise-president-trump-floats-us-stake-nvidia",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) is up +0.54% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.17%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +0.69%. December E-mini S&amp;P futures (ESZ26 ) are up +0.61%, and December E-mini Nasdaq futures...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-01T22:56:36+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
+   "type": "stocks",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "ba8ff539782c",
+   "title": "Earnings call transcript: Box tops Q3 2026 estimates and lifts outlook",
+   "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-box-tops-q3-2026-estimates-and-lifts-outlook-93CH-5059952",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-01T22:56:06+00:00",
+   "tickers": [],
+   "type": "earnings",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "359117b2f838",
+   "title": "Chiron Real Estate to acquire three senior living communities in Nashville for $365 million",
+   "link": "https://www.investing.com/news/sec-filings/chiron-real-estate-to-acquire-three-senior-living-communities-in-nashville-for-365-million-93CH-5059951",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-01T22:54:55+00:00",
+   "tickers": [],
+   "type": "ma",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "0d300f85cb56",
+   "title": "Nvidia CFO says ’everything is intact’ as CEO Huang denies sharing secrets",
+   "link": "https://www.investing.com/news/stock-market-news/nvidia-cfo-says-everything-is-intact-as-ceo-huang-denies-sharing-secrets-5059377",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-01T22:54:42+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "bb3e31a20f35",
+   "title": "’Crazy’ Nvidia saga offers governance and national security lessons, finance leaders say",
+   "link": "https://www.investing.com/news/stock-market-news/crazy-nvidia-saga-offers-governance-and-national-security-lessons-finance-leaders-say-5059950",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-01T22:54:29+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "f36f325c59f6",
+   "title": "US Economic Strength and Higher T-Note Yields Boost the Dollar",
+   "link": "https://www.nasdaq.com/articles/us-economic-strength-and-higher-t-note-yields-boost-dollar",
+   "summary": "The dollar index (DXY00 ) rallied to a 1.75-year high on Tuesday and finished up +0.31%. The dollar rose on Tuesday’s better-than-expected US economic news on Oct JOLTS job openings, Nov ISM manufacturing, and Oct construction spending. Also, Tuesday’s +4% jump in WTI crude oil has raised inflation expectations that...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-01T22:51:11+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "467824be0d61",
+   "title": "Short Covering Emerges in Cocoa on Reports of Dry Conditions in the Ivory Coast",
+   "link": "https://www.nasdaq.com/articles/short-covering-emerges-cocoa-reports-dry-conditions-ivory-coast",
+   "summary": "March ICE NY cocoa (CCH27 ) closed up +23 (+0.44%) on Tuesday, and March ICE London cocoa #7 (CAH27 ) closed up +47 (+1.14%). Cocoa prices recovered from 1-week lows on Tuesday and settled higher. Short covering emerged in cocoa futures Tuesday on reports from Ivory Coast cocoa farmers of...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-01T22:51:10+00:00",
+   "tickers": [
+    "ICE"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "ac3745ece82b",
    "title": "EIG's MidOcean Energy Acquires Strategic Shareholding in Santos, Expanding Long-Term Australian LNG Position",
    "link": "https://www.prnewswire.com/news-releases/eigs-midocean-energy-acquires-strategic-shareholding-in-santos-expanding-long-term-australian-lng-position-302954604.html",
@@ -80,16 +501,16 @@
    "tag_v": 2
   },
   {
-   "id": "d3ae70a53151",
-   "title": "Nvidia's Jensen Huang tells House panels he did not believe woman with whom he had affair was a spy - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTWNOTHFjNnBIWnBnVTJKU09fdXY0N1NfeWZMREU0SFZoRkUwQnNCRmFzbDdGazdqOV90dWl1UnZyMmxGakl1b3RjUUZsX0VLS0Y0bjZReUR4U2JMOVFGSDFVTHV3dzUydUd1TmJqTTlvX2FHbWRFdExyZHhUemJMWWxUQ1dyd3FUYmhmLVl2djQ5alNpRUtKNjc0ZU81Nm9GaDB5cmRheExBdw?oc=5",
-   "summary": "Nvidia's Jensen Huang tells House panels he did not believe woman with whom he had affair was a spy&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-01T22:49:00+00:00",
+   "id": "9b98612970ed",
+   "title": "US Commerce Secretary Lutnick refuses to testify at Senate committee, Republican senator says",
+   "link": "https://www.investing.com/news/stock-market-news/us-commerce-secretarylutnick-refuses-to-testify-at-senatecommittee-republican-senator-says-5059945",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-01T22:48:22+00:00",
    "tickers": [],
-   "type": "macro",
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -170,34 +591,6 @@
    "tag_v": 2
   },
   {
-   "id": "f36f325c59f6",
-   "title": "US Economic Strength and Higher T-Note Yields Boost the Dollar",
-   "link": "https://www.nasdaq.com/articles/us-economic-strength-and-higher-t-note-yields-boost-dollar",
-   "summary": "The dollar index (DXY00 ) rallied to a 1.75-year high on Tuesday and finished up +0.31%. The dollar rose on Tuesday’s better-than-expected US economic news on Oct JOLTS job openings, Nov ISM manufacturing, and Oct construction spending. Also, Tuesday’s +4% jump in WTI crude oil has raised inflation expectations that...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-01T22:44:37+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "7b5f2fee4214",
-   "title": "Nat-Gas Prices Jump as US Temperatures Cool",
-   "link": "https://www.nasdaq.com/articles/nat-gas-prices-jump-us-temperatures-cool",
-   "summary": "January Nymex natural gas (NGF27 ) closed up +0.102 (+3.02%) on Tuesday. Jan nat-gas prices jumped on Tuesday as short covering emerged following forecasts for colder US weather, potentially boosting heating demand for nat-gas. The Commodity Weather Group said Tuesday that forecasts turned colder for the southern and western US...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-01T22:44:37+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
    "id": "26afdcb67b36",
    "title": "Stocks Push Higher on Tech Strength and US Economic Optimism",
    "link": "https://www.nasdaq.com/articles/stocks-push-higher-tech-strength-and-us-economic-optimism",
@@ -215,22 +608,6 @@
    "tag_v": 2
   },
   {
-   "id": "230df3a65fd6",
-   "title": "Abundant Coffee Supplies Pressures Prices",
-   "link": "https://www.nasdaq.com/articles/abundant-coffee-supplies-pressures-prices",
-   "summary": "March arabica coffee (KCH26 ) closed down -4.75 (-1.77%) on Tuesday, and January ICE robusta coffee (RMF27 ) closed down -55 (-1.84%). Coffee prices retreated on Tuesday amid signs of abundant supplies. ICE arabica inventories rose to a 4.25-month high of 298,370 bags on Tuesday. Coffee prices are also under...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-01T22:44:36+00:00",
-   "tickers": [
-    "ICE"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "5e8f72da77ad",
    "title": "VenHub Global amends CEO contract with new preferred stock for cash waiver",
    "link": "https://www.investing.com/news/sec-filings/venhub-global-amends-ceo-contract-with-new-preferred-stock-for-cash-waiver-93CH-5059934",
@@ -241,6 +618,20 @@
    "published": "2026-12-01T22:44:30+00:00",
    "tickers": [],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "84c836178312",
+   "title": "Trip.com (TCOM) Q3 2026 Earnings Call Transcript",
+   "link": "https://www.nasdaq.com/articles/tripcom-tcom-q3-2026-earnings-call-transcript",
+   "summary": "@media (max-width: 768px) { .image-container { width: 100% !important; float: none !important; margin: 0 0 1rem 0 !important; } } Image source: The Mo",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-01T22:43:09+00:00",
+   "tickers": [],
+   "type": "earnings",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -444,6 +835,22 @@
    "tag_v": 2
   },
   {
+   "id": "dbb4e1dcdb35",
+   "title": "Okta Q3 Proft Surges, Lifts FY27 Estimates",
+   "link": "https://www.nasdaq.com/articles/okta-q3-proft-surges-lifts-fy27-estimates",
+   "summary": "(RTTNews) - Okta, Inc. (OKTA), an independent identity provider, on Tuesday reported a rise in its third-quarter earnings, driven by higher revenue. The company raised its outlook for the fiscal year 2027.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-01T22:36:40+00:00",
+   "tickers": [
+    "OKTA"
+   ],
+   "type": "earnings",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
    "id": "807999714980",
    "title": "Rocket Companies shares climb on upcoming S&P 500 inclusion",
    "link": "https://www.investing.com/news/stock-market-news/rocket-companies-shares-climb-on-upcoming-sp-500-inclusion-5059921",
@@ -469,6 +876,36 @@
    "domain": "cnbc.com",
    "published": "2026-12-01T22:36:10+00:00",
    "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "07dc63a06492",
+   "title": "We Ask the Inventor of Trump Accounts: Why Aren't People Claiming Free Cash?",
+   "link": "https://www.cbsnews.com/video/we-ask-inventor-trump-accounts-why-arent-people-claiming-free-cash/",
+   "summary": "Free money is on the table, so why aren't Americans claiming it? Every child under 18 is eligible for a Trump account, and a few billionaires are donating to them. The Dells pledged $6.25 billion, and Elon Musk promised SpaceX shares to every child with an active account. Yet nearly 90% of parents haven't signed up. Is it the Trump name? Worries about scams? Lack of faith in government programs? Brad Gerstner, the tech investor behind the project, explains the slow uptake and why he believes giv",
+   "source": "CBS MoneyWatch",
+   "category": "macro",
+   "domain": "cbsnews.com",
+   "published": "2026-12-01T22:35:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "b3a3a2c1a21b",
+   "title": "Alamos Gold: 3 Key Takeaways for Long-Term Investors",
+   "link": "https://www.nasdaq.com/articles/alamos-gold-3-key-takeaways-long-term-investors",
+   "summary": "Key PointsAlamos Gold targets one million ounces of annual gold production by 2030.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-01T22:30:40+00:00",
+   "tickers": [
+    "AGI"
+   ],
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
@@ -573,20 +1010,6 @@
    "tickers": [],
    "type": "stocks",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "b1e75ae35f93",
-   "title": "Crude Oil Prices Soar on Global Supply Concerns",
-   "link": "https://www.nasdaq.com/articles/crude-oil-prices-soar-global-supply-concerns",
-   "summary": "January WTI crude oil (CLF27 ) closed up +4.01 (+4.87%) on Tuesday, and January RBOB gasoline (RBF27 ) closed up +0.1166 (+4.82%). Crude oil and gasoline rallied to 2-week highs on Tuesday and settled sharply higher. Global supply concerns boosted crude oil prices Tuesday amid ongoing attacks on shipping and...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-01T22:29:35+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -749,23 +1172,6 @@
    "tickers": [],
    "type": "stocks",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "c781e2352973",
-   "title": "Stocks Rise as President Trump Floats US Stake in Nvidia",
-   "link": "https://www.nasdaq.com/articles/stocks-rise-president-trump-floats-us-stake-nvidia",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) is up +0.54% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.17%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +0.69%. December E-mini S&amp;P futures (ESZ26 ) are up +0.61%, and December E-mini Nasdaq futures...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-01T22:22:55+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "type": "stocks",
-   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -1031,20 +1437,6 @@
    "tag_v": 2
   },
   {
-   "id": "304660561449",
-   "title": "Corn Posting Midday Gains on Tuesday",
-   "link": "https://www.nasdaq.com/articles/corn-posting-midday-gains-tuesday-0",
-   "summary": "Corn futures are showing gains of 3 to 5 cents so far on Tuesday. There were 289 delivery notices against December overnight. The CmdtyView national average Cash Corn price is up 5 cents at $4.22 1/2. Strength in crude oil, up $3.66/barrel, is providing some support. The final Crop Progress...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-01T22:18:25+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
    "id": "0dc969e3fa4a",
    "title": "Why Infleqtion Stock Soared 10.7% Today",
    "link": "https://www.nasdaq.com/articles/why-infleqtion-stock-soared-107-today",
@@ -1113,38 +1505,6 @@
    "published": "2026-12-01T22:14:18+00:00",
    "tickers": [],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "15294730a6c3",
-   "title": "Hogs Rallying on Tuesday",
-   "link": "https://www.nasdaq.com/articles/hogs-rallying-tuesday-0",
-   "summary": "Lean hog futures are rallying $2.15 to $2.90 so far on Tuesday. USDA’s national base hog price reported at $33.11 on Tuesday morning. The CME Lean Hog Index was down 47 cents on November 27 at $54.11. Managed money backed off of their bearish bet in lean hog features and...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-01T22:12:04+00:00",
-   "tickers": [
-    "CME"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "4557084f7673",
-   "title": "Coffee Prices Pressured Amid Signs of Abundant Supplies",
-   "link": "https://www.nasdaq.com/articles/coffee-prices-pressured-amid-signs-abundant-supplies",
-   "summary": "March arabica coffee (KCH26 ) is down -4.80 (-1.79%) today, and January ICE robusta coffee (RMF27 ) is down -48 (-1.61%). Coffee prices are sliding today amid signs of abundant supplies. ICE arabica inventories rose to a 4-month high of 293,883 bags on Monday. Coffee prices are also under pressure...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-01T22:12:04+00:00",
-   "tickers": [
-    "ICE"
-   ],
-   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -1268,54 +1628,6 @@
    "tickers": [],
    "type": "stocks",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "467824be0d61",
-   "title": "Short Covering Emerges in Cocoa on Reports of Dry Conditions in the Ivory Coast",
-   "link": "https://www.nasdaq.com/articles/short-covering-emerges-cocoa-reports-dry-conditions-ivory-coast",
-   "summary": "March ICE NY cocoa (CCH27 ) closed up +23 (+0.44%) on Tuesday, and March ICE London cocoa #7 (CAH27 ) closed up +47 (+1.14%). Cocoa prices recovered from 1-week lows on Tuesday and settled higher. Short covering emerged in cocoa futures Tuesday on reports from Ivory Coast cocoa farmers of...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-01T22:05:52+00:00",
-   "tickers": [
-    "ICE"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "82fa81a671fc",
-   "title": "Sugar Prices Retreat as Production in India Increases",
-   "link": "https://www.nasdaq.com/articles/sugar-prices-retreat-production-india-increases",
-   "summary": "March NY world sugar #11 (SBH27 ) is down -0.35 (-1.87%) today, and March London ICE white sugar #5 (SWH27 ) is down -7.60 (-1.45%). Sugar prices are falling today as India ramps up sugar production. India’s Sugar & Bio-Energy Manufacturers Association (ISMA) reported today that India’s sugar production in...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-01T22:05:52+00:00",
-   "tickers": [
-    "ICE"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "b0f2de130787",
-   "title": "Sugar Prices Fall as India Ramps Up Production",
-   "link": "https://www.nasdaq.com/articles/sugar-prices-fall-india-ramps-production",
-   "summary": "March NY world sugar #11 (SBH27 ) closed down -0.38 (-2.03%) on Tuesday, and March London ICE white sugar #5 (SWH27 ) closed down -7.70 (-1.47%). Sugar prices fell sharply on Tuesday as India ramps up sugar production. India’s Sugar & Bio-Energy Manufacturers Association (ISMA) reported Tuesday that India’s sugar...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-01T22:05:52+00:00",
-   "tickers": [
-    "ICE"
-   ],
-   "type": "stocks",
-   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -1566,22 +1878,6 @@
     "UBS"
    ],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "e3c1fcca0c75",
-   "title": "Cattle Bouncing Back on Tuesday Trade",
-   "link": "https://www.nasdaq.com/articles/cattle-bouncing-back-tuesday-trade",
-   "summary": "Live cattle futures are up $1.37 to $1.65 at midday Cash trade has yet to get kicked off this week, following $222-222.50 Northern sales and $222-224 Southern business last week. Feeder Cattle futures are rallying back $4 to $5.22 on Tuesday. The CME Feeder Cattle Index was back up $2.70...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-01T22:00:21+00:00",
-   "tickers": [
-    "CME"
-   ],
-   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -5804,6 +6100,20 @@
    "tag_v": 2
   },
   {
+   "id": "95dd66f05da3",
+   "title": "FAA leader explains how faulty technology in Arkansas disrupted air traffic across the US - AP News",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOanA4X3Y4bU5jck1ZbkhxREVMV0ZxdjFDVXQzWUZmY1ZhWVp1SlMtNFRYYThJeF9Bb3BxOGZJcTZteTdLN0s4U1hLdFZ1bkNzQkJPTHVXU3VhSkpObDBjX0o5NUpNRllsSHNzU194bWlYcVZlNTVETmREQmNrUFhFdnIxeVBURWJ1emd2TkZIOXE1QkE?oc=5",
+   "summary": "FAA leader explains how faulty technology in Arkansas disrupted air traffic across the US&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-01T20:48:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "a613bd7ec796",
    "title": "Espey Mfg. & Electronics Corp. Receives $7.4 Million in Additional Orders | ESP Stock News",
    "link": "https://www.stocktitan.net/news/ESP/espey-mfg-electronics-corp-receives-7-4-million-in-additional-ir5q14t2h4fb.html",
@@ -5845,6 +6155,20 @@
    ],
    "type": "legal",
    "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "1926123fd402",
+   "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
+   "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-01T20:45:14+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -7016,20 +7340,6 @@
    "tag_v": 2
   },
   {
-   "id": "1926123fd402",
-   "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
-   "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-01T19:59:50+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "f4888cf7931b",
    "title": "Unilever PLC Voting Rights and Capital Update",
    "link": "https://www.nasdaq.com/articles/unilever-plc-voting-rights-and-capital-update",
@@ -7555,6 +7865,20 @@
    "tag_v": 2
   },
   {
+   "id": "c02632a2225b",
+   "title": "Tiger Woods feels he’s on the ‘good side’ of recovery and thinks he has more left - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTkRvczZibkxGazVwenB5bDVJaGJ5QTVtNjFJcDZ5dHFOcjY4YktLa1piaEFaRktyN0h1QmJ5RjhIdUE0SnM1S21jT1BYWHNXWEZMRGlXaTZQQVBuVVJKaXN2X1lEMWZ2MXpPR2tMM05Ob0tjZG1hOEI2VVJhV29Ca1FtUS1HYURLZEZjUV9YY05qWWtpZzhJSzkxTTU0VDhHNHc?oc=5",
+   "summary": "Tiger Woods feels he’s on the ‘good side’ of recovery and thinks he has more left&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-01T19:40:46+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "3489491d56d2",
    "title": "Anthropic Just Cut Prices. Here's Why That's Good News.",
    "link": "https://www.nasdaq.com/articles/anthropic-just-cut-prices-heres-why-thats-good-news",
@@ -7827,20 +8151,6 @@
    ],
    "type": "stocks",
    "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "0d300f85cb56",
-   "title": "Nvidia CFO says ’everything is intact’ as CEO Huang denies sharing secrets",
-   "link": "https://www.investing.com/news/stock-market-news/nvidia-cfo-says-everything-is-intact-as-ceo-huang-denies-sharing-secrets-5059377",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-01T19:30:48+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -8713,329 +9023,6 @@
    "type": "legal",
    "sentiment": "negative",
    "tag_v": 2
-  },
-  {
-   "id": "e24d34942491",
-   "title": "EG Investors Have Opportunity to Lead Everest Group, Ltd. Securities Fraud Lawsuit with SBS Law",
-   "link": "https://www.prnewswire.com/news-releases/eg-investors-have-opportunity-to-lead-everest-group-ltd-securities-fraud-lawsuit-with-sbs-law-302954295.html",
-   "summary": "LOS ANGELES, Dec. 1, 2026 /PRNewswire/ -- Schall, Brown & Schwartz LLP (\"SBS\"), a national shareholder rights litigation firm, reminds investors of a class action lawsuit against Everest Group, Ltd. (\"Everest\" or \"the Company\") (NYSE: EG) for violations of §§10(b) and 20(a) of the...",
-   "source": "PR Newswire All",
-   "category": "press",
-   "domain": "prnewswire.com",
-   "published": "2026-12-01T19:08:00+00:00",
-   "tickers": [
-    "EG"
-   ],
-   "type": "legal",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "9d467a730a5f",
-   "title": "DENTSPLY SIRONA at Piper Sandler conference: turnaround gains ground",
-   "link": "https://www.investing.com/news/transcripts/dentsply-sirona-at-piper-sandler-conference-turnaround-gains-ground-93CH-5059420",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-01T19:07:55+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "e556ca6100cc",
-   "title": "QUICK SPARK: Bloom Energy Stock Gets SpaceX Lift — Up 39% in Two Days",
-   "link": "https://www.benzinga.com/markets/equities/26/12/63765549/bloom-energy-stock-spacex-fuel-cells-two-day-surge",
-   "summary": "On Nov. 20, Bloom Energy Corp. (NYSE:BE) closed nearly 60% below its June record. Eleven days later, it has a new customer named SpaceX. Shares jumped 17.6% to $226.20 Tuesday afternoon, after an 18% gain Monday. The two-day surge of 38.8% is the fuel-cell maker&#8217;s biggest since November 2024. Bloomberg News reported that a Texas air-permit filing showed SpaceX (NASDAQ:SPCX) plans to power a 4.3-gigawatt AI data center at its Starbase site with Bloom&#8217;s fuel cells. After November&#8217",
-   "source": "Benzinga",
-   "category": "stocks",
-   "domain": "benzinga.com",
-   "published": "2026-12-01T19:07:29+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "81fa5cfdfbc8",
-   "title": "Read Jensen Huang's full opening statement from today's hearing",
-   "link": "https://www.cbsnews.com/news/nvidia-jensen-huang-alice-huang-congress-hearing/",
-   "summary": "Huang denied sharing confidential information with Megaspeed executive Alice Huang.",
-   "source": "CBS MoneyWatch",
-   "category": "macro",
-   "domain": "cbsnews.com",
-   "published": "2026-12-01T19:07:23+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "a278c2736ff1",
-   "title": "Exclusive-Brazil eyes solo trade deal with Canada, breaking with Mercosur, sources say",
-   "link": "https://www.investing.com/news/commodities-news/exclusivebrazil-eyes-solo-trade-deal-with-canada-breaking-with-mercosur-sources-say-5059404",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-01T19:07:21+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "24af5d5fce73",
-   "title": "AMD, Micron among market cap stock movers on Tuesday",
-   "link": "https://www.investing.com/news/stock-market-news/amd-micron-among-market-cap-stock-movers-on-tuesday-93CH-5059418",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-01T19:07:00+00:00",
-   "tickers": [
-    "AMD",
-    "MU"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "df6602df71f1",
-   "title": "Fed set to finalize ’Basel’ bank capital rules by end of year",
-   "link": "https://www.investing.com/news/economy-news/bowman-fed-set-to-finalize-basel-bank-capital-rules-by-end-of-year-5059179",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-01T19:06:54+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "9053e9a9094c",
-   "title": "Glaukos at Piper Sandler healthcare conference: growth plan broadens",
-   "link": "https://www.investing.com/news/transcripts/glaukos-at-piper-sandler-healthcare-conference-growth-plan-broadens-93CH-5059417",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-01T19:06:35+00:00",
-   "tickers": [
-    "GKOS"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "75d23d5a1b04",
-   "title": "Regeneron has three growth engines, a $17 billion war chest and a pipeline full of promise",
-   "link": "https://www.cnbc.com/2026/12/01/regeneron-stock-outlook.html",
-   "summary": "Regeneron’s Dupixent profits surged as Eylea HD and Libtayo grew. New approvals and pipeline readouts could add potential catalysts.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-01T19:05:09+00:00",
-   "tickers": [
-    "REGN",
-    "HD"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "3f2242ff6c9a",
-   "title": "Thanksgiving Travel Stocks to Buy & Avoid",
-   "link": "https://www.nasdaq.com/articles/thanksgiving-travel-stocks-buy-avoid",
-   "summary": "In this episode of Motley Fool Hidden Gems Investing, Motley Fool contributors Tyler Crowe, Jon Quast, and Matt Frankel discuss:",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-01T19:05:02+00:00",
-   "tickers": [],
-   "type": "ma",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "53b092136465",
-   "title": "Why Credit Bureaus Like Equifax and TransUnion Make Money in Good Times and Bad",
-   "link": "https://www.nasdaq.com/articles/why-credit-bureaus-equifax-and-transunion-make-money-good-times-and-bad",
-   "summary": "Key PointsCredit score providers perform a vital service regardless of the economic backdrop.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-01T19:05:02+00:00",
-   "tickers": [
-    "TRU",
-    "EFX"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "8c72e7dee485",
-   "title": "Bank of America Corporation Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - BAC",
-   "link": "https://www.prnewswire.com/news-releases/bank-of-america-corporation-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights--bac-302954286.html",
-   "summary": "NEW YORK, Dec. 1, 2026 /PRNewswire/ -- The DJS Law Group reminds investors of a class action lawsuit against Bank of America Corporation (\"Bank of America\" or \"the Company\") (NYSE: BAC) for violations of §§10(b) and 20(a) of the Securities Exchange Act of 1934 and Rule 10b-5 promulgated...",
-   "source": "PR Newswire All",
-   "category": "press",
-   "domain": "prnewswire.com",
-   "published": "2026-12-01T19:04:00+00:00",
-   "tickers": [
-    "BAC"
-   ],
-   "type": "legal",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "a9f8ee4ddc5c",
-   "title": "AISIX Solutions Inc. and Re: Drying Equipment Inc. Announce Entering into of Amending Agreement in Connection with Proposed Reverse Takeover Transaction | AISXF Stock News",
-   "link": "https://www.stocktitan.net/news/AISXF/aisix-solutions-inc-and-re-drying-equipment-inc-announce-entering-qr69kf8asjhv.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-01T19:04:00+00:00",
-   "tickers": [],
-   "type": "ma",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "0c9a21f262d3",
-   "title": "Sam's Club is betting a $1.86 dessert can beat Costco",
-   "link": "https://www.thestreet.com/retail/sams-club-adds-food-court-treats-costco-doesnt-offer",
-   "summary": "It's a seasonal attempt to find the next McDonald's Grimace Shake or Starbucks' Unicorn Frappuccino.",
-   "source": "TheStreet",
-   "category": "stocks",
-   "domain": "thestreet.com",
-   "published": "2026-12-01T19:03:00+00:00",
-   "tickers": [
-    "MCD",
-    "SBUX",
-    "COST"
-   ],
-   "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "99f457edf336",
-   "title": "Google expects more partnerships to sell its TPU chips, infrastructure chief says",
-   "link": "https://www.investing.com/news/stock-market-news/google-expects-more-partnerships-to-sell-its-tpu-chips-infrastructure-chief-says-5059370",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-01T19:02:56+00:00",
-   "tickers": [
-    "GOOGL"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "99ae07d88d46",
-   "title": "Google seeks shorter lead times for infrastructure buildout",
-   "link": "https://www.investing.com/news/stock-market-news/google-seeks-shorter-lead-times-for-infrastructure-buildout-5059330",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-01T19:02:40+00:00",
-   "tickers": [
-    "GOOGL"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "50dfa02edbfc",
-   "title": "GIL Investors Have Opportunity to Lead Gildan Activewear Inc. Securities Fraud Lawsuit with SBS Law",
-   "link": "https://www.prnewswire.com/news-releases/gil-investors-have-opportunity-to-lead-gildan-activewear-inc-securities-fraud-lawsuit-with-sbs-law-302954278.html",
-   "summary": "LOS ANGELES, Dec. 1, 2026 /PRNewswire/ -- Schall, Brown & Schwartz LLP (\"SBS\"), a national shareholder rights litigation firm, reminds investors of a class action lawsuit against Gildan Activewear Inc. (\"Gildan\" or \"the Company\") (NYSE: GIL) for violations of §§10(b) and 20(a) of the...",
-   "source": "PR Newswire All",
-   "category": "press",
-   "domain": "prnewswire.com",
-   "published": "2026-12-01T19:02:00+00:00",
-   "tickers": [
-    "GIL"
-   ],
-   "type": "legal",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "539608e469f0",
-   "title": "Cerebras Stock Surges on Nvidia Deal. Is It Too Late to Buy the Stock?",
-   "link": "https://www.nasdaq.com/articles/cerebras-stock-surges-nvidia-deal-it-too-late-buy-stock",
-   "summary": "Key PointsCerebras' partnership with Nvidia should be a nice growth driver for the stock.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-01T19:01:19+00:00",
-   "tickers": [],
-   "type": "ma",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "44c60134b4e9",
-   "title": "Anthropic or SpaceX? Here's the Stock I'd Buy After the Biggest IPOs in History",
-   "link": "https://www.nasdaq.com/articles/anthropic-or-spacex-heres-stock-id-buy-after-biggest-ipos-history",
-   "summary": "Key PointsBoth companies set IPO records in 2026, and both stocks have swung sharply since their debuts.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-01T19:01:02+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "4b7a1b83a51c",
-   "title": "BAC Investors Have Opportunity to Lead Bank of America Corporation Securities Fraud Lawsuit with SBS Law",
-   "link": "https://www.prnewswire.com/news-releases/bac-investors-have-opportunity-to-lead-bank-of-america-corporation-securities-fraud-lawsuit-with-sbs-law-302954281.html",
-   "summary": "LOS ANGELES, Dec. 1, 2026 /PRNewswire/ -- Schall, Brown & Schwartz LLP (\"SBS\"), a national shareholder rights litigation firm, reminds investors of a class action lawsuit against Bank of America Corporation (\"Bank of America\" or \"the Company\") (NYSE: BAC) for violations of §§10(b) and...",
-   "source": "PR Newswire All",
-   "category": "press",
-   "domain": "prnewswire.com",
-   "published": "2026-12-01T19:01:00+00:00",
-   "tickers": [
-    "BAC"
-   ],
-   "type": "legal",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "6978c39e8e5b",
-   "title": "ADP jobs report and oil inventories headline Wednesday’s economic slate",
-   "link": "https://www.investing.com/news/stock-market-news/adp-jobs-report-and-oil-inventories-headline-wednesdays-economic-slate-93CH-5059410",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-01T19:00:46+00:00",
-   "tickers": [
-    "ADP"
-   ],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9056,9 +9043,8 @@
   "SPYI": "NEOS S&P 500 High Income ETF",
   "QQQ": "Invesco QQQ Trust, Series 1",
   "FBIN": "Fortune Brands Innovations",
-  "ADP": "Automatic Data Processing",
   "ICE": "Intercontinental Exchange",
-  "REGN": "Regeneron Pharmaceuticals",
+  "REXR": "Rexford Industrial Realty",
   "AHR": "American Healthcare REIT",
   "GS": "The Goldman Sachs Group",
   "JKHY": "Jack Henry & Associates",
@@ -9094,14 +9080,11 @@
   "CACC": "Credit Acceptance",
   "DELL": "Dell Technologies",
   "GFL": "GFL Environmental",
-  "GIL": "Gildan Activewear",
   "LITE": "Lumentum Holdings",
   "LPX": "Louisiana-Pacific",
-  "MU": "Micron Technology",
   "RF": "Regions Financial",
   "AR": "Antero Resources",
   "BWXT": "BWX Technologies",
-  "COST": "Costco Wholesale",
   "EHC": "Encompass Health",
   "FCX": "Freeport-McMoRan",
   "HWM": "Howmet Aerospace",
@@ -9115,7 +9098,6 @@
   "USFD": "US Foods Holding",
   "GE": "General Electric",
   "APLD": "Applied Digital",
-  "BAC": "Bank of America",
   "CAH": "Cardinal Health",
   "DIS": "The Walt Disney",
   "KHC": "The Kraft Heinz",
@@ -9132,7 +9114,6 @@
   "DG": "Dollar General",
   "DOX": "Amdocs Limited",
   "GM": "General Motors",
-  "HD": "The Home Depot",
   "KMB": "Kimberly-Clark",
   "LBRT": "Liberty Energy",
   "MS": "Morgan Stanley",
@@ -9172,10 +9153,8 @@
   "F": "Ford Motor",
   "GEV": "GE Vernova",
   "MA": "Mastercard",
-  "MCD": "McDonald's",
   "SPGI": "S&P Global",
   "TECH": "Bio-Techne",
-  "TRU": "TransUnion",
   "MSFT": "Office 365",
   "APG": "APi Group",
   "C": "Citigroup",
@@ -9183,7 +9162,6 @@
   "CRWV": "CoreWeave",
   "DT": "Dynatrace",
   "MDT": "Medtronic",
-  "SBUX": "Starbucks",
   "ADBE": "Photoshop",
   "APP": "AppLovin",
   "BBY": "Best Buy",
@@ -9194,8 +9172,6 @@
   "MC": "Moelis &",
   "SNPS": "Synopsys",
   "UL": "Unilever",
-  "EFX": "Equifax",
-  "GKOS": "Glaukos",
   "IVZ": "Invesco",
   "KVYO": "Klaviyo",
   "LIF": "Life360",
