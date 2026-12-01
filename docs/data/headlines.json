@@ -1,8 +1,24 @@
 {
- "generated": "2026-12-01T05:11:30.591319+00:00",
+ "generated": "2026-12-01T05:16:52.694063+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "e32fb3a95f51",
+   "title": "Coach's classic leather wristlet is on sale for $50 in 21 colors at Walmart",
+   "link": "https://www.thestreet.com/deals/coach-small-corner-zip-crossgrain-leather-wristlet-cyber-monday-sale",
+   "summary": "\"I love these wallets. They're very easy to take anywhere.\"",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-01T05:15:00+00:00",
+   "tickers": [
+    "WMT"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "10a9222a5f10",
    "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
@@ -64,7 +80,7 @@
    "title": "Robots, chips, EVs: China’s Xpeng lays out its AI strategy",
    "link": "https://www.cnbc.com/video/2026/12/01/xpeng-president-brian-gu-china-ev-ai-robotaxis.html",
    "summary": "Xpeng President Brian Gu joins Arjun Kharpal to discuss how Chinese EV makers are expanding beyond cars into AI, robotaxis and humanoid robots. He explains Xpeng’s global ambitions, self-developed AI chips and why driverless taxis could scale commercially within three to five years.",
-   "source": "CNBC Top",
+   "source": "CNBC Investing",
    "category": "markets",
    "domain": "cnbc.com",
    "published": "2026-12-01T05:00:01+00:00",
@@ -3196,6 +3212,20 @@
    ],
    "type": "stocks",
    "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "4e43331ae0cd",
+   "title": "Tariffs and global trade - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE4xaE5zb1c3N0hDYmpHMWNMazZZc2dRREQyQmw3MGROYzNDbUtFbFNVSXNGb0xWSHppYWM0cDZQbUNpZGhB?oc=5",
+   "summary": "Tariffs and global trade&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-01T00:36:10+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -8814,36 +8844,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "80462cb84271",
-   "title": "Crescent Biopharma Announces Grants of Inducement Awards | CBIO Stock News",
-   "link": "https://www.stocktitan.net/news/CBIO/crescent-biopharma-announces-grants-of-inducement-w98e2t8ak617.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-11-30T21:15:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "d9ab1b7e7f7c",
-   "title": "Acuity to Announce Fiscal 2027 First-Quarter Results on January 7, 2027 | AYI Stock News",
-   "link": "https://www.stocktitan.net/news/AYI/acuity-to-announce-fiscal-2027-first-quarter-results-on-january-7-oh3pt9ef64yi.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-11-30T21:15:00+00:00",
-   "tickers": [
-    "AYI"
-   ],
-   "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8975,7 +8975,6 @@
   "SPY": "SPY ETF",
   "NIO": "NIO Inc",
   "LI": "Li Auto",
-  "AYI": "Acuity",
   "FISV": "Fiserv",
   "MTZ": "MasTec",
   "RBRK": "Rubrik",
