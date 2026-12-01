@@ -1,8 +1,24 @@
 {
- "generated": "2026-12-01T03:26:17.058749+00:00",
+ "generated": "2026-12-01T03:31:09.587501+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "13dedce36f20",
+   "title": "Morgan Stanley calls the bottom in Chinese stocks after Beijing’s market support pledge",
+   "link": "https://www.cnbc.com/2026/12/01/morgan-stanley-china-stocks-market-bottom.html",
+   "summary": "Chinese stocks have bottomed and are poised to rebound in the near term, according to Morgan Stanley.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-01T03:28:22+00:00",
+   "tickers": [
+    "MS"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "c67ef396fdb0",
    "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
@@ -8875,20 +8891,6 @@
    "type": "dividend",
    "sentiment": "positive",
    "tag_v": 2
-  },
-  {
-   "id": "b4a58ef064e8",
-   "title": "Arvinas to Present at Piper Sandler 38th Annual Healthcare Conference | ARVN Stock News",
-   "link": "https://www.stocktitan.net/news/ARVN/arvinas-to-present-at-piper-sandler-38th-annual-healthcare-fhkmuw4ymnv3.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-11-30T21:01:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8958,6 +8960,7 @@
   "GM": "General Motors",
   "HD": "The Home Depot",
   "META": "Meta Platforms",
+  "MS": "Morgan Stanley",
   "BILL": "BILL Holdings",
   "DJCO": "Daily Journal",
   "KO": "The Coca-Cola",
