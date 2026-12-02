@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T23:41:22.451263+00:00",
+ "generated": "2026-12-02T23:46:05.790269+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -77,6 +77,20 @@
    "tickers": [
     "DINO"
    ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "ecc704e1c5d1",
+   "title": "Malaysia Stock Market May Give Up 1,600-Point Level",
+   "link": "https://www.nasdaq.com/articles/malaysia-stock-market-may-give-1600-point-level",
+   "summary": "(RTTNews) - The Malaysia stock market has moved lower in back-to-back sessions, falling almost 7 points or 0.4 percent in that span. The Kuala Lumpur Composite Index now sits just above the 1,600-point plateau and it may remain stuck in neutral on Thursday.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T23:30:24+00:00",
+   "tickers": [],
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
@@ -183,6 +197,37 @@
    ],
    "type": "press",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "1143decdccce",
+   "title": "Chevron vs. ExxonMobil: Which Oil Giant's Stock Is a Better Buy for 2027?",
+   "link": "https://www.nasdaq.com/articles/chevron-vs-exxonmobil-which-oil-giants-stock-better-buy-2027",
+   "summary": "Key PointsChevron maintains a lean balance sheet and recently expanded its resource base through the acquisition of Hess.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T23:20:02+00:00",
+   "tickers": [
+    "XOM",
+    "CVX"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "196580649164",
+   "title": "1 ETF I'm Holding for the Next 30 Years, Even if the Market Crashes in 2027",
+   "link": "https://www.nasdaq.com/articles/1-etf-im-holding-next-30-years-even-if-market-crashes-2027",
+   "summary": "Key PointsCrashes are the price of owning stocks, not a reason to leave.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T23:20:02+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -8974,52 +9019,6 @@
    "type": "ma",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "1e71cf82c999",
-   "title": "Meet the Dividend King Yielding More Than Twice as Much as the S&P 500. It Has Raised Its Payout for 50 Straight Years.",
-   "link": "https://www.nasdaq.com/articles/meet-dividend-king-yielding-more-twice-much-sp-500-it-has-raised-its-payout-50-straight",
-   "summary": "Key PointsAt the current share price, McDonald's payout yields 2.8%, while the S&amp;P 500's average yield is now 1.1%.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-02T19:30:01+00:00",
-   "tickers": [
-    "MCD"
-   ],
-   "type": "dividend",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "b15622f1e40f",
-   "title": "General Dynamics Board Declares Dividend | GD Stock News",
-   "link": "https://www.stocktitan.net/news/GD/general-dynamics-board-declares-hrm5l1rid0m9.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-02T19:30:00+00:00",
-   "tickers": [
-    "GD"
-   ],
-   "type": "dividend",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "b20ebe3e8107",
-   "title": "FOFO Signs Non-Binding MOU for Proposed 30% Investment in XOX Technology Limited, a Technology Service Provider to a Decentralized Derivatives Platform | FOFO Stock News",
-   "link": "https://www.stocktitan.net/news/FOFO/fofo-signs-non-binding-mou-for-proposed-30-investment-in-xox-g63a3a3w63bw.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-02T19:30:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9083,7 +9082,6 @@
   "CLF": "Cleveland-Cliffs",
   "COST": "Costco Wholesale",
   "ENSG": "The Ensign Group",
-  "GD": "General Dynamics",
   "JPM": "JPMorgan Chase &",
   "METC": "Ramaco Resources",
   "NVO": "Novo Nordisk A/S",
@@ -9132,6 +9130,7 @@
   "DINO": "HF Sinclair",
   "GEN": "Gen Digital",
   "MTCH": "Match Group",
+  "XOM": "Exxon Mobil",
   "AAPL": "Apple Watch",
   "AMZN": "Whole Foods",
   "SHOP": "Shopify Inc",
@@ -9145,7 +9144,6 @@
   "FORM": "FormFactor",
   "GEV": "GE Vernova",
   "KR": "The Kroger",
-  "MCD": "McDonald's",
   "RGLD": "Royal Gold",
   "RKLB": "Rocket Lab",
   "STLA": "Stellantis",
