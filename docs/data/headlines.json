@@ -1,8 +1,36 @@
 {
- "generated": "2026-12-02T14:41:39.983974+00:00",
+ "generated": "2026-12-02T14:46:22.830643+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "d3031bea9491",
+   "title": "Nasdaq slides as Nvidia leads AI stocks lower: Live updates",
+   "link": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
+   "summary": "Selling pressure resumed in key stocks related to the artificial intelligence trade after they kicked off December's trading on a winning note.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-02T14:43:19+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "99697c2e1a82",
+   "title": "CNBC CFO Summit live updates: 'AI czar' Jay Clayton speaks on Warren Buffet, Jensen Huang",
+   "link": "https://www.cnbc.com/2026/12/02/cnbc-cfo-summit-2026-live-updates.html",
+   "summary": "Follow the CNBC CFO Council Summit as business leaders and lawmakers discuss AI, jobs, regulation, the national debt and the 2027 economic outlook.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-02T14:41:52+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "47e6a7713349",
    "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
@@ -46,6 +74,20 @@
    "tag_v": 2
   },
   {
+   "id": "ace1bcfcdd18",
+   "title": "MLB institutes lockout Wednesday as owners push salary cap",
+   "link": "https://www.cbsnews.com/news/mlb-lockout-owners-push-salary-cap/",
+   "summary": "Major League Baseball enacted a lockout Wednesday as the MLB Players Association continues to resist calls from owners to institute a salary cap.",
+   "source": "CBS MoneyWatch",
+   "category": "macro",
+   "domain": "cbsnews.com",
+   "published": "2026-12-02T14:39:01+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "c164bdcb3835",
    "title": "Stocks making the biggest moves Wednesday: Marvell Technology, Okta, Asana, Astera Labs & more",
    "link": "https://www.cnbc.com/2026/12/02/stocks-moving-the-most-today-live-updates.html",
@@ -64,17 +106,20 @@
    "tag_v": 2
   },
   {
-   "id": "d3031bea9491",
-   "title": "Nasdaq slides as Nvidia leads AI stocks lower: Live updates",
-   "link": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
-   "summary": "Selling pressure resumed in key stocks related to the artificial intelligence trade after they kicked off December's trading on a winning note.",
-   "source": "CNBC Top",
+   "id": "fd80219eadf6",
+   "title": "SMH vs. SOXX: Nvidia is the Tiebreaker Right Now",
+   "link": "https://www.nasdaq.com/articles/smh-vs-soxx-nvidia-tiebreaker-right-now",
+   "summary": "Key PointsThe SMH ETF holds more than twice as much Nvidia as the SOXX ETF.",
+   "source": "NASDAQ Markets",
    "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-02T14:35:56+00:00",
-   "tickers": [],
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T14:35:02+00:00",
+   "tickers": [
+    "SMH",
+    "SOXX"
+   ],
    "type": "markets",
-   "sentiment": "negative",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -95,6 +140,22 @@
    "tag_v": 2
   },
   {
+   "id": "f3e11bad2a5f",
+   "title": "President Trump Wants the Government to Buy Nvidia Stock. Here's What Happened to Intel After It Did.",
+   "link": "https://www.nasdaq.com/articles/president-trump-wants-government-buy-nvidia-stock-heres-what-happened-intel-after-it-did",
+   "summary": "Key PointsThe government agreed to buy 433.3 million Intel shares at $20.47 in August 2025, an $8.9 billion stake.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T14:34:02+00:00",
+   "tickers": [
+    "INTC"
+   ],
+   "type": "ma",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "f08e0e19ec18",
    "title": "Cerebras stock soars as Nvidia turns rival into AI partner",
    "link": "https://www.thestreet.com/investing/cerebras-stock-soars-as-nvidia-turns-rival-into-ai-partner",
@@ -106,6 +167,20 @@
    "tickers": [],
    "type": "stocks",
    "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "b9809c35af67",
+   "title": "Jim Cramer mourns Buffett: 'He was someone who spent the most time looking at individual companies'",
+   "link": "https://www.cnbc.com/video/2026/12/02/jim-cramer-mourns-warren-buffett.html",
+   "summary": "CNBC’s Jim Cramer takes a moment to share his thoughts on the passing of Warren Buffett.",
+   "source": "CNBC Investing",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-02T14:31:40+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -339,12 +414,43 @@
    "title": "PIMCO's &quot;Beast&quot; Likes Bonds... I Love His 13.4% Beauty",
    "link": "https://www.nasdaq.com/articles/pimcos-beast-likes-bonds-i-love-his-134-beauty",
    "summary": "\"I'm not getting on the roller coaster.\" Your income strategist reiterated to his younger friend, adding: \"I'm not going upside down.\"",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
+   "source": "NASDAQ Markets",
+   "category": "markets",
    "domain": "nasdaq.com",
    "published": "2026-12-02T14:30:00+00:00",
    "tickers": [],
-   "type": "stocks",
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "64de51c66c90",
+   "title": "Vistra, Diamondback, Helix Form Joint Venture For Texas AI Data Center Project",
+   "link": "https://www.nasdaq.com/articles/vistra-diamondback-helix-form-joint-venture-texas-ai-data-center-project",
+   "summary": "(RTTNews) - Vistra Corp. (VST), Diamondback Energy, Inc. (FANG) and Helix Digital Infrastructure announced on Wednesday that they have formed a joint venture to develop a power solution for a data center campus at Bryant Ranch near Midland, Texas.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T14:27:02+00:00",
+   "tickers": [
+    "VST",
+    "FANG"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "71a90395689c",
+   "title": "Is EPR Properties the Best REIT Nobody Knows About?",
+   "link": "https://www.nasdaq.com/articles/epr-properties-best-reit-nobody-knows-about",
+   "summary": "Key PointsEPR owns movie theaters, ski properties, and fitness clubs, and it collects rent from the businesses that run them",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T14:27:01+00:00",
+   "tickers": [],
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -674,20 +780,6 @@
     "ACHR"
    ],
    "type": "ma",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "99697c2e1a82",
-   "title": "CNBC CFO Summit live updates: 'AI czar' Jay Clayton speaks on Warren Buffet, Jensen Huang",
-   "link": "https://www.cnbc.com/2026/12/02/cnbc-cfo-summit-2026-live-updates.html",
-   "summary": "Follow the CNBC CFO Council Summit as business leaders and lawmakers discuss AI, jobs, regulation, the national debt and the 2027 economic outlook.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-02T14:17:00+00:00",
-   "tickers": [],
-   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8919,97 +9011,10 @@
    "type": "earnings",
    "sentiment": "negative",
    "tag_v": 2
-  },
-  {
-   "id": "df1eb21ef66c",
-   "title": "Fly-E Group stockholders approve securities issuance at special meeting",
-   "link": "https://www.investing.com/news/sec-filings/flye-group-stockholders-approve-securities-issuance-at-special-meeting-93CH-5061114",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-02T11:36:49+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "fb30908352a1",
-   "title": "China confident in achieving 2026 economic targets, premier says",
-   "link": "https://www.investing.com/news/economy-news/china-confident-in-achieving-2026-economic-targets-premier-says-5061113",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-02T11:36:17+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "7635108bb3d0",
-   "title": "BMO Financial Group Q4 Profit, Net Interest Income Rise; Ups Dividend- Update",
-   "link": "https://www.nasdaq.com/articles/bmo-financial-group-q4-profit-net-interest-income-rise-ups-dividend-update",
-   "summary": "(RTTNews) - BMO Financial Group (BMO) Wednesday reported higher profit for its fourth quarter, mainly helped by growth in net interest income.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-02T11:35:19+00:00",
-   "tickers": [
-    "BMO"
-   ],
-   "type": "earnings",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "374d98d5e55b",
-   "title": "Gold advances as traders look ahead to U.S. jobs report",
-   "link": "https://www.investing.com/news/commodities-news/gold-extends-losses-as-strong-us-jobs-data-bolsters-fed-ratehike-expectations-5060228",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-02T11:34:30+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "1a41602384da",
-   "title": "Donaldson stock jumps 4% on raised fiscal 2027 outlook",
-   "link": "https://www.investing.com/news/earnings/donaldson-stock-jumps-4-on-raised-fiscal-2027-outlook-93CH-5061099",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-02T11:34:26+00:00",
-   "tickers": [
-    "DCI"
-   ],
-   "type": "guidance",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "0c0af4e04f84",
-   "title": "CAC 40 Rises Over 1% Despite Higher Oil Prices",
-   "link": "https://www.nasdaq.com/articles/cac-40-rises-over-1-despite-higher-oil-prices",
-   "summary": "(RTTNews) - French stocks climbed higher on Wednesday despite oil prices posting their biggest single-day gain in almost three months on Tuesday amid cocncerns about supply disruptions following fresh attacks by Iran on commercial ships along the Strait of Hormuz, and Yemen's Hou",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-02T11:32:57+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "positive",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
+  "SOXX": "iShares PHLX SOX Semiconductor Sector Index Fund",
   "ETH": "Grayscale Ethereum Staking Mini ETF Shares",
   "ITA": "iShares U.S. Aerospace & Defense ETF",
   "CBRL": "Cracker Barrel Old Country Store",
@@ -9027,6 +9032,7 @@
   "CNI": "Canadian National Railway",
   "BFH": "Bread Financial Holdings",
   "BNAI": "Brand Engagement Network",
+  "SMH": "VanEck Semiconductor ETF",
   "AAL": "American Airlines Group",
   "GS": "The Goldman Sachs Group",
   "RCL": "Royal Caribbean Cruises",
