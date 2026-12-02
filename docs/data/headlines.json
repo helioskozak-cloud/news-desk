@@ -1,8 +1,56 @@
 {
- "generated": "2026-12-02T17:36:03.205207+00:00",
+ "generated": "2026-12-02T17:41:43.193226+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "25c49b17f5b3",
+   "title": "Macy's stock drops 15% as guidance underwhelms Wall Street",
+   "link": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
+   "summary": "Macy's reported its sixth consecutive quarter of comparable sales growth on Wednesday as the retailer continues to show signs of improvement.",
+   "source": "CNBC Earnings",
+   "category": "earnings",
+   "domain": "cnbc.com",
+   "published": "2026-12-02T17:39:37+00:00",
+   "tickers": [
+    "M"
+   ],
+   "type": "earnings",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "0e9c586eeba3",
+   "title": "Deere & Company Announces Quarterly Dividend",
+   "link": "https://www.prnewswire.com/news-releases/deere--company-announces-quarterly-dividend-302955755.html",
+   "summary": "MOLINE, Ill., Dec. 2, 2026 /PRNewswire/ -- The Deere & Company (NYSE: DE) Board of Directors today declared a quarterly dividend of $1.70 per share payable February 8, 2027, to stockholders of record on December 31, 2026. The new quarterly rate represents an additional 8 cents per share...",
+   "source": "PR Newswire All",
+   "category": "press",
+   "domain": "prnewswire.com",
+   "published": "2026-12-02T17:38:00+00:00",
+   "tickers": [
+    "DE"
+   ],
+   "type": "earnings",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "63fe095a9c96",
+   "title": "Deere & Company Announces Quarterly Dividend | DE Stock News",
+   "link": "https://www.stocktitan.net/news/DE/deere-company-announces-quarterly-59hwnyvwcuib.html",
+   "summary": "",
+   "source": "Stock Titan",
+   "category": "stocks",
+   "domain": "stocktitan.net",
+   "published": "2026-12-02T17:38:00+00:00",
+   "tickers": [
+    "DE"
+   ],
+   "type": "earnings",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "d3031bea9491",
    "title": "Dow jumps 300 points, but Nasdaq falls as Nvidia struggles: Live updates",
@@ -28,6 +76,22 @@
    "published": "2026-12-02T17:35:12+00:00",
    "tickers": [],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "d8b065448408",
+   "title": "TGI Solar Power Group Inc. (OTC: TSPG) Updates Pre-Launch of TGI GRIDNEXUS(TM): March 2027 Beta Pilot, Screening of Suppliers and Buyers, and Staged Verification | TSPG Stock News",
+   "link": "https://www.stocktitan.net/news/TSPG/tgi-solar-power-group-inc-otc-tspg-updates-pre-launch-of-tgi-i9by0pmi9a6u.html",
+   "summary": "",
+   "source": "Stock Titan",
+   "category": "stocks",
+   "domain": "stocktitan.net",
+   "published": "2026-12-02T17:35:00+00:00",
+   "tickers": [
+    "TM"
+   ],
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -63,22 +127,6 @@
    ],
    "type": "stocks",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "25c49b17f5b3",
-   "title": "Macy's stock drops despite six straight quarters of comparable sales growth",
-   "link": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
-   "summary": "Macy's reported its sixth consecutive quarter of comparable sales growth on Wednesday as the retailer continues to show signs of improvement.",
-   "source": "CNBC Earnings",
-   "category": "earnings",
-   "domain": "cnbc.com",
-   "published": "2026-12-02T17:31:51+00:00",
-   "tickers": [
-    "M"
-   ],
-   "type": "earnings",
-   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -138,6 +186,81 @@
    "tag_v": 2
   },
   {
+   "id": "a678ac386263",
+   "title": "Stocks Mixed as Investors Rotate Out of Chipmakers and AI Stocks",
+   "link": "https://www.nasdaq.com/articles/stocks-mixed-investors-rotate-out-chipmakers-and-ai-stocks",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) is up +0.22% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.88%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.40%. December E-mini S&amp;P futures (ESZ26 ) are up +0.16%, and December E-mini Nasdaq futures...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T17:26:35+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "0f3b56528180",
+   "title": "Soybeans Trading Higher Early on Wednesday",
+   "link": "https://www.nasdaq.com/articles/soybeans-trading-higher-early-wednesday",
+   "summary": "Soybeans are trading with Wednesday morning gains of 1 to 5 cents. Futures posted Turnaround Tuesday gains of 5 ½ to 10 cents across the board. Open interest was down just 546 contracts, suggesting a rotation of ownership. The cmdtyView national average Cash Bean price was up 18 3/4 cents...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T17:26:34+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "a96fbe9d6ba2",
+   "title": "Cotton Showing More Modest Gains on Wednesday",
+   "link": "https://www.nasdaq.com/articles/cotton-showing-more-modest-gains-wednesday",
+   "summary": "Cotton price action is up 29 to 41 points on Wednesday morning. Futures were in rally mode on Tuesday, with contracts up 342 to 366 points in the front months, as in delivery December was up 447 points. Crude oil is up $3.93 per barrel on the session to $86.33,...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T17:26:34+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "200a29809ea2",
+   "title": "Wheat Pops Higher on Tuesday",
+   "link": "https://www.nasdaq.com/articles/wheat-pops-higher-tuesday",
+   "summary": "The wheat complex is back to higher trade on Tuesday, with gains across the three exchanges. Chicago SRW futures were steady to 4 cents higher at the close. There were another 192 delivery notices issued against December Chicago wheat overnight. KC wheat futures were firm to 4 ½ cents in...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T17:26:34+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "b0f2de130787",
+   "title": "Sugar Prices Fall as India Ramps Up Production",
+   "link": "https://www.nasdaq.com/articles/sugar-prices-fall-india-ramps-production",
+   "summary": "March NY world sugar #11 (SBH27 ) closed down -0.38 (-2.03%) on Tuesday, and March London ICE white sugar #5 (SWH27 ) closed down -7.70 (-1.47%). Sugar prices fell sharply on Tuesday as India ramps up sugar production. India’s Sugar & Bio-Energy Manufacturers Association (ISMA) reported Tuesday that India’s sugar...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T17:26:33+00:00",
+   "tickers": [
+    "ICE"
+   ],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
    "id": "ecd470a318ec",
    "title": "S&P Global at UBS tech and ai conference: growth plan stays on track",
    "link": "https://www.investing.com/news/transcripts/sp-global-at-ubs-tech-and-ai-conference-growth-plan-stays-on-track-93CH-5062191",
@@ -194,6 +317,65 @@
    "domain": "investing.com",
    "published": "2026-12-02T17:24:13+00:00",
    "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "0c5bc5d384e6",
+   "title": "Dollar Gains on Crude Strength and Fed Rate Hike Expectations",
+   "link": "https://www.nasdaq.com/articles/dollar-gains-crude-strength-and-fed-rate-hike-expectations",
+   "summary": "The dollar index (DXY00 ) edged up to a new 1.75-year high today and is up +0.02%. The dollar has found support today from a rally in WTI crude oil to a 2-week high, which raises inflation expectations and could persuade the Fed to tighten monetary policy, a bullish factor...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T17:21:14+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "d5409eb7f0ed",
+   "title": "Cotton Rallies on Tuesday",
+   "link": "https://www.nasdaq.com/articles/cotton-rallies-tuesday-2",
+   "summary": "Cotton futures were in rally mode on Tuesday, with contracts up 342 to 366 points in the front months, as in delivery December was up 447 points. Crude oil is up $3.93 per barrel on the session to $86.33, with the US dollar index $0.361 higher on the day. The...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T17:21:13+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "56fbd855ec52",
+   "title": "Corn Ticking Higher to Start Wednesday",
+   "link": "https://www.nasdaq.com/articles/corn-ticking-higher-start-wednesday",
+   "summary": "Corn is extending strength to Wednesday morning, with gains of 3 to 4 cents. Futures posted fractional gains in some deferred contracts, as front months led the way, up as much as 5 ½ cents. Open interest was up 13,888 contracts, suggesting new buying. There were 329 delivery notices against...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T17:21:13+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "005e1ca19a89",
+   "title": "Stocks Finish Higher on Resurgence of the AI Trade",
+   "link": "https://www.nasdaq.com/articles/stocks-finish-higher-resurgence-ai-trade",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) closed up +0.81% on Tuesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.22%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +1.69%. December E-mini S&amp;P futures (ESZ26 ) rose +0.87%, and December E-mini Nasdaq futures...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T17:21:13+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
@@ -361,76 +543,6 @@
     "C"
    ],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "0c5bc5d384e6",
-   "title": "Dollar Gains on Crude Strength and Fed Rate Hike Expectations",
-   "link": "https://www.nasdaq.com/articles/dollar-gains-crude-strength-and-fed-rate-hike-expectations",
-   "summary": "The dollar index (DXY00 ) edged up to a new 1.75-year high today and is up +0.02%. The dollar has found support today from a rally in WTI crude oil to a 2-week high, which raises inflation expectations and could persuade the Fed to tighten monetary policy, a bullish factor...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-02T17:16:12+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "d5409eb7f0ed",
-   "title": "Cotton Rallies on Tuesday",
-   "link": "https://www.nasdaq.com/articles/cotton-rallies-tuesday-2",
-   "summary": "Cotton futures were in rally mode on Tuesday, with contracts up 342 to 366 points in the front months, as in delivery December was up 447 points. Crude oil is up $3.93 per barrel on the session to $86.33, with the US dollar index $0.361 higher on the day. The...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-02T17:16:12+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "0f3b56528180",
-   "title": "Soybeans Trading Higher Early on Wednesday",
-   "link": "https://www.nasdaq.com/articles/soybeans-trading-higher-early-wednesday",
-   "summary": "Soybeans are trading with Wednesday morning gains of 1 to 5 cents. Futures posted Turnaround Tuesday gains of 5 ½ to 10 cents across the board. Open interest was down just 546 contracts, suggesting a rotation of ownership. The cmdtyView national average Cash Bean price was up 18 3/4 cents...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-02T17:16:12+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "a96fbe9d6ba2",
-   "title": "Cotton Showing More Modest Gains on Wednesday",
-   "link": "https://www.nasdaq.com/articles/cotton-showing-more-modest-gains-wednesday",
-   "summary": "Cotton price action is up 29 to 41 points on Wednesday morning. Futures were in rally mode on Tuesday, with contracts up 342 to 366 points in the front months, as in delivery December was up 447 points. Crude oil is up $3.93 per barrel on the session to $86.33,...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-02T17:16:12+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "56fbd855ec52",
-   "title": "Corn Ticking Higher to Start Wednesday",
-   "link": "https://www.nasdaq.com/articles/corn-ticking-higher-start-wednesday",
-   "summary": "Corn is extending strength to Wednesday morning, with gains of 3 to 4 cents. Futures posted fractional gains in some deferred contracts, as front months led the way, up as much as 5 ½ cents. Open interest was up 13,888 contracts, suggesting new buying. There were 329 delivery notices against...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-02T17:16:12+00:00",
-   "tickers": [],
-   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -1151,23 +1263,6 @@
     "ETSY"
    ],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "a678ac386263",
-   "title": "Stocks Mixed as Investors Rotate Out of Chipmakers and AI Stocks",
-   "link": "https://www.nasdaq.com/articles/stocks-mixed-investors-rotate-out-chipmakers-and-ai-stocks",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) is up +0.22% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.88%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.40%. December E-mini S&amp;P futures (ESZ26 ) are up +0.16%, and December E-mini Nasdaq futures...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-02T16:54:03+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -1972,23 +2067,6 @@
    "domain": "nasdaq.com",
    "published": "2026-12-02T16:29:51+00:00",
    "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "005e1ca19a89",
-   "title": "Stocks Finish Higher on Resurgence of the AI Trade",
-   "link": "https://www.nasdaq.com/articles/stocks-finish-higher-resurgence-ai-trade",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) closed up +0.81% on Tuesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.22%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +1.69%. December E-mini S&amp;P futures (ESZ26 ) rose +0.87%, and December E-mini Nasdaq futures...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-02T16:29:51+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
@@ -5328,22 +5406,6 @@
    ],
    "type": "earnings",
    "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "6896875f18e5",
-   "title": "Spotify Wrapped 2026 is here: Bad Bunny makes history as its most-streamed artist for a fifth time - AP News",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMllkUVFDZG00czhSUmhhbkM3OWZ0M3dnZW1SUTZoTXZsd3NlNlZsZmd1LUR6RU5yWHI2Ym40X3ZZeTFTYXlqUmRpbG94eFNiTllsTGd0TTJsV2dTWGJtSGVNVGdab0I5aEt3N0FzNVhGVXhNSXZhNHpOUmxrZWJtZ2w2Z0VMTHc?oc=5",
-   "summary": "Spotify Wrapped 2026 is here: Bad Bunny makes history as its most-streamed artist for a fifth time&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-02T15:02:00+00:00",
-   "tickers": [
-    "SPOT"
-   ],
-   "type": "macro",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -9009,68 +9071,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "904e196a419e",
-   "title": "Mercury Bio Enters Agreement to Advance Therapies for Parkinson's and Alzheimer's Disease",
-   "link": "https://www.prnewswire.com/news-releases/mercury-bio-enters-agreement-to-advance-therapies-for-parkinsons-and-alzheimers-disease-302954887.html",
-   "summary": "Agreement to leverage Mercury Bio's expertise in engineered drug delivery and CNS therapeutics with Mayo Clinic's clinical and research expertise in neurodegenerative diseases SANTA FE, N.M., Dec. 2, 2026 /PRNewswire/ -- Mercury Bio, Inc., a preclinical company focused on central nervous...",
-   "source": "PR Newswire All",
-   "category": "press",
-   "domain": "prnewswire.com",
-   "published": "2026-12-02T13:42:00+00:00",
-   "tickers": [
-    "FE"
-   ],
-   "type": "press",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "7bb39113d008",
-   "title": "This Hong Kong-Based Stock Has Surged Over 7X — What’s Fueling the Gain?",
-   "link": "https://www.benzinga.com/trading-ideas/movers/26/12/63785947/this-hong-kong-based-stock-has-surged-over-7x-whats-fueling-the-gain",
-   "summary": "Shares of Hong Kong-based apparel supplier 707 Cayman Holdings Limited (NASDAQ:JEM) extended their rally in Wednesday&rsquo;s premarket trading after skyrocketing 658.4% on Tuesday.The latest gains followed the company&rsquo;s announcement of a non-exclusive, 180-day market entry pilot agreement with Cheng International Media Limited.The agreement aims to explore expansion opportunities in Southeast Asia and South America.Capital-Light Expansion PilotUnder the agreement, Cheng Media may provide ",
-   "source": "Benzinga",
-   "category": "stocks",
-   "domain": "benzinga.com",
-   "published": "2026-12-02T13:41:39+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "862834a780f0",
-   "title": "Ferrari’s growth and valuation tradeoff: quality compounder at a premium price",
-   "link": "https://www.investing.com/news/stock-market-news/ferraris-growth-and-valuation-tradeoff-quality-compounder-at-a-premium-price-93CH-5061687",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-02T13:40:51+00:00",
-   "tickers": [
-    "RACE"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "635f3e39d2b3",
-   "title": "Halozyme: an undercovered royalty growth compounder",
-   "link": "https://www.investing.com/news/stock-market-news/halozyme-an-undercovered-royalty-growth-compounder-93CH-5061682",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-02T13:40:20+00:00",
-   "tickers": [
-    "HALO"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9116,7 +9116,6 @@
   "COKE": "Coca-Cola Consolidated",
   "LPLA": "LPL Financial Holdings",
   "VRTX": "Vertex Pharmaceuticals",
-  "HALO": "Halozyme Therapeutics",
   "LHX": "L3Harris Technologies",
   "BLDR": "Builders FirstSource",
   "BMY": "Bristol-Myers Squibb",
@@ -9136,7 +9135,6 @@
   "MPC": "Marathon Petroleum",
   "MRVL": "Marvell Technology",
   "PANW": "Palo Alto Networks",
-  "SPOT": "Spotify Technology",
   "TT": "Trane Technologies",
   "BURL": "Burlington Stores",
   "LPX": "Louisiana-Pacific",
@@ -9196,11 +9194,9 @@
   "GOOGL": "Google Cloud",
   "TSLA": "Supercharger",
   "NVDA": "Grace Hopper",
-  "RACE": "Ferrari N.V.",
   "AGI": "Alamos Gold",
   "ALAB": "Astera Labs",
   "DUK": "Duke Energy",
-  "FE": "FirstEnergy",
   "HAE": "Haemonetics",
   "HAL": "Halliburton",
   "LCID": "Lucid Group",
@@ -9221,6 +9217,7 @@
   "SPGI": "S&P Global",
   "TECH": "Bio-Techne",
   "MSFT": "Office 365",
+  "DE": "John Deere",
   "PARA": "Paramount+",
   "BC": "Brunswick",
   "BLK": "BlackRock",
