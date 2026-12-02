@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-02T06:36:07.550628+00:00",
+ "generated": "2026-12-02T06:41:21.004143+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "a3890d15e52d",
+   "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+   "link": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
+   "summary": "Senate Democrats moved to restrict funding for U.S. military operations against Iran as cargoes continued to slip through the naval blockade.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-02T06:38:54+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "6009e0915f85",
+   "title": "Warren Buffett remembered as 'one of a kind': 'We've lost a legend'",
+   "link": "https://www.foxbusiness.com/economy/warren-buffett-remembered-one-kind-weve-lost-legend",
+   "summary": "Warren Buffett died at 96, prompting an outpouring of tributes from business leaders, politicians and athletes honoring the Berkshire Hathaway legend&apos;s kindness.",
+   "source": "Fox Business Econ",
+   "category": "macro",
+   "domain": "foxbusiness.com",
+   "published": "2026-12-02T06:29:39+00:00",
+   "tickers": [
+    "BRK-A"
+   ],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "d24cdd9aab0c",
    "title": "Wedbush reiterates Avalo Therapeutics stock Outperform on CPPD study launch",
@@ -5424,6 +5454,22 @@
    "tag_v": 2
   },
   {
+   "id": "723e7cdf31dd",
+   "title": "Goldman adds bank bet to its key global stock picks, as analysts see 272% upside for an alt-energy name",
+   "link": "https://www.cnbc.com/2026/12/01/goldman-sachs-key-stock-picks-december.html",
+   "summary": "Goldman Sachs has added an Italian bank to its latest monthly list of European stock picks.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-01T23:00:02+00:00",
+   "tickers": [
+    "GS"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "6f389cd65a95",
    "title": "ExxonMobil provides 2027 guidance and reaffirms 2030 plans | XOM Stock News",
    "link": "https://www.stocktitan.net/news/XOM/exxon-mobil-provides-2027-guidance-and-reaffirms-2030-0qg0r0rlgi5d.html",
@@ -8827,53 +8873,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "232e9cf2fd2e",
-   "title": "Invesco Ltd. to Participate in the Goldman Sachs Financial Services Conference",
-   "link": "https://www.prnewswire.com/news-releases/invesco-ltd-to-participate-in-the-goldman-sachs-financial-services-conference-302953642.html",
-   "summary": "ATLANTA, Dec. 1, 2026 /PRNewswire/ -- Invesco Ltd. (NYSE: IVZ), a leading global asset management firm, announced today that President and Chief Executive Officer Andrew Schlossberg will participate in a fireside chat at the Goldman Sachs Financial Services Conference at 3 p.m. ET on Dec....",
-   "source": "PR Newswire Fin",
-   "category": "press",
-   "domain": "prnewswire.com",
-   "published": "2026-12-01T21:15:00+00:00",
-   "tickers": [
-    "IVZ",
-    "GS"
-   ],
-   "type": "press",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "c68c7aefdc63",
-   "title": "Global Self Storage Declares Fourth Quarter 2026 Dividend | SELF Stock News",
-   "link": "https://www.stocktitan.net/news/SELF/global-self-storage-declares-fourth-quarter-2026-67gxsr9iyfp1.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-01T21:15:00+00:00",
-   "tickers": [],
-   "type": "dividend",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "ed9c34cd92af",
-   "title": "HEICO Corporation Announces Regular Quarterly Conference Call | HEI Stock News",
-   "link": "https://www.stocktitan.net/news/HEI/heico-corporation-announces-regular-quarterly-conference-m4lxfso6msw0.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-01T21:15:00+00:00",
-   "tickers": [
-    "HEI"
-   ],
-   "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8983,7 +8982,6 @@
   "GOOG": "Alphabet",
   "WWD": "Woodward",
   "SNAP": "Snapchat",
-  "IVZ": "Invesco",
   "KVYO": "Klaviyo",
   "MDB": "MongoDB",
   "MRK": "Merck &",
@@ -8998,7 +8996,6 @@
   "RBRK": "Rubrik",
   "RMD": "ResMed",
   "ALC": "Alcon",
-  "HEI": "HEICO",
   "INTC": "Intel",
   "LIN": "Linde",
   "OKTA": "Okta"
