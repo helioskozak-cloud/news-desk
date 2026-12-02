@@ -1,8 +1,36 @@
 {
- "generated": "2026-12-02T18:51:42.780567+00:00",
+ "generated": "2026-12-02T18:56:34.905651+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "99697c2e1a82",
+   "title": "CNBC CFO Summit live updates: The future of AI, policy and the economy",
+   "link": "https://www.cnbc.com/2026/12/02/cnbc-cfo-summit-2026-live-updates.html",
+   "summary": "Follow the CNBC CFO Council Summit as business leaders and lawmakers discuss AI, jobs, regulation, the national debt and the 2027 economic outlook.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-02T18:52:36+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "d3031bea9491",
+   "title": "Dow jumps 300 points, but Nasdaq falls as Nvidia struggles: Live updates",
+   "link": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
+   "summary": "Selling pressure resumed in key stocks related to the artificial intelligence trade after they kicked off December's trading on a winning note.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-02T18:50:53+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "583a45954000",
    "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
@@ -45,20 +73,6 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "d3031bea9491",
-   "title": "Dow jumps 300 points, but Nasdaq falls as Nvidia struggles: Live updates",
-   "link": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
-   "summary": "Selling pressure resumed in key stocks related to the artificial intelligence trade after they kicked off December's trading on a winning note.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-02T18:44:21+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -197,20 +211,6 @@
    "tag_v": 2
   },
   {
-   "id": "99697c2e1a82",
-   "title": "CNBC CFO Summit live updates: The future of AI, policy and the economy",
-   "link": "https://www.cnbc.com/2026/12/02/cnbc-cfo-summit-2026-live-updates.html",
-   "summary": "Follow the CNBC CFO Council Summit as business leaders and lawmakers discuss AI, jobs, regulation, the national debt and the 2027 economic outlook.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-02T18:38:32+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "a04f52d6d843",
    "title": "Ultragenyx at Evercore ISI HealthCONx: launches, cash and a 2027 turn",
    "link": "https://www.investing.com/news/transcripts/ultragenyx-at-evercore-isi-healthconx-launches-cash-and-a-2027-turn-93CH-5062292",
@@ -331,6 +331,54 @@
    "published": "2026-12-02T18:29:44+00:00",
    "tickers": [],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "69b41084626b",
+   "title": "Stocks Pressured by Weakness in Chipmakers and AI Stocks",
+   "link": "https://www.nasdaq.com/articles/stocks-pressured-weakness-chipmakers-and-ai-stocks",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) is down -0.07% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.64%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.78%. December E-mini S&amp;P futures (ESZ26 ) are down -0.07%, and December E-mini Nasdaq futures...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T18:29:17+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "0c5bc5d384e6",
+   "title": "Dollar Gains on Crude Strength and Fed Rate Hike Expectations",
+   "link": "https://www.nasdaq.com/articles/dollar-gains-crude-strength-and-fed-rate-hike-expectations",
+   "summary": "The dollar index (DXY00 ) edged up to a new 1.75-year high today and is up +0.02%. The dollar has found support today from a rally in WTI crude oil to a 2-week high, which raises inflation expectations and could persuade the Fed to tighten monetary policy, a bullish factor...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T18:29:16+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "005e1ca19a89",
+   "title": "Stocks Finish Higher on Resurgence of the AI Trade",
+   "link": "https://www.nasdaq.com/articles/stocks-finish-higher-resurgence-ai-trade",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) closed up +0.81% on Tuesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.22%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +1.69%. December E-mini S&amp;P futures (ESZ26 ) rose +0.87%, and December E-mini Nasdaq futures...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T18:29:16+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -581,23 +629,6 @@
    "tag_v": 2
   },
   {
-   "id": "69b41084626b",
-   "title": "Stocks Pressured by Weakness in Chipmakers and AI Stocks",
-   "link": "https://www.nasdaq.com/articles/stocks-pressured-weakness-chipmakers-and-ai-stocks",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) is down -0.07% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.64%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.78%. December E-mini S&amp;P futures (ESZ26 ) are down -0.07%, and December E-mini Nasdaq futures...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-02T18:20:02+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "a0d6aab900cc",
    "title": "Coffee Prices Consolidate Recent Losses",
    "link": "https://www.nasdaq.com/articles/coffee-prices-consolidate-recent-losses",
@@ -762,37 +793,6 @@
    "domain": "nasdaq.com",
    "published": "2026-12-02T18:15:05+00:00",
    "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "0c5bc5d384e6",
-   "title": "Dollar Gains on Crude Strength and Fed Rate Hike Expectations",
-   "link": "https://www.nasdaq.com/articles/dollar-gains-crude-strength-and-fed-rate-hike-expectations",
-   "summary": "The dollar index (DXY00 ) edged up to a new 1.75-year high today and is up +0.02%. The dollar has found support today from a rally in WTI crude oil to a 2-week high, which raises inflation expectations and could persuade the Fed to tighten monetary policy, a bullish factor...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-02T18:15:04+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "005e1ca19a89",
-   "title": "Stocks Finish Higher on Resurgence of the AI Trade",
-   "link": "https://www.nasdaq.com/articles/stocks-finish-higher-resurgence-ai-trade",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) closed up +0.81% on Tuesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.22%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +1.69%. December E-mini S&amp;P futures (ESZ26 ) rose +0.87%, and December E-mini Nasdaq futures...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-02T18:15:04+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
@@ -1515,6 +1515,20 @@
     "QQQ"
    ],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "23eb44aca57c",
+   "title": "Judge pauses Nidal Hasan’s execution this week for killing 13 at Fort Hood in Texas in 2009 - AP News",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVVZtcHdSTkEtazkwZDVqTWJYaTJ0UXlXSjhveUQ0R3U1SFpOb1lBaERhWmRZUTlESVlqTVNSZmxwdTBmUG9XdkNpV0hydVN0MXJLZ1dudFFCSHRGRUt6ZjBWNXdNS2Y4WG9CZGwzV3ZuTEdlX3NtNk12THFWT25kbVdJSGR3TkhiUlpmTlpyNWE5MjFvSWdoVHNrZHdIeWk5T3BNR3Zzdw?oc=5",
+   "summary": "Judge pauses Nidal Hasan’s execution this week for killing 13 at Fort Hood in Texas in 2009&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-02T17:54:41+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -9078,22 +9092,6 @@
    "published": "2026-12-02T14:09:00+00:00",
    "tickers": [],
    "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "696c3b660a33",
-   "title": "T-Mobile Investing More Than $1 Million to Bring the Joy of Connection to Communities Nationwide This Holiday Season | TMUS Stock News",
-   "link": "https://www.stocktitan.net/news/TMUS/t-mobile-investing-more-than-1-million-to-bring-the-joy-of-1cg39l35uzv1.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-02T14:08:00+00:00",
-   "tickers": [
-    "TMUS"
-   ],
-   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   }
