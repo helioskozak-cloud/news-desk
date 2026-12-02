@@ -1,8 +1,39 @@
 {
- "generated": "2026-12-02T19:31:46.403546+00:00",
+ "generated": "2026-12-02T19:36:12.690937+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "cfab6eb04b02",
+   "title": "Anthropic gives the encryption industry a scare. What investors need to know",
+   "link": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+   "summary": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-02T19:35:11+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "3895030825d9",
+   "title": "Google and Amazon want to move more American jobs abroad",
+   "link": "https://www.thestreet.com/employment/google-amazon-want-to-move-more-american-jobs-abroad-overseas",
+   "summary": "Executives call it a win for both sides. Many American workers may see it differently.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-02T19:33:00+00:00",
+   "tickers": [
+    "GOOGL",
+    "AMZN"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "b15622f1e40f",
    "title": "General Dynamics Board Declares Dividend | GD Stock News",
@@ -34,6 +65,36 @@
    "tag_v": 2
   },
   {
+   "id": "c83cbfda00e3",
+   "title": "General Dynamics Board Declares Dividend",
+   "link": "https://www.prnewswire.com/news-releases/general-dynamics-board-declares-dividend-302955836.html",
+   "summary": "RESTON, Va., Dec. 2, 2026 /PRNewswire/ -- General Dynamics (NYSE: GD) announced today that its board of directors has declared a regular quarterly dividend of $1.59 per share on the company's common stock, payable February 5, 2027, to shareholders of record on January 15, 2027....",
+   "source": "PR Newswire All",
+   "category": "press",
+   "domain": "prnewswire.com",
+   "published": "2026-12-02T19:30:00+00:00",
+   "tickers": [
+    "GD"
+   ],
+   "type": "dividend",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "b7136e8e52fc",
+   "title": "I’m uncomfortable with this market. Three stocks that can weather the turmoil",
+   "link": "https://www.cnbc.com/2026/12/02/im-uncomfortable-with-this-market-three-stocks-that-can-weather-the-turmoil.html",
+   "summary": "Jenny Van Leeuwen Harrington names three stocks she believes can weather market uncertainty.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-02T19:29:56+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "5d51addae39b",
    "title": "Concierto and Darede Partner to Accelerate Enterprise Cloud Transformations for Customers in Brazil and Europe",
    "link": "https://www.prnewswire.com/news-releases/concierto-and-darede-partner-to-accelerate-enterprise-cloud-transformations-for-customers-in-brazil-and-europe-302955863.html",
@@ -58,6 +119,110 @@
    "category": "stocks",
    "domain": "stocktitan.net",
    "published": "2026-12-02T19:29:00+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "ab11330d3824",
+   "title": "Easing Supply Concerns Weigh on Sugar Prices",
+   "link": "https://www.nasdaq.com/articles/easing-supply-concerns-weigh-sugar-prices",
+   "summary": "March NY world sugar #11 (SBH27 ) is down -0.13 (-0.71%) today, and March London ICE white sugar #5 (SWH27 ) is down -2.20 (-0.43%). Sugar prices are moving lower today on negative carryover from Tuesday after India’s Sugar & Bio-Energy Manufacturers Association (ISMA) reported that India’s sugar production in...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T19:27:26+00:00",
+   "tickers": [
+    "ICE"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "c5119309222a",
+   "title": "Cocoa Prices Rally on Crop Concerns and Reduced Ivory Coast Shipments",
+   "link": "https://www.nasdaq.com/articles/cocoa-prices-rally-crop-concerns-and-reduced-ivory-coast-shipments",
+   "summary": "March ICE NY cocoa (CCH27 ) is up +234 (+4.49%) today, and March ICE London cocoa #7 (CAH27 ) is up +197 (+4.74%). Cocoa prices are sharply higher today, with London cocoa posting a 1-month high. Ivory Coast crop concerns, along with below-average cocoa shipments, are underpinning cocoa prices. Ivory...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T19:27:26+00:00",
+   "tickers": [
+    "ICE"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "f00a1423c0be",
+   "title": "Hogs Rally on Tuesday as Bulls Look to Wednesday",
+   "link": "https://www.nasdaq.com/articles/hogs-rally-tuesday-bulls-look-wednesday",
+   "summary": "Lean hog futures rallied on Tuesday, with contracts up $1.10 to $2.47 across the board. Open interest was down 6,968 contracts on Tuesday, suggesting short covering. +USDA’s national base hog price reported at $33.40 on Tuesday afternoon, up 17 cents from the day prior. The CME Lean Hog Index was...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T19:27:26+00:00",
+   "tickers": [
+    "CME"
+   ],
+   "type": "stocks",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "a25194f99008",
+   "title": "Cattle Look to Wednesday After Tuesday Rally",
+   "link": "https://www.nasdaq.com/articles/cattle-look-wednesday-after-tuesday-rally-2",
+   "summary": "Live cattle futures were up $1.20 to $2.32 at the Tuesday close. Open interest was up just 947 contracts on Tuesday. Cash trade has yet to get kicked off this week, following $222-222.50 Northern sales and $222-224 Southern business last week. Feeder Cattle futures rallied $5.07 to $6.30 on the...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T19:27:26+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "0f3b56528180",
+   "title": "Soybeans Trading Higher Early on Wednesday",
+   "link": "https://www.nasdaq.com/articles/soybeans-trading-higher-early-wednesday",
+   "summary": "Soybeans are trading with Wednesday morning gains of 1 to 5 cents. Futures posted Turnaround Tuesday gains of 5 ½ to 10 cents across the board. Open interest was down just 546 contracts, suggesting a rotation of ownership. The cmdtyView national average Cash Bean price was up 18 3/4 cents...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T19:27:25+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "b012c2393e08",
+   "title": "Wheat Extending Rally to Wednesday",
+   "link": "https://www.nasdaq.com/articles/wheat-extending-rally-wednesday",
+   "summary": "Wheat is rallying another 13 to 14 cents across most contracts on Wednesday morning. The wheat complex is back to higher trade on Tuesday, with gains across the three exchanges. Chicago SRW futures were steady to 4 cents higher at the close. Open interest was up 4,791 contracts on Tuesday....",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T19:27:25+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "200a29809ea2",
+   "title": "Wheat Pops Higher on Tuesday",
+   "link": "https://www.nasdaq.com/articles/wheat-pops-higher-tuesday",
+   "summary": "The wheat complex is back to higher trade on Tuesday, with gains across the three exchanges. Chicago SRW futures were steady to 4 cents higher at the close. There were another 192 delivery notices issued against December Chicago wheat overnight. KC wheat futures were firm to 4 ½ cents in...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T19:27:25+00:00",
    "tickers": [],
    "type": "stocks",
    "sentiment": "neutral",
@@ -107,20 +272,6 @@
    ],
    "type": "stocks",
    "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "cfab6eb04b02",
-   "title": "Anthropic gives the encryption industry a scare. What investors need to know",
-   "link": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
-   "summary": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-02T19:24:28+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -196,6 +347,20 @@
    "published": "2026-12-02T19:21:51+00:00",
    "tickers": [],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "56fbd855ec52",
+   "title": "Corn Ticking Higher to Start Wednesday",
+   "link": "https://www.nasdaq.com/articles/corn-ticking-higher-start-wednesday",
+   "summary": "Corn is extending strength to Wednesday morning, with gains of 3 to 4 cents. Futures posted fractional gains in some deferred contracts, as front months led the way, up as much as 5 ½ cents. Open interest was up 13,888 contracts, suggesting new buying. There were 329 delivery notices against...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T19:21:03+00:00",
+   "tickers": [],
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -403,34 +568,6 @@
    "tag_v": 2
   },
   {
-   "id": "0f3b56528180",
-   "title": "Soybeans Trading Higher Early on Wednesday",
-   "link": "https://www.nasdaq.com/articles/soybeans-trading-higher-early-wednesday",
-   "summary": "Soybeans are trading with Wednesday morning gains of 1 to 5 cents. Futures posted Turnaround Tuesday gains of 5 ½ to 10 cents across the board. Open interest was down just 546 contracts, suggesting a rotation of ownership. The cmdtyView national average Cash Bean price was up 18 3/4 cents...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-02T19:15:33+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "56fbd855ec52",
-   "title": "Corn Ticking Higher to Start Wednesday",
-   "link": "https://www.nasdaq.com/articles/corn-ticking-higher-start-wednesday",
-   "summary": "Corn is extending strength to Wednesday morning, with gains of 3 to 4 cents. Futures posted fractional gains in some deferred contracts, as front months led the way, up as much as 5 ½ cents. Open interest was up 13,888 contracts, suggesting new buying. There were 329 delivery notices against...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-02T19:15:33+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "c1dd8e2e8e48",
    "title": "A pullback gives us a chance to buy more of this rallying retail stock",
    "link": "https://www.cnbc.com/investingclub/2026/12/02/a-pullback-gives-us-a-chance-to-buy-more-of-this-rallying-retail-stock.html",
@@ -441,6 +578,20 @@
    "published": "2026-12-02T19:15:23+00:00",
    "tickers": [],
    "type": "ma",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "648005c9729d",
+   "title": "If You’d Invested $1,000 in Bloom Energy 8 Years Ago, Here’s What You’d Have Today",
+   "link": "https://www.nasdaq.com/articles/if-youd-invested-1000-bloom-energy-8-years-ago-heres-what-youd-have-today",
+   "summary": "Key PointsBloom&rsquo;s stock has skyrocketed since its 2018 IPO.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T19:15:02+00:00",
+   "tickers": [],
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -519,6 +670,22 @@
    "tag_v": 2
   },
   {
+   "id": "e5e3e36feb79",
+   "title": "Enbridge Announces Retirement Of Colin Gruending, EVP And President, Liquid Pipelines",
+   "link": "https://www.nasdaq.com/articles/enbridge-announces-retirement-colin-gruending-evp-and-president-liquid-pipelines",
+   "summary": "(RTTNews) - Enbridge Inc. (ENB, ENB.TO), a Canadian energy infrastructure company, on Wednesday announced that Colin Gruending will retire as Executive Vice President and President, Liquids Pipelines effective December 31, 2026.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T19:10:35+00:00",
+   "tickers": [
+    "ENB"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "a910cac775c7",
    "title": "NextLM Announces Results From Training and Serving Its Sales AI on the HP ZGX Fury, Making the Case for Owning AI | HPQ Stock News",
    "link": "https://www.stocktitan.net/news/HPQ/next-lm-announces-results-from-training-and-serving-its-sales-ai-on-emzrpbyj0z4c.html",
@@ -535,32 +702,16 @@
    "tag_v": 2
   },
   {
-   "id": "ab11330d3824",
-   "title": "Easing Supply Concerns Weigh on Sugar Prices",
-   "link": "https://www.nasdaq.com/articles/easing-supply-concerns-weigh-sugar-prices",
-   "summary": "March NY world sugar #11 (SBH27 ) is down -0.13 (-0.71%) today, and March London ICE white sugar #5 (SWH27 ) is down -2.20 (-0.43%). Sugar prices are moving lower today on negative carryover from Tuesday after India’s Sugar & Bio-Energy Manufacturers Association (ISMA) reported that India’s sugar production in...",
+   "id": "cf991f30aedc",
+   "title": "BlackRock, Inc. Reports 10.070000 Total Voting Rights Position in Pearson plc",
+   "link": "https://www.nasdaq.com/articles/blackrock-inc-reports-10070000-total-voting-rights-position-pearson-plc",
+   "summary": "Pearson plc has received a notification of major holdings from BlackRock, Inc. indicating that a threshold of voting rights was crossed or reached on 30-Nov-2026. Following the transaction, BlackRock, Inc. holds a total of 10.070000 in % of the voting rights in the issuer, repres",
    "source": "NASDAQ Stocks",
    "category": "stocks",
    "domain": "nasdaq.com",
-   "published": "2026-12-02T19:09:36+00:00",
+   "published": "2026-12-02T19:09:44+00:00",
    "tickers": [
-    "ICE"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "c5119309222a",
-   "title": "Cocoa Prices Rally on Crop Concerns and Reduced Ivory Coast Shipments",
-   "link": "https://www.nasdaq.com/articles/cocoa-prices-rally-crop-concerns-and-reduced-ivory-coast-shipments",
-   "summary": "March ICE NY cocoa (CCH27 ) is up +234 (+4.49%) today, and March ICE London cocoa #7 (CAH27 ) is up +197 (+4.74%). Cocoa prices are sharply higher today, with London cocoa posting a 1-month high. Ivory Coast crop concerns, along with below-average cocoa shipments, are underpinning cocoa prices. Ivory...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-02T19:09:36+00:00",
-   "tickers": [
-    "ICE"
+    "BLK"
    ],
    "type": "stocks",
    "sentiment": "neutral",
@@ -581,47 +732,19 @@
    "tag_v": 2
   },
   {
-   "id": "b012c2393e08",
-   "title": "Wheat Extending Rally to Wednesday",
-   "link": "https://www.nasdaq.com/articles/wheat-extending-rally-wednesday",
-   "summary": "Wheat is rallying another 13 to 14 cents across most contracts on Wednesday morning. The wheat complex is back to higher trade on Tuesday, with gains across the three exchanges. Chicago SRW futures were steady to 4 cents higher at the close. Open interest was up 4,791 contracts on Tuesday....",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
+   "id": "c4d06e2170ac",
+   "title": "MongoDB Stock Price Falls as More Developers Let AI Pick Their Database",
+   "link": "https://www.nasdaq.com/articles/mongodb-stock-price-falls-more-developers-let-ai-pick-their-database",
+   "summary": "Key PointsMongoDB beat forecasts and raised its outlook, but its stock is trading 17.5% lower today.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
    "domain": "nasdaq.com",
-   "published": "2026-12-02T19:09:35+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "f00a1423c0be",
-   "title": "Hogs Rally on Tuesday as Bulls Look to Wednesday",
-   "link": "https://www.nasdaq.com/articles/hogs-rally-tuesday-bulls-look-wednesday",
-   "summary": "Lean hog futures rallied on Tuesday, with contracts up $1.10 to $2.47 across the board. Open interest was down 6,968 contracts on Tuesday, suggesting short covering. +USDA’s national base hog price reported at $33.40 on Tuesday afternoon, up 17 cents from the day prior. The CME Lean Hog Index was...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-02T19:09:35+00:00",
+   "published": "2026-12-02T19:07:44+00:00",
    "tickers": [
-    "CME"
+    "MDB"
    ],
-   "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "a25194f99008",
-   "title": "Cattle Look to Wednesday After Tuesday Rally",
-   "link": "https://www.nasdaq.com/articles/cattle-look-wednesday-after-tuesday-rally-2",
-   "summary": "Live cattle futures were up $1.20 to $2.32 at the Tuesday close. Open interest was up just 947 contracts on Tuesday. Cash trade has yet to get kicked off this week, following $222-222.50 Northern sales and $222-224 Southern business last week. Feeder Cattle futures rallied $5.07 to $6.30 on the...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-02T19:09:35+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "positive",
+   "type": "markets",
+   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -728,6 +851,22 @@
    "tag_v": 2
   },
   {
+   "id": "164f871449a6",
+   "title": "Okta's Stock Price Grew Sevenfold as a Top Dog. Can It Lead in AI?",
+   "link": "https://www.nasdaq.com/articles/oktas-stock-price-grew-sevenfold-top-dog-can-it-lead-ai",
+   "summary": "Key PointsStock Advisor recommended Okta in 2018 as a pioneer in managing who can log in to business software.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T19:03:36+00:00",
+   "tickers": [
+    "OKTA"
+   ],
+   "type": "markets",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
    "id": "a678ac386263",
    "title": "Stocks Mixed as Investors Rotate Out of Chipmakers and AI Stocks",
    "link": "https://www.nasdaq.com/articles/stocks-mixed-investors-rotate-out-chipmakers-and-ai-stocks",
@@ -759,6 +898,38 @@
    ],
    "type": "stocks",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "c863334d42ba",
+   "title": "Why Is Intel Stock Dropping Today?",
+   "link": "https://www.nasdaq.com/articles/why-intel-stock-dropping-today",
+   "summary": "Key PointsElon Musk is building a Terafab AI chip factory -- but it's behind schedule.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T19:03:02+00:00",
+   "tickers": [
+    "INTC"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "7f903bc7069c",
+   "title": "Warren Buffett's Smartest Move After the 1987 Crash Is a Lesson for This Market Sell-Off",
+   "link": "https://www.nasdaq.com/articles/warren-buffetts-smartest-move-after-1987-crash-lesson-market-sell",
+   "summary": "Key PointsBerkshire Hathaway's $1.3 billion Coca-Cola stake, built from 1988 to 1994, now pays $848 million in annual dividends.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T19:03:01+00:00",
+   "tickers": [
+    "KO"
+   ],
+   "type": "markets",
+   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -1035,20 +1206,6 @@
    "category": "stocks",
    "domain": "investing.com",
    "published": "2026-12-02T18:54:40+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "200a29809ea2",
-   "title": "Wheat Pops Higher on Tuesday",
-   "link": "https://www.nasdaq.com/articles/wheat-pops-higher-tuesday",
-   "summary": "The wheat complex is back to higher trade on Tuesday, with gains across the three exchanges. Chicago SRW futures were steady to 4 cents higher at the close. There were another 192 delivery notices issued against December Chicago wheat overnight. KC wheat futures were firm to 4 ½ cents in...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-02T18:51:46+00:00",
    "tickers": [],
    "type": "stocks",
    "sentiment": "neutral",
@@ -8950,152 +9107,6 @@
    "type": "earnings",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "1aba3217541f",
-   "title": "Earnings call transcript: Signet Jewelers beats Q3 EPS but sales miss weighs on stock",
-   "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-signet-jewelers-beats-q3-eps-but-sales-miss-weighs-on-stock-93CH-5061894",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-02T14:43:50+00:00",
-   "tickers": [],
-   "type": "earnings",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "463f20e698ef",
-   "title": "Cambodia to investigate viral plea purportedly from man forced to fight in Ukraine - AP News",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcFZsd09LTTg3YkMyRFJzeFB0cHE4cGlfaFlaUUg4TDRlNVNPbjJYSDlvRFA5NnFnMXpOY3hiYXpLc003dFJqNjQ1OF81bmlqeld5S0JBUzhBMi1rZnBocjdhbmpRTTNLUEQ2WUFsaEQ3OENXTzJjWnQtRmROMWh1VGQ1cWF3Z1FaZ09QNS1NYXhpUDJZTlNDRg?oc=5",
-   "summary": "Cambodia to investigate viral plea purportedly from man forced to fight in Ukraine&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-02T14:43:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "117494c65b24",
-   "title": "Why is Okta stock sliding today?",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-okta-stock-sliding-today-93CH-5061892",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-02T14:42:48+00:00",
-   "tickers": [
-    "OKTA"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "bb54097a35a3",
-   "title": "Why is Regeneron Pharmaceuticals stock rallying today?",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-regeneron-pharmaceuticals-stock-rallying-today-93CH-5061889",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-02T14:41:14+00:00",
-   "tickers": [
-    "REGN"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "70614222b188",
-   "title": "Anthropic Stock Has Risen 4 Days in a Row. Here's the Growth Behind It.",
-   "link": "https://www.nasdaq.com/articles/anthropic-stock-has-risen-4-days-row-heres-growth-behind-it",
-   "summary": "Key PointsAnthropic's revenue for the first nine months of 2026 was $33.2 billion, up from $2.5 billion a year earlier.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-02T14:41:01+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "47e6a7713349",
-   "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
-   "link": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
-   "summary": "Rubio warned NATO allies of a growing Ukraine war spillover risk as Estonia closed Russia crossings and Latvia tightened border controls.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-02T14:40:14+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "4771a8e9c9c5",
-   "title": "Mobix Labs to Receive Analyst Coverage from Litchfield Hills Research | MOBX Stock News",
-   "link": "https://www.stocktitan.net/news/MOBX/mobix-labs-to-receive-analyst-coverage-from-litchfield-hills-26vwf526rr5r.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-02T14:40:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "213b52fd25fe",
-   "title": "Why is Eli Lilly stock rallying today?",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-eli-lilly-stock-rallying-today-93CH-5061886",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-02T14:39:32+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "1992122aaa5a",
-   "title": "Waterdrop Inc. Announces Third Quarter 2026 Unaudited Financial Results",
-   "link": "https://www.nasdaq.com/articles/waterdrop-inc-announces-third-quarter-2026-unaudited-financial-results",
-   "summary": "Waterdrop Inc. announced its unaudited financial results for the third quarter ended September 30, 2026. Net operating revenue for the quarter rose to RMB1,368.6 million (US$204.1 million), representing a year-over-year increase of 40.4% from RMB974.9 million for the same period",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-02T14:39:07+00:00",
-   "tickers": [],
-   "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "3f62b1531faf",
-   "title": "Smithfield Foods, Inc. to Redeem $600 million of 4.250% Senior Notes due 2027",
-   "link": "https://www.nasdaq.com/articles/smithfield-foods-inc-redeem-600-million-4250-senior-notes-due-2027",
-   "summary": "On December 1, 2026, Smithfield Foods, Inc. issued a notice of redemption for all $600 million of its outstanding 4.250% Senior Notes due 2027. The redemption is expected to occur on December 16, 2026.",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-02T14:39:07+00:00",
-   "tickers": [],
-   "type": "offering",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9131,7 +9142,6 @@
   "ICE": "Intercontinental Exchange",
   "NLY": "Annaly Capital Management",
   "RARE": "Ultragenyx Pharmaceutical",
-  "REGN": "Regeneron Pharmaceuticals",
   "TD": "The Toronto-Dominion Bank",
   "PTGX": "Protagonist Therapeutics",
   "GS": "The Goldman Sachs Group",
