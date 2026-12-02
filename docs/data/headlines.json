@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T09:16:37.041101+00:00",
+ "generated": "2026-12-02T09:21:19.688667+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -334,6 +334,20 @@
    "tag_v": 2
   },
   {
+   "id": "a6dbd128baa1",
+   "title": "Warren Buffett's 3 Pieces of Advice for Investors During a Stock Market Correction",
+   "link": "https://www.nasdaq.com/articles/warren-buffetts-3-pieces-advice-investors-during-stock-market-correction",
+   "summary": "Key PointsWarren Buffett says no one can consistently time the market.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T08:56:02+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "dfac554bc45e",
    "title": "Kering confirms plan to double jewellery business sales by 2030",
    "link": "https://www.investing.com/news/stock-market-news/kering-aims-to-double-jewellery-business-by-2030-5060493",
@@ -358,6 +372,22 @@
    "published": "2026-12-02T08:50:00+00:00",
    "tickers": [],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "319ee236d5b9",
+   "title": "Micron CEO: Memory Supply Shortage to Last Into 2028",
+   "link": "https://www.nasdaq.com/articles/micron-ceo-memory-supply-shortage-last-2028",
+   "summary": "Key PointsThis should continue to benefit the memory specialist significantly.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T08:47:01+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -2685,6 +2715,20 @@
    "tickers": [],
    "type": "macro",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "c4154d504787",
+   "title": "Asian stocks mostly rise after a tech-led rebound on Wall Street - AP News",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdmthM1Q1ZEtRby1jVWt5Si1pbnVlMnkyb2RnWXg5MV8xOVhIeU5OTzdTMGEyU0M3RnV6Tmh5NjlvNGZtTWU2U293dW1HUGNmNW5NaUoycUZPZnB2OERzSVYyQkIzRktTLXR0bDhYeGt4a2hsTlFUQXdJZEhDVThrc2NieTNEZFBDemZrNmhCajRuT0ZF?oc=5",
+   "summary": "Asian stocks mostly rise after a tech-led rebound on Wall Street&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-02T04:33:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -8822,50 +8866,6 @@
    "type": "earnings",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "dd51eb8c62b2",
-   "title": "Nvidia Stock Is Down 40% From Its High. History Suggests a $5,000 Investment Now Will Be Worth This Much by 2028.",
-   "link": "https://www.nasdaq.com/articles/nvidia-stock-down-40-its-high-history-suggests-5000-investment-now-will-be-worth-much-2028",
-   "summary": "Key PointsNvidia has entered a 40% drawdown for the fifth time in its history.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-01T21:51:02+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "fd7003ee4f3a",
-   "title": "Why is MongoDB stock sliding today?",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-mongodb-stock-sliding-today-93CH-5059793",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-01T21:50:48+00:00",
-   "tickers": [
-    "MDB"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "2451da866ad6",
-   "title": "RGC Resources, Inc. Raises Annual Dividend to $0.91 per Share | RGCO Stock News",
-   "link": "https://www.stocktitan.net/news/RGCO/rgc-resources-inc-raises-annual-dividend-to-0-91-per-c4e8ojlv6kd0.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-01T21:50:00+00:00",
-   "tickers": [],
-   "type": "dividend",
-   "sentiment": "positive",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8908,6 +8908,7 @@
   "DELL": "Dell Technologies",
   "GIL": "Gildan Activewear",
   "LITE": "Lumentum Holdings",
+  "MU": "Micron Technology",
   "RF": "Regions Financial",
   "VISN": "Vistance Networks",
   "AR": "Antero Resources",
