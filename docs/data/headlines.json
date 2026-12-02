@@ -1,8 +1,52 @@
 {
- "generated": "2026-12-02T01:05:59.976078+00:00",
+ "generated": "2026-12-02T01:11:23.569581+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "c68d4a171253",
+   "title": "Warren Buffett was the best investor in history. He taught us all the wonders of the stock market",
+   "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-jim-cramer-tribute.html",
+   "summary": "Warren Buffett taught generations how to follow \"your dreams to great wealth through the stock market,\" CNBC's Jim Cramer wrote Tuesday.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-02T01:08:02+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "3438789eaff1",
+   "title": "Bank of America sends a strong signal to Nvidia stock investors",
+   "link": "https://www.thestreet.com/investing/stocks/bank-of-america-sends-strong-signal-to-nvidia-stock-investors",
+   "summary": "Wall Street sees something investors may be missing.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-02T01:07:00+00:00",
+   "tickers": [
+    "BAC"
+   ],
+   "type": "stocks",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "232ffd394492",
+   "title": "Earnings call transcript: Trip.com beats Q3 2026 estimates, shares slip after hours",
+   "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-tripcom-beats-q3-2026-estimates-shares-slip-after-hours-93CH-5060126",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-02T01:03:52+00:00",
+   "tickers": [],
+   "type": "earnings",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
   {
    "id": "76dd2a38e263",
    "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
@@ -14,6 +58,50 @@
    "published": "2026-12-02T01:01:56+00:00",
    "tickers": [],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "50fe8616cef1",
+   "title": "Ceribell CFO Scott Blumberg sells $37,050 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/ceribell-cfo-scott-blumberg-sells-37050-in-company-stock-93CH-5060124",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-02T01:01:06+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "a92c4d305693",
+   "title": "Ceribell CEO Xingjuan Chao sells $100,050 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/ceribell-ceo-xingjuan-chao-sells-100050-in-company-stock-93CH-5060125",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-02T01:01:06+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "22f9ca4fe188",
+   "title": "Selling AI chips did not constrain Google in AI race, infrastructure chief says",
+   "link": "https://www.investing.com/news/stock-market-news/selling-ai-chips-did-not-constrain-google-in-ai-race-infrastructure-chief-says-5060112",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-02T01:00:19+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -100,20 +188,6 @@
    "published": "2026-12-02T00:56:52+00:00",
    "tickers": [],
    "type": "analyst",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "695b7d69abb4",
-   "title": "Soybeans Get a Turnaround Tuesday Bounce, with Another Export Sale",
-   "link": "https://www.nasdaq.com/articles/soybeans-get-turnaround-tuesday-bounce-another-export-sale",
-   "summary": "Soybeans posted Turnaround Tuesday gains of 5 ½ to 10 cents across the board. The cmdtyView national average Cash Bean price was up 18 3/4 cents at $12.23 1/2. Soymeal futures were up $1.30 to $2.90, with Soy Oil futures up 64 to 96 points. There were another 323 deliveries...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-02T00:54:23+00:00",
-   "tickers": [],
-   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -233,6 +307,20 @@
    "tag_v": 2
   },
   {
+   "id": "695b7d69abb4",
+   "title": "Soybeans Get a Turnaround Tuesday Bounce, with Another Export Sale",
+   "link": "https://www.nasdaq.com/articles/soybeans-get-turnaround-tuesday-bounce-another-export-sale",
+   "summary": "Soybeans posted Turnaround Tuesday gains of 5 ½ to 10 cents across the board. The cmdtyView national average Cash Bean price was up 18 3/4 cents at $12.23 1/2. Soymeal futures were up $1.30 to $2.90, with Soy Oil futures up 64 to 96 points. There were another 323 deliveries...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-02T00:48:46+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "d5409eb7f0ed",
    "title": "Cotton Rallies on Tuesday",
    "link": "https://www.nasdaq.com/articles/cotton-rallies-tuesday-2",
@@ -304,6 +392,20 @@
    "tickers": [],
    "type": "stocks",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "cf45a8b59f5d",
+   "title": "Australia’s Coronado jumps over 20% after rejecting report on Glencore debt talks",
+   "link": "https://www.investing.com/news/stock-market-news/australias-coronado-denies-report-of-glencore-funding-talks-says-liquidity-stable-5059997",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-02T00:48:23+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -941,20 +1043,6 @@
    "tag_v": 2
   },
   {
-   "id": "baeae40f6c50",
-   "title": "Warren Buffett's children already have decades of experience running their family's foundations - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMjd0b2d6cDlDX0VGRWRUUG5lajBuN2RGeG5YY0o2REJXYzZoSFhsNHRvSUtEdG16MVJTdTBoT2IxbGxSd2M4YkF1MXFqS25TdXhkakpCRURRWVlJNmRaUjlELUZNU0VUdUhfNXR2cUcwdEMtcnBwNWRwQTB1WGNnN0tpaFdjeWpJdWtqVEswY0d2a1pGdHQtejhIWmx4WFJiTFp3?oc=5",
-   "summary": "Warren Buffett's children already have decades of experience running their family's foundations&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-02T00:23:14+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "8185d0150a9c",
    "title": "CLSA Initiates Coverage of Anthropic, PBC with Hold Rating",
    "link": "https://www.nasdaq.com/articles/clsa-initiates-coverage-anthropic-pbc-hold-rating",
@@ -1059,20 +1147,6 @@
    "tag_v": 2
   },
   {
-   "id": "cf45a8b59f5d",
-   "title": "Australia’s Coronado denies report of Glencore funding talks; says liquidity stable",
-   "link": "https://www.investing.com/news/stock-market-news/australias-coronado-denies-report-of-glencore-funding-talks-says-liquidity-stable-5059997",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-02T00:18:38+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "d88e4f66db04",
    "title": "Warren Buffett’s remarkable journey comes to an end at 96",
    "link": "https://www.thestreet.com/investing/warren-buffetts-remarkable-journey-comes-to-an-end-at-96",
@@ -1103,6 +1177,20 @@
    ],
    "type": "upgrade",
    "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "baeae40f6c50",
+   "title": "Warren Buffett's children already have decades of experience running their family's foundations - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMjd0b2d6cDlDX0VGRWRUUG5lajBuN2RGeG5YY0o2REJXYzZoSFhsNHRvSUtEdG16MVJTdTBoT2IxbGxSd2M4YkF1MXFqS25TdXhkakpCRURRWVlJNmRaUjlELUZNU0VUdUhfNXR2cUcwdEMtcnBwNWRwQTB1WGNnN0tpaFdjeWpJdWtqVEswY0d2a1pGdHQtejhIWmx4WFJiTFp3?oc=5",
+   "summary": "Warren Buffett's children already have decades of experience running their family's foundations&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-02T00:17:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -2526,6 +2614,20 @@
    "tag_v": 2
   },
   {
+   "id": "ccf9e1b0832f",
+   "title": "House passes bill to compel the release of more Epstein records - AP News",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMlhQMVJkSFRwUHl3d2ZvRnprRllvVmJqSFN3ck85RVJmQlpZd0xSVUpRWkJjYk5VbTItT05jMUpPYXppTXBLdWNtTGNoY2FlTHRFS2JsaWItR24yb2xKTEk2amlUWHZjWUs1XzNrdFRHTHhRU2hBY3JUc182UEw0bFlxYlZKWWdaNG91djA2LTFzR210cEQ0X1pOZlVueG4x?oc=5",
+   "summary": "House passes bill to compel the release of more Epstein records&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-01T23:02:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "1beff08a5606",
    "title": "Earnings call transcript: Ooma tops Q3 2026 estimates, shares jump after hours",
    "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-ooma-tops-q3-2026-estimates-shares-jump-after-hours-93CH-5059963",
@@ -3820,6 +3922,20 @@
    "tag_v": 2
   },
   {
+   "id": "1926123fd402",
+   "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
+   "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-01T22:11:03+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "7184122773ca",
    "title": "Stock Market Today, Dec. 1: Nio Sinks on Weaker Fourth-Quarter Revenue Outlook",
    "link": "https://www.nasdaq.com/articles/stock-market-today-dec-1-nio-sinks-weaker-fourth-quarter-revenue-outlook",
@@ -4360,6 +4476,20 @@
    "tickers": [],
    "type": "earnings",
    "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "f2e9047a6f2d",
+   "title": "Ex-Ravens player Haloti Ngata suffered medical emergency, died at Utah home, sheriff's office says - AP News",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLV80amdDVXdpaGNBU3RyY0JpLXZWNEtMSmNtdHhQdVRINFhEMGhBaUdEbE1MN1hfLWhLUkl1WXEzTTNJVXl2Z0dVZTAxcFI1TWVObkllTGtGdThqcTl0YkFSQVNuRVpmOTkxT0lqc29Tc2lxN3lsUW9DdUVJLXk1QWRFbGFIS1hHcFd5T3h2VUp4bGo2VUdBa1Zmaw?oc=5",
+   "summary": "Ex-Ravens player Haloti Ngata suffered medical emergency, died at Utah home, sheriff's office says&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-01T21:56:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -8163,6 +8293,20 @@
    "tag_v": 2
   },
   {
+   "id": "bbd118a6ac7c",
+   "title": "Haiti’s efforts to save traditional metal art from gang violence earn UNESCO recognition - AP News",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSTk1Vl9mTVNzNHdza1N2YV9CYmdrZUNkZjJEUWZOUnkxM0RybzRaX1dDOGIyZkhYUkI0QjFGVVF6RXZUT0x0WTctV1JOaHc3TDJISllhekp4MjRid3R4NkZPSlg1bnFCajB1WjlNVUtweTk3clNWRTVOZHN3ZkxGQUgzbTFUbEJmWVZ4V1FTbw?oc=5",
+   "summary": "Haiti’s efforts to save traditional metal art from gang violence earn UNESCO recognition&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-01T20:53:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "3d163492f128",
    "title": "Hemab at Evercore ISI healthconx: pipeline nears key readouts",
    "link": "https://www.investing.com/news/transcripts/hemab-at-evercore-isi-healthconx-pipeline-nears-key-readouts-93CH-5059540",
@@ -8374,20 +8518,6 @@
    ],
    "type": "legal",
    "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "1926123fd402",
-   "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
-   "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-01T20:45:14+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -8812,20 +8942,6 @@
    "tag_v": 2
   },
   {
-   "id": "b104c6b27cdc",
-   "title": "Paraguay arrests former first lady in probe of bank collapse that toppled her husband - AP News",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVzdMeWs0a0hBMEdoMjFjMFlTd1RmOWJjYVVDamxXRkZ6YUU3RjVwSUdTbGhZRGc5ajd1cEpGYUM4cllpWnc2MVdFcGdPeklZRm9VQmFXaUc0S0RSOVQ3eDdhZHNxcVF3ckVyTy10V3J2T1dSNXhVeWhqdUlvSldMNldRTndVWHZMS0Y1dlJBVk1XWnlSTUdRcjlrY1NLWGhWTXNCa0ExQkZxVUM4X0s4Uw?oc=5",
-   "summary": "Paraguay arrests former first lady in probe of bank collapse that toppled her husband&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-01T20:20:00+00:00",
-   "tickers": [],
-   "type": "legal",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
    "id": "5f37f2bd9001",
    "title": "OpenAI cash burn projected to hit $45 billion in 2026, The Information reports",
    "link": "https://www.investing.com/news/stock-market-news/openai-cash-burn-projected-to-hit-45-billion-in-2026-the-information-reports-5059497",
@@ -8834,129 +8950,6 @@
    "category": "stocks",
    "domain": "investing.com",
    "published": "2026-12-01T20:19:11+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "e384f10ed9ec",
-   "title": "Marvell Technology Q3 2027 Earnings: Recap of $MRVL Earnings Call, Stock Forecast",
-   "link": "https://www.thestreet.com/latest-news/marvell-technology-mrvl-stock-q3-2027-earnings-call-updates",
-   "summary": "The semiconductor company offered a fresh perspective on the health of the AI trade.",
-   "source": "TheStreet",
-   "category": "stocks",
-   "domain": "thestreet.com",
-   "published": "2026-12-01T20:18:42+00:00",
-   "tickers": [
-    "MRVL"
-   ],
-   "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "3c53b3cf5af6",
-   "title": "TIM S.A. Announces Approval of I-Systems Incorporation",
-   "link": "https://www.nasdaq.com/articles/tim-sa-announces-approval-i-systems-incorporation",
-   "summary": "TIM S.A. informed its shareholders and the market that the incorporation of I-Systems Solu&ccedil;&otilde;es de Infraestrutura S.A. was approved at the Extraordinary Shareholders&rsquo; Meeting held on December 1, 2026, following the satisfaction of the condition precedent set fo",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-01T20:18:41+00:00",
-   "tickers": [],
-   "type": "fda",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "474ea0560821",
-   "title": "TIM S.A. MINUTES OF THE EXTRAORDINARY GENERAL SHAREHOLDERS' MEETING HELD ON NOVEMBER 30, 2026",
-   "link": "https://www.nasdaq.com/articles/tim-sa-minutes-extraordinary-general-shareholders-meeting-held-november-30-2026",
-   "summary": "TIM S.A. held an Extraordinary General Shareholders' Meeting on November 30, 2026, where shareholders approved the incorporation of its wholly owned subsidiary, I-Systems Solu&ccedil;&otilde;es de Infraestrutura S.A., into TIM S.A. The transaction involves the universal successio",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-01T20:18:41+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "c0a3016dd62c",
-   "title": "Noteworthy Tuesday Option Activity: RIOT, OKTA, CNR",
-   "link": "https://www.nasdaq.com/articles/noteworthy-tuesday-option-activity-riot-okta-cnr",
-   "summary": "Among the underlying components of the Russell 3000 index, we saw noteworthy options trading volume today in Riot Platforms Inc (Symbol: RIOT), where a total of 176,355 contracts have traded so far, representing approximately 17.6 million underlying shares. That amounts to abou",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-01T20:17:47+00:00",
-   "tickers": [
-    "RIOT",
-    "OKTA",
-    "CNR"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "756d6e54fdc1",
-   "title": "Noteworthy Tuesday Option Activity: IPGP, EL, DLO",
-   "link": "https://www.nasdaq.com/articles/noteworthy-tuesday-option-activity-ipgp-el-dlo",
-   "summary": "Looking at options trading activity among components of the Russell 3000 index, there is noteworthy activity today in IPG Photonics Corp (Symbol: IPGP), where a total volume of 5,015 contracts has been traded thus far today, a contract volume which is representative of approxima",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-01T20:17:45+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "c4c918cb0d59",
-   "title": "Noteworthy Tuesday Option Activity: AGX, GNK, SPCX",
-   "link": "https://www.nasdaq.com/articles/noteworthy-tuesday-option-activity-agx-gnk-spcx",
-   "summary": "Among the underlying components of the Russell 3000 index, we saw noteworthy options trading volume today in Argan Inc (Symbol: AGX), where a total of 2,840 contracts have traded so far, representing approximately 284,000 underlying shares. That amounts to about 95.1% of AGX's",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-01T20:17:42+00:00",
-   "tickers": [
-    "AGX"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "f4b93d1972a9",
-   "title": "Noteworthy Tuesday Option Activity: KOD, CRDO, ADBE",
-   "link": "https://www.nasdaq.com/articles/noteworthy-tuesday-option-activity-kod-crdo-adbe",
-   "summary": "Among the underlying components of the Russell 3000 index, we saw noteworthy options trading volume today in Kodiak Sciences Inc (Symbol: KOD), where a total of 6,658 contracts have traded so far, representing approximately 665,800 underlying shares. That amounts to about 80.9%",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-01T20:17:41+00:00",
-   "tickers": [
-    "CRDO",
-    "ADBE"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "94b194c15d1c",
-   "title": "Tuesday 12/1 Insider Buying Report: RELY, CHRN",
-   "link": "https://www.nasdaq.com/articles/tuesday-12-1-insider-buying-report-rely-chrn",
-   "summary": "As the saying goes, there are many possible reasons for an insider to sell a stock, but only one reason to buy -- they expect to make money. So let's look at two noteworthy recent insider buys. At Remitly Global, a filing with the SEC revealed that on Monday, Chief Executive O",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-01T20:17:27+00:00",
    "tickers": [],
    "type": "stocks",
    "sentiment": "neutral",
@@ -8984,7 +8977,6 @@
   "JKHY": "Jack Henry & Associates",
   "CDNS": "Cadence Design Systems",
   "CHTR": "Charter Communications",
-  "CNR": "Core Natural Resources",
   "COKE": "Coca-Cola Consolidated",
   "MDLZ": "Mondelez International",
   "VRTX": "Vertex Pharmaceuticals",
@@ -9043,7 +9035,6 @@
   "IR": "Ingersoll Rand",
   "LBRT": "Liberty Energy",
   "MS": "Morgan Stanley",
-  "RIOT": "Riot Platforms",
   "SERV": "Serve Robotics",
   "BILL": "BILL Holdings",
   "CSCO": "Cisco Systems",
@@ -9110,7 +9101,6 @@
   "ORCL": "Oracle",
   "PATH": "UiPath",
   "PFE": "Pfizer",
-  "AGX": "Argan",
   "ALC": "Alcon",
   "GRAL": "GRAIL",
   "HEI": "HEICO",
