@@ -1,8 +1,24 @@
 {
- "generated": "2026-12-02T04:06:10.640692+00:00",
+ "generated": "2026-12-02T04:11:20.961404+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "0fba997ee2d6",
+   "title": "ResMed chief product officer sells $604,325 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/resmed-chief-product-officer-sells-604325-in-company-stock-93CH-5060293",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-02T04:01:14+00:00",
+   "tickers": [
+    "RMD"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "200a29809ea2",
    "title": "Wheat Pops Higher on Tuesday",
@@ -42,10 +58,24 @@
    "source": "Investing Stock",
    "category": "stocks",
    "domain": "investing.com",
-   "published": "2026-12-02T03:42:15+00:00",
+   "published": "2026-12-02T03:48:14+00:00",
    "tickers": [],
    "type": "stocks",
    "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "be17829f4d5e",
+   "title": "Why is Zip Co stock volatile today?",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-zip-co-stock-volatile-today-93CH-5060273",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-02T03:45:01+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -8892,36 +8922,6 @@
    "type": "stocks",
    "sentiment": "positive",
    "tag_v": 2
-  },
-  {
-   "id": "6df6e783cec1",
-   "title": "EastGroup Properties Announces CEO Succession Plan | EGP Stock News",
-   "link": "https://www.stocktitan.net/news/EGP/east-group-properties-announces-ceo-succession-jjv6yd87fvmt.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-01T21:05:00+00:00",
-   "tickers": [
-    "EGP"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "f79a1c772484",
-   "title": "Alarm.com and CHeKT Expand Availability of Integrated Remote Video Monitoring Solution | ALRM Stock News",
-   "link": "https://www.stocktitan.net/news/ALRM/alarm-com-and-c-he-kt-expand-availability-of-integrated-remote-video-l9dp15xt8qef.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-01T21:05:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9052,6 +9052,7 @@
   "ORCL": "Oracle",
   "PATH": "UiPath",
   "RBRK": "Rubrik",
+  "RMD": "ResMed",
   "ALC": "Alcon",
   "HEI": "HEICO",
   "INTC": "Intel",
