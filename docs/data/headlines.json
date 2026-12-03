@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T17:21:34.234676+00:00",
+ "generated": "2026-12-03T17:26:39.408626+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -11,7 +11,7 @@
    "source": "CNBC Top",
    "category": "markets",
    "domain": "cnbc.com",
-   "published": "2026-12-03T17:18:54+00:00",
+   "published": "2026-12-03T17:22:41+00:00",
    "tickers": [
     "CRWD",
     "CRM",
@@ -19,6 +19,36 @@
     "MRNA"
    ],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "63af4938ffc9",
+   "title": "Jensen Huang testimony focuses on affairs, China chip diversion: Live updates",
+   "link": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+   "summary": "Follow Nvidia CEO Jensen Huang's testimony today before the Senate on AI chip export controls, China questions and Nvidia stock reaction.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-03T17:22:14+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "3b415845e3db",
+   "title": "Instagram just made skipping the AI label a costly mistake",
+   "link": "https://www.thestreet.com/entertainment/instagram-just-made-skipping-the-ai-label-a-costly-mistake",
+   "summary": "Instagram will stop recommending realistic AI posts that carry no label, and repeat offenders will lose reach.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-03T17:22:08+00:00",
+   "tickers": [
+    "META"
+   ],
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -35,20 +65,6 @@
     "TSLA"
    ],
    "type": "ma",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "63af4938ffc9",
-   "title": "Jensen Huang testimony focuses on affairs, China chip diversion: Live updates",
-   "link": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
-   "summary": "Follow Nvidia CEO Jensen Huang's testimony today before the Senate on AI chip export controls, China questions and Nvidia stock reaction.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-03T17:18:21+00:00",
-   "tickers": [],
-   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -127,6 +143,51 @@
    "tag_v": 2
   },
   {
+   "id": "7804033e396a",
+   "title": "Stocks Pressured as Bitcoin Rout Spurs Risk-Off in Asset Markets",
+   "link": "https://www.nasdaq.com/articles/stocks-pressured-bitcoin-rout-spurs-risk-asset-markets",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) is down -0.58% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.83%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +0.33%. December E-mini S&amp;P futures (ESZ26 ) are down -0.56%, and December E-mini Nasdaq futures...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T17:09:08+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "5bf0b9735467",
+   "title": "Dollar and Gold Climb on Safe Haven Demand Over AI Risk Warning",
+   "link": "https://www.nasdaq.com/articles/dollar-and-gold-climb-safe-haven-demand-over-ai-risk-warning",
+   "summary": "The dollar index (DXY00 ) climbed to a fresh 1.75-year high today and is up +0.19%. Today’s plunge in Bitcoin to a 2.25-year low and stock weakness have spurred demand for dollar liquidity. The dollar also found support on today’s US economic news that showed weekly jobless claims unexpectedly fell...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T17:09:08+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "6fc53b1635d3",
+   "title": "Corn Bulls Push Back into the Wednesday Close",
+   "link": "https://www.nasdaq.com/articles/corn-bulls-push-back-wednesday-close-0",
+   "summary": "Corn prices are fading back on Thursday morning, with losses of 2 to 3 cents Futures posted Wednesday gains of 3 to 6 ¼ cents across the board on Wednesday. Open interest was down just 1,324 contracts. There were 267 delivery notices against December overnight. The CmdtyView national average Cash...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T17:09:07+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "d1f5d345ea8b",
    "title": "Megaspeed is a 'customer of a customer of ours,' says Nvidia CEO Jensen Huang",
    "link": "https://www.cnbc.com/video/2026/12/03/megaspeed-is-a-customer-of-a-customer-of-ours-says-nvidia-ceo-jensen-huang.html",
@@ -181,6 +242,37 @@
    "published": "2026-12-03T17:05:00+00:00",
    "tickers": [
     "RHI"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "edb0e5aa817a",
+   "title": "Cotton Fading Back Lower on Thursday Morning",
+   "link": "https://www.nasdaq.com/articles/cotton-fading-back-lower-thursday-morning",
+   "summary": "Cotton prices are showing 20 to 25 point losses so far on Thursday morning. Futures were correcting lower on Wednesday, with contracts down 3 to 16 points across most contracts at the close. Crude oil was up $1.03 per barrel on the session to $87.44, with the US dollar index...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T17:04:39+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "37790fccc2f5",
+   "title": "Stocks Settle Mixed on Rotation Out of Tech",
+   "link": "https://www.nasdaq.com/articles/stocks-settle-mixed-rotation-out-tech",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) closed down -0.04% on Wednesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.63%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -0.57%. December E-mini S&amp;P futures (ESZ26 ) fell -0.04%, and December E-mini Nasdaq futures...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T17:04:39+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
    ],
    "type": "stocks",
    "sentiment": "neutral",
@@ -546,6 +638,36 @@
    "tag_v": 2
   },
   {
+   "id": "fca930e820d1",
+   "title": "Old Dominion Freight Line, Inc. Reports Fourth Quarter 2026 Operating Metrics",
+   "link": "https://www.nasdaq.com/articles/old-dominion-freight-line-inc-reports-fourth-quarter-2026-operating-metrics",
+   "summary": "Old Dominion Freight Line, Inc. reported certain less-than-truckload operating metrics for November 2026. Revenue per day increased 20.6% as compared to November 2025 due to a 3.2% increase in LTL tons per day and an increase in LTL revenue per hundredweight. The change in LTL to",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T16:59:08+00:00",
+   "tickers": [
+    "ODFL"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "f4daae2eddc0",
+   "title": "Clarivate Plc Reaffirms 2026 Financial Guidance",
+   "link": "https://www.nasdaq.com/articles/clarivate-plc-reaffirms-2026-financial-guidance",
+   "summary": "Clarivate Plc announced that it is reaffirming its previously announced financial guidance for the year ending December 31, 2026. In connection with upcoming meetings with equity research analysts and investors, the company made available an investor presentation outlining its bu",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T16:59:08+00:00",
+   "tickers": [],
+   "type": "earnings",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "1c065f3ab7db",
    "title": "BROWN-FORMAN REPORTS FIRST HALF FISCAL 2027 RESULTS; REAFFIRMS FULL-YEAR OUTLOOK",
    "link": "https://www.nasdaq.com/articles/brown-forman-reports-first-half-fiscal-2027-results-reaffirms-full-year-outlook",
@@ -632,51 +754,6 @@
    "published": "2026-12-03T16:56:03+00:00",
    "tickers": [],
    "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "edb0e5aa817a",
-   "title": "Cotton Fading Back Lower on Thursday Morning",
-   "link": "https://www.nasdaq.com/articles/cotton-fading-back-lower-thursday-morning",
-   "summary": "Cotton prices are showing 20 to 25 point losses so far on Thursday morning. Futures were correcting lower on Wednesday, with contracts down 3 to 16 points across most contracts at the close. Crude oil was up $1.03 per barrel on the session to $87.44, with the US dollar index...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-03T16:55:36+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "6fc53b1635d3",
-   "title": "Corn Bulls Push Back into the Wednesday Close",
-   "link": "https://www.nasdaq.com/articles/corn-bulls-push-back-wednesday-close-0",
-   "summary": "Corn prices are fading back on Thursday morning, with losses of 2 to 3 cents Futures posted Wednesday gains of 3 to 6 ¼ cents across the board on Wednesday. Open interest was down just 1,324 contracts. There were 267 delivery notices against December overnight. The CmdtyView national average Cash...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-03T16:55:35+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "37790fccc2f5",
-   "title": "Stocks Settle Mixed on Rotation Out of Tech",
-   "link": "https://www.nasdaq.com/articles/stocks-settle-mixed-rotation-out-tech",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) closed down -0.04% on Wednesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.63%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -0.57%. December E-mini S&amp;P futures (ESZ26 ) fell -0.04%, and December E-mini Nasdaq futures...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-03T16:55:35+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -934,23 +1011,6 @@
     "LLY"
    ],
    "type": "press",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "7804033e396a",
-   "title": "Stocks Pressured as Bitcoin Rout Spurs Risk-Off in Asset Markets",
-   "link": "https://www.nasdaq.com/articles/stocks-pressured-bitcoin-rout-spurs-risk-asset-markets",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) is down -0.58% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.83%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +0.33%. December E-mini S&amp;P futures (ESZ26 ) are down -0.56%, and December E-mini Nasdaq futures...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-03T16:46:36+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -2674,6 +2734,20 @@
    "tag_v": 2
   },
   {
+   "id": "ece50a3065f7",
+   "title": "Jensen Huang concedes that computers with Nvidia’s chips have been improperly diverted - AP News",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5",
+   "summary": "Jensen Huang concedes that computers with Nvidia’s chips have been improperly diverted&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-03T15:55:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "34c9cf0e3c7c",
    "title": "Crypto market value plunges below $2 trillion after big tech encryption warning",
    "link": "https://www.investing.com/news/stock-market-news/crypto-prices-sink-as-us-tech-companies-sound-quantumsecurity-alarm-5063609",
@@ -3498,6 +3572,20 @@
    "tag_v": 2
   },
   {
+   "id": "df60dfef859a",
+   "title": "US general says 500 troops could deploy to Gaza within 60 days, and other Mideast news - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSzQyNkN3cnhyQ3JxTDBkWjJPNjVHd01yaVFzbjh5aV9mOXR3SUg2UXgyTjFVclp5c2wycXB2RGMwdUxlWWJFLXM3S1pMLVI2ZXFsSTM1THl2c0lqX0tPNjZIRmJJbEl2Rk1TOUdwcV9VSG9XN1JETXlmQ1pjOUpDWG1LTDF5bmpUdW96dW9PRzJ1bUc5STNrSUlXelJMeXVTN3JKZnVaTjJScDg?oc=5",
+   "summary": "US general says 500 troops could deploy to Gaza within 60 days, and other Mideast news&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-03T15:36:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "d174332be34a",
    "title": "Crowdstrike and Cisco among market cap stock movers on Thursday",
    "link": "https://www.investing.com/news/stock-market-news/crowdstrike-and-cisco-among-market-cap-stock-movers-on-thursday-93CH-5064993",
@@ -4229,20 +4317,6 @@
    "tickers": [],
    "type": "stocks",
    "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "ece50a3065f7",
-   "title": "Jensen Huang testifies publicly as the scrutiny of Nvidia deepens on Capitol Hill - AP News",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5",
-   "summary": "Jensen Huang testifies publicly as the scrutiny of Nvidia deepens on Capitol Hill&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-03T15:17:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -8952,78 +9026,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "9573f8e2800a",
-   "title": "MetaVia to Highlight Advances in its Liver-Focused Cardiometabolic Pipeline at Investor Conferences in December | MTVA Stock News",
-   "link": "https://www.stocktitan.net/news/MTVA/meta-via-to-highlight-advances-in-its-liver-focused-cardiometabolic-9wewusi564hc.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-03T13:31:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "f246fbc9d9a6",
-   "title": "First Breach Plans Gauntlet 4 Proposal and Pursues Blue UAS Listing | FBDT Stock News",
-   "link": "https://www.stocktitan.net/news/FBDT/first-breach-plans-gauntlet-4-proposal-and-pursues-blue-uas-wudygmvy8onr.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-03T13:31:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "f9805433f777",
-   "title": "60 Degrees Pharmaceuticals Announces Amendment to Debt Conversion Agreement with Knight Therapeutics | SXTP Stock News",
-   "link": "https://www.stocktitan.net/news/SXTP/60-degrees-pharmaceuticals-announces-amendment-to-debt-conversion-mwpjpbu8t09b.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-03T13:31:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "517b28621ac1",
-   "title": "Factbox-Key quotes from ECB nominees ahead of confirmation hearings",
-   "link": "https://www.investing.com/news/economy-news/factboxkey-quotes-from-ecb-nominees-ahead-of-confirmation-hearings-5064445",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-03T13:30:37+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "434d1a3c0c70",
-   "title": "Toronto Dominion Bank Q4 26 Earnings Conference Call At 9:30 AM ET",
-   "link": "https://www.nasdaq.com/articles/toronto-dominion-bank-q4-26-earnings-conference-call-9-30-am-et",
-   "summary": "(RTTNews) - Toronto Dominion Bank (TD) will host a conference call at 9:30 AM ET on December 3, 2026, to discuss Q4 26 earnings results.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-03T13:30:26+00:00",
-   "tickers": [
-    "TD"
-   ],
-   "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9054,8 +9056,8 @@
   "ARWR": "Arrowhead Pharmaceuticals",
   "IBB": "iShares Biotechnology ETF",
   "LYB": "LyondellBasell Industries",
+  "ODFL": "Old Dominion Freight Line",
   "REGN": "Regeneron Pharmaceuticals",
-  "TD": "The Toronto-Dominion Bank",
   "AHR": "American Healthcare REIT",
   "APO": "Apollo Global Management",
   "MDGL": "Madrigal Pharmaceuticals",
