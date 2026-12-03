@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-03T18:11:26.181985+00:00",
+ "generated": "2026-12-03T18:16:30.453534+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "63af4938ffc9",
+   "title": "Nvidia CEO Jensen Huang testifies on affairs, China chip diversion: Live updates",
+   "link": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+   "summary": "Follow Nvidia CEO Jensen Huang's testimony today before the Senate on AI chip export controls, China questions and Nvidia stock reaction.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-03T18:10:50+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "97b3a3ec4e28",
    "title": "COMP Investor Alert: Compass, Inc. Securities Class Action Notice - Contact SueWallSt",
@@ -146,15 +160,17 @@
    "tag_v": 2
   },
   {
-   "id": "63af4938ffc9",
-   "title": "Nvidia CEO Jensen Huang testifies on affairs, China chip diversion: Live updates",
-   "link": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
-   "summary": "Follow Nvidia CEO Jensen Huang's testimony today before the Senate on AI chip export controls, China questions and Nvidia stock reaction.",
+   "id": "4dcc4985aa46",
+   "title": "IBM shares are up on the encryption fears. Why Big Blue could be a winner here",
+   "link": "https://www.cnbc.com/2026/12/03/ibm-shares-are-up-on-the-encryption-fears-why-big-blue-could-be-a-winner-here.html",
+   "summary": "IBM's security software, enterprise ties and quantum investments could position it to benefit as post-quantum cryptography adoption accelerates.",
    "source": "CNBC Top",
    "category": "markets",
    "domain": "cnbc.com",
-   "published": "2026-12-03T18:06:30+00:00",
-   "tickers": [],
+   "published": "2026-12-03T18:06:39+00:00",
+   "tickers": [
+    "IBM"
+   ],
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
@@ -215,6 +231,82 @@
    "tickers": [
     "WMT"
    ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "7804033e396a",
+   "title": "Stocks Pressured as Bitcoin Rout Spurs Risk-Off in Asset Markets",
+   "link": "https://www.nasdaq.com/articles/stocks-pressured-bitcoin-rout-spurs-risk-asset-markets",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) is down -0.58% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.83%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +0.33%. December E-mini S&amp;P futures (ESZ26 ) are down -0.56%, and December E-mini Nasdaq futures...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T18:02:20+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "edb0e5aa817a",
+   "title": "Cotton Fading Back Lower on Thursday Morning",
+   "link": "https://www.nasdaq.com/articles/cotton-fading-back-lower-thursday-morning",
+   "summary": "Cotton prices are showing 20 to 25 point losses so far on Thursday morning. Futures were correcting lower on Wednesday, with contracts down 3 to 16 points across most contracts at the close. Crude oil was up $1.03 per barrel on the session to $87.44, with the US dollar index...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T18:02:20+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "a2b7a85057cb",
+   "title": "Soybeans Starting Thursday Trade on the Weaker Side",
+   "link": "https://www.nasdaq.com/articles/soybeans-starting-thursday-trade-weaker-side",
+   "summary": "Soybeans are trading with early Thursday losses of 2 to 3 cents. Futures were nearly a dime of the early Wednesday highs at the close, with contracts closing 1 to 4 ½ cents higher. Open interest was up 4,157 contracts. The cmdtyView national average Cash Bean price was down 1...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T18:02:20+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "b075827d60ae",
+   "title": "AI Risk Warnings Weigh on Stocks",
+   "link": "https://www.nasdaq.com/articles/ai-risk-warnings-weigh-stocks",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) is down -0.30% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.60%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +0.65%. December E-mini S&amp;P futures (ESZ26 ) are down -0.24%, and December E-mini Nasdaq futures...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T18:02:20+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "6fc53b1635d3",
+   "title": "Corn Bulls Push Back into the Wednesday Close",
+   "link": "https://www.nasdaq.com/articles/corn-bulls-push-back-wednesday-close-0",
+   "summary": "Corn prices are fading back on Thursday morning, with losses of 2 to 3 cents Futures posted Wednesday gains of 3 to 6 ¼ cents across the board on Wednesday. Open interest was down just 1,324 contracts. There were 267 delivery notices against December overnight. The CmdtyView national average Cash...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T18:02:19+00:00",
+   "tickers": [],
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
@@ -426,6 +518,50 @@
     "UBS"
    ],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "045465e627d3",
+   "title": "American Express Company Appoints Kathryn A. Mikells to Board of Directors, Effective December 2, 2026",
+   "link": "https://www.nasdaq.com/articles/american-express-company-appoints-kathryn-mikells-board-directors-effective-december-2",
+   "summary": "The Board of Directors of American Express Company (the &ldquo;Company&rdquo;) elected Kathryn A. Mikells as a director of the Company, effective December 2, 2026. Ms. Mikells will serve as a member of the Board&rsquo;s Audit and Compliance Committee and Nominating, Governance an",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T17:58:37+00:00",
+   "tickers": [
+    "AXP"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "6d4dfcb27949",
+   "title": "Pyxus International, Inc. Announces Early Participation Results of its Previously Announced Exchange Offer and Consent Solicitation",
+   "link": "https://www.nasdaq.com/articles/pyxus-international-inc-announces-early-participation-results-its-previously-announced",
+   "summary": "Pyxus International, Inc. announced the early participation results of the private offer by it and its wholly-owned subsidiary, Pyxus Holdings, Inc., to exchange any and all of the Issuer's outstanding 8.50% Senior Secured Notes due 2027 for shares of the Company's common stock a",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T17:58:37+00:00",
+   "tickers": [],
+   "type": "earnings",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "e62ebaf6bf1b",
+   "title": "Hongli Group Inc. to Acquire 20% Equity Interest in Xell Energy, Inc. for US$80,000,000",
+   "link": "https://www.nasdaq.com/articles/hongli-group-inc-acquire-20-equity-interest-xell-energy-inc-us-80000000",
+   "summary": "On November 29, 2026, Hongli Group Inc. entered into a Stock Purchase Agreement to acquire 15,257,247 shares of common stock of Xell Energy, Inc. from sixteen existing stockholders for an aggregate purchase price of US$80,000,000. The acquisition represents approximately 20% of X",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T17:58:36+00:00",
+   "tickers": [],
+   "type": "ma",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -646,6 +782,23 @@
    "tag_v": 2
   },
   {
+   "id": "37790fccc2f5",
+   "title": "Stocks Settle Mixed on Rotation Out of Tech",
+   "link": "https://www.nasdaq.com/articles/stocks-settle-mixed-rotation-out-tech",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) closed down -0.04% on Wednesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.63%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -0.57%. December E-mini S&amp;P futures (ESZ26 ) fell -0.04%, and December E-mini Nasdaq futures...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T17:49:38+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "69246daa9510",
    "title": "Big Tech sounds encryption alarm as AI fuels cryptosecurity fears",
    "link": "https://www.investing.com/news/stock-market-news/us-tech-companies-tell-organizations-to-migrate-to-advanced-encryption-as-soon-as-possible-5063298",
@@ -719,6 +872,22 @@
    "tag_v": 2
   },
   {
+   "id": "d1bbfed56feb",
+   "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
+   "link": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
+   "summary": "The company already secured 24 launches with Blue Origin, which is working to return its New Glenn rocket to flight after a massive explosion in May.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-03T17:46:49+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "type": "markets",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
    "id": "59785c1be481",
    "title": "Authentic Brands in talks to buy True Religion under $1 billion, Reuters reports",
    "link": "https://www.investing.com/news/stock-market-news/authentic-brands-in-talks-to-buy-true-religion-under-1-billion-reuters-reports-5065169",
@@ -759,54 +928,6 @@
    "published": "2026-12-03T17:45:52+00:00",
    "tickers": [],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "7804033e396a",
-   "title": "Stocks Pressured as Bitcoin Rout Spurs Risk-Off in Asset Markets",
-   "link": "https://www.nasdaq.com/articles/stocks-pressured-bitcoin-rout-spurs-risk-asset-markets",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) is down -0.58% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.83%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +0.33%. December E-mini S&amp;P futures (ESZ26 ) are down -0.56%, and December E-mini Nasdaq futures...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-03T17:44:11+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "6fc53b1635d3",
-   "title": "Corn Bulls Push Back into the Wednesday Close",
-   "link": "https://www.nasdaq.com/articles/corn-bulls-push-back-wednesday-close-0",
-   "summary": "Corn prices are fading back on Thursday morning, with losses of 2 to 3 cents Futures posted Wednesday gains of 3 to 6 ¼ cents across the board on Wednesday. Open interest was down just 1,324 contracts. There were 267 delivery notices against December overnight. The CmdtyView national average Cash...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-03T17:44:11+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "37790fccc2f5",
-   "title": "Stocks Settle Mixed on Rotation Out of Tech",
-   "link": "https://www.nasdaq.com/articles/stocks-settle-mixed-rotation-out-tech",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) closed down -0.04% on Wednesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.63%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -0.57%. December E-mini S&amp;P futures (ESZ26 ) fell -0.04%, and December E-mini Nasdaq futures...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-03T17:44:11+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -1047,6 +1168,48 @@
    "tag_v": 2
   },
   {
+   "id": "623a4b51fcc2",
+   "title": "Enlivex Ltd. Announces Postponement of the Extraordinary General Meeting of Shareholders",
+   "link": "https://www.nasdaq.com/articles/enlivex-ltd-announces-postponement-extraordinary-general-meeting-shareholders",
+   "summary": "Enlivex Ltd. announced that it has postponed its Extraordinary General Meeting of Shareholders, which was originally scheduled for Friday, December 4, 2026, at 10:00 a.m. Israel time. The meeting has been rescheduled to take place on Friday, December 11, 2026, at 11:00 a.m. Israe",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T17:38:38+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "f4110193474d",
+   "title": "Wearable Devices Announces Strategic Decision to Explore New Business Opportunities",
+   "link": "https://www.nasdaq.com/articles/wearable-devices-announces-strategic-decision-explore-new-business-opportunities",
+   "summary": "Wearable Devices Ltd. announced that its Board of Directors made a strategic decision to explore new business opportunities and evaluate potential restructuring measures aimed at supporting the Company&rsquo;s long-term growth and enhancing shareholder value.",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T17:38:37+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "3179703d6419",
+   "title": "60 Degrees Pharmaceuticals, Inc. Enters Into Third Amendment to Debt Conversion Agreement",
+   "link": "https://www.nasdaq.com/articles/60-degrees-pharmaceuticals-inc-enters-third-amendment-debt-conversion-agreement",
+   "summary": "On December 1, 2026, 60 Degrees Pharmaceuticals, Inc. entered into a Third Amendment to the Debt Conversion Agreement with Knight Therapeutics International S.A. in connection with a potential strategic transaction. The Third Amendment defines a Qualifying Transaction as a merger",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T17:38:36+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "cf18f35d8e1e",
    "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
    "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
@@ -1237,20 +1400,6 @@
    "tickers": [],
    "type": "stocks",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "edb0e5aa817a",
-   "title": "Cotton Fading Back Lower on Thursday Morning",
-   "link": "https://www.nasdaq.com/articles/cotton-fading-back-lower-thursday-morning",
-   "summary": "Cotton prices are showing 20 to 25 point losses so far on Thursday morning. Futures were correcting lower on Wednesday, with contracts down 3 to 16 points across most contracts at the close. Crude oil was up $1.03 per barrel on the session to $87.44, with the US dollar index...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-03T17:26:29+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -2333,20 +2482,6 @@
    "published": "2026-12-03T16:56:03+00:00",
    "tickers": [],
    "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "a2b7a85057cb",
-   "title": "Soybeans Starting Thursday Trade on the Weaker Side",
-   "link": "https://www.nasdaq.com/articles/soybeans-starting-thursday-trade-weaker-side",
-   "summary": "Soybeans are trading with early Thursday losses of 2 to 3 cents. Futures were nearly a dime of the early Wednesday highs at the close, with contracts closing 1 to 4 ½ cents higher. Open interest was up 4,157 contracts. The cmdtyView national average Cash Bean price was down 1...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-03T16:55:35+00:00",
-   "tickers": [],
-   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -4229,6 +4364,20 @@
    "tag_v": 2
   },
   {
+   "id": "ece50a3065f7",
+   "title": "Jensen Huang concedes that computers with Nvidia’s chips have been improperly diverted - AP News",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5",
+   "summary": "Jensen Huang concedes that computers with Nvidia’s chips have been improperly diverted&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-03T15:55:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "34c9cf0e3c7c",
    "title": "Crypto market value plunges below $2 trillion after big tech encryption warning",
    "link": "https://www.investing.com/news/stock-market-news/crypto-prices-sink-as-us-tech-companies-sound-quantumsecurity-alarm-5063609",
@@ -5797,20 +5946,6 @@
    "published": "2026-12-03T15:18:55+00:00",
    "tickers": [],
    "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "ece50a3065f7",
-   "title": "Jensen Huang testifies publicly as the scrutiny of Nvidia deepens on Capitol Hill - AP News",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQUswS1BlVmI1WnY2UnM4ajY2eFhlZEhNRFliZ21veUc1bGpGcUpCSzRvOUdCcHhfb0VTTlhqQjRfUjZka3N6S3o3Rl9PelgydExLZGROQ19UdlhFWjZWcUphMnU1WU41V1hrUDNObjVmOVpMZFFWNjBpaHY3NUwzUXFMYlRkRVVMazVheWhyYnpLdw?oc=5",
-   "summary": "Jensen Huang testifies publicly as the scrutiny of Nvidia deepens on Capitol Hill&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-03T15:17:00+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8888,142 +9023,6 @@
    "type": "press",
    "sentiment": "positive",
    "tag_v": 2
-  },
-  {
-   "id": "544426d9997b",
-   "title": "Webull's Overnight Trading Gets More Liquidity with Nasdaq's Launch of 23/5 Trading",
-   "link": "https://www.prnewswire.com/news-releases/webulls-overnight-trading-gets-more-liquidity-with-nasdaqs-launch-of-235-trading-302956825.html",
-   "summary": "Integration will bring additional exchange-based liquidity to overnight trading, supporting more efficient price discovery as U.S. equity markets evolve toward around-the-clock trading NEW YORK, Dec. 3, 2026 /PRNewswire/ -- Webull (NASDAQ: BULL), the online investment platform built on...",
-   "source": "PR Newswire Fin",
-   "category": "press",
-   "domain": "prnewswire.com",
-   "published": "2026-12-03T14:00:00+00:00",
-   "tickers": [
-    "BULL"
-   ],
-   "type": "press",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "f552b9a46b47",
-   "title": "Leidos to boost Pentagon's GPS-denied navigation by mapping Earth's magnetic field",
-   "link": "https://www.prnewswire.com/news-releases/leidos-to-boost-pentagons-gps-denied-navigation-by-mapping-earths-magnetic-field-302956554.html",
-   "summary": "RESTON, Va., Dec. 3, 2026 /PRNewswire/ -- Although warfighters rely on the Global Positioning System every day, they need to be able to operate without it. Leidos (NYSE: LDOS) will help them do so by creating new maps of the Earth's magnetic field using a fleet of long-endurance unmanned...",
-   "source": "PR Newswire All",
-   "category": "press",
-   "domain": "prnewswire.com",
-   "published": "2026-12-03T14:00:00+00:00",
-   "tickers": [
-    "LDOS"
-   ],
-   "type": "press",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "f339874e795b",
-   "title": "Webull's Overnight Trading Gets More Liquidity with Nasdaq's Launch of 23/5 Trading | BULL Stock News",
-   "link": "https://www.stocktitan.net/news/BULL/webull-s-overnight-trading-gets-more-liquidity-with-nasdaq-s-launch-tjuj1aso474c.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-03T14:00:00+00:00",
-   "tickers": [
-    "BULL"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "e706821e41a0",
-   "title": "Grande Prairie Police Service Becomes First Agency in Canada to Adopt Axon Records | AXON Stock News",
-   "link": "https://www.stocktitan.net/news/AXON/grande-prairie-police-service-becomes-first-agency-in-canada-to-88c2eeb2pm2k.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-03T14:00:00+00:00",
-   "tickers": [
-    "AXON"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "3ab4fa4c45c9",
-   "title": "KeyBank Receives 12th Consecutive \"Outstanding\" Rating from the OCC on Community Reinvestment Act Exam | KEY Stock News",
-   "link": "https://www.stocktitan.net/news/KEY/key-bank-receives-12th-consecutive-outstanding-rating-from-the-occ-wve1stja98xb.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-03T14:00:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "837591048968",
-   "title": "Black Mammoth Metals Obtains Drill Permit for Coal Canyon Gold Property, NV | BMMX Stock News",
-   "link": "https://www.stocktitan.net/news/BMMX/black-mammoth-metals-obtains-drill-permit-for-coal-canyon-gold-d631heqhspnz.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-03T14:00:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "f40b2825def2",
-   "title": "Co-Diagnostics' Joint Venture CoSara Diagnostics Receives CDSCO Clearance to Manufacture and Sell SARAGENE® Nucleic Acid Extraction Kit in India | CODX Stock News",
-   "link": "https://www.stocktitan.net/news/CODX/co-diagnostics-joint-venture-co-sara-diagnostics-receives-cdsco-dp5t78c5keed.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-03T14:00:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "f6440f279132",
-   "title": "Invesco Releases 2027 Investment Outlook \"Beyond Concentration,\" Expects Continued Economic Expansion and Greater Differentiation | IVZ Stock News",
-   "link": "https://www.stocktitan.net/news/IVZ/invesco-releases-2027-investment-outlook-beyond-concentration-6z73rkkprttl.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-03T14:00:00+00:00",
-   "tickers": [
-    "IVZ"
-   ],
-   "type": "guidance",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "a6c9336da043",
-   "title": "UFP Industries Names Andrea Groom Senior Manager of Corporate Communications | UFPI Stock News",
-   "link": "https://www.stocktitan.net/news/UFPI/ufp-industries-names-andrea-groom-senior-manager-of-corporate-8t78jh7qu71g.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-03T14:00:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9109,7 +9108,6 @@
   "WM": "Waste Management",
   "GE": "General Electric",
   "ANET": "Arista Networks",
-  "AXON": "Axon Enterprise",
   "CHDN": "Churchill Downs",
   "COIN": "Coinbase Global",
   "CRML": "Critical Metals",
@@ -9117,7 +9115,6 @@
   "DIS": "The Walt Disney",
   "ELV": "Elevance Health",
   "GFS": "GLOBALFOUNDRIES",
-  "LDOS": "Leidos Holdings",
   "LMT": "Lockheed Martin",
   "LNG": "Cheniere Energy",
   "CSIQ": "Canadian Solar",
@@ -9203,7 +9200,6 @@
   "CPNG": "Coupang",
   "EMBJ": "Embraer",
   "GDDY": "GoDaddy",
-  "IVZ": "Invesco",
   "MDB": "MongoDB",
   "MRK": "Merck &",
   "MRNA": "Moderna",
