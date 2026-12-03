@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-03T15:51:42.594375+00:00",
+ "generated": "2026-12-03T15:56:19.087133+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "63af4938ffc9",
+   "title": "Jensen Huang testifies at Senate hearing on chip controls: Live updates",
+   "link": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+   "summary": "Follow Nvidia CEO Jensen Huang's testimony today before the Senate on AI chip export controls, China questions and Nvidia stock reaction.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-03T15:52:46+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "34ed272049ad",
    "title": "Nvidia chip smuggling cases \"died inside Commerce,\" source says",
@@ -14,6 +28,20 @@
    "published": "2026-12-03T15:50:18+00:00",
    "tickers": [],
    "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "f7911900c4b2",
+   "title": "Helus Pharma Announces Closing of US$143.8 Million Public Offering of Common Shares | HELP Stock News",
+   "link": "https://www.stocktitan.net/news/HELP/helus-pharma-announces-closing-of-us-143-8-million-public-offering-4mv5kizwsfyy.html",
+   "summary": "",
+   "source": "Stock Titan",
+   "category": "stocks",
+   "domain": "stocktitan.net",
+   "published": "2026-12-03T15:50:00+00:00",
+   "tickers": [],
+   "type": "offering",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -34,16 +62,91 @@
    "tag_v": 2
   },
   {
-   "id": "63af4938ffc9",
-   "title": "Jensen Huang testifies at Senate hearing on chip controls: Live updates",
-   "link": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
-   "summary": "Follow Nvidia CEO Jensen Huang's testimony today before the Senate on AI chip export controls, China questions and Nvidia stock reaction.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-03T15:47:15+00:00",
+   "id": "f54444122e4b",
+   "title": "CPSC Posts New Product Recalls and Product Safety Warnings to its Web Site",
+   "link": "https://www.prnewswire.com/news-releases/cpsc-posts-new-product-recalls-and-product-safety-warnings-to-its-web-site-302957067.html",
+   "summary": "WASHINGTON, Dec. 3, 2026 /PRNewswire/ -- The CPSC announces today the following product recalls and product safety warnings are posted and can be viewed at www.cpsc.gov. Teton Outfitters Recalls 509 and 509 for Polaris Youth Tactical 2.0 Helmets Due to Risk of Serious Injury from Lead...",
+   "source": "PR Newswire All",
+   "category": "press",
+   "domain": "prnewswire.com",
+   "published": "2026-12-03T15:49:00+00:00",
+   "tickers": [
+    "PII"
+   ],
+   "type": "press",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "94f58fe316a4",
+   "title": "Wheat Posting Early Thursday Losses",
+   "link": "https://www.nasdaq.com/articles/wheat-posting-early-thursday-losses",
+   "summary": "Wheat is slipping back lower on Thursday morning, with losses of 5 to 7 cents. The wheat complex faded off early higher on the Wednesday session, with contracts holding higher. Chicago SRW futures saw contracts close steady to 3 cents higher across the board. Open interest was up 2,872 contracts...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T15:46:14+00:00",
    "tickers": [],
-   "type": "markets",
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "a2b7a85057cb",
+   "title": "Soybeans Starting Thursday Trade on the Weaker Side",
+   "link": "https://www.nasdaq.com/articles/soybeans-starting-thursday-trade-weaker-side",
+   "summary": "Soybeans are trading with early Thursday losses of 2 to 3 cents. Futures were nearly a dime of the early Wednesday highs at the close, with contracts closing 1 to 4 ½ cents higher. Open interest was up 4,157 contracts. The cmdtyView national average Cash Bean price was down 1...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T15:46:14+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "6fc53b1635d3",
+   "title": "Corn Bulls Push Back into the Wednesday Close",
+   "link": "https://www.nasdaq.com/articles/corn-bulls-push-back-wednesday-close-0",
+   "summary": "Corn prices are fading back on Thursday morning, with losses of 2 to 3 cents Futures posted Wednesday gains of 3 to 6 ¼ cents across the board on Wednesday. Open interest was down just 1,324 contracts. There were 267 delivery notices against December overnight. The CmdtyView national average Cash...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T15:46:14+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "edb0e5aa817a",
+   "title": "Cotton Fading Back Lower on Thursday Morning",
+   "link": "https://www.nasdaq.com/articles/cotton-fading-back-lower-thursday-morning",
+   "summary": "Cotton prices are showing 20 to 25 point losses so far on Thursday morning. Futures were correcting lower on Wednesday, with contracts down 3 to 16 points across most contracts at the close. Crude oil was up $1.03 per barrel on the session to $87.44, with the US dollar index...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T15:46:14+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "37790fccc2f5",
+   "title": "Stocks Settle Mixed on Rotation Out of Tech",
+   "link": "https://www.nasdaq.com/articles/stocks-settle-mixed-rotation-out-tech",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) closed down -0.04% on Wednesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.63%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -0.57%. December E-mini S&amp;P futures (ESZ26 ) fell -0.04%, and December E-mini Nasdaq futures...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T15:46:13+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -88,6 +191,88 @@
    "published": "2026-12-03T15:45:00+00:00",
    "tickers": [],
    "type": "earnings",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "b0d9b903dde0",
+   "title": "DVN January 2027 Options Begin Trading",
+   "link": "https://www.nasdaq.com/articles/dvn-january-2027-options-begin-trading",
+   "summary": "Investors in Devon Energy Corp. (Symbol: DVN) saw new options begin trading today, for the January 2027 expiration. At Stock Options Channel, our YieldBoost formula has looked up and down the DVN options chain for the new January 2027 contracts and identified one put and one c",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T15:44:41+00:00",
+   "tickers": [
+    "DVN"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "e0f76bf53932",
+   "title": "January 2027 Options Now Available For Capital One Financial (COF)",
+   "link": "https://www.nasdaq.com/articles/january-2027-options-now-available-capital-one-financial-cof",
+   "summary": "Investors in Capital One Financial Corp (Symbol: COF) saw new options become available today, for the January 2027 expiration. At Stock Options Channel, our YieldBoost formula has looked up and down the COF options chain for the new January 2027 contracts and identified one pu",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T15:44:40+00:00",
+   "tickers": [
+    "COF"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "7d759fc77721",
+   "title": "January 2027 Options Now Available For Horton (DHI)",
+   "link": "https://www.nasdaq.com/articles/january-2027-options-now-available-horton-dhi",
+   "summary": "Investors in Horton Inc (Symbol: DHI) saw new options begin trading today, for the January 2027 expiration. At Stock Options Channel, our YieldBoost formula has looked up and down the DHI options chain for the new January 2027 contracts and identified one put and one call cont",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T15:44:37+00:00",
+   "tickers": [
+    "DHI"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "8b67a301d676",
+   "title": "January 2027 Options Now Available For Select Sector SPDR Trust - State Street Health Care Select Sector SPDR ETF (XLV)",
+   "link": "https://www.nasdaq.com/articles/january-2027-options-now-available-select-sector-spdr-trust-state-street-health-care",
+   "summary": "Investors in Select Sector SPDR Trust - State Street Health Care Select Sector SPDR ETF (Symbol: XLV) saw new options become available today, for the January 2027 expiration. At Stock Options Channel, our YieldBoost formula has looked up and down the XLV options chain for the",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T15:44:33+00:00",
+   "tickers": [
+    "XLV",
+    "STT"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "b07dbb5c2103",
+   "title": "XLF January 2027 Options Begin Trading",
+   "link": "https://www.nasdaq.com/articles/xlf-january-2027-options-begin-trading",
+   "summary": "Investors in Select Sector SPDR Trust - State Street Financial Select Sector SPDR ETF (Symbol: XLF) saw new options become available today, for the January 2027 expiration. At Stock Options Channel, our YieldBoost formula has looked up and down the XLF options chain for the ne",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T15:44:31+00:00",
+   "tickers": [
+    "XLF",
+    "STT"
+   ],
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -222,6 +407,22 @@
    "tag_v": 2
   },
   {
+   "id": "efd8496251bd",
+   "title": "Core & Main, Inc. Enters into Agreement to Acquire Harrington Process Solutions for $2.05 Billion",
+   "link": "https://www.nasdaq.com/articles/core-main-inc-enters-agreement-acquire-harrington-process-solutions-205-billion",
+   "summary": "Core &amp; Main, Inc. announced that its wholly owned subsidiary, Core &amp; Main LP, entered into a Stock Purchase Agreement to acquire BCPE HIPH NewCo, Inc. from BCPE HIPH Holdings, LP for an aggregate cash consideration of $2.05 billion, subject to customary adjustments. The t",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T15:39:36+00:00",
+   "tickers": [
+    "CNM"
+   ],
+   "type": "ma",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "de46aa208683",
    "title": "Humacyte at Piper Sandler conference: trauma sales reset gains speed",
    "link": "https://www.investing.com/news/transcripts/humacyte-at-piper-sandler-conference-trauma-sales-reset-gains-speed-93CH-5064998",
@@ -232,6 +433,36 @@
    "published": "2026-12-03T15:39:26+00:00",
    "tickers": [],
    "type": "markets",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "a4f1c0aee9eb",
+   "title": "Ardelyx, Inc. Announces Strategic Reorganization to Drive Growth and Long-Term Value Creation",
+   "link": "https://www.nasdaq.com/articles/ardelyx-inc-announces-strategic-reorganization-drive-growth-and-long-term-value-creation",
+   "summary": "On December 1, 2026, the Board of Directors of Ardelyx, Inc. approved a strategic reorganization plan designed to drive IBSRELA commercial growth, enhance the operating efficiency of the XPHOZAH business, reduce operating expenses across the organization, and prioritize evaluatio",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T15:39:26+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "2fbf6ea654f3",
+   "title": "Victoria's Secret & Co. to Wind Down Adore Me Business, Reports Third Quarter 2026 Results and Raises Full Year Guidance",
+   "link": "https://www.nasdaq.com/articles/victorias-secret-co-wind-down-adore-me-business-reports-third-quarter-2026-results-and",
+   "summary": "Victoria's Secret &amp; Co. announced on December 3, 2026, that its management decided to wind down operations of the Adore Me business, including its associated digital channels and three retail stores. The company expects to substantially complete the wind down by mid-fiscal ye",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T15:39:25+00:00",
+   "tickers": [
+    "VSCO"
+   ],
+   "type": "earnings",
    "sentiment": "positive",
    "tag_v": 2
   },
@@ -380,65 +611,6 @@
    "tag_v": 2
   },
   {
-   "id": "37790fccc2f5",
-   "title": "Stocks Settle Mixed on Rotation Out of Tech",
-   "link": "https://www.nasdaq.com/articles/stocks-settle-mixed-rotation-out-tech",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) closed down -0.04% on Wednesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.63%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -0.57%. December E-mini S&amp;P futures (ESZ26 ) fell -0.04%, and December E-mini Nasdaq futures...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-03T15:34:43+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "94f58fe316a4",
-   "title": "Wheat Posting Early Thursday Losses",
-   "link": "https://www.nasdaq.com/articles/wheat-posting-early-thursday-losses",
-   "summary": "Wheat is slipping back lower on Thursday morning, with losses of 5 to 7 cents. The wheat complex faded off early higher on the Wednesday session, with contracts holding higher. Chicago SRW futures saw contracts close steady to 3 cents higher across the board. Open interest was up 2,872 contracts...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-03T15:34:43+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "a2b7a85057cb",
-   "title": "Soybeans Starting Thursday Trade on the Weaker Side",
-   "link": "https://www.nasdaq.com/articles/soybeans-starting-thursday-trade-weaker-side",
-   "summary": "Soybeans are trading with early Thursday losses of 2 to 3 cents. Futures were nearly a dime of the early Wednesday highs at the close, with contracts closing 1 to 4 ½ cents higher. Open interest was up 4,157 contracts. The cmdtyView national average Cash Bean price was down 1...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-03T15:34:43+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "6fc53b1635d3",
-   "title": "Corn Bulls Push Back into the Wednesday Close",
-   "link": "https://www.nasdaq.com/articles/corn-bulls-push-back-wednesday-close-0",
-   "summary": "Corn prices are fading back on Thursday morning, with losses of 2 to 3 cents Futures posted Wednesday gains of 3 to 6 ¼ cents across the board on Wednesday. Open interest was down just 1,324 contracts. There were 267 delivery notices against December overnight. The CmdtyView national average Cash...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-03T15:34:43+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "fe04b4ce3eb5",
    "title": "Virgin Atlantic drops major route, extends popular destination pause to 2028",
    "link": "https://www.thestreet.com/travel/virgin-atlantic-drops-major-mexico-route-extends-popular-destination-pause-to-2028",
@@ -479,6 +651,22 @@
    "published": "2026-12-03T15:34:00+00:00",
    "tickers": [
     "DUK"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "6d2f6091d4b9",
+   "title": "Thursday 12/3 Insider Buying Report: LRN, ABTC",
+   "link": "https://www.nasdaq.com/articles/thursday-12-3-insider-buying-report-lrn-abtc",
+   "summary": "As the saying goes, there are many possible reasons for an insider to sell a stock, but only one reason to buy -- they expect to make money. So let's look at two noteworthy recent insider buys. On Tuesday, Stride's Director, Dylan G. Haggart, made a $9.71M buy of LRN, purchasi",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T15:33:06+00:00",
+   "tickers": [
+    "LRN"
    ],
    "type": "stocks",
    "sentiment": "neutral",
@@ -639,6 +827,23 @@
    "tickers": [],
    "type": "stocks",
    "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "d7f7f5f4bf82",
+   "title": "Nasdaq 100 Movers: DXCM, PANW",
+   "link": "https://www.nasdaq.com/articles/nasdaq-100-movers-dxcm-panw",
+   "summary": "In early trading on Thursday, shares of Palo Alto Networks topped the list of the day's best performing components of the Nasdaq 100 index, trading up 14.4%. Year to date, Palo Alto Networks, registers a 151.3% gain. And the worst performing Nasdaq 100 component thus far on th",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-03T15:27:00+00:00",
+   "tickers": [
+    "PANW",
+    "DXCM"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -1151,20 +1356,6 @@
    ],
    "type": "stocks",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "edb0e5aa817a",
-   "title": "Cotton Fading Back Lower on Thursday Morning",
-   "link": "https://www.nasdaq.com/articles/cotton-fading-back-lower-thursday-morning",
-   "summary": "Cotton prices are showing 20 to 25 point losses so far on Thursday morning. Futures were correcting lower on Wednesday, with contracts down 3 to 16 points across most contracts at the close. Crude oil was up $1.03 per barrel on the session to $87.44, with the US dollar index...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-03T15:15:06+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -8804,181 +8995,11 @@
    "type": "earnings",
    "sentiment": "positive",
    "tag_v": 2
-  },
-  {
-   "id": "7776efc88894",
-   "title": "Saudi Arabia stocks higher at close of trade; Tadawul All Share up 0.15%",
-   "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-higher-at-close-of-trade-tadawul-all-share-up-015-5064284",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-03T12:50:04+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "8ea9bd3d4a81",
-   "title": "Prediction: Nvidia Will Be Worth $260 by the End of 2027",
-   "link": "https://www.nasdaq.com/articles/prediction-nvidia-will-be-worth-260-end-2027",
-   "summary": "Key PointsBased on the current share price, Nvidia would need to rise 66% to reach $260 by the end of 2027.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-03T12:50:02+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "384a13f855ed",
-   "title": "Cizzle Brands Corporation Announces US$10 Million Repayment and Extension of Vendor Take-Back Note and Entry into a Five-Year C$10 Million Loan from Key Investor | CZZL Stock News",
-   "link": "https://www.stocktitan.net/news/CZZL/cizzle-brands-corporation-announces-us-10-million-repayment-and-dxh8x2rixaxh.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-03T12:50:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "d331c0ee3b1b",
-   "title": "A10 Networks Announces Pricing of $152.5 Million Offering of Common Stock | ATEN Stock News",
-   "link": "https://www.stocktitan.net/news/ATEN/a10-networks-announces-pricing-of-152-5-million-offering-of-common-eif2gq50qy5c.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-03T12:50:00+00:00",
-   "tickers": [],
-   "type": "offering",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "cccc65b882bd",
-   "title": "SEALSQ to Provide QS7001 Post-Quantum Evaluation Kits to Partners as U.S. Industry Urges Faster Migration | LAES Stock News",
-   "link": "https://www.stocktitan.net/news/LAES/sealsq-to-provide-qs7001-post-quantum-evaluation-kits-to-partners-as-isjbxen6obv1.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-03T12:50:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "89df9aaa835d",
-   "title": "Are Options Traders Betting on a Big Move in EZCORP Stock?",
-   "link": "https://www.nasdaq.com/articles/are-options-traders-betting-big-move-ezcorp-stock",
-   "summary": "Investors need to pay close attention to EZPW stock based on the movements in the options market lately.",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-03T12:50:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "070155f4ea7b",
-   "title": "Dollar General Corporation Reports Third Quarter 2026 Results Updates Financial Guidance for Fiscal Year 2026; Provides Fiscal Year 2027 Real Estate Growth Plan",
-   "link": "https://www.nasdaq.com/articles/dollar-general-corporation-reports-third-quarter-2026-results-updates-financial-guidance",
-   "summary": "Dollar General Corporation reported financial results for its third quarter of fiscal 2026 ended October 30, 2026, delivering net sales of $11.1 billion, representing an increase of 4.5% compared to the same period in fiscal 2025. Same-store sales increased 3.1%, driven by a 1.6%",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-03T12:49:45+00:00",
-   "tickers": [
-    "DG"
-   ],
-   "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "01cd5f6bd2b0",
-   "title": "Vista Energy, S.A.B. de C.V. Announces Share Repurchase",
-   "link": "https://www.nasdaq.com/articles/vista-energy-sab-de-cv-announces-share-repurchase",
-   "summary": "On December 2, 2026, Vista Energy, S.A.B. de C.V. repurchased 30,000 Series A shares of Vista, at a price of Mexican Pesos $1,048.77 per Series A share. These repurchases were executed pursuant to the approval granted at the general ordinary shareholders&rsquo; meeting held on Ap",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-03T12:49:45+00:00",
-   "tickers": [],
-   "type": "dividend",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "9dd5427d998b",
-   "title": "Peabody Energy Corporation Provides Centurion Mine Production and Sales Update",
-   "link": "https://www.nasdaq.com/articles/peabody-energy-corporation-provides-centurion-mine-production-and-sales-update",
-   "summary": "Peabody Energy Corporation furnished a Current Report on Form 8-K providing an operational update for its Centurion mine. According to the company, Centurion produced approximately 65,000 tons in November and 110,000 tons quarter-to-date while the longwall continued to advance th",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-03T12:49:44+00:00",
-   "tickers": [
-    "BTU"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "a9116ce357c7",
-   "title": "India’s parliament expansion draws scrutiny over gerrymandering and political gains for Modi - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQTliTlpBZE5mV0tIbklfdkJ3Rmk4NVRYTmRyR1VCa2xZZXFPZWRERWd4QUFVNGZnVTIxYmZ6d2VlTG1sZk94R0E3Zm1LY3NvUlVKZF9FVHhfMlNoVmlJZ093VXVYa2M1NnhvYlpXMDFadlFZUjRGZkVLekRrWGxvVm5PZEpBOThORjV0c05LZWEyWElQbDN3blEydW1VYXk2a0d0ZXNwb1B1ZmNDcURJclAxdC04MG5VdGRERDhIbkhuLVVZdmtIVw?oc=5",
-   "summary": "India’s parliament expansion draws scrutiny over gerrymandering and political gains for Modi&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-03T12:49:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "df60dfef859a",
-   "title": "US general says 500 troops could deploy to Gaza within 60 days, and other Mideast news - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSzQyNkN3cnhyQ3JxTDBkWjJPNjVHd01yaVFzbjh5aV9mOXR3SUg2UXgyTjFVclp5c2wycXB2RGMwdUxlWWJFLXM3S1pMLVI2ZXFsSTM1THl2c0lqX0tPNjZIRmJJbEl2Rk1TOUdwcV9VSG9XN1JETXlmQ1pjOUpDWG1LTDF5bmpUdW96dW9PRzJ1bUc5STNrSUlXelJMeXVTN3JKZnVaTjJScDg?oc=5",
-   "summary": "US general says 500 troops could deploy to Gaza within 60 days, and other Mideast news&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-03T12:49:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "03be312c052f",
-   "title": "Swiss financial regulator urges action on quantum-safe encryption",
-   "link": "https://www.investing.com/news/stock-market-news/swiss-financial-regulator-urges-action-on-quantumsafe-encryption-5064280",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-03T12:48:26+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
+  "XLV": "State Street Health Care Select Sector SPDR ETF",
+  "XLF": "State Street Financial Select Sector SPDR ETF",
   "ETH": "Grayscale Ethereum Staking Mini ETF Shares",
   "CP": "Canadian Pacific Kansas City Limited",
   "FLG": "Flagstar Bank, National Association",
@@ -9009,6 +9030,7 @@
   "CMG": "Chipotle Mexican Grill",
   "GDX": "VanEck Gold Miners ETF",
   "LPLA": "LPL Financial Holdings",
+  "COF": "Capital One Financial",
   "DOCN": "DigitalOcean Holdings",
   "LSCC": "Lattice Semiconductor",
   "AWK": "American Water Works",
@@ -9020,6 +9042,7 @@
   "LULU": "lululemon athletica",
   "NNE": "NANO Nuclear Energy",
   "SYF": "Synchrony Financial",
+  "VSCO": "Victoria's Secret &",
   "BRK-A": "Berkshire Hathaway",
   "PANW": "Palo Alto Networks",
   "TKO": "TKO Group Holdings",
@@ -9057,7 +9080,6 @@
   "TEL": "TE Connectivity",
   "TRI": "Thomson Reuters",
   "B": "Barrick Mining",
-  "BTU": "Peabody Energy",
   "CSIQ": "Canadian Solar",
   "DG": "Dollar General",
   "GLXY": "Galaxy Digital",
@@ -9079,10 +9101,12 @@
   "MSTR": "MicroStrategy",
   "BF-B": "Brown-Forman",
   "CSGP": "CoStar Group",
+  "DVN": "Devon Energy",
   "ETHU": "2x Ether ETF",
   "HRL": "Hormel Foods",
   "KLAR": "Klarna Group",
   "MELI": "MercadoLibre",
+  "STT": "State Street",
   "TM": "Toyota Motor",
   "UBS": "UBS Group AG",
   "Z": "Zillow Group",
@@ -9090,6 +9114,8 @@
   "NVDA": "Grace Hopper",
   "BTBT": "Bit Digital",
   "CAT": "Caterpillar",
+  "CNM": "Core & Main",
+  "DHI": "D.R. Horton",
   "DUK": "Duke Energy",
   "HSY": "The Hershey",
   "SHAK": "Shake Shack",
