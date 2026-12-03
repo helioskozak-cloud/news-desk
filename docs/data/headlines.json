@@ -1,8 +1,50 @@
 {
- "generated": "2026-12-03T13:06:34.827400+00:00",
+ "generated": "2026-12-03T13:11:13.760058+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "cfab6eb04b02",
+   "title": "Tech companies give markets a scare about encryption. What investors need to know",
+   "link": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+   "summary": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-03T13:08:37+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "4b6ed635bcfd",
+   "title": "The gold buyers nobody talks about may be setting the price now",
+   "link": "https://www.thestreet.com/markets/the-gold-buyers-nobody-talks-about-may-be-setting-the-price-now",
+   "summary": "Gold demand is holding up, and the buyers behind it look different from the usual crowd.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-03T13:07:00+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "030b7728910a",
+   "title": "Pathward Recognized Among Monitor’s 2026 Bank 50 | CASH Stock News",
+   "link": "https://www.stocktitan.net/news/CASH/pathward-recognized-among-monitor-s-2026-bank-n6l5oaevcseq.html",
+   "summary": "",
+   "source": "Stock Titan",
+   "category": "stocks",
+   "domain": "stocktitan.net",
+   "published": "2026-12-03T13:07:00+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "020a0c48284d",
    "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German Embassy, UK envoy residence",
@@ -11,7 +53,7 @@
    "source": "CNBC Top",
    "category": "markets",
    "domain": "cnbc.com",
-   "published": "2026-12-03T13:05:10+00:00",
+   "published": "2026-12-03T13:05:21+00:00",
    "tickers": [],
    "type": "markets",
    "sentiment": "neutral",
@@ -58,20 +100,6 @@
    "published": "2026-12-03T13:05:00+00:00",
    "tickers": [],
    "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "cfab6eb04b02",
-   "title": "Tech companies give markets a scare about encryption. What investors need to know",
-   "link": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
-   "summary": "A leak from Anthropic is posing theoretical threats to next-gen cryptographic standards",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-03T13:03:24+00:00",
-   "tickers": [],
-   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -811,7 +839,7 @@
    "title": "Superior HealthPlan Employees Step Up to Help Provide New Shoes to Texas Children",
    "link": "https://www.prnewswire.com/news-releases/superior-healthplan-employees-step-up-to-help-provide-new-shoes-to-texas-children-302955007.html",
    "summary": "Annual Season of Giving initiative supports Shoes That Fit as employees give back through donations and volunteerism. AUSTIN, Texas, Dec. 3, 2026 /PRNewswire/ -- As part of its annual employee giving campaign, Superior HealthPlan (Superior), a company of Centene Corporation (NYSE: CNC),...",
-   "source": "PR Newswire All",
+   "source": "PR Newswire Fin",
    "category": "press",
    "domain": "prnewswire.com",
    "published": "2026-12-03T13:00:00+00:00",
@@ -8885,38 +8913,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "50b68b92f785",
-   "title": "NuScale Power: The Bull Case and the Bear Case, Side by Side",
-   "link": "https://www.nasdaq.com/articles/nuscale-power-bull-case-and-bear-case-side-side",
-   "summary": "Key PointsNuScale Power stock has clear upside potential.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-03T07:25:02+00:00",
-   "tickers": [
-    "SMR"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "340f2e3e0900",
-   "title": "Corteva stock rating upgraded by BNP Paribas Exane after 40% post-spin-off drop",
-   "link": "https://www.investing.com/news/analyst-ratings/corteva-stock-rating-upgraded-by-bnp-paribas-exane-after-40-postspinoff-drop-93CH-5063456",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-03T07:21:03+00:00",
-   "tickers": [
-    "CTVA"
-   ],
-   "type": "upgrade",
-   "sentiment": "positive",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8997,7 +8993,6 @@
   "UEC": "Uranium Energy",
   "NET": "Cloudflare Inc",
   "CSCO": "Cisco Systems",
-  "SMR": "NuScale Power",
   "SU": "Suncor Energy",
   "TLRY": "Tilray Brands",
   "WFC": "Wells Fargo &",
@@ -9053,7 +9048,6 @@
   "TTC": "The Toro",
   "AES": "The AES",
   "CNC": "Centene",
-  "CTVA": "Corteva",
   "CVX": "Chevron",
   "HUBS": "HubSpot",
   "MRK": "Merck &",
