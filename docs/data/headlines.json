@@ -1,8 +1,55 @@
 {
- "generated": "2026-12-04T21:51:34.231606+00:00",
+ "generated": "2026-12-04T21:56:21.087025+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "6ff37ac053fa",
+   "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+   "link": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+   "summary": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-04T21:55:10+00:00",
+   "tickers": [
+    "TSM"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "df345612838e",
+   "title": "Nvidia says quarterly earnings filing will be delayed",
+   "link": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+   "summary": "",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-04T21:54:55+00:00",
+   "tickers": [],
+   "type": "earnings",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "a064fad6b30a",
+   "title": "Wall Street Says Goodbye to Warren Buffett, Bloom and Cyber Stocks Lead as Payrolls Turn Negative: This Week on Wall Street",
+   "link": "https://www.benzinga.com/markets/market-summary/26/12/63898219/warren-buffett-payrolls-bloom-energy-cybersecurity-bitcoin-this-week-on-wall-street",
+   "summary": "The man who taught generations of Americans how to own a piece of a business is gone. Warren Buffett died peacefully on Tuesday at 96, Berkshire Hathaway Inc. (NYSE:BRK) said. For six decades, the Oracle of Omaha wrote the letters that millions of investors read as a manual for patience. &#8220;History will record Warren as the greatest investor of all time,&#8221; CEO Greg Abel wrote in a tribute. &#8220;In a business where most people guard what they know, Warren gave it away.&#8221; The rest ",
+   "source": "Benzinga",
+   "category": "stocks",
+   "domain": "benzinga.com",
+   "published": "2026-12-04T21:52:54+00:00",
+   "tickers": [
+    "BRK-A",
+    "ORCL"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "68689e0f957b",
    "title": "Teva Receives U.S. FDA Approvals for Biosimilars to Simponi®, Simponi Aria® and Eylea® | TEVA Stock News",
@@ -1670,22 +1717,6 @@
    "domain": "nasdaq.com",
    "published": "2026-12-04T21:08:43+00:00",
    "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "6ff37ac053fa",
-   "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
-   "link": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
-   "summary": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $365 billion",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-04T21:08:17+00:00",
-   "tickers": [
-    "TSM"
-   ],
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
@@ -8888,36 +8919,6 @@
    "type": "fda",
    "sentiment": "positive",
    "tag_v": 2
-  },
-  {
-   "id": "4cc89dbf53b7",
-   "title": "FDA approves Alvotech golimumab biosimilars GOMOSDI and GOMOSDI VICI",
-   "link": "https://www.investing.com/news/company-news/fda-approves-alvotech-golimumab-biosimilars-gomosdi-and-gomosdi-vici-93CH-5067720",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-04T16:44:35+00:00",
-   "tickers": [
-    "VICI"
-   ],
-   "type": "fda",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "6c06c6b301e9",
-   "title": "Volkswagen deal unrealistic this year, union says, as strikes near",
-   "link": "https://www.investing.com/news/stock-market-news/volkswagen-deal-unrealistic-this-year-union-says-as-strikes-near-5067582",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-04T16:43:01+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8990,7 +8991,6 @@
   "COIN": "Coinbase Global",
   "LNG": "Cheniere Energy",
   "PH": "Parker-Hannifin",
-  "VICI": "VICI Properties",
   "CSIQ": "Canadian Solar",
   "GLXY": "Galaxy Digital",
   "HD": "The Home Depot",
