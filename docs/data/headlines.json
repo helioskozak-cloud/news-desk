@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-04T10:01:19.112741+00:00",
+ "generated": "2026-12-04T10:06:10.067211+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "c44b14fc9b6e",
+   "title": "Nasdaq futures drop 2.2% as OpenAI reportedly struggles to meet revenue targets: Live updates",
+   "link": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+   "summary": "The Wall Street Journal reported that OpenAI was struggling to meet its internal revenue targets for the fourth quarter.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-04T10:02:26+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "f51b21d1d50c",
+   "title": "XPeng's Flying Car Venture Joins Forces With Indonesia's Flagship Airline",
+   "link": "https://www.benzinga.com/markets/asia/26/12/63863044/xpengs-flying-car-venture-joins-forces-with-indonesias-flagship-airline",
+   "summary": "XPeng Inc. (NYSE:XPEV) is expanding its flying car ambitions beyond China as its affiliated company, ARIDGE, announced Thursday that it completed its first public flight in Southeast Asia. The flight demonstration took place in Bali, Indonesia, in the presence of Indonesian Transportation Minister Dudy Purwagandhi. ARIDGE also signed a strategic memorandum of understanding with Indonesia&#8217;s national airline, Garuda Indonesia. The partnership aims to explore regulatory certification and comm",
+   "source": "Benzinga",
+   "category": "stocks",
+   "domain": "benzinga.com",
+   "published": "2026-12-04T10:02:16+00:00",
+   "tickers": [
+    "XPEV"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "5152b63dff15",
    "title": "2027 Is Primed For A Risk-Reward Reset According To S&P Global Ratings | SPGI Stock News",
@@ -30,6 +60,22 @@
    "published": "2026-12-04T10:00:00+00:00",
    "tickers": [],
    "type": "earnings",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "2aa1e5800b4c",
+   "title": "2027 Is Primed For A Risk-Reward Reset According To S&P Global Ratings",
+   "link": "https://www.prnewswire.com/news-releases/2027-is-primed-for-a-risk-reward-reset-according-to-sp-global-ratings-302957527.html",
+   "summary": "NEW YORK, Dec. 4, 2026 /PRNewswire/ -- Investors are likely to demand greater compensation for risk in 2027 as credit markets enter a new phase characterized by higher funding costs, massive AI-related capital spending, and persistent geopolitical uncertainty, according to S&amp;P Global...",
+   "source": "PR Newswire All",
+   "category": "press",
+   "domain": "prnewswire.com",
+   "published": "2026-12-04T10:00:00+00:00",
+   "tickers": [
+    "SPGI"
+   ],
+   "type": "press",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -422,20 +468,6 @@
    "published": "2026-12-04T09:30:04+00:00",
    "tickers": [],
    "type": "stocks",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "c44b14fc9b6e",
-   "title": "Nasdaq futures drop 2.5% as OpenAI reportedly struggles to meet revenue targets: Live updates",
-   "link": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-   "summary": "The Wall Street Journal reported that OpenAI was struggling to meet its internal revenue targets for the fourth quarter.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-04T09:29:37+00:00",
-   "tickers": [],
-   "type": "markets",
    "sentiment": "negative",
    "tag_v": 2
   },
@@ -8786,36 +8818,6 @@
    "type": "earnings",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "595a51a3a147",
-   "title": "South Korea Shares Overdue For Profit Taking",
-   "link": "https://www.nasdaq.com/articles/south-korea-shares-overdue-profit-taking",
-   "summary": "(RTTNews) - The South Korea stock market has moved higher in six straight sessions, rallying almost 820 points or 16.2 percent along the way. The KOSPI now sits just beneath the 5,520-point plateau although investors are likely to lock in gains on Friday.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-03T23:04:03+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "cecc08d869a5",
-   "title": "Argan Q3 FY2027 slides: record $413M revenue, EPS doubles",
-   "link": "https://www.investing.com/news/company-news/argan-q3-fy2027-slides-record-413m-revenue-eps-doubles-93CH-5065764",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-03T23:03:02+00:00",
-   "tickers": [
-    "AGX"
-   ],
-   "type": "earnings",
-   "sentiment": "negative",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8949,6 +8951,7 @@
   "ETN": "Eaton",
   "INTC": "Intel",
   "RHHBY": "Roche",
+  "XPEV": "XPeng",
   "ETSY": "Etsy",
   "T": "AT&T"
  }
