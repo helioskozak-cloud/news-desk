@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-04T01:46:37.069103+00:00",
+ "generated": "2026-12-04T01:51:24.315285+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "b76ebc1feb6e",
+   "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+   "link": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+   "summary": "Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies, Nasdaq said.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-04T01:49:17+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "c44b14fc9b6e",
    "title": "S&P 500 futures are flat as traders await big November jobs report: Live updates",
@@ -14,20 +28,6 @@
    "published": "2026-12-04T01:44:09+00:00",
    "tickers": [],
    "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "b76ebc1feb6e",
-   "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
-   "link": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
-   "summary": "Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies, Nasdaq said.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-04T01:43:23+00:00",
-   "tickers": [],
-   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -3291,20 +3291,6 @@
     "GWRE"
    ],
    "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "5dbe81c608fa",
-   "title": "Trump signs bill to speed up permitting for energy projects, promising $1.5T in investment - AP News",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZVZDRlNhcVlid3JGdFkwRTNsZHhiaDJSRW1hOFFKZE1RbXZaNzhYb01zU3FQaURtbnRWVHBFRWl0MEk3UXZLNFkwdGpLTGpqNFhPVURMUThTbDdObWoycWpZX1plOVpnTkg3TGxtbXZBTWJCNTlQUWtHaTVCdVllZGFGeXU1ZmR0dDdMQjYydldNRVRBanVYMzNyZXo3QQ?oc=5",
-   "summary": "Trump signs bill to speed up permitting for energy projects, promising $1.5T in investment&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-03T22:52:00+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8948,6 +8934,25 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
+  },
+  {
+   "id": "b709393fa845",
+   "title": "Bitcoin’s Quantum Scare Hits BlackRock’s IBIT: Heavy Trading, Oversold Signals Raise Big Question",
+   "link": "https://www.benzinga.com/etfs/specialty-etfs/26/12/63854664/bitcoins-quantum-scare-hits-blackrocks-ibit-heavy-trading-oversold-signals-raise-big-question",
+   "summary": "BlackRock&#8217;s iShares Bitcoin Trust ETF (NASDAQ:IBIT) is facing a fresh test of investor confidence as Bitcoin&#8217;s (CRYPTO: BTC) latest sell-off sent the fund sharply lower, putting it among the most actively traded ETFs in the U.S. market on Thursday. IBIT plunged as much as 14.2% on Thursday as Bitcoin crashed below $53,000 amid a broader cryptocurrency rout. The surge in trading activity raises questions about whether investors are using the sell-off to reposition or rushing to cut th",
+   "source": "Benzinga",
+   "category": "stocks",
+   "domain": "benzinga.com",
+   "published": "2026-12-03T20:49:34+00:00",
+   "tickers": [
+    "IBIT",
+    "GBTC",
+    "BLK",
+    "BTC"
+   ],
+   "type": "stocks",
+   "sentiment": "positive",
+   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8956,6 +8961,7 @@
   "SAIC": "Science Applications International",
   "DB": "Deutsche Bank Aktiengesellschaft",
   "AXS": "AXIS Capital Holdings Limited",
+  "GBTC": "Grayscale Bitcoin Trust (BTC)",
   "HIG": "The Hartford Insurance Group",
   "MLTX": "MoonLake Immunotherapeutics",
   "QQQ": "Invesco QQQ Trust, Series 1",
@@ -8963,6 +8969,7 @@
   "APD": "Air Products and Chemicals",
   "PRAX": "Praxis Precision Medicines",
   "AMG": "Affiliated Managers Group",
+  "IBIT": "iShares Bitcoin Trust ETF",
   "ICE": "Intercontinental Exchange",
   "JEF": "Jefferies Financial Group",
   "APO": "Apollo Global Management",
@@ -9047,6 +9054,7 @@
   "F": "Ford Motor",
   "GEV": "GE Vernova",
   "STLA": "Stellantis",
+  "BLK": "BlackRock",
   "C": "Citigroup",
   "CME": "CME Group",
   "CRWV": "CoreWeave",
