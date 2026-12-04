@@ -1,8 +1,24 @@
 {
- "generated": "2026-12-04T10:41:05.168724+00:00",
+ "generated": "2026-12-04T10:46:31.616477+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "13bca194a9c8",
+   "title": "Walmart has a waterproof shower speaker with up to 12 hours of playtime for $18",
+   "link": "https://www.thestreet.com/deals/cillso-bluetooth-shower-speaker-walmart-sale",
+   "summary": "\"It's small, but it is really powerful.\"",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-04T10:45:00+00:00",
+   "tickers": [
+    "WMT"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "106abfda1311",
    "title": "Dollar extends seven-day tear toward best week since May",
@@ -458,6 +474,22 @@
    "domain": "nasdaq.com",
    "published": "2026-12-04T10:10:02+00:00",
    "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "442cbb65d47c",
+   "title": "Watch Morgan Brennan’s full interview with Huntington Ingalls Industries CEO Christopher Kastner",
+   "link": "https://www.cnbc.com/video/2026/12/04/watch-morgan-brennans-full-interview-with-huntington-ingalls-industries-ceo-christopher-kastner.html",
+   "summary": "HII President and CEO Christopher Kastner joins Morgan Brennan ahead of the Reagan National Defense Forum to discuss the future of defense technology and shipbuilding, supply chain stability, the defense budget, and the company’s work with the U.S. Navy.",
+   "source": "CNBC Investing",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-04T10:10:01+00:00",
+   "tickers": [
+    "HII"
+   ],
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
@@ -8786,36 +8818,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "5bf0b9735467",
-   "title": "Dollar and Gold Climb on Safe Haven Demand Over AI Risk Warning",
-   "link": "https://www.nasdaq.com/articles/dollar-and-gold-climb-safe-haven-demand-over-ai-risk-warning",
-   "summary": "The dollar index (DXY00 ) climbed to a fresh 1.75-year high today and is up +0.19%. Today’s plunge in Bitcoin to a 2.25-year low and stock weakness have spurred demand for dollar liquidity. The dollar also found support on today’s US economic news that showed weekly jobless claims unexpectedly fell...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-03T23:33:33+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "bd3159a010cb",
-   "title": "DoorDash-Instacart deal violates antitrust laws, lawmakers say- Reuters",
-   "link": "https://www.investing.com/news/stock-market-news/doordashinstacart-deal-violates-antitrust-laws-lawmakers-say-reuters-5065814",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-03T23:31:17+00:00",
-   "tickers": [
-    "DASH"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8824,6 +8826,7 @@
   "SAIC": "Science Applications International",
   "SQM": "Sociedad Qu?mica y Minera de Chile",
   "DB": "Deutsche Bank Aktiengesellschaft",
+  "HII": "Huntington Ingalls Industries",
   "BAM": "Brookfield Asset Management",
   "MLTX": "MoonLake Immunotherapeutics",
   "PFSI": "PennyMac Financial Services",
