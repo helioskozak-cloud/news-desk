@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-04T06:41:33.146051+00:00",
+ "generated": "2026-12-04T06:46:20.011509+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "994c9a9eb76f",
+   "title": "Wendy's promises menu cuts and admits pricing mistakes",
+   "link": "https://www.thestreet.com/restaurants/wendys-promises-menu-cuts-and-admits-pricing-mistakes",
+   "summary": "Value doesn't mean lower prices, and the items on the chopping block might surprise you.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-04T06:45:00+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
   {
    "id": "1a7059a3cca8",
    "title": "UMC Reports Sales for November 2026 | UMC Stock News",
@@ -144,6 +158,36 @@
    "tag_v": 2
   },
   {
+   "id": "d699cdf1ebde",
+   "title": "Cattle Bounce Back on Thursday",
+   "link": "https://www.nasdaq.com/articles/cattle-bounce-back-thursday",
+   "summary": "Live cattle futures closed the session with contracts 57 cents to $1.37 higher across the board. Cash trade has seen some light $219-220 trade so far this week in the north, with $220 sales in the South. The Thursday Fed Cattle Exchange online auction showed a couple bids of $218-219.50...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T06:14:20+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "6bc68827fd07",
+   "title": "Hogs Rally on Thursday",
+   "link": "https://www.nasdaq.com/articles/hogs-rally-thursday",
+   "summary": "Lean hog futures posted gains of 12 cents to $1.30 across the board on Thursday. USDA’s national base hog price reported at $32.11 on Thursday afternoon, down 11 cents from the day prior. The CME Lean Hog Index was down 16 cents on December 1 at $53.89. Weekly Export Sales...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T06:14:20+00:00",
+   "tickers": [
+    "CME"
+   ],
+   "type": "stocks",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
    "id": "676d5d1b5a7a",
    "title": "Citigroup sees further gains for European equities despite uncertain outlook",
    "link": "https://www.investing.com/news/stock-market-news/citigroup-sees-further-gains-for-european-equities-despite-uncertain-outlook-5066205",
@@ -198,36 +242,6 @@
    "published": "2026-12-04T06:08:37+00:00",
    "tickers": [],
    "type": "earnings",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "d699cdf1ebde",
-   "title": "Cattle Bounce Back on Thursday",
-   "link": "https://www.nasdaq.com/articles/cattle-bounce-back-thursday",
-   "summary": "Live cattle futures closed the session with contracts 57 cents to $1.37 higher across the board. Cash trade has seen some light $219-220 trade so far this week in the north, with $220 sales in the South. The Thursday Fed Cattle Exchange online auction showed a couple bids of $218-219.50...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T06:07:20+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "6bc68827fd07",
-   "title": "Hogs Rally on Thursday",
-   "link": "https://www.nasdaq.com/articles/hogs-rally-thursday",
-   "summary": "Lean hog futures posted gains of 12 cents to $1.30 across the board on Thursday. USDA’s national base hog price reported at $32.11 on Thursday afternoon, down 11 cents from the day prior. The CME Lean Hog Index was down 16 cents on December 1 at $53.89. Weekly Export Sales...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T06:07:20+00:00",
-   "tickers": [
-    "CME"
-   ],
-   "type": "stocks",
    "sentiment": "positive",
    "tag_v": 2
   },
@@ -998,20 +1012,6 @@
    "tickers": [],
    "type": "macro",
    "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "654bf554ba45",
-   "title": "Chiefs turn to controversial kicker Justin Tucker against the Rams after benching Harrison Butker - AP News",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMjNMbGgzVnZRQzVqaHkzRGh5Q284NFdXZVdQZ25LSTBMeUg5WG11WnEwVnJLNGM1VFl3cXNXWmxaVWhCYTE1d1RXUF90UnJHeXNRZlE2bi1yTTNmcmdGdGlScHlvT2pTOVlUSWgzamRzMkxCbjYxNmJYMUtOcWZPdVJUbk1VdHpaQnVWN1Y0aUNtZTJFbjVZR1U2RVE?oc=5",
-   "summary": "Chiefs turn to controversial kicker Justin Tucker against the Rams after benching Harrison Butker&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-04T05:09:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -3253,6 +3253,20 @@
    "tag_v": 2
   },
   {
+   "id": "654bf554ba45",
+   "title": "Chiefs turn to controversial kicker Justin Tucker against the Rams after benching Harrison Butker - AP News",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMjNMbGgzVnZRQzVqaHkzRGh5Q284NFdXZVdQZ25LSTBMeUg5WG11WnEwVnJLNGM1VFl3cXNXWmxaVWhCYTE1d1RXUF90UnJHeXNRZlE2bi1yTTNmcmdGdGlScHlvT2pTOVlUSWgzamRzMkxCbjYxNmJYMUtOcWZPdVJUbk1VdHpaQnVWN1Y0aUNtZTJFbjVZR1U2RVE?oc=5",
+   "summary": "Chiefs turn to controversial kicker Justin Tucker against the Rams after benching Harrison Butker&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-04T02:06:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "4b7ff094e305",
    "title": "Thai Stock Market Likely Rangebound On Friday",
    "link": "https://www.nasdaq.com/articles/thai-stock-market-likely-rangebound-friday",
@@ -3752,6 +3766,20 @@
    "tag_v": 2
   },
   {
+   "id": "ca35db4b8052",
+   "title": "Jury in betting trial of Guardians' pitchers Emmanuel Clase and Luis Ortiz says it's at an impasse - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUXBYVW5uRmpRTGdIdHA5dUF0Ymo5aU4waW9fdzg5UndVanFoOGxBUzZVODFkNWprX2YyRXJwTUNqMjNDUGR4VVBaaWY2NGsxQUVlNGNBbjJlZDdEbzd3N1FvZnVOTjdSeGdrU1RUY2RqZmV5RDZOR2hZVmV3MlN2X3FTTnRQNER5aHlRRU9OemtqTWtOdWNzNTM3SU9ORHBBQTFMQTVONEk?oc=5",
+   "summary": "Jury in betting trial of Guardians' pitchers Emmanuel Clase and Luis Ortiz says it's at an impasse&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-04T01:26:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "0fd46736b7c9",
    "title": "Everything Investors Need to Know About Compass Pathways Before the FDA Decides on COMP360 in early 2027.",
    "link": "https://www.nasdaq.com/articles/everything-investors-need-know-about-compass-pathways-fda-decides-comp360-early-2027",
@@ -3969,20 +3997,6 @@
     "SAIC"
    ],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "ca35db4b8052",
-   "title": "Jury in betting trial of Guardians' pitchers Emmanuel Clase and Luis Ortiz says it's at an impasse - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUXBYVW5uRmpRTGdIdHA5dUF0Ymo5aU4waW9fdzg5UndVanFoOGxBUzZVODFkNWprX2YyRXJwTUNqMjNDUGR4VVBaaWY2NGsxQUVlNGNBbjJlZDdEbzd3N1FvZnVOTjdSeGdrU1RUY2RqZmV5RDZOR2hZVmV3MlN2X3FTTnRQNER5aHlRRU9OemtqTWtOdWNzNTM3SU9ORHBBQTFMQTVONEk?oc=5",
-   "summary": "Jury in betting trial of Guardians' pitchers Emmanuel Clase and Luis Ortiz says it's at an impasse&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-04T01:13:00+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -6446,6 +6460,20 @@
    "tag_v": 2
   },
   {
+   "id": "e6555e0e5f65",
+   "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth - AP News",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWk5mcVExZWQxUllGajRfbGJ5Q1d4VVdRRFZ1cXg1UDI4Rk1RXzN5SE53S3BRMHRzQ01NN3JIMnZYaVRPOUpuU2dHMmlGR2J2OG5VLU40cjNyQm5HVGFFLTFnUGRQNS1zY1lKOF8tbUxXYUVyLTJxNGoyQVJHcWNhSXkwMmQ5c1J6ZGpHUE1LS2szd0QwYW1oUFVudw?oc=5",
+   "summary": "Trump says Federal Reserve chair Warsh reached out to praise economic growth&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-03T23:00:12+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "0f73ecbca8da",
    "title": "Invest Seoul and Snowflake Wrap Up Eight-Month Global Growth Program for Six \"Core20\" Bio and Digital Healthcare Startups",
    "link": "https://www.prnewswire.com/news-releases/invest-seoul-and-snowflake-wrap-up-eight-month-global-growth-program-for-six-core20-bio-and-digital-healthcare-startups-302956853.html",
@@ -6732,6 +6760,20 @@
    "tag_v": 2
   },
   {
+   "id": "5dbe81c608fa",
+   "title": "Trump signs bill to speed up permitting for energy projects, promising $1.5T in investment - AP News",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZVZDRlNhcVlid3JGdFkwRTNsZHhiaDJSRW1hOFFKZE1RbXZaNzhYb01zU3FQaURtbnRWVHBFRWl0MEk3UXZLNFkwdGpLTGpqNFhPVURMUThTbDdObWoycWpZX1plOVpnTkg3TGxtbXZBTWJCNTlQUWtHaTVCdVllZGFGeXU1ZmR0dDdMQjYydldNRVRBanVYMzNyZXo3QQ?oc=5",
+   "summary": "Trump signs bill to speed up permitting for energy projects, promising $1.5T in investment&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-03T22:52:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "ad54efa10e5b",
    "title": "This Dividend King Pays You More Every Year. Here's What $10,000 Invested in 2016 Pays Today.",
    "link": "https://www.nasdaq.com/articles/dividend-king-pays-you-more-every-year-heres-what-10000-invested-2016-pays-today",
@@ -6947,20 +6989,6 @@
    "published": "2026-12-03T22:42:18+00:00",
    "tickers": [],
    "type": "ma",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "e6555e0e5f65",
-   "title": "Trump says Federal Reserve chair Warsh reached out to praise economic growth - AP News",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWk5mcVExZWQxUllGajRfbGJ5Q1d4VVdRRFZ1cXg1UDI4Rk1RXzN5SE53S3BRMHRzQ01NN3JIMnZYaVRPOUpuU2dHMmlGR2J2OG5VLU40cjNyQm5HVGFFLTFnUGRQNS1zY1lKOF8tbUxXYUVyLTJxNGoyQVJHcWNhSXkwMmQ5c1J6ZGpHUE1LS2szd0QwYW1oUFVudw?oc=5",
-   "summary": "Trump says Federal Reserve chair Warsh reached out to praise economic growth&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-03T22:41:00+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8819,34 +8847,6 @@
    ],
    "type": "earnings",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "f1f1837a0d12",
-   "title": "Energy developers, lawmakers find common ground on permitting changes after years of failed efforts - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNFA3SVBlRVdpUVRRSXEwNGxXbW5hR293NExxc1JCSnFHVG9yNGIzMlp3UFdiWEdzeU9WOFRMbWNUVkZ6NDkxOUUwNzh3cC1iRktaRUFqUHdCd1pxbHBHSWFZMnVGeUtsTVUzYU54dEpqTnFtQWExNDFjX3ZwSklqQ1hVRXVnRVd2R2FHV0VucTZfV0R5WTdtcXdHT1Z2cUdfYjQ1eUhMaVZkUQ?oc=5",
-   "summary": "Energy developers, lawmakers find common ground on permitting changes after years of failed efforts&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-03T21:43:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "972ab6e35e8d",
-   "title": "Anthropic rises 8%, closing above $111.50 debut price",
-   "link": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html",
-   "summary": "The company completed the biggest IPO on record in November, but trading has been off to a volatile start.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-03T21:40:08+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "positive",
    "tag_v": 2
   }
  ],
