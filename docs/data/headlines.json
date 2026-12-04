@@ -1,22 +1,85 @@
 {
- "generated": "2026-12-04T17:26:09.921941+00:00",
+ "generated": "2026-12-04T17:31:34.660678+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
   {
    "id": "1481831c8dfa",
-   "title": "Stocks making the biggest moves midday: Ulta, CoreWeave, Oracle, Nvidia & more",
+   "title": "Stocks making the biggest moves Friday: Ulta, CoreWeave, Oracle, Nvidia & more",
    "link": "https://www.cnbc.com/2026/12/04/stocks-moving-the-most-today-live-updates.html",
    "summary": "Follow along as CNBC highlights the biggest stock moves of the day.",
    "source": "CNBC Top",
    "category": "markets",
    "domain": "cnbc.com",
-   "published": "2026-12-04T17:22:15+00:00",
+   "published": "2026-12-04T17:29:57+00:00",
    "tickers": [
     "CRWV",
     "ORCL"
    ],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "3b4edf888483",
+   "title": "Professional Photographers of America Brings Imaging USA to Charlotte for the First Time",
+   "link": "https://www.prnewswire.com/news-releases/professional-photographers-of-america-brings-imaging-usa-to-charlotte-for-the-first-time-302958148.html",
+   "summary": "Premier photography conference taking place January 31 – February 2, 2027 ATLANTA, Dec. 4, 2026 /PRNewswire/ -- Professional Photographers of America (PPA) announces its much-anticipated annual conference, Imaging USA 2027, will take place in Charlotte, North Carolina, from January 31 –...",
+   "source": "PR Newswire All",
+   "category": "press",
+   "domain": "prnewswire.com",
+   "published": "2026-12-04T17:28:00+00:00",
+   "tickers": [
+    "PPA"
+   ],
+   "type": "press",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "c44b14fc9b6e",
+   "title": "S&P 500 falls 1%, Nasdaq slides nearly 2% as investors move out of Nvidia and other AI stocks: Live updates",
+   "link": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+   "summary": "The S&amp;P 500 fell on Friday as pressure grew on artificial intelligence stocks.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-04T17:26:03+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "859afb9b5ea5",
+   "title": "Jefferies names top picks in U.S. machinery sector for 2027",
+   "link": "https://www.investing.com/news/stock-market-news/jefferies-names-top-picks-in-us-machinery-sector-for-2027-5067782",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-04T17:23:08+00:00",
+   "tickers": [
+    "JEF"
+   ],
+   "type": "stocks",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "36dad6c0fe52",
+   "title": "Stocks Retreat on Concerns Over Profitability of the AI Trade",
+   "link": "https://www.nasdaq.com/articles/stocks-retreat-concerns-over-profitability-ai-trade",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) is down -1.06% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.08%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -1.90%. December E-mini S&amp;P futures (ESZ26 ) are down -0.90%, and December E-mini Nasdaq futures...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T17:22:37+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -33,6 +96,48 @@
     "POWL"
    ],
    "type": "press",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "c51dc7d480c1",
+   "title": "Western Alliance Bancorp stock hits 52-week low at 65.8 USD",
+   "link": "https://www.investing.com/news/company-news/western-alliance-bancorp-stock-hits-52week-low-at-658-usd-93CH-5067781",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-04T17:21:39+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "27703cb60d90",
+   "title": "Wheat Showing Modest Gains on Friday",
+   "link": "https://www.nasdaq.com/articles/wheat-showing-modest-gains-friday",
+   "summary": "Wheat is starting off Friday with gains of 1 to 4 cents. The wheat complex was mixed on Thursday, with hard red contracts higher and SRW weaker. Chicago SRW futures were 3 to 4 1/4 cents lower across the board. Open interest rose 6,906 contracts on Thursday. There were another...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T17:20:29+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "3aa410dd75a5",
+   "title": "Corn Slipping Back to Start Friday",
+   "link": "https://www.nasdaq.com/articles/corn-slipping-back-start-friday-0",
+   "summary": "Corn prices are down 1 to 2 cents early on Friday morning. Futures saw firmer trade on Thursday, with most contracts closing within a penny of unchanged. Open interest was up 1,001 contracts on Thursday, suggesting a rotation of ownership. There were 110 delivery notices against December overnight. The CmdtyView...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T17:20:28+00:00",
+   "tickers": [],
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -65,17 +170,45 @@
    "tag_v": 2
   },
   {
-   "id": "c44b14fc9b6e",
-   "title": "S&P 500 falls 1%, Nasdaq slides nearly 2% as investors move out of Nvidia and other AI stocks: Live updates",
-   "link": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-   "summary": "The S&amp;P 500 fell on Friday as pressure grew on artificial intelligence stocks.",
-   "source": "CNBC Top",
+   "id": "2f8fa26fda17",
+   "title": "Wall St slides as Nvidia, OpenAI fuel fresh AI jitters",
+   "link": "https://www.investing.com/news/economy-news/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns-5066825",
+   "summary": "",
+   "source": "Investing.com",
    "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-04T17:18:02+00:00",
+   "domain": "investing.com",
+   "published": "2026-12-04T17:19:14+00:00",
    "tickers": [],
    "type": "markets",
    "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "2f21e116f849",
+   "title": "PureBase Corporation Files Amendment No. 1 on Form 8-K/A to Correct Share Issuance to CoreTer LLC",
+   "link": "https://www.nasdaq.com/articles/purebase-corporation-files-amendment-no-1-form-8-k-correct-share-issuance-coreter-llc",
+   "summary": "Purebase Corporation filed an Amendment No. 1 on Form 8-K/A to amend its Current Report on Form 8-K filed with the SEC on May 12, 2026, in order to correct the number of shares issued to CoreTer LLC. As previously reported, PureBase Corporation had issued 50,311,184 shares of its",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T17:18:38+00:00",
+   "tickers": [],
+   "type": "8k",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "519f1aa050f0",
+   "title": "Iranian president says Iran is ready for dialogue with US",
+   "link": "https://www.investing.com/news/commodities-news/iranian-president-says-iran-is-ready-for-dialogue-with-us-5067672",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-04T17:18:24+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -93,6 +226,20 @@
    ],
    "type": "markets",
    "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "0759fde6e2dd",
+   "title": "Dollar Falls on Weak US Payroll Report",
+   "link": "https://www.nasdaq.com/articles/dollar-falls-weak-us-payroll-report",
+   "summary": "The dollar index (DXY00 ) fell from a 1.75-year high today and is down -0.14%. The dollar erased overnight gains and moved lower after US Nov nonfarm payrolls unexpectedly declined, signaling a weaker-than-expected labor market that could keep the Fed from aggressively tightening monetary policy, a negative factor for the...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T17:15:05+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -140,6 +287,64 @@
    "tag_v": 2
   },
   {
+   "id": "2a4562bde550",
+   "title": "Large-cap dividend stocks with yields above 3%",
+   "link": "https://www.investing.com/news/stock-market-news/largecap-dividend-stocks-with-yields-above-3-93CH-5067773",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-04T17:12:57+00:00",
+   "tickers": [],
+   "type": "dividend",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "42605c3ffb5b",
+   "title": "Blackstone’s $74.5 billion private credit fund sees fewer withdrawal requests",
+   "link": "https://www.investing.com/news/stock-market-news/blackstones-745-billion-private-credit-fund-sees-fewer-withdrawal-requests-5067515",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-04T17:12:51+00:00",
+   "tickers": [
+    "BX"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "cc14610a517a",
+   "title": "AtriCure stock hits 52-week high at 66.04 USD",
+   "link": "https://www.investing.com/news/company-news/atricure-stock-hits-52week-high-at-6604-usd-93CH-5067771",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-04T17:12:38+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "bd66b83f4dbc",
+   "title": "Venezuela oil contracts will be reviewed and could be changed if opposition wins election, adviser says",
+   "link": "https://www.investing.com/news/commodities-news/venezuela-oil-contracts-will-be-reviewed-and-could-be-changed-if-opposition-wins-election-adviser-says-5067772",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-04T17:12:38+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
    "id": "e2e07b18aae2",
    "title": "ServiceTitan Raises Sales Outlook, Stock Jumps",
    "link": "https://www.benzinga.com/markets/earnings/26/12/63883089/servicetitan-raises-sales-outlook-stock-jumps",
@@ -156,6 +361,20 @@
    "tag_v": 2
   },
   {
+   "id": "0cec9d6d2225",
+   "title": "Park Hotels & Resorts stock hits 52-week high at 17.18 USD",
+   "link": "https://www.investing.com/news/company-news/park-hotels--resorts-stock-hits-52week-high-at-1718-usd-93CH-5067770",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-04T17:11:37+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "8efd535c6e4e",
    "title": "Prediction: Meta Platforms Will Hit $10 Trillion by 2036",
    "link": "https://www.nasdaq.com/articles/prediction-meta-platforms-will-hit-10-trillion-2036",
@@ -167,6 +386,20 @@
    "tickers": [
     "META"
    ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "74bf078615c8",
+   "title": "Gold rebounds after U.S. jobs data shows unexpected employment decline",
+   "link": "https://www.investing.com/news/commodities-news/gold-holds-weekly-advance-as-crypto-selloff-revives-safehaven-demand-5065990",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-04T17:10:28+00:00",
+   "tickers": [],
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
@@ -213,6 +446,104 @@
    ],
    "type": "markets",
    "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "82c424e9c01c",
+   "title": "U.K. stocks higher at close of trade; Investing.com United Kingdom 100 up 0.53%",
+   "link": "https://www.investing.com/news/stock-market-news/uk-stocks-higher-at-close-of-trade-investingcom-united-kingdom-100-up-053-5067768",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-04T17:08:56+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "3695f9f5dc90",
+   "title": "Spain stocks lower at close of trade; IBEX 35 down 0.63%",
+   "link": "https://www.investing.com/news/stock-market-news/spain-stocks-lower-at-close-of-trade-ibex-35-down-063-5067767",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-04T17:08:31+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "b364728cced5",
+   "title": "Portugal stocks lower at close of trade; PSI down 0.23%",
+   "link": "https://www.investing.com/news/stock-market-news/portugal-stocks-lower-at-close-of-trade-psi-down-023-5067763",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-04T17:08:06+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "65141109f4cd",
+   "title": "Netherlands stocks higher at close of trade; AEX up 0.11%",
+   "link": "https://www.investing.com/news/stock-market-news/netherlands-stocks-higher-at-close-of-trade-aex-up-011-5067761",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-04T17:07:38+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "281395d9778f",
+   "title": "Italy stocks lower at close of trade; Investing.com Italy 40 down 0.34%",
+   "link": "https://www.investing.com/news/stock-market-news/italy-stocks-lower-at-close-of-trade-investingcom-italy-40-down-034-5067760",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-04T17:07:14+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "5d2a88f7a42f",
+   "title": "Alimentation Couche-Tard in talks to buy Cumberland Farms, Reuters reports",
+   "link": "https://www.investing.com/news/stock-market-news/alimentation-couchetard-in-talks-to-buy-cumberland-farms-reuters-reports-5067759",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-04T17:06:55+00:00",
+   "tickers": [],
+   "type": "ma",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "10dfc08f4f28",
+   "title": "Germany stocks higher at close of trade; DAX up 0.37%",
+   "link": "https://www.investing.com/news/stock-market-news/germany-stocks-higher-at-close-of-trade-dax-up-037-5067758",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-04T17:06:22+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -597,23 +928,6 @@
    "tag_v": 2
   },
   {
-   "id": "36dad6c0fe52",
-   "title": "Stocks Retreat on Concerns Over Profitability of the AI Trade",
-   "link": "https://www.nasdaq.com/articles/stocks-retreat-concerns-over-profitability-ai-trade",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) is down -1.06% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.08%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -1.90%. December E-mini S&amp;P futures (ESZ26 ) are down -0.90%, and December E-mini Nasdaq futures...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T16:56:19+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "3c21bcc95c70",
    "title": "Dollar and Gold Rally on Risk Aversion",
    "link": "https://www.nasdaq.com/articles/dollar-and-gold-rally-risk-aversion",
@@ -625,20 +939,6 @@
    "tickers": [],
    "type": "stocks",
    "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "3aa410dd75a5",
-   "title": "Corn Slipping Back to Start Friday",
-   "link": "https://www.nasdaq.com/articles/corn-slipping-back-start-friday-0",
-   "summary": "Corn prices are down 1 to 2 cents early on Friday morning. Futures saw firmer trade on Thursday, with most contracts closing within a penny of unchanged. Open interest was up 1,001 contracts on Thursday, suggesting a rotation of ownership. There were 110 delivery notices against December overnight. The CmdtyView...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T16:56:18+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -1346,20 +1646,6 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "27703cb60d90",
-   "title": "Wheat Showing Modest Gains on Friday",
-   "link": "https://www.nasdaq.com/articles/wheat-showing-modest-gains-friday",
-   "summary": "Wheat is starting off Friday with gains of 1 to 4 cents. The wheat complex was mixed on Thursday, with hard red contracts higher and SRW weaker. Chicago SRW futures were 3 to 4 1/4 cents lower across the board. Open interest rose 6,906 contracts on Thursday. There were another...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T16:22:02+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -2567,20 +2853,6 @@
    ],
    "type": "earnings",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "2f8fa26fda17",
-   "title": "Nasdaq slides as Nvidia, OpenAI fuel fresh AI jitters",
-   "link": "https://www.investing.com/news/economy-news/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns-5066825",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-04T15:36:55+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -5206,22 +5478,6 @@
    "tag_v": 2
   },
   {
-   "id": "42605c3ffb5b",
-   "title": "Blackstone’s $74.5 billion private credit fund sees fewer withdrawal requests",
-   "link": "https://www.investing.com/news/stock-market-news/blackstones-745-billion-private-credit-fund-sees-fewer-withdrawal-requests-5067515",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-04T14:14:00+00:00",
-   "tickers": [
-    "BX"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "b5efa131c36c",
    "title": "Stocks most exposed to an AI selloff: CoreWeave leads the decline",
    "link": "https://www.investing.com/news/stock-market-news/stocks-most-exposed-to-an-ai-selloff-coreweave-leads-the-decline-93CH-5067514",
@@ -6703,20 +6959,6 @@
    "published": "2026-12-04T13:42:13+00:00",
    "tickers": [],
    "type": "fx",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "74bf078615c8",
-   "title": "Gold recoup some losses after U.S. jobs data shows unexpected employment decline",
-   "link": "https://www.investing.com/news/commodities-news/gold-holds-weekly-advance-as-crypto-selloff-revives-safehaven-demand-5065990",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-04T13:41:57+00:00",
-   "tickers": [],
-   "type": "markets",
    "sentiment": "negative",
    "tag_v": 2
   },
@@ -8760,253 +9002,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "fbe058ef9b81",
-   "title": "Vishay Intertechnology SiEH4800EW 80 V MOSFET Wins 2026 EE Awards Asia Product Award Taiwan for Best Discrete of the Year | VSH Stock News",
-   "link": "https://www.stocktitan.net/news/VSH/vishay-intertechnology-si-eh4800ew-80-v-mosfet-wins-2026-ee-awards-fw6olucqkopq.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-04T13:00:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "3daa084a25a8",
-   "title": "Kratos and Taiwan’s NCSIST Achieve Successful First Mighty Hornet IV Mission in Taiwan | KTOS Stock News",
-   "link": "https://www.stocktitan.net/news/KTOS/kratos-and-taiwan-s-ncsist-achieve-successful-first-mighty-hornet-iv-rx4rli25rg3z.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-04T13:00:00+00:00",
-   "tickers": [
-    "KTOS"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "ad292b0a08d4",
-   "title": "Winnebago Industries to Announce First Quarter Fiscal 2027 Financial Results on December 18, 2026 | WGO Stock News",
-   "link": "https://www.stocktitan.net/news/WGO/winnebago-industries-to-announce-first-quarter-fiscal-2027-financial-wlfb1cblhg0i.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-04T13:00:00+00:00",
-   "tickers": [],
-   "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "72252aba144e",
-   "title": "Etoiles Capital Group Co., Ltd. Announces Receipt of Delisting Notice from Nasdaq | EFTY Stock News",
-   "link": "https://www.stocktitan.net/news/EFTY/etoiles-capital-group-co-ltd-announces-receipt-of-delisting-notice-pdz0gvyu23kk.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-04T13:00:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "576ed6a3010b",
-   "title": "DarkIris Completes Mobile Game Asset Acquisition and Founder Investment, Advancing Dual-Business Strategy in Gaming and AI-Driven Film Production | DKI Stock News",
-   "link": "https://www.stocktitan.net/news/DKI/dark-iris-completes-mobile-game-asset-acquisition-and-founder-myq1ng2wdm02.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-04T13:00:00+00:00",
-   "tickers": [],
-   "type": "ma",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "64f1c06263ad",
-   "title": "UroGen Pharma Announces Inducement Grants Under Nasdaq Listing Rule 5635(c)(4) | URGN Stock News",
-   "link": "https://www.stocktitan.net/news/URGN/uro-gen-pharma-announces-inducement-grants-under-nasdaq-listing-rule-0ia6e5gsa83b.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-04T13:00:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "a236244a488d",
-   "title": "Revolution Medicines Announces Availability of RASONQUE® (daraxonrasib) in Germany and Austria, the First European Union Countries to Commercialize the Broad RAS-Targeted Medicine for Metastatic Pancreatic Cancer | RVMD Stock News",
-   "link": "https://www.stocktitan.net/news/RVMD/revolution-medicines-announces-availability-of-rasonque-daraxonrasib-91jh0ooroim5.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-04T13:00:00+00:00",
-   "tickers": [
-    "RVMD"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "0f67574711a3",
-   "title": "Taysha Gene Therapies Announces Inducement Grant Under Nasdaq Listing Rule 5635(c)(4) | TSHA Stock News",
-   "link": "https://www.stocktitan.net/news/TSHA/taysha-gene-therapies-announces-inducement-grant-under-nasdaq-r4omntlyseph.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-04T13:00:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "7711c9691b1b",
-   "title": "Smithfield Foods Awards $181,000 in Impact Grants | SFD Stock News",
-   "link": "https://www.stocktitan.net/news/SFD/smithfield-foods-awards-181-000-in-impact-0c87a7sjcyl5.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-04T13:00:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "e881906e22ee",
-   "title": "Global Indemnity Group, LLC Announces Quarterly Distribution | GBLI Stock News",
-   "link": "https://www.stocktitan.net/news/GBLI/global-indemnity-group-llc-announces-quarterly-xu6kuvkowuzm.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-04T13:00:00+00:00",
-   "tickers": [],
-   "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "60003fd71d92",
-   "title": "Why is Marvell Technology stock sliding today?",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-marvell-technology-stock-sliding-today-93CH-5067275",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-04T12:59:37+00:00",
-   "tickers": [
-    "MRVL"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "01585258fbf0",
-   "title": "Caliber Advances Hyatt Studios Phoenix / TSMC Corridor Development",
-   "link": "https://www.nasdaq.com/articles/caliber-advances-hyatt-studios-phoenix-tsmc-corridor-development",
-   "summary": "CaliberCos Inc. announced progress on its planned Hyatt Studios hotel located in the TSMC corridor of North Phoenix. Caliber HS TSMC HoldCo, LLC holds a 2.5-acre site for the project with no acquisition debt, having completed an all-cash purchase on July 29, 2026. Caliber plans t",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T12:58:40+00:00",
-   "tickers": [
-    "H",
-    "TSM"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "e3a7b88db1d0",
-   "title": "Itaú Unibanco Holding S.A. Announces Issuance of Perpetual Subordinated Financial Bills",
-   "link": "https://www.nasdaq.com/articles/itau-unibanco-holding-sa-announces-issuance-perpetual-subordinated-financial-bills",
-   "summary": "Ita&uacute; Unibanco Holding S.A. announced that it has issued Perpetual Subordinated Financial Bills in the total amount of BRL 1.9 billion, through negotiations with professional investors. The Financial Bills are perpetual in nature and may be repurchased as from 2032, subject",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T12:58:39+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "5ff826305f37",
-   "title": "RELX PLC Announces Share Buyback Programme",
-   "link": "https://www.nasdaq.com/articles/relx-plc-announces-share-buyback-programme",
-   "summary": "RELX PLC announced the completion of its share buyback programme for 2026, during which the Company purchased 87.9 million shares at a total cost of &pound;2.25 billion.",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T12:58:39+00:00",
-   "tickers": [],
-   "type": "dividend",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "5af2899d3936",
-   "title": "Philippine vice president testifies in her impeachment trial on charge of having unexplained wealth - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPczdMQ3g3Yk56NGVxSGZjd0NwaDhTZ2hoamZocUdYSVRVR09sX0c2cVMyeGRvRV93WUZJNm56RmpIRTZ1N2k4eHdNd2NwV0NzN3JTM252NVhhVGJoNE43YlpaZWt5RjE4ZllUVEdmbUhCRXFXSkJKeVhia0d0a1FjZ2hobnowRVVfR1pnR3oxN0tUc3BPMzFVNFVsLXZRN3NMZWVDQnNPYkJrQjlMTDRLT0xENVh0dDdk?oc=5",
-   "summary": "Philippine vice president testifies in her impeachment trial on charge of having unexplained wealth&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-04T12:57:00+00:00",
-   "tickers": [],
-   "type": "legal",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "472904dad824",
-   "title": "Futures Suggest That Wall Street Might Open Broadly Down",
-   "link": "https://www.nasdaq.com/articles/futures-suggest-wall-street-might-open-broadly-down",
-   "summary": "(RTTNews) - Asian shares finished mostly lower on Thursday, while European shares are trading broadly up. Initial signs from the U.S. Futures Index suggest that Wall Street might open broadly down on Friday.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T12:56:44+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "9672e2d75ed0",
-   "title": "Nio Is Now Profitable on an Adjusted Basis. Can That Hold?",
-   "link": "https://www.nasdaq.com/articles/nio-now-profitable-adjusted-basis-can-hold",
-   "summary": "Key PointsNio's adjusted net profit hit $125 million in the third quarter, up from less than $4 million in the second.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T12:55:47+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "positive",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9016,7 +9011,6 @@
   "BNDX": "Vanguard Total International Bond ETF",
   "KNX": "Knight-Swift Transportation Holdings",
   "VT": "Vanguard Total World Stock Index ETF",
-  "KTOS": "Kratos Defense & Security Solutions",
   "VEA": "Vanguard FTSE Developed Markets ETF",
   "BTC": "Grayscale Bitcoin Mini Trust (BTC)",
   "TSM": "Taiwan Semiconductor Manufacturing",
@@ -9026,6 +9020,7 @@
   "VONG": "Vanguard Russell 1000 Growth ETF",
   "IBM": "International Business Machines",
   "PEG": "Public Service Enterprise Group",
+  "PPA": "Invesco Aerospace & Defense ETF",
   "BMNR": "Bitmine Immersion Technologies",
   "GBTC": "Grayscale Bitcoin Trust (BTC)",
   "SCHD": "Schwab US Dividend Equity ETF",
@@ -9053,7 +9048,6 @@
   "EW": "Edwards Lifesciences",
   "JAZZ": "Jazz Pharmaceuticals",
   "MCHP": "Microchip Technology",
-  "RVMD": "Revolution Medicines",
   "VOO": "Vanguard S&P 500 ETF",
   "ABT": "Abbott Laboratories",
   "CAI": "Caris Life Sciences",
@@ -9116,7 +9110,6 @@
   "WFC": "Wells Fargo &",
   "MSTR": "MicroStrategy",
   "ASML": "ASML Holding",
-  "H": "Hyatt Hotels",
   "HRL": "Hormel Foods",
   "IDCC": "InterDigital",
   "IREN": "IREN Limited",
