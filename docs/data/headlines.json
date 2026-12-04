@@ -1,8 +1,24 @@
 {
- "generated": "2026-12-04T15:21:26.383287+00:00",
+ "generated": "2026-12-04T15:26:19.254964+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "09380ae694ab",
+   "title": "GameStop Announces Release Date for Third Quarter Fiscal 2026 Results | GME Stock News",
+   "link": "https://www.stocktitan.net/news/GME/game-stop-announces-release-date-for-third-quarter-fiscal-2026-1dqkfe27btfi.html",
+   "summary": "",
+   "source": "Stock Titan",
+   "category": "stocks",
+   "domain": "stocktitan.net",
+   "published": "2026-12-04T15:24:00+00:00",
+   "tickers": [
+    "GME"
+   ],
+   "type": "earnings",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "b5e9473b636b",
    "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
@@ -11,10 +27,41 @@
    "source": "CNBC Economy",
    "category": "macro",
    "domain": "cnbc.com",
-   "published": "2026-12-04T15:20:00+00:00",
+   "published": "2026-12-04T15:23:17+00:00",
    "tickers": [],
    "type": "macro",
    "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "c44b14fc9b6e",
+   "title": "S&P 500 falls after Nvidia shares drop, report of lackluster growth at OpenAI: Live updates",
+   "link": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+   "summary": "The S&amp;P 500 fell on Friday as pressure grew on artificial intelligence stocks.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-04T15:21:47+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "ddba099401f8",
+   "title": "DexCom, Abbott's Big Medicare Growth Opportunity Just Got Smaller",
+   "link": "https://www.benzinga.com/news/health-care/26/12/63874343/dexcom-abbotts-big-medicare-growth-opportunity-just-got-smaller",
+   "summary": "DexCom Inc. (NASDAQ:DXCM) and Abbott Laboratories (NYSE:ABT) stocks fell Thursday after federal officials proposed a narrower-than-expected Medicare coverage expansion for continuous glucose monitors. Draft Policy Restricts Patient Eligibility Bloomberg on Thursday reported that regional U.S. Medicare contractors recommended expanding coverage only to Type 2 diabetics who do not use insulin and miss target blood sugar levels. Patients also qualify by spending under 70% of 14 days in their target",
+   "source": "Benzinga",
+   "category": "stocks",
+   "domain": "benzinga.com",
+   "published": "2026-12-04T15:21:45+00:00",
+   "tickers": [
+    "ABT",
+    "DXCM"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -94,17 +141,19 @@
    "tag_v": 2
   },
   {
-   "id": "c44b14fc9b6e",
-   "title": "S&P 500 falls after Nvidia shares drop, report of lackluster growth at OpenAI: Live updates",
-   "link": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-   "summary": "The S&amp;P 500 fell on Friday as pressure grew on artificial intelligence stocks.",
-   "source": "CNBC Top",
+   "id": "6375e12b7c21",
+   "title": "Weyerhaeuser Completes Arkansas Divestiture, Executes $104 Mln Oklahoma Timberlands Deal",
+   "link": "https://www.nasdaq.com/articles/weyerhaeuser-completes-arkansas-divestiture-executes-104-mln-oklahoma-timberlands-deal",
+   "summary": "(RTTNews) - Friday, Weyerhaeuser Company (WY) announced that it has completed the divestiture of non-core timberlands in Arkansas, and executed an agreement to divest 70,000 acres of non-core timberlands in Oklahoma for $104 million.",
+   "source": "NASDAQ Markets",
    "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-04T15:11:06+00:00",
-   "tickers": [],
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T15:12:20+00:00",
+   "tickers": [
+    "WY"
+   ],
    "type": "markets",
-   "sentiment": "negative",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -116,6 +165,37 @@
    "category": "markets",
    "domain": "cnbc.com",
    "published": "2026-12-04T15:10:47+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "614c97b90489",
+   "title": "PayPal vs. Visa: Which Stock Is a Better Buy for 2027?",
+   "link": "https://www.nasdaq.com/articles/paypal-vs-visa-which-stock-better-buy-2027",
+   "summary": "Key PointsPayPal maintains a robust ecosystem of 439 million active accounts and is expanding its reach through merchant processing solutions.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T15:09:34+00:00",
+   "tickers": [
+    "PYPL",
+    "V"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "eca8ec43f155",
+   "title": "Anthropic Is Set to Join the Nasdaq-100. Here's What It Means for the Stock.",
+   "link": "https://www.nasdaq.com/articles/anthropic-set-join-nasdaq-100-heres-what-it-means-stock",
+   "summary": "Key PointsNasdaq says Anthropic will join the Nasdaq-100 before the market opens on Dec. 21.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T15:09:02+00:00",
    "tickers": [],
    "type": "markets",
    "sentiment": "neutral",
@@ -168,6 +248,40 @@
    ],
    "type": "stocks",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "bf7a271ddada",
+   "title": "Kimberly-Clark Is Down 32% From Its Peak. Here's How Much $10,000 Invested Pays in Dividends Now.",
+   "link": "https://www.nasdaq.com/articles/kimberly-clark-down-32-its-peak-heres-how-much-10000-invested-pays-dividends-now",
+   "summary": "Key PointsKimberly-Clark recently sold some its brands and acquired Kenvue.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T15:05:02+00:00",
+   "tickers": [
+    "KMB",
+    "KVUE"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "ac26f228e8db",
+   "title": "Archer Aviation To Cut Workforce By 20% In Post-Acquisition Realignment",
+   "link": "https://www.nasdaq.com/articles/archer-aviation-cut-workforce-20-post-acquisition-realignment",
+   "summary": "(RTTNews) - Archer Aviation Inc. (ACHR), on Friday disclosed plans to reduce approximately 20 percent of its combined workforce following the completion of its acquisition of three Boeing businesses.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T15:03:59+00:00",
+   "tickers": [
+    "ACHR",
+    "BA"
+   ],
+   "type": "ma",
+   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -722,6 +836,20 @@
    "tag_v": 2
   },
   {
+   "id": "51cfa517db9f",
+   "title": "Bogota, GSL Receive Regulatory Approvals For Merger",
+   "link": "https://www.nasdaq.com/articles/bogota-gsl-receive-regulatory-approvals-merger",
+   "summary": "(RTTNews) - Bank holding company Bogota Financial Corp. (BSBK) and GSL Savings Bank announced on Friday that they have received all regulatory approvals required for the merger of GSL into Bogota Savings Bank.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T14:45:35+00:00",
+   "tickers": [],
+   "type": "ma",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "e66f1012c6c1",
    "title": "Cardano Founder: Satoshi’s Bitcoin Will ‘Get Stolen,’ Maximalists Can ‘Go to Hell’",
    "link": "https://www.benzinga.com/crypto/cryptocurrency/26/12/63870227/cardano-founder-satoshis-bitcoin-will-get-stolen-maximalists-can-go-to-hell",
@@ -857,6 +985,20 @@
     "SNOW"
    ],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "b3f84f5ac41c",
+   "title": "Cheetah Mobile Returns To Profit In Q3, Despite 16% Drop In Revenue",
+   "link": "https://www.nasdaq.com/articles/cheetah-mobile-returns-profit-q3-despite-16-drop-revenue",
+   "summary": "(RTTNews) - Cheetah Mobile Inc. (CMCM), a Chinese internet and artificial intelligence services company, on Friday reported profit in its third quarter compared to a loss year ago, despite a significant drop in revenue. The company said the quarterly profit was primarily driven b",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T14:40:46+00:00",
+   "tickers": [],
+   "type": "earnings",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8803,139 +8945,6 @@
    "type": "stocks",
    "sentiment": "positive",
    "tag_v": 2
-  },
-  {
-   "id": "2c4a4e2f0faf",
-   "title": "Halfords Group PLC: Holdings in Company",
-   "link": "https://markets.businessinsider.com/news/stocks/halfords-group-plc-holdings-in-company-1036824498",
-   "summary": "&lt;table border=&quot;0&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot;&gt;&lt;tr&gt;&lt;td&gt; Halfords Group PLC (HFD) &lt;br/&gt; Halfords Group PLC: Holdings in Company &lt;br/&gt;&lt;br/&gt;04-Dec-2026 / 11:06 GMT/BST&lt;br/&gt;&lt;br/&gt;&lt;!-- sh_cad_1 --&gt; &lt;hr/&gt;&lt;div&gt;&lt;div&gt; &lt;p style=&quot;margin-top:0pt; margin-bottom:0pt; font-size:14pt&quot;&gt;&lt;span style=&quot;font-family:Arial; font-weight:bold&quot;&gt;&#160;&lt;!",
-   "source": "Markets Insider",
-   "category": "stocks",
-   "domain": "markets.businessinsider.com",
-   "published": "2026-12-04T11:06:13+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "a4b1cce88313",
-   "title": "In Nazareth, Jesus’ hometown, Christians prepare for Christmas and hope for a new Israeli government - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWjk1bVdpVUFvM2U3bDBnQk5wUDVvYWZRUjFnZHloaGw5S1hGNlRmenlIVmFlcFpxMnloM2NaWWVWSUxXZUJkenk1cG5JTGN1eFVPUHpQcnV5TWxDQ1FNTTY5dlpnT1dsVDRSRUR5N0NObWJPWUNyVXBWeGVYSi1ZUERDa3dsaFpnTjJoX01haTl2WDMzUFEtZmJfTU9TOVZLRG9ST2E3UmN1Q3EyM2hlQVgyTlNEeW9TVWc?oc=5",
-   "summary": "In Nazareth, Jesus’ hometown, Christians prepare for Christmas and hope for a new Israeli government&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-04T11:06:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "0fa1b3e5c56d",
-   "title": "VinFast’s VF 8 Makes a Case for Thinking Ten Christmases Ahead | VFS Stock News",
-   "link": "https://www.stocktitan.net/news/VFS/vin-fast-s-vf-8-makes-a-case-for-thinking-ten-christmases-p9001denkxak.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-04T11:05:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "e68a9a27743b",
-   "title": "As winter arrives, flooding in Gaza increases health risks for families living in tents - AP News",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOVgyb3NEZlRUaC1fbVpYMTFxd2pYQXJicFJIWms1cjNTNWtPMThaaENIWVM4QjlrYk5QbFF6RlpCdW40aUhQNHpBQkVUNVVraEZzVS1YVGxNRXZrbnMwY0xrM2pYdjBWNHhGOFBmakdKRS1sYml3OGMxQm5SanlHWGFCMlBUR01laEVubmpqYnEzWFUtUDRsbw?oc=5",
-   "summary": "As winter arrives, flooding in Gaza increases health risks for families living in tents&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-04T11:03:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "f219ec8e8842",
-   "title": "14 Top Press Releases from November",
-   "link": "https://www.prnewswire.com/news-releases/14-top-press-releases-from-november-302957618.html",
-   "summary": "Including seasonal items from Dutch Bros and Pizza Hut, acquisition news from Kimberly-Clark and Fox Corporation, and new research data from Lilly and Johnson & Johnson. Plus, a recap of November's trending topics, including Thanksgiving and Veterans Day. NEW YORK, Dec. 4, 2026...",
-   "source": "PR Newswire Fin",
-   "category": "press",
-   "domain": "prnewswire.com",
-   "published": "2026-12-04T11:02:00+00:00",
-   "tickers": [
-    "JNJ",
-    "KMB",
-    "BROS",
-    "YUM"
-   ],
-   "type": "press",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "e51169960195",
-   "title": "Exclusive-Chinese AI firms halt IPO plans after Shanghai party chief’s downfall, sources say",
-   "link": "https://www.investing.com/news/stock-market-news/exclusivechinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-5066705",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-04T11:00:55+00:00",
-   "tickers": [],
-   "type": "offering",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "94888c614c59",
-   "title": "Westlake 66 Wins Gold Award for Best Retail Project and Special Jury Award at 2026 MIPIM Asia Awards",
-   "link": "https://markets.businessinsider.com/news/stocks/westlake-66-wins-gold-award-for-best-retail-project-and-special-jury-award-at-2026-mipim-asia-awards-1036824497",
-   "summary": "&lt;table border=&quot;0&quot; cellpadding=&quot;0&quot; cellspacing=&quot;0&quot;&gt;&lt;tr&gt;&lt;td&gt; &lt;br/&gt; EQS Newswire / 04/12/2026 / 12:00 CET/CEST&lt;br/&gt;&lt;!-- sh_cad_1 --&gt; &lt;div&gt;&lt;h4&gt;&lt;i&gt;Blending Historic Context with Contemporary Living, Reshaping the City with Craftsmanship&lt;/i&gt;&lt;/h4&gt;&lt;br/&gt;HONG KONG SAR SHANGHAI, CHINA – &lt;a...",
-   "source": "Markets Insider",
-   "category": "stocks",
-   "domain": "markets.businessinsider.com",
-   "published": "2026-12-04T11:00:22+00:00",
-   "tickers": [
-    "WLK"
-   ],
-   "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "ddbd18a1a431",
-   "title": "With Jensen Huang Back, Should You Buy Nvidia Before 2027?",
-   "link": "https://www.nasdaq.com/articles/jensen-huang-back-should-you-buy-nvidia-2027",
-   "summary": "Key PointsNvidia's revenue more than doubled last quarter, and the business held up through its leadership shake-up.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T11:00:01+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "3fb7fd87c9de",
-   "title": "MOGU Announces Unaudited Financial Results for the Six Months Ended September 30, 2026 | MOGU Stock News",
-   "link": "https://www.stocktitan.net/news/MOGU/mogu-announces-unaudited-financial-results-for-the-six-months-ended-e2l95jduzd62.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-04T11:00:00+00:00",
-   "tickers": [],
-   "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8969,6 +8978,7 @@
   "EW": "Edwards Lifesciences",
   "RVMD": "Revolution Medicines",
   "VOO": "Vanguard S&P 500 ETF",
+  "ABT": "Abbott Laboratories",
   "CAI": "Caris Life Sciences",
   "DAR": "Darling Ingredients",
   "IP": "International Paper",
@@ -8982,7 +8992,6 @@
   "DD": "DuPont de Nemours",
   "DELL": "Dell Technologies",
   "GIL": "Gildan Activewear",
-  "JNJ": "Johnson & Johnson",
   "LITE": "Lumentum Holdings",
   "MU": "Micron Technology",
   "POWL": "Powell Industries",
@@ -9006,6 +9015,7 @@
   "CRML": "Critical Metals",
   "HBM": "Hudbay Minerals",
   "LMT": "Lockheed Martin",
+  "PYPL": "PayPal Holdings",
   "AMT": "American Tower",
   "CAG": "Conagra Brands",
   "GM": "General Motors",
@@ -9046,12 +9056,11 @@
   "DLTR": "Dollar Tree",
   "S": "SentinelOne",
   "ULTA": "Ulta Beauty",
-  "YUM": "Yum! Brands",
   "AAPL": "Apple Watch",
   "AMZN": "Whole Foods",
   "AZN": "AstraZeneca",
+  "BA": "The Boeing",
   "BN": "Brookfield",
-  "BROS": "Dutch Bros",
   "BX": "Blackstone",
   "CLSK": "CleanSpark",
   "CMS": "CMS Energy",
@@ -9075,10 +9084,10 @@
   "CE": "Celanese",
   "COHR": "Coherent",
   "DOCU": "DocuSign",
+  "GME": "GameStop",
   "GOOG": "Alphabet",
   "INOD": "Innodata",
   "NI": "NiSource",
-  "WLK": "Westlake",
   "AES": "The AES",
   "ENS": "EnerSys",
   "IVZ": "Invesco",
@@ -9096,6 +9105,7 @@
   "DXCM": "DexCom",
   "FISV": "Fiserv",
   "INSM": "Insmed",
+  "KVUE": "Kenvue",
   "NTRA": "Natera",
   "ORCL": "Oracle",
   "PATH": "UiPath",
