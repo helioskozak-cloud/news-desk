@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T05:36:15.765065+00:00",
+ "generated": "2026-12-04T05:41:30.972723+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -28,6 +28,22 @@
    "published": "2026-12-04T05:24:19+00:00",
    "tickers": [],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "bc15b8c41b5b",
+   "title": "This 1 Projection Could Be Why Micron Is the Best-Performing S&P 500 Stock of 2027",
+   "link": "https://www.nasdaq.com/articles/1-projection-could-be-why-micron-best-performing-sp-500-stock-2027",
+   "summary": "Key PointsMicron's management sees the memory chip shortage lasting.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T05:20:02+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -4273,6 +4289,20 @@
    "published": "2026-12-04T00:05:00+00:00",
    "tickers": [],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "c6fa569496bd",
+   "title": "250 years later, dedicated reenactors from all corners are the face of the American Revolution - AP News",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdTdmeGFPZHZ2MVlzcUV6OE9HbTUtc0J4cEdXeW1Tb2dkZkhoU3RCMVFDVWhDc3p6eTFoa3BYanpHSEdwSUgwR01jMjNNdGhFNmVQTFRZRTRVek1Xb1RwOEpYamVXZHZHdUluT091YlNMc2Vzby1tY0lDeURRQzZ5OW1jUHBvNzdwd25FOW1CeWl4Vmh4cHQ5eldoMERqYlZWMnROaldZeTNQMThZ?oc=5",
+   "summary": "250 years later, dedicated reenactors from all corners are the face of the American Revolution&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-04T00:05:00+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8845,39 +8875,6 @@
    "type": "dividend",
    "sentiment": "positive",
    "tag_v": 2
-  },
-  {
-   "id": "597522f4f3b6",
-   "title": "Encompass Health and NCH announce plans to build a 50-bed inpatient rehabilitation hospital in Naples, Florida",
-   "link": "https://www.prnewswire.com/news-releases/encompass-health-and-nch-announce-plans-to-build-a-50-bed-inpatient-rehabilitation-hospital-in-naples-florida-302957355.html",
-   "summary": "BIRMINGHAM, Ala. and NAPLES, Fla., Dec. 3, 2026 /PRNewswire/ -- Encompass Health Corp. (NYSE: EHC) and NCH today announced plans to build a freestanding, 50-bed inpatient rehabilitation hospital in South Naples, Florida. The new hospital will expand the organizations' existing partnership...",
-   "source": "PR Newswire All",
-   "category": "press",
-   "domain": "prnewswire.com",
-   "published": "2026-12-03T21:30:00+00:00",
-   "tickers": [
-    "EHC"
-   ],
-   "type": "press",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "2e4a13461283",
-   "title": "BD and Serve Robotics Explore the Future of Robotics in Pharmacy",
-   "link": "https://www.prnewswire.com/news-releases/bd-and-serve-robotics-explore-the-future-of-robotics-in-pharmacy-302957236.html",
-   "summary": "Future-looking demonstration at ASHP will engage pharmacy professionals in conversation about what's next for medication management FRANKLIN LAKES, N.J., Dec. 3, 2026 /PRNewswire/ -- BD (Becton, Dickinson and Company) (NYSE: BDX), a leading global medical technology company, and Diligent...",
-   "source": "PR Newswire All",
-   "category": "press",
-   "domain": "prnewswire.com",
-   "published": "2026-12-03T21:30:00+00:00",
-   "tickers": [
-    "BDX",
-    "SERV"
-   ],
-   "type": "press",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8916,6 +8913,7 @@
   "IDXX": "IDEXX Laboratories",
   "AUR": "Aurora Innovation",
   "HOOD": "Robinhood Markets",
+  "MU": "Micron Technology",
   "QUBT": "Quantum Computing",
   "RGTI": "Rigetti Computing",
   "BMO": "Bank of Montreal",
