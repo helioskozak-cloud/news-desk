@@ -1,8 +1,55 @@
 {
- "generated": "2026-12-04T14:46:35.985440+00:00",
+ "generated": "2026-12-04T14:51:39.614101+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "f638c0e306fc",
+   "title": "Why Is Micron Stock Falling Friday?",
+   "link": "https://www.benzinga.com/trading-ideas/movers/26/12/63870785/why-is-micron-stock-falling-friday-2",
+   "summary": "Micron Technology Inc. (NASDAQ:MU) stock fell in Friday&#8217;s premarket trading as memory and storage stocks faced pressure from concerns over OpenAI&#8216;s revenue growth, increased congressional scrutiny of NVIDIA Corp. (NASDAQ:NVDA) and profit-taking following Thursday&#8217;s rally. OpenAI Revenue Concerns According to a Wall Street Journal report published Thursday evening, OpenAI is falling short of its internal fourth-quarter revenue goals following a weak rollout of its GPT-6.2 model.",
+   "source": "Benzinga",
+   "category": "stocks",
+   "domain": "benzinga.com",
+   "published": "2026-12-04T14:50:06+00:00",
+   "tickers": [
+    "MU",
+    "NVDA"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "25597d63b5bc",
+   "title": "Goldman Sachs sees early signs of AI taking American jobs",
+   "link": "https://www.thestreet.com/employment/goldman-sachs-ai-jobs-hiring",
+   "summary": "A Wall Street research report shows which professions are feeling the effect of AI first.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-04T14:47:00+00:00",
+   "tickers": [
+    "GS"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "c44b14fc9b6e",
+   "title": "S&P 500 falls after Nvidia shares drop, report of lackluster growth at OpenAI: Live updates",
+   "link": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+   "summary": "The S&amp;P 500 fell on Friday as pressure grew on artificial intelligence stocks.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-04T14:46:42+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
   {
    "id": "e66f1012c6c1",
    "title": "Cardano Founder: Satoshi’s Bitcoin Will ‘Get Stolen,’ Maximalists Can ‘Go to Hell’",
@@ -31,20 +78,6 @@
    "tickers": [],
    "type": "stocks",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "c44b14fc9b6e",
-   "title": "S&P 500 falls after Nvidia shares drop, report of lackluster growth at OpenAI: Live updates",
-   "link": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-   "summary": "The S&amp;P 500 fell on Friday as pressure grew on artificial intelligence stocks.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-04T14:44:22+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -8897,38 +8930,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "4d618a0638a6",
-   "title": "Warren Buffett's Successor, Greg Abel, Has 27% of Berkshire Hathaway's $359 Billion Portfolio Invested in 3 Stocks Yielding at Least 41% Annually",
-   "link": "https://www.nasdaq.com/articles/warren-buffetts-successor-greg-abel-has-27-berkshire-hathaways-359-billion-portfolio",
-   "summary": "Key PointsThe now-late Warren Buffett retired at the end of last year, passing the oversight of Berkshire&rsquo;s $359 billion investment portfolio to Greg Abel.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T10:26:02+00:00",
-   "tickers": [
-    "BRK-A"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "1e62875a288d",
-   "title": "Dollar General stock rating reiterated by Telsey after Q3 earnings beat",
-   "link": "https://www.investing.com/news/analyst-ratings/dollar-general-stock-rating-reiterated-by-telsey-after-q3-earnings-beat-93CH-5066770",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-04T10:25:21+00:00",
-   "tickers": [
-    "DG"
-   ],
-   "type": "earnings",
-   "sentiment": "positive",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8950,6 +8951,7 @@
   "TD": "The Toronto-Dominion Bank",
   "APO": "Apollo Global Management",
   "ARR": "ARMOUR Residential REIT",
+  "GS": "The Goldman Sachs Group",
   "STRL": "Sterling Infrastructure",
   "AMD": "Advanced Micro Devices",
   "MDLZ": "Mondelez International",
@@ -8962,7 +8964,6 @@
   "DAR": "Darling Ingredients",
   "IP": "International Paper",
   "ROK": "Rockwell Automation",
-  "BRK-A": "Berkshire Hathaway",
   "GWRE": "Guidewire Software",
   "MFC": "Manulife Financial",
   "MRVL": "Marvell Technology",
@@ -8999,7 +9000,6 @@
   "LMT": "Lockheed Martin",
   "AMT": "American Tower",
   "CAG": "Conagra Brands",
-  "DG": "Dollar General",
   "GMED": "Globus Medical",
   "KMB": "Kimberly-Clark",
   "MS": "Morgan Stanley",
