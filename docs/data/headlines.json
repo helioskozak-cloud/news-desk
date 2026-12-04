@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T10:46:31.616477+00:00",
+ "generated": "2026-12-04T10:51:09.536423+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -17,6 +17,25 @@
    ],
    "type": "stocks",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "1f41a943dce6",
+   "title": "Goldman Buys the Micron Dip, Cools on Seagate's Rally",
+   "link": "https://www.benzinga.com/markets/tech/26/12/63863494/goldman-buys-the-micron-dip-cools-on-seagates-rally",
+   "summary": "Goldman Sachs has reshuffled its semiconductor ratings in a single note. It upgraded Micron Technology Inc. (NASDAQ:MU), MKS Inc. (NASDAQ:MKSI) and Texas Instruments Inc. (NASDAQ:TXN).It downgraded Seagate Technology Holdings plc (NASDAQ:STX), NXP Semiconductors N.V. (NASDAQ:NXPI), ON Semiconductor Corporation (NASDAQ:ON) and Camtek Ltd. (NASDAQ:CAMT).Still, Goldman is shifting allocations within the sector, not pulling away from it, and maintains an upward view on the datacenter buildout.&nbsp;",
+   "source": "Benzinga",
+   "category": "stocks",
+   "domain": "benzinga.com",
+   "published": "2026-12-04T10:43:29+00:00",
+   "tickers": [
+    "MU",
+    "STX",
+    "TXN",
+    "NXPI"
+   ],
+   "type": "stocks",
+   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -8804,20 +8823,6 @@
    "type": "markets",
    "sentiment": "positive",
    "tag_v": 2
-  },
-  {
-   "id": "1acd2b878a54",
-   "title": "Little Movement Expected For Malaysia Stock Market",
-   "link": "https://www.nasdaq.com/articles/little-movement-expected-malaysia-stock-market-1",
-   "summary": "(RTTNews) - The Malaysia stock market has moved lower in three straight sessions, falling almost 15 points or 0.9 percent in that span. The Kuala Lumpur Composite Index now sits just beneath the 1,600-point plateau and it's likely to remain in that neighborhood again on Friday.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-03T23:34:03+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8831,6 +8836,7 @@
   "MLTX": "MoonLake Immunotherapeutics",
   "PFSI": "PennyMac Financial Services",
   "QQQ": "Invesco QQQ Trust, Series 1",
+  "STX": "Seagate Technology Holdings",
   "ASM": "Avino Silver & Gold Mines",
   "ICE": "Intercontinental Exchange",
   "JEF": "Jefferies Financial Group",
@@ -8852,11 +8858,13 @@
   "BRK-A": "Berkshire Hathaway",
   "GWRE": "Guidewire Software",
   "IDXX": "IDEXX Laboratories",
+  "NXPI": "NXP Semiconductors",
   "SCHW": "The Charles Schwab",
   "RBLX": "Roblox Corporation",
   "AUR": "Aurora Innovation",
   "MU": "Micron Technology",
   "QUBT": "Quantum Computing",
+  "TXN": "Texas Instruments",
   "BMO": "Bank of Montreal",
   "JPM": "JPMorgan Chase &",
   "LOW": "Lowe's Companies",
