@@ -1,8 +1,36 @@
 {
- "generated": "2026-12-05T02:31:37.044630+00:00",
+ "generated": "2026-12-05T02:36:31.228729+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "eb54d267cc04",
+   "title": "Huang transcript shows Nvidia CEO unaware of key company details: Live updates",
+   "link": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html",
+   "summary": "Follow live updates on the release of the transcript of Nvidia CEO Jensen Huang's closed-door House testimony.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-05T02:34:50+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "645644490ed2",
+   "title": "NeOnc Technologies Holdings, Inc. (Nasdaq: NTHI) Issues Letter to Shareholders | NTHI Stock News",
+   "link": "https://www.stocktitan.net/news/NTHI/ne-onc-technologies-holdings-inc-nasdaq-nthi-issues-letter-to-ijll09j91wht.html",
+   "summary": "",
+   "source": "Stock Titan",
+   "category": "stocks",
+   "domain": "stocktitan.net",
+   "published": "2026-12-05T02:33:00+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "8993daf54e4b",
    "title": "Amazon's $38 3-piece scalloped quilt set has a vintage-style patchwork design",
@@ -36,16 +64,16 @@
    "tag_v": 2
   },
   {
-   "id": "eb54d267cc04",
-   "title": "Huang transcript shows Nvidia CEO unaware of key company details: Live updates",
-   "link": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html",
-   "summary": "Follow live updates on the release of the transcript of Nvidia CEO Jensen Huang's closed-door House testimony.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-05T02:20:47+00:00",
+   "id": "31035e5e421f",
+   "title": "Bitcoin Well Announces Cyber Security Incident | BCNWF Stock News",
+   "link": "https://www.stocktitan.net/news/BCNWF/bitcoin-well-announces-cyber-security-rh9p06u2dxj5.html",
+   "summary": "",
+   "source": "Stock Titan",
+   "category": "stocks",
+   "domain": "stocktitan.net",
+   "published": "2026-12-05T02:30:00+00:00",
    "tickers": [],
-   "type": "markets",
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -1981,14 +2009,16 @@
   },
   {
    "id": "b28103504b31",
-   "title": "64-year-old hardware chain closes locations, 18 stores remain",
+   "title": "64-year-old hardware chain closes location near Home Depot store",
    "link": "https://www.thestreet.com/retail/busy-beaver-hardware-chain-closes-location-18-stores-remain",
    "summary": "Busy Beaver's Crafton hardware store in Pittsburgh is closing after operating for 30 years.",
    "source": "TheStreet",
    "category": "stocks",
    "domain": "thestreet.com",
    "published": "2026-12-05T00:13:00+00:00",
-   "tickers": [],
+   "tickers": [
+    "HD"
+   ],
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
@@ -8836,36 +8866,6 @@
    "type": "dividend",
    "sentiment": "positive",
    "tag_v": 2
-  },
-  {
-   "id": "277995264fe9",
-   "title": "Bitcoin tumbles below $50,000 as AI advances spread anxiety about the security of cryptocurrencies - AP News",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTG9TVTZCeXpiMG1Scm5xMUdzOWZmRndHWXVDRmc5cVpaTGJnUFc5QXlJbWszemxhaTYxVUlCTWdGVjJNbmx3NHVVZE5ZemF4SGhnV0RyMDdBWGgzVDc2bkdGcUQweUFkX1d6MnNOWkZfNlRuWlhUZHVfV2tndkg3V0xOcGJqVVQ4LXV6Q1plSU5Fa1FCZEE?oc=5",
-   "summary": "Bitcoin tumbles below $50,000 as AI advances spread anxiety about the security of cryptocurrencies&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-04T19:49:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "f9c40e105c07",
-   "title": "Bitcoin falls below $50,000 as NSA quantum computing warning rattles crypto markets",
-   "link": "https://www.foxbusiness.com/markets/bitcoin-falls-below-50000-nsa-quantum-computing-warning-rattles-crypto-markets",
-   "summary": "Bitcoin slid below $50,000 for the first time since August 2024 after the NSA warned operators to move encryption to post-quantum cryptography standards.",
-   "source": "Fox Business",
-   "category": "markets",
-   "domain": "foxbusiness.com",
-   "published": "2026-12-04T19:48:56+00:00",
-   "tickers": [
-    "NSA"
-   ],
-   "type": "markets",
-   "sentiment": "negative",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8937,6 +8937,7 @@
   "LNG": "Cheniere Energy",
   "TXRH": "Texas Roadhouse",
   "B": "Barrick Mining",
+  "HD": "The Home Depot",
   "META": "Meta Platforms",
   "MS": "Morgan Stanley",
   "USAR": "USA Rare Earth",
