@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T11:56:36.392687+00:00",
+ "generated": "2026-12-05T12:01:33.743022+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -1274,6 +1274,20 @@
    "tag_v": 2
   },
   {
+   "id": "43fb24329651",
+   "title": "Russia pummels Kyiv with ballistic missiles, killing 2 and wounding 17 - AP News",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWFlNMTZDUlVhU0RwS0NoVFhRaWt0VW12dXhfVk91ZHd4eE5xN2xkUFBiMU8tdFdzME4xRVkwMFp1M1E1bzM5aTBzOTJ4UHNUUW90bHM3YU52dDZ0Ympma2Rvc1l3Qk1LWjZLQUQ3UDI0MXU2b2FMa1g5M3VrTGYtOEx4TElzWUlfeFV1ak5kTGIyV0dQd280T2xROHVTUHo0MUk4MA?oc=5",
+   "summary": "Russia pummels Kyiv with ballistic missiles, killing 2 and wounding 17&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-05T08:26:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "18f1d6c78c28",
    "title": "Lucid’s Gross Margin Improved. But Here’s What That Number Didn’t Tell You.",
    "link": "https://www.nasdaq.com/articles/lucids-gross-margin-improved-heres-what-number-didnt-tell-you",
@@ -1811,6 +1825,25 @@
    "published": "2026-12-05T06:00:00+00:00",
    "tickers": [
     "WMT"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "597919880fb1",
+   "title": "MarketBeat Week In Review - Nov. 30 - Dec. 4",
+   "link": "https://www.marketbeat.com/articles/marketbeat-week-in-review-nov-30-dec-4/",
+   "summary": "Warren Buffett's death, NVIDIA's congressional testimony, a weak jobs report ahead of the Fed meeting, and MarketBeat analysts' latest coverage of stocks like Snowflake, Kroger, Broadcom, and Berkshire Hathaway.",
+   "source": "MarketBeat",
+   "category": "stocks",
+   "domain": "marketbeat.com",
+   "published": "2026-12-05T06:00:00+00:00",
+   "tickers": [
+    "BRK-A",
+    "SNOW",
+    "AVGO",
+    "NVDA"
    ],
    "type": "stocks",
    "sentiment": "neutral",
@@ -8816,38 +8849,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "62114271c46e",
-   "title": "TPG Mortgage Investment Trust, Inc. Announces Fourth Quarter 2026 Common Dividend of $0.24 Per Share",
-   "link": "http://www.businesswire.com/news/home/20261204613185/en/TPG-Mortgage-Investment-Trust-Inc.-Announces-Fourth-Quarter-2026-Common-Dividend-of-0.24-Per-Share/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
-   "summary": "NEW YORK--(BUSINESS WIRE)--TPG Mortgage Investment Trust, Inc. (NYSE: MITT) (the “Company” or “MITT”) announced that its Board of Directors has declared a fourth quarter dividend of $0.24 per common share, payable in cash on January 29, 2027 to stockholders of record as of December 15, 2026. The amount of the dividend is subject to proration in accordance with the terms of the previously announced merger agreement with Cherry Hill Mortgage Investment Corporation (“CHMI”) if the proposed merger c",
-   "source": "BusinessWire",
-   "category": "press",
-   "domain": "businesswire.com",
-   "published": "2026-12-04T21:30:00+00:00",
-   "tickers": [
-    "TPG"
-   ],
-   "type": "dividend",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "ab0a182426b5",
-   "title": "LSEB Creative Corp. Increases Board Size and Appoints Two New Directors",
-   "link": "https://www.nasdaq.com/articles/lseb-creative-corp-increases-board-size-and-appoints-two-new-directors",
-   "summary": "On November 30, 2026, the Board of Directors of LSEB Creative Corp. increased its size from two to five directors and elected Wayne William Seybold and Charles Frank Sills as directors to fill two of the resulting vacancies, effective immediately. Lauren Bentley and Jordan Starkm",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T21:29:52+00:00",
-   "tickers": [
-    "BSY"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8908,7 +8909,6 @@
   "ARES": "Ares Management",
   "AXON": "Axon Enterprise",
   "BAC": "Bank of America",
-  "BSY": "Bentley Systems",
   "LNG": "Cheniere Energy",
   "TXRH": "Texas Roadhouse",
   "B": "Barrick Mining",
@@ -8964,6 +8964,7 @@
   "CME": "CME Group",
   "CRWV": "CoreWeave",
   "NXT": "Nextpower",
+  "SNOW": "Snowflake",
   "TEAM": "Atlassian",
   "ADBE": "Photoshop",
   "AVGO": "Broadcom",
