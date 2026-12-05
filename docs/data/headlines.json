@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T00:11:38.049453+00:00",
+ "generated": "2026-12-05T00:16:14.781712+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -11,9 +11,39 @@
    "source": "CNBC Top",
    "category": "markets",
    "domain": "cnbc.com",
-   "published": "2026-12-05T00:08:51+00:00",
+   "published": "2026-12-05T00:14:08+00:00",
    "tickers": [],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "b28103504b31",
+   "title": "64-year-old hardware chain closes locations, 18 stores remain",
+   "link": "https://www.thestreet.com/retail/busy-beaver-hardware-chain-closes-location-18-stores-remain",
+   "summary": "Busy Beaver's Crafton hardware store in Pittsburgh is closing after operating for 30 years.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-05T00:13:00+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "8d2464246011",
+   "title": "La gira nacional Kwanza Jones' Culture In Motion™ culminará en el Apollo Homecoming el 19 de diciembre.",
+   "link": "https://www.prnewswire.com/news-releases/la-gira-nacional-kwanza-jones-culture-in-motion-tm-culminara-en-el-apollo-homecoming-el-19-de-diciembre--811491175.html",
+   "summary": "Con el respaldo de una inversión multimillonaria de la Kwanza Jones & José E. Feliciano Initiative, Culture In Motion impulsa el legado de The Apollo más allá de Harlem, al tiempo que celebra a las comunidades que ayudaron a darle forma y amplía las oportunidades para la expresión...",
+   "source": "PR Newswire All",
+   "category": "press",
+   "domain": "prnewswire.com",
+   "published": "2026-12-05T00:07:00+00:00",
+   "tickers": [
+    "APO"
+   ],
+   "type": "press",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -133,37 +163,6 @@
    "tag_v": 2
   },
   {
-   "id": "911eeae7a321",
-   "title": "Corn Feeling Midday Pressure on Friday",
-   "link": "https://www.nasdaq.com/articles/corn-feeling-midday-pressure-friday",
-   "summary": "Corn futures are trading with midday weakness on Friday, down 3 to 5 cents so far on the session. There were 110 delivery notices against December overnight. The CmdtyView national average Cash Corn price is down 6 cents at $4.20 1/2. Export Sales data now shows the total corn export...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T23:59:44+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "2b06beb2e240",
-   "title": "Stocks End Sharply Lower on Tech Worries and Weak US Payrolls",
-   "link": "https://www.nasdaq.com/articles/stocks-end-sharply-lower-tech-worries-and-weak-us-payrolls",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) closed down -1.47% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.77%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -2.59%. December E-mini S&amp;P futures (ESZ26 ) fell -1.56%, and December E-mini Nasdaq futures...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T23:59:44+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "type": "stocks",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
    "id": "3b56371fba3f",
    "title": "Virtu Financial, Inc. Appoints Roselyn Bar as Class II Director",
    "link": "https://www.nasdaq.com/articles/virtu-financial-inc-appoints-roselyn-bar-class-ii-director",
@@ -192,22 +191,6 @@
    "tag_v": 2
   },
   {
-   "id": "d47ca1f99418",
-   "title": "Cocoa Prices Climb on Ivory Coast Weather Woes",
-   "link": "https://www.nasdaq.com/articles/cocoa-prices-climb-ivory-coast-weather-woes",
-   "summary": "March ICE NY cocoa (CCH27 ) closed up +105 (+1.96%) on Friday, and March ICE London cocoa #7 (CAH27 ) closed up +90 (+2.07%). Cocoa prices finished higher on Friday, with London cocoa posting a 5-week high. Ivory Coast crop concerns and below-average cocoa shipments are underpinning cocoa prices. Ivory...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T23:55:47+00:00",
-   "tickers": [
-    "ICE"
-   ],
-   "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
    "id": "d86972c261c9",
    "title": "Sugar Prices Slip as Supply Concerns Ease",
    "link": "https://www.nasdaq.com/articles/sugar-prices-slip-supply-concerns-ease",
@@ -218,23 +201,6 @@
    "published": "2026-12-04T23:55:47+00:00",
    "tickers": [
     "ICE"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "36dad6c0fe52",
-   "title": "Stocks Retreat on Concerns Over Profitability of the AI Trade",
-   "link": "https://www.nasdaq.com/articles/stocks-retreat-concerns-over-profitability-ai-trade",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) is down -1.06% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.08%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -1.90%. December E-mini S&amp;P futures (ESZ26 ) are down -0.90%, and December E-mini Nasdaq futures...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T23:55:46+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
    ],
    "type": "stocks",
    "sentiment": "neutral",
@@ -308,6 +274,37 @@
    "tickers": [],
    "type": "dividend",
    "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "911eeae7a321",
+   "title": "Corn Feeling Midday Pressure on Friday",
+   "link": "https://www.nasdaq.com/articles/corn-feeling-midday-pressure-friday",
+   "summary": "Corn futures are trading with midday weakness on Friday, down 3 to 5 cents so far on the session. There were 110 delivery notices against December overnight. The CmdtyView national average Cash Corn price is down 6 cents at $4.20 1/2. Export Sales data now shows the total corn export...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T23:49:52+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "36dad6c0fe52",
+   "title": "Stocks Retreat on Concerns Over Profitability of the AI Trade",
+   "link": "https://www.nasdaq.com/articles/stocks-retreat-concerns-over-profitability-ai-trade",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) is down -1.06% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.08%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -1.90%. December E-mini S&amp;P futures (ESZ26 ) are down -0.90%, and December E-mini Nasdaq futures...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T23:49:52+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -496,6 +493,23 @@
    ],
    "type": "stocks",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "2b06beb2e240",
+   "title": "Stocks End Sharply Lower on Tech Worries and Weak US Payrolls",
+   "link": "https://www.nasdaq.com/articles/stocks-end-sharply-lower-tech-worries-and-weak-us-payrolls",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) closed down -1.47% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.77%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -2.59%. December E-mini S&amp;P futures (ESZ26 ) fell -1.56%, and December E-mini Nasdaq futures...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T23:36:42+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
+   "type": "stocks",
+   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -1094,6 +1108,22 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "d47ca1f99418",
+   "title": "Cocoa Prices Climb on Ivory Coast Weather Woes",
+   "link": "https://www.nasdaq.com/articles/cocoa-prices-climb-ivory-coast-weather-woes",
+   "summary": "March ICE NY cocoa (CCH27 ) closed up +105 (+1.96%) on Friday, and March ICE London cocoa #7 (CAH27 ) closed up +90 (+2.07%). Cocoa prices finished higher on Friday, with London cocoa posting a 5-week high. Ivory Coast crop concerns and below-average cocoa shipments are underpinning cocoa prices. Ivory...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-04T23:00:51+00:00",
+   "tickers": [
+    "ICE"
+   ],
+   "type": "stocks",
+   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -2642,6 +2672,20 @@
    "published": "2026-12-04T22:00:00+00:00",
    "tickers": [],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "d5cf452de6e5",
+   "title": "Flu is surging across the US, fueled by shopping and holiday gatherings - AP News",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xeWdlR2c0Vm9mRENPQzZURC1uQWFVcm43QWdQYWJvVnZZNWxodjZPcUIzOVhVc0lEd21Db0JDNE5EVWtfMktfVHk0eHFQSXVUeXhiallSbS1jb0dsS3VwNkFPTWtkZEN4Mk54QTg3dGxSZnZKbXE2Z0ZRMG9KdlU?oc=5",
+   "summary": "Flu is surging across the US, fueled by shopping and holiday gatherings&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-04T22:00:00+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -5723,20 +5767,6 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "d5cf452de6e5",
-   "title": "Flu is surging across the US, fueled by shopping and holiday gatherings - AP News",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xeWdlR2c0Vm9mRENPQzZURC1uQWFVcm43QWdQYWJvVnZZNWxodjZPcUIzOVhVc0lEd21Db0JDNE5EVWtfMktfVHk0eHFQSXVUeXhiallSbS1jb0dsS3VwNkFPTWtkZEN4Mk54QTg3dGxSZnZKbXE2Z0ZRMG9KdlU?oc=5",
-   "summary": "Flu is surging across the US, fueled by shopping and holiday gatherings&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-04T20:33:34+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -8824,38 +8854,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "1b0c348426eb",
-   "title": "Why Applied Digital Stock Is Down Today",
-   "link": "https://www.nasdaq.com/articles/why-applied-digital-stock-down-today",
-   "summary": "Key PointsApplied Digital stock is falling with other AI infrastructure names after The Wall Street Journal reported that OpenAI's revenue stalled around $50 billion.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T18:25:02+00:00",
-   "tickers": [
-    "APLD"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "29f6b98fbc97",
-   "title": "Is AMD Stock a Buy Right Now?",
-   "link": "https://www.nasdaq.com/articles/amd-stock-buy-right-now",
-   "summary": "Key PointsAMD's guidance points to substantial revenue acceleration as the AI boom continues.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T18:25:02+00:00",
-   "tickers": [
-    "AMD"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8874,6 +8872,7 @@
   "FCNCA": "First Citizens BancShares",
   "ICE": "Intercontinental Exchange",
   "JEF": "Jefferies Financial Group",
+  "APO": "Apollo Global Management",
   "SITE": "SiteOne Landscape Supply",
   "ARR": "ARMOUR Residential REIT",
   "GS": "The Goldman Sachs Group",
@@ -8908,7 +8907,6 @@
   "WEC": "WEC Energy Group",
   "GE": "General Electric",
   "MARA": "Marathon Digital",
-  "APLD": "Applied Digital",
   "ASTS": "AST SpaceMobile",
   "BSY": "Bentley Systems",
   "CALM": "Cal-Maine Foods",
