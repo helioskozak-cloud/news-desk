@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-05T00:21:34.440836+00:00",
+ "generated": "2026-12-05T00:26:33.451106+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "eb54d267cc04",
+   "title": "Jensen Huang testimony live updates: Nvidia CEO's House transcript released",
+   "link": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html",
+   "summary": "Follow live updates on the release of the transcript of Nvidia CEO Jensen Huang's closed-door House testimony.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-05T00:24:38+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "baa51b338030",
    "title": "Troilus Announces Annual & Special Meeting Results | CHXMF Stock News",
@@ -14,20 +28,6 @@
    "published": "2026-12-05T00:18:00+00:00",
    "tickers": [],
    "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "eb54d267cc04",
-   "title": "Jensen Huang testimony live updates: Nvidia CEO's House transcript released",
-   "link": "https://www.cnbc.com/2026/12/04/jensen-huang-testimony-transcript-live-updates.html",
-   "summary": "Follow live updates on the release of the transcript of Nvidia CEO Jensen Huang's closed-door House testimony.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-05T00:15:34+00:00",
-   "tickers": [],
-   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -228,6 +228,23 @@
     "UBS"
    ],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "bcff4d109722",
+   "title": "Coca-Cola Has Beaten PepsiCo by About 37 Points in 2026. Here's the One I Think Is the Better Buy Now.",
+   "link": "https://www.nasdaq.com/articles/coca-cola-has-beaten-pepsico-about-37-points-2026-heres-one-i-think-better-buy-now",
+   "summary": "Key PointsCoca-Cola's organic revenue rose 7% in the third quarter, faster than its rate for all of 2025.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-05T00:01:02+00:00",
+   "tickers": [
+    "KO",
+    "PEP"
+   ],
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -1790,6 +1807,20 @@
    ],
    "type": "markets",
    "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "db8490131efa",
+   "title": "Former Homeland Security Secretary Kristi Noem’s divorce from husband of 34 years is finalized - AP News",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ0lMWGN2cExJQUxXb2lxWHE0RThpbmJMckVmV0g2VlVqcWVtQk1URlRRY2NPMHdaZmw3NktFZG9YaDdndjNSZFFESG01alhsc3R5ZTFqNngwaDRGNnNOdUVGMlhHOTNUYkxUTU9nVTR3WVdTaUJ1dGJWZkhJZ3FEOUNuVlZhSEtCdUQwVUNnUm9kZnk2LWxPdlZYTGhmWG9XdDhaV0hOUnRTZlVsYjUw?oc=5",
+   "summary": "Former Homeland Security Secretary Kristi Noem’s divorce from husband of 34 years is finalized&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-04T22:33:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -8828,36 +8859,6 @@
    "type": "ma",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "e0ab05f2e94c",
-   "title": "Evolus: 3 Key Takeaways for Long-Term Investors",
-   "link": "https://www.nasdaq.com/articles/evolus-3-key-takeaways-long-term-investors",
-   "summary": "Key PointsEvolus delivered $78 million in third-quarter revenue, up 13% year-over-year.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T18:29:09+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "19e2a9c54c04",
-   "title": "Micron Looks Cheap. Here's What the Low P/E Misses.",
-   "link": "https://www.nasdaq.com/articles/micron-looks-cheap-heres-what-low-p-e-misses",
-   "summary": "Key PointsMicron had a record-setting fiscal 2026 and is trading at a single-digit forward P/E ratio.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T18:28:27+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "type": "markets",
-   "sentiment": "negative",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8927,6 +8928,7 @@
   "USAR": "USA Rare Earth",
   "EG": "Everest Group",
   "ELF": "e.l.f. Beauty",
+  "KO": "The Coca-Cola",
   "LAD": "Lithia Motors",
   "O": "Realty Income",
   "SMR": "NuScale Power",
@@ -8993,6 +8995,7 @@
   "MRNA": "Moderna",
   "NEM": "Newmont",
   "PAYX": "Paychex",
+  "PEP": "PepsiCo",
   "SNDK": "Sandisk",
   "WMT": "Walmart",
   "SPY": "SPY ETF",
