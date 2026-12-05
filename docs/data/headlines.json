@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T00:01:10.157914+00:00",
+ "generated": "2026-12-05T00:06:37.492292+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -11,9 +11,40 @@
    "source": "CNBC Top",
    "category": "markets",
    "domain": "cnbc.com",
-   "published": "2026-12-04T23:59:45+00:00",
+   "published": "2026-12-05T00:03:02+00:00",
    "tickers": [],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "e72f1e031c11",
+   "title": "UBS doubles down on Berkshire Hathaway after Buffett's death",
+   "link": "https://www.thestreet.com/investing/ubs-doubles-down-on-berkshire-hathaway-after-buffetts-death",
+   "summary": "UBS still sees upside in Berkshire stock after Buffett's death. A quiet change in how Berkshire buys back its own shares could matter more.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-05T00:03:00+00:00",
+   "tickers": [
+    "BRK-A",
+    "UBS"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "25497663d6f5",
+   "title": "Argentina Metals Announces Closing of Second Tranche of Private Placement | VLLCF Stock News",
+   "link": "https://www.stocktitan.net/news/VLLCF/argentina-metals-announces-closing-of-second-tranche-of-private-p3y22cuazp96.html",
+   "summary": "",
+   "source": "Stock Titan",
+   "category": "stocks",
+   "domain": "stocktitan.net",
+   "published": "2026-12-05T00:00:00+00:00",
+   "tickers": [],
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8838,36 +8869,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "3248ee029985",
-   "title": "US farm income drops nearly 15% despite surging government payments",
-   "link": "https://www.investing.com/news/economic-indicators/us-farm-income-drops-nearly-15-despite-surging-government-payments-5067840",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-04T18:18:26+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "1bc3e5396598",
-   "title": "Why is Palantir stock sliding today?",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-palantir-stock-sliding-today-93CH-5067839",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-04T18:16:23+00:00",
-   "tickers": [
-    "PLTR"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8894,7 +8895,6 @@
   "CPRI": "Capri Holdings Limited",
   "LHX": "L3Harris Technologies",
   "NTLA": "Intellia Therapeutics",
-  "PLTR": "Palantir Technologies",
   "EGP": "EastGroup Properties",
   "PTEN": "Patterson-UTI Energy",
   "SMCI": "Super Micro Computer",
@@ -8955,6 +8955,7 @@
   "TM": "Toyota Motor",
   "TTAN": "ServiceTitan",
   "UAA": "Under Armour",
+  "UBS": "UBS Group AG",
   "TSLA": "Supercharger",
   "NVDA": "Grace Hopper",
   "ARM": "Arm Holdings",
