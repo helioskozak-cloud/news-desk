@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-05T15:41:11.618615+00:00",
+ "generated": "2026-12-05T15:46:35.970867+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "012dc210742d",
+   "title": "Columbia's $69 fleece jacket is 40% off in 17 colors",
+   "link": "https://www.thestreet.com/deals/womens-benton-springs-full-zip-fleece-jacket-columbia-sale",
+   "summary": "Stay warm all winter long with this cozy jacket.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-05T15:45:00+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "95fef15a196f",
    "title": "SHAREHOLDER ALERT: The M&A Class Action Firm Announces An Investigation of Texas Pacific Land Corporation (NYSE: TPL)",
@@ -31,6 +45,20 @@
    "tickers": [
     "FDX"
    ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "705a75228e41",
+   "title": "Militants kill 5 at Barrick’s military-guarded Pakistan gold mine, foreign hostages held, 950 rescued",
+   "link": "https://www.investing.com/news/stock-market-news/militants-take-hostages-at-barrick-mining-project-in-pakistan-5068269",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-05T15:30:20+00:00",
+   "tickers": [],
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
@@ -1507,20 +1535,6 @@
    "published": "2026-12-05T11:56:02+00:00",
    "tickers": [],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "705a75228e41",
-   "title": "Militants kill 5 at Barrick’s Pakistan gold mine, foreign hostages held, 950 rescued",
-   "link": "https://www.investing.com/news/stock-market-news/militants-take-hostages-at-barrick-mining-project-in-pakistan-5068269",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-05T11:54:34+00:00",
-   "tickers": [],
-   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8835,22 +8849,6 @@
    "type": "earnings",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "5abd6b1da32e",
-   "title": "OpenAI Is Missing Its Growth Target. That Could Be Terrible News for Oracle Stock.",
-   "link": "https://www.nasdaq.com/articles/openai-missing-its-growth-target-could-be-terrible-news-oracle-stock",
-   "summary": "Key PointsOracle stock fell Friday to its lowest level in more than three years after The Wall Street Journal reported that OpenAI finished November at about $50 billion in annualized revenue, close to 20% short of its internal outlook for the quarter.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T22:19:02+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8993,7 +8991,6 @@
   "HUM": "Humana",
   "LEN": "Lennar",
   "M": "Macy's",
-  "ORCL": "Oracle",
   "PATH": "UiPath",
   "PCAR": "PACCAR",
   "SITM": "SiTime",
