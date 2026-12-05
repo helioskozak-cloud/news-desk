@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-05T16:46:26.221278+00:00",
+ "generated": "2026-12-05T16:51:08.800751+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "f799d3212394",
+   "title": "1950s fast-food icon keeps shutting down restaurants",
+   "link": "https://www.thestreet.com/restaurants/sonic-drivein-chain-keeps-closing-locations",
+   "summary": "Sonic Drive-In has been closing locations all year, and the fix may be something the chain can't bring itself to do.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-05T16:49:06+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "03b2d1e1f16b",
+   "title": "Michael Burry sends a strong signal to Oracle stock investors",
+   "link": "https://www.thestreet.com/investing/stocks/michael-burry-sends-a-strong-signal-to-oracle-stock-investors",
+   "summary": "Michael Burry is revisiting some of the biggest bets in the stock market, and Oracle appears to have given him reason to reconsider.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-05T16:47:00+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "type": "stocks",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
   {
    "id": "6c5e304eecf8",
    "title": "Fidelity challenges a common belief about building wealth",
@@ -14,6 +44,20 @@
    "published": "2026-12-05T16:33:00+00:00",
    "tickers": [],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "a87c6ef2c335",
+   "title": "Bandwidth CIO Kade Ross sells $162,120 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/bandwidth-cio-kade-ross-sells-162120-in-company-stock-93CH-5069026",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-05T16:31:08+00:00",
+   "tickers": [],
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -523,20 +567,6 @@
     "DUK"
    ],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "f799d3212394",
-   "title": "Sonic Drive-in closes more locations",
-   "link": "https://www.thestreet.com/restaurants/sonic-drivein-chain-keeps-closing-locations",
-   "summary": "Sonic has been closing locations all year, and the fix may be something the chain can't bring itself to do.",
-   "source": "TheStreet",
-   "category": "stocks",
-   "domain": "thestreet.com",
-   "published": "2026-12-05T15:09:22+00:00",
-   "tickers": [],
-   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8833,38 +8863,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "603961f6ef88",
-   "title": "ITT Inc. Enters Into Amendment No. 1 to Credit Agreement Extending Term Loan Maturities",
-   "link": "https://www.nasdaq.com/articles/itt-inc-enters-amendment-no-1-credit-agreement-extending-term-loan-maturities",
-   "summary": "On December 3, 2026, ITT Inc. entered into Amendment No. 1 to Credit Agreement, among the Company, as a borrower and borrower representative, certain of its subsidiaries, as co-borrowers, certain of its subsidiaries, as subsidiary guarantors, the lenders party thereto, and U.S. B",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T22:39:21+00:00",
-   "tickers": [
-    "ITT"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "dec2903793c0",
-   "title": "Health Net Providing Special Assistance to Members and Providers Affected by Storm and Atmospheric River in Los Angeles and Ventura Counties | CNC Stock News",
-   "link": "https://www.stocktitan.net/news/CNC/health-net-providing-special-assistance-to-members-and-providers-th47vq1wrzww.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-04T22:39:00+00:00",
-   "tickers": [
-    "CNC"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8996,7 +8994,6 @@
   "BNTX": "BioNTech",
   "AES": "The AES",
   "CMCSA": "Comcast",
-  "CNC": "Centene",
   "HUBB": "Hubbell",
   "IVZ": "Invesco",
   "LIF": "Life360",
@@ -9014,6 +9011,7 @@
   "HUM": "Humana",
   "LEN": "Lennar",
   "M": "Macy's",
+  "ORCL": "Oracle",
   "PATH": "UiPath",
   "PCAR": "PACCAR",
   "SITM": "SiTime",
