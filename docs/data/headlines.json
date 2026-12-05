@@ -1,8 +1,71 @@
 {
- "generated": "2026-12-05T14:01:13.729509+00:00",
+ "generated": "2026-12-05T14:06:10.065783+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "7eb2a582d0a1",
+   "title": "Amazon makes returns harder for customers",
+   "link": "https://www.thestreet.com/retail/amazon-makes-returns-harder-for-customers",
+   "summary": "Best Buy, Home Depot, and Macy's have all cracked down, too.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-05T14:03:00+00:00",
+   "tickers": [
+    "HD",
+    "BBY",
+    "M",
+    "AMZN"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "db6199571539",
+   "title": "Teledyne director Michael T. Smith sells $2.02M in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/teledyne-director-michael-t-smith-sells-202m-in-common-stock-93CH-5068967",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-05T14:01:07+00:00",
+   "tickers": [
+    "TDY"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "545dd6c50831",
+   "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
+   "link": "https://www.investing.com/news/stock-market-news/us-lawmakers-release-transcript-of-nvidia-ceo-huangs-tuesday-testimony-5068359",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-05T14:00:22+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "1027548537b3",
+   "title": "Trump just signed a law to speed up energy projects. What it means for customers and businesses",
+   "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+   "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-05T13:54:33+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "03cf932987e4",
    "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
@@ -3913,20 +3976,6 @@
    "published": "2026-12-05T02:46:01+00:00",
    "tickers": [],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "545dd6c50831",
-   "title": "Jensen Huang left many questions unanswered when lawmakers queried Nvidia CEO",
-   "link": "https://www.investing.com/news/stock-market-news/us-lawmakers-release-transcript-of-nvidia-ceo-huangs-tuesday-testimony-5068359",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-05T02:42:19+00:00",
-   "tickers": [],
-   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8802,50 +8851,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "c89f5e2c2fb3",
-   "title": "Chartstopper: December 4, 2026",
-   "link": "https://www.nasdaq.com/economic-institute/chartstopper-120426",
-   "summary": "As per usual, the artificial intelligence (AI) trade was the big driver of equity markets this week, but, in a twist, this time there’s cryptography involved.",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T22:00:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "e8cd64caf599",
-   "title": "AbraSilver Announces Board Change | ABBRF Stock News",
-   "link": "https://www.stocktitan.net/news/ABBRF/abra-silver-announces-board-lto3iefn999o.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-04T22:00:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "4b2fc1d6c313",
-   "title": "Barrick Confirms Security Incident at Reko Diq Project in Pakistan | B Stock News",
-   "link": "https://www.stocktitan.net/news/B/barrick-confirms-security-incident-at-reko-diq-project-in-0893kq8tgrtd.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-04T22:00:00+00:00",
-   "tickers": [
-    "B"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8866,6 +8871,7 @@
   "GS": "The Goldman Sachs Group",
   "CWST": "Casella Waste Systems",
   "LHX": "L3Harris Technologies",
+  "TDY": "Teledyne Technologies",
   "BMY": "Bristol-Myers Squibb",
   "CRWD": "CrowdStrike Holdings",
   "EGP": "EastGroup Properties",
@@ -8965,6 +8971,7 @@
   "SNOW": "Snowflake",
   "ADBE": "Photoshop",
   "AVGO": "Broadcom",
+  "BBY": "Best Buy",
   "BCS": "Barclays",
   "DASH": "DoorDash",
   "FRPT": "Freshpet",
@@ -8986,6 +8993,7 @@
   "AEE": "Ameren",
   "HUM": "Humana",
   "LEN": "Lennar",
+  "M": "Macy's",
   "ORCL": "Oracle",
   "PATH": "UiPath",
   "PCAR": "PACCAR",
