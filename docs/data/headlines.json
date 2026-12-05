@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T00:31:05.113196+00:00",
+ "generated": "2026-12-05T00:36:37.449485+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -11,9 +11,25 @@
    "source": "CNBC Top",
    "category": "markets",
    "domain": "cnbc.com",
-   "published": "2026-12-05T00:29:25+00:00",
+   "published": "2026-12-05T00:35:00+00:00",
    "tickers": [],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "449d16aadb25",
+   "title": "Costco's holiday momentum just left analysts impressed",
+   "link": "https://www.thestreet.com/investing/stocks/costco-holiday-momentum-members-spent-more-november-analysts-impressed",
+   "summary": "Costco members spent more in November, and Wall Street expects the stock to keep rising.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-05T00:33:00+00:00",
+   "tickers": [
+    "COST"
+   ],
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -158,6 +174,22 @@
    "published": "2026-12-05T00:15:47+00:00",
    "tickers": [
     "RKT"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "37049692508a",
+   "title": "A SpaceX Deal Could Reward Tesla Shareholders. Here's What to Check.",
+   "link": "https://www.nasdaq.com/articles/spacex-deal-could-reward-tesla-shareholders-heres-what-check",
+   "summary": "Key PointsSpaceX and Tesla are reportedly discussing an all-stock deal, but neither company has announced terms.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-05T00:15:28+00:00",
+   "tickers": [
+    "TSLA"
    ],
    "type": "markets",
    "sentiment": "neutral",
@@ -311,6 +343,22 @@
    ],
    "type": "stocks",
    "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "f5c6acc26706",
+   "title": "Here's Why SentinelOne Stock Surged on Friday",
+   "link": "https://www.nasdaq.com/articles/heres-why-sentinelone-stock-surged-friday",
+   "summary": "Key PointsSentinelOne's automated defense platform helps customers detect, prevent, and respond to cyberattacks.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-05T00:05:06+00:00",
+   "tickers": [
+    "S"
+   ],
+   "type": "markets",
+   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -8807,53 +8855,6 @@
    "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "cca95758e6ee",
-   "title": "Is It Smart to Keep Investing During a Bear Market? Here's What I'd Do.",
-   "link": "https://www.nasdaq.com/articles/it-smart-keep-investing-during-bear-market-heres-what-id-do",
-   "summary": "Key PointsMost of the S&amp;P 500's best days have come during bear markets or just after them.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T18:35:02+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "77ccc00712d9",
-   "title": "Why Advanced Micro Devices Stock Is Down Today",
-   "link": "https://www.nasdaq.com/articles/why-advanced-micro-devices-stock-down-today-0",
-   "summary": "Key PointsThe Wall Street Journal reported that OpenAI's annualized revenue stalled recently.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T18:35:02+00:00",
-   "tickers": [
-    "AMD"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "31695373fd08",
-   "title": "SentinelOne: 3 Key Takeaways for Long-Term Investors",
-   "link": "https://www.nasdaq.com/articles/sentinelone-3-key-takeaways-long-term-investors",
-   "summary": "Key PointsRecord third-quarter net new ARR reached $58 million.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-04T18:35:00+00:00",
-   "tickers": [
-    "S",
-    "ARR"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8878,7 +8879,6 @@
   "SITE": "SiteOne Landscape Supply",
   "ARR": "ARMOUR Residential REIT",
   "GS": "The Goldman Sachs Group",
-  "AMD": "Advanced Micro Devices",
   "CPRI": "Capri Holdings Limited",
   "LHX": "L3Harris Technologies",
   "NTLA": "Intellia Therapeutics",
@@ -8902,6 +8902,7 @@
   "VERA": "Vera Therapeutics",
   "AR": "Antero Resources",
   "AXP": "American Express",
+  "COST": "Costco Wholesale",
   "PTCT": "PTC Therapeutics",
   "RKT": "Rocket Companies",
   "ROIV": "Roivant Sciences",
