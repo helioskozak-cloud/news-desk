@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T19:51:36.054574+00:00",
+ "generated": "2026-12-05T19:56:09.375588+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -11,9 +11,23 @@
    "source": "CNBC Top",
    "category": "markets",
    "domain": "cnbc.com",
-   "published": "2026-12-05T19:45:10+00:00",
+   "published": "2026-12-05T19:53:50+00:00",
    "tickers": [],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "6d75ef25ffe7",
+   "title": "Zillow predicts daunting mortgage rate, housing market shifts",
+   "link": "https://www.thestreet.com/real-estate/zillow-predicts-daunting-mortgage-rate-housing-market-shifts",
+   "summary": "Mortgage rates above 7% are driving Zillow’s forecast for a 16-year home sales low in 2027, while monthly payments stay higher through summer and more owners start as landlords.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-05T19:51:30+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -62,6 +76,22 @@
     "WMT"
    ],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "acd97e69f9e1",
+   "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+   "link": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
+   "summary": "Cybersecurity stocks kept rolling, Nvidia took another round of hits, and Salesforce came up short.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-05T19:16:29+00:00",
+   "tickers": [
+    "CRM"
+   ],
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8836,36 +8866,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "b36fa70332d0",
-   "title": "CoreWeave borrows like a blue chip as its bonds trade like junk",
-   "link": "https://www.thestreet.com/investing/coreweave-borrows-like-blue-chip-bonds-trade-like-junk",
-   "summary": "Lenders rushed into CoreWeave's newest deal and still cut its price. The reason has less to do with CoreWeave than with one of its customers.",
-   "source": "TheStreet",
-   "category": "stocks",
-   "domain": "thestreet.com",
-   "published": "2026-12-04T23:37:00+00:00",
-   "tickers": [
-    "CRWV"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "28dd361bb6e9",
-   "title": "Fed interest rate outlook set to test US stocks’ fragile rebound",
-   "link": "https://www.investing.com/news/economy-news/fed-interest-rate-outlook-set-to-test-us-stock-markets-rebound-5066712",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-04T23:36:22+00:00",
-   "tickers": [],
-   "type": "guidance",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8974,6 +8974,7 @@
   "DDOG": "Datadog Inc",
   "BN": "Brookfield",
   "BROS": "Dutch Bros",
+  "CRM": "Salesforce",
   "FICO": "Fair Isaac",
   "FORM": "FormFactor",
   "MA": "Mastercard",
@@ -8984,7 +8985,6 @@
   "MSFT": "Office 365",
   "DE": "John Deere",
   "CME": "CME Group",
-  "CRWV": "CoreWeave",
   "INGR": "Ingredion",
   "NXT": "Nextpower",
   "SNOW": "Snowflake",
