@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T13:41:30.530365+00:00",
+ "generated": "2026-12-06T13:46:28.712423+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -1628,6 +1628,23 @@
    "published": "2026-12-06T07:45:55+00:00",
    "tickers": [],
    "type": "upgrade",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "90d881ff4e3d",
+   "title": "3 Stocks That Could Turn the Fed’s December Rate Hike Into an Opportunity",
+   "link": "https://www.marketbeat.com/articles/3-stocks-that-could-turn-the-feds-december-rate-hike-into-an-opportunity/",
+   "summary": "Ahead of the Fed's December rate decision and 2027 dot plot, CME Group, Interactive Brokers, and Paychex stand out as potential beneficiaries of a higher-for-longer interest rate environment.",
+   "source": "MarketBeat",
+   "category": "stocks",
+   "domain": "marketbeat.com",
+   "published": "2026-12-06T07:45:00+00:00",
+   "tickers": [
+    "CME",
+    "PAYX"
+   ],
+   "type": "macro",
    "sentiment": "positive",
    "tag_v": 2
   },
@@ -8850,22 +8867,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "3c4727824a6e",
-   "title": "Ameren executive Ajay K. Arora sells $229,920 in company stock",
-   "link": "https://www.investing.com/news/insider-trading-news/ameren-executive-ajay-k-arora-sells-229920-in-company-stock-93CH-5068795",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-05T10:15:58+00:00",
-   "tickers": [
-    "AEE"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8991,6 +8992,7 @@
   "CMCSA": "Comcast",
   "EQIX": "Equinix",
   "MDB": "MongoDB",
+  "PAYX": "Paychex",
   "PCVX": "Vaxcyte",
   "PEP": "PepsiCo",
   "RDW": "Redwire",
@@ -9002,7 +9004,6 @@
   "SPY": "SPY ETF",
   "ABBV": "AbbVie",
   "ABNB": "Airbnb",
-  "AEE": "Ameren",
   "BULL": "Webull",
   "DVA": "DaVita",
   "INSM": "Insmed",
