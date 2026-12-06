@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T22:46:08.094007+00:00",
+ "generated": "2026-12-06T22:51:12.517202+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -7,12 +7,14 @@
    "id": "bfc05244772c",
    "title": "NSA is weighing restrictions on AI-powered cryptography work",
    "link": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
-   "summary": "The potential rules include security clearances for sensitive cryptography work and limiting the ability of commercial AI users to find weaknesses in cryptographic algorithms.",
+   "summary": "Alphabet's Google, ​OpenAI and Anthropic have already paused AI-powered cryptography research at the request of the NSA, Reuters reported.",
    "source": "CNBC Top",
    "category": "markets",
    "domain": "cnbc.com",
-   "published": "2026-12-06T22:44:37+00:00",
+   "published": "2026-12-06T22:50:16+00:00",
    "tickers": [
+    "GOOG",
+    "GOOGL",
     "NSA"
    ],
    "type": "markets",
@@ -147,6 +149,20 @@
     "DPZ"
    ],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "669175687b1c",
+   "title": "Associated Press News: Breaking News | Latest News Today - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiNkFVX3lxTE1JRTBkY0d6emFJTklfMk1FZkEtdnc2dmtQVGhJQUcxb3cxdVZNajFoUnMxbGx1UQ?oc=5",
+   "summary": "Associated Press News: Breaking News | Latest News Today&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-06T21:58:06+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -1303,6 +1319,20 @@
    "tag_v": 2
   },
   {
+   "id": "662ec79b50b1",
+   "title": "College football | Latest News & Updates - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBscF9PZzh5MHFsTGlQMzFZMkRHaDdBbmdwSFhoMGhRb0pwZzB2b2FDNXZNcUlLVnl6WlpTWFVsRXNmQlphSFd1WTdPSWQ0VUlr?oc=5",
+   "summary": "College football | Latest News & Updates&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-06T18:40:30+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "71d973b0a149",
    "title": "Dave Ramsey flags Roth IRA 5-year rule mistake to avoid",
    "link": "https://www.thestreet.com/retirement/dave-ramsey-flags-roth-ira-5-year-rule-mistake-to-avoid",
@@ -1502,20 +1532,6 @@
    "published": "2026-12-06T18:11:02+00:00",
    "tickers": [],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "662ec79b50b1",
-   "title": "College football | Latest News & Updates - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBscF9PZzh5MHFsTGlQMzFZMkRHaDdBbmdwSFhoMGhRb0pwZzB2b2FDNXZNcUlLVnl6WlpTWFVsRXNmQlphSFd1WTdPSWQ0VUlr?oc=5",
-   "summary": "College football | Latest News & Updates&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-06T18:10:39+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8841,22 +8857,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "c44b6d72da84",
-   "title": "Doximity director Kira Wampler sells $57,800 in stock",
-   "link": "https://www.investing.com/news/insider-trading-news/doximity-director-kira-wampler-sells-57800-in-stock-93CH-5069045",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-05T17:00:49+00:00",
-   "tickers": [
-    "DOCS"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8960,7 +8960,6 @@
   "AVGO": "Broadcom",
   "BCS": "Barclays",
   "DASH": "DoorDash",
-  "DOCS": "Doximity",
   "GOOG": "Alphabet",
   "INOD": "Innodata",
   "TER": "Teradyne",
