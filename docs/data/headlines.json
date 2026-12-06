@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T13:36:32.492756+00:00",
+ "generated": "2026-12-06T13:41:30.530365+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -47,6 +47,20 @@
     "WMT"
    ],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "6ac74cdcef32",
+   "title": "30-year-old started a Jane Austen-themed bookstore in a landscaping trailer—now her events draw thousands of readers",
+   "link": "https://www.cnbc.com/make-it/2026/12/06/jane-austen-bookstore-charity-herndon.html",
+   "summary": "After a health scare, Charity Herndon decided to chase her lifelong dream of opening a bookstore — and Jane Austen gave her the courage to do it.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-06T13:15:01+00:00",
+   "tickers": [],
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -246,6 +260,20 @@
     "DE"
    ],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "bcd6472d0e32",
+   "title": "2 British men detained in the UAE for 18 years released and returned home - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTVE1Sy1pbnF3Z29PS2hxNFRlSkIzSHE1MmJwa3JuaDdIZUtmSTRWNVpiM2U0TWJ4OHgtdFVISjZMWExZcWtDVWlsOHJPTG5pNVFUUFJTQzNWeC1NcGxkZjRtVWN5WHV1RUxocHRDSjBUY1hjbFdxbHJETHRfc1EwYVBIVzFsRThZMXEtMzctaXFnMVdZYVRvQUI5S3F2REFBcmc?oc=5",
+   "summary": "2 British men detained in the UAE for 18 years released and returned home&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-06T12:39:00+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8838,37 +8866,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "abb318f6ffe6",
-   "title": "GlobalFoundries legal chief sells $13,497 in ordinary shares",
-   "link": "https://www.investing.com/news/insider-trading-news/globalfoundries-legal-chief-sells-13497-in-ordinary-shares-93CH-5068794",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-05T10:15:48+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "9c44353e8ddc",
-   "title": "Billionaire Israel Englander Buys an Index Fund That Could Turn $500 Per Month Into $614,600 as the AI Boom Unfolds",
-   "link": "https://www.nasdaq.com/articles/billionaire-israel-englander-buys-index-fund-could-turn-500-month-614600-ai-boom-unfolds",
-   "summary": "Key PointsIn the third quarter, Israel Englander's Millennium Management increased its stake in the Invesco QQQ Trust.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-05T10:08:02+00:00",
-   "tickers": [
-    "IVZ",
-    "QQQ"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8993,7 +8990,6 @@
   "INOD": "Innodata",
   "CMCSA": "Comcast",
   "EQIX": "Equinix",
-  "IVZ": "Invesco",
   "MDB": "MongoDB",
   "PCVX": "Vaxcyte",
   "PEP": "PepsiCo",
