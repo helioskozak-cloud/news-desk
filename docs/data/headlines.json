@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T14:16:16.905385+00:00",
+ "generated": "2026-12-06T14:21:08.858340+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -11,9 +11,25 @@
    "source": "CNBC Top",
    "category": "markets",
    "domain": "cnbc.com",
-   "published": "2026-12-06T14:07:31+00:00",
+   "published": "2026-12-06T14:19:33+00:00",
    "tickers": [],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "b122302cc92c",
+   "title": "Verizon gets approval to end a phone service customers count on",
+   "link": "https://www.thestreet.com/retail/verizon-fcc-approves-copper-landline-retirement-nine-states",
+   "summary": "Verizon has just cleared a major regulatory hurdle, setting the stage for a network transition that will affect thousands of customers.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-06T14:17:00+00:00",
+   "tickers": [
+    "VZ"
+   ],
+   "type": "fda",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -2247,20 +2263,6 @@
     "WMT"
    ],
    "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "3d2c04ed9348",
-   "title": "Amerindians who died in Paris’ ‘human zoo’ arrive home in French Guiana 134 years later - AP News",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZk1zaTNTbU1Jc0VoNm5WS0o3Wkw2SGpuYTVZVVNZTEJoUFRQcXZPamFpbFFlV2NSMl96SjItbFBscHhTaG8zVkNVZElTckpTUWVYZDY4bVdjWjd5UnJYdHdXWGpZZllXS0U5M3cwYTFSLUtPWGlyRWNmTzdzU1kxNXljTktBQVdiand4Wld2ZV9ZNzlQb0RYNzJDa050RzB1ZjZKWXZnZXRyZlpjTFE?oc=5",
-   "summary": "Amerindians who died in Paris’ ‘human zoo’ arrive home in French Guiana 134 years later&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-06T06:00:00+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -4638,6 +4640,20 @@
     "WMT"
    ],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "3d2c04ed9348",
+   "title": "Amerindians who died in Paris’ ‘human zoo’ arrive home in French Guiana 134 years later - AP News",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZk1zaTNTbU1Jc0VoNm5WS0o3Wkw2SGpuYTVZVVNZTEJoUFRQcXZPamFpbFFlV2NSMl96SjItbFBscHhTaG8zVkNVZElTckpTUWVYZDY4bVdjWjd5UnJYdHdXWGpZZllXS0U5M3cwYTFSLUtPWGlyRWNmTzdzU1kxNXljTktBQVdiand4Wld2ZV9ZNzlQb0RYNzJDa050RzB1ZjZKWXZnZXRyZlpjTFE?oc=5",
+   "summary": "Amerindians who died in Paris’ ‘human zoo’ arrive home in French Guiana 134 years later&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-05T20:54:24+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8851,22 +8867,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "3b80dcc30fbd",
-   "title": "Datadog CEO Olivier Pomel sells $4.6M in common stock",
-   "link": "https://www.investing.com/news/insider-trading-news/datadog-ceo-olivier-pomel-sells-46m-in-common-stock-93CH-5068833",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-05T11:00:47+00:00",
-   "tickers": [
-    "DDOG"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8885,6 +8885,7 @@
   "RYAN": "Ryan Specialty Holdings",
   "AMD": "Advanced Micro Devices",
   "CMG": "Chipotle Mexican Grill",
+  "VZ": "Verizon Communications",
   "WBD": "Warner Bros. Discovery",
   "HBAN": "Huntington Bancshares",
   "PLTR": "Palantir Technologies",
