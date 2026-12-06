@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T13:11:35.344438+00:00",
+ "generated": "2026-12-06T13:16:04.927298+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -43,6 +43,22 @@
    "tickers": [],
    "type": "stocks",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "0af3ebe24b1c",
+   "title": "Realty Income's Monthly Dividend: Check This Number Before Trusting the Yield",
+   "link": "https://www.nasdaq.com/articles/realty-incomes-monthly-dividend-check-number-trusting-yield",
+   "summary": "Key PointsAgainst net income, Realty Income's dividend looks uncovered, but that comparison misleads for a real estate investment trust.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-06T12:50:02+00:00",
+   "tickers": [
+    "O"
+   ],
+   "type": "dividend",
+   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -8845,23 +8861,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "b5d3f1a31a30",
-   "title": "Rigetti Wins UK Government Contract to Deliver Full-Stack Quantum Computing Testbed to Accelerate Roadmap and Advance UK Quantum Ecosystem | RGTI Stock News",
-   "link": "https://www.stocktitan.net/news/RGTI/rigetti-wins-uk-government-contract-to-deliver-full-stack-quantum-jcrgf8kwy73d.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-05T10:00:00+00:00",
-   "tickers": [
-    "RGTI",
-    "QUBT"
-   ],
-   "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8903,7 +8902,6 @@
   "POWL": "Powell Industries",
   "Q": "Qnity Electronics",
   "QUBT": "Quantum Computing",
-  "RGTI": "Rigetti Computing",
   "RIVN": "Rivian Automotive",
   "SOFI": "SoFi Technologies",
   "AMKR": "Amkor Technology",
@@ -8931,6 +8929,7 @@
   "IRM": "Iron Mountain",
   "JOBY": "Joby Aviation",
   "LLY": "Eli Lilly and",
+  "O": "Realty Income",
   "SMR": "NuScale Power",
   "CRUS": "Cirrus Logic",
   "HSIC": "Henry Schein",
