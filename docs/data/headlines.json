@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T23:21:23.373940+00:00",
+ "generated": "2026-12-07T23:26:19.490390+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -30,6 +30,22 @@
     "NYT"
    ],
    "type": "legal",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "1e9acb27959d",
+   "title": "S&P 500 futures are flat after index posts back-to-back losses due to tech sell-off: Live updates",
+   "link": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
+   "summary": "The major averages fell on Monday as Nvidia and Tesla sold off sharply.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-07T23:08:02+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "type": "markets",
    "sentiment": "negative",
    "tag_v": 2
   },
@@ -9014,23 +9030,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "67d5f407c4a1",
-   "title": "Coinbase at Goldman Sachs conference: push to become an everything exchange",
-   "link": "https://www.investing.com/news/transcripts/coinbase-at-goldman-sachs-conference-push-to-become-an-everything-exchange-93CH-5071546",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-07T18:02:46+00:00",
-   "tickers": [
-    "GS",
-    "COIN"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9101,7 +9100,6 @@
   "ANET": "Arista Networks",
   "BAC": "Bank of America",
   "CI": "The Cigna Group",
-  "COIN": "Coinbase Global",
   "CRML": "Critical Metals",
   "DECK": "Deckers Outdoor",
   "FOUR": "Shift4 Payments",
