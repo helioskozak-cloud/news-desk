@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-07T15:36:11.796429+00:00",
+ "generated": "2026-12-07T15:41:03.106533+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "f87f9a97d574",
+   "title": "What's Going On With Eupraxia Pharmaceuticals Stock Monday?",
+   "link": "https://www.benzinga.com/news/health-care/26/12/63918009/whats-going-on-with-eupraxia-pharmaceuticals-stock-monday",
+   "summary": "Eupraxia Pharmaceuticals Inc. (NASDAQ:EPRX) stock is trading lower on Monday after the company released interim analysis from its ongoing Phase 2b RESOLVE trial of EP-104GI for eosinophilic esophagitis (EoE). The clinical-stage biotechnology firm reported statistically significant reductions in disease severity for patients receiving the 120mg dose of EP-104GI at 24 weeks. The investors are probably reacting as Peak Eosinophil Counts (PEC) marginally missed statistical significance. At weeks 12 ",
+   "source": "Benzinga",
+   "category": "stocks",
+   "domain": "benzinga.com",
+   "published": "2026-12-07T15:38:43+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "78ba10ee845e",
    "title": "XRP Down 16% in 1 Week: Why Does It Keep Going Down?",
@@ -789,6 +803,22 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "2058ba99f173",
+   "title": "This tech stock could benefit as bitcoin industry races to upgrade its encryption, says Susquehanna",
+   "link": "https://www.cnbc.com/2026/12/07/rambus-to-gain-as-crypto-industry-sweats-encryption-says-susquehanna.html",
+   "summary": "Rambus offers security solutions that could gain traction as concerns over potential threats posed by quantum computing continue to grow, per Susquehanna.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-07T15:03:11+00:00",
+   "tickers": [
+    "RMBS"
+   ],
+   "type": "upgrade",
+   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -8963,36 +8993,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "0ccccde34518",
-   "title": "Artificial Intelligence Technology Solutions Inc. Subsidiary Launches ROSA Video Challenge",
-   "link": "https://www.nasdaq.com/articles/artificial-intelligence-technology-solutions-inc-subsidiary-launches-rosa-video-challenge",
-   "summary": "Artificial Intelligence Technology Solutions Inc. announced that its wholly owned subsidiary, Robotic Assistance Devices, Inc., launched the ROSA Video Challenge. The contest invites customers, prospects, and channel partners to create custom screen animations using the ROSA Vide",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-07T12:00:06+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "18c76fabe5f8",
-   "title": "Li Auto Inc. Files Monthly Return for Movements in Securities",
-   "link": "https://www.nasdaq.com/articles/li-auto-inc-files-monthly-return-movements-securities",
-   "summary": "Li Auto Inc. filed its monthly return detailing share and security movements for the period ending November 30, 2026. The submission reports activity under the company share option schemes, including the 2019 Plan and 2020 Plan.",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-07T12:00:05+00:00",
-   "tickers": [
-    "LI"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9134,7 +9134,6 @@
   "PODD": "Insulet",
   "NFLX": "Netflix",
   "SPY": "SPY ETF",
-  "LI": "Li Auto",
   "ABBV": "AbbVie",
   "BIIB": "Biogen",
   "BTG": "B2Gold",
@@ -9142,6 +9141,7 @@
   "INTU": "Intuit",
   "ORCL": "Oracle",
   "PATH": "UiPath",
+  "RMBS": "Rambus",
   "ALC": "Alcon",
   "ETN": "Eaton",
   "INTC": "Intel",
