@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T04:11:09.047203+00:00",
+ "generated": "2026-12-07T04:16:36.760713+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -1142,6 +1142,20 @@
    "tag_v": 2
   },
   {
+   "id": "662ec79b50b1",
+   "title": "College football | Latest News & Updates - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBscF9PZzh5MHFsTGlQMzFZMkRHaDdBbmdwSFhoMGhRb0pwZzB2b2FDNXZNcUlLVnl6WlpTWFVsRXNmQlphSFd1WTdPSWQ0VUlr?oc=5",
+   "summary": "College football | Latest News & Updates&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-07T00:37:38+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "cb6343aa5afd",
    "title": "Oil prices steady after two-day decline as Gulf tensions persist",
    "link": "https://www.investing.com/news/commodities-news/oil-prices-steady-after-twoday-decline-as-gulf-tensions-persist-5069814",
@@ -2048,20 +2062,6 @@
     "YUM"
    ],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "662ec79b50b1",
-   "title": "College football | Latest News & Updates - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBscF9PZzh5MHFsTGlQMzFZMkRHaDdBbmdwSFhoMGhRb0pwZzB2b2FDNXZNcUlLVnl6WlpTWFVsRXNmQlphSFd1WTdPSWQ0VUlr?oc=5",
-   "summary": "College football | Latest News & Updates&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-06T21:37:38+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -7063,6 +7063,23 @@
    "tag_v": 2
   },
   {
+   "id": "2bc06563493a",
+   "title": "Arrowhead Pharmaceuticals Awaits FDA Decision on REDEMPLO Expansion as Pipeline Advances",
+   "link": "https://www.nasdaq.com/articles/arrowhead-pharmaceuticals-awaits-fda-decision-redemplo-expansion-pipeline-advances",
+   "summary": "Arrowhead Pharmaceuticals (NASDAQ:ARWR) is awaiting a U.S. regulatory decision on expanding the use of its first approved RNA interference medicine, REDEMPLO, while advancing a pipeline of cardiovascular and other drug candidates, executives said at a Piper Sandler event. Chief",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-06T03:12:06+00:00",
+   "tickers": [
+    "ARWR",
+    "RNA"
+   ],
+   "type": "fda",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "30781a4809fc",
    "title": "Arch Manning hit hard by Georgia in SEC title game loss. ‘He battled,’ Sarkisian says - AP News",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUDJQWnA3RHEwRnVUWDlDVDJnTlFTWnlzUTVKcG1Hd3IwX0kxSlpwQmJzUDVneVNwSE8wNHdBN2ZfbnZidVZpS3g1MnhMYVB2QzFqVmp3eWlyZVdGNU1yUDZQak9YVzJUMTRKU1hjNTJjaHRJbHdGX1VaNVMtdjNTVUYyQ1pDTGRUdExOTTY3WHVrWlZCSkpfZDVlaU9zNFZkVlF0X3JR?oc=5",
@@ -8826,22 +8843,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "5e8587285a70",
-   "title": "Pegasystems director Dianne Ledingham sells $29,321 in company stock",
-   "link": "https://www.investing.com/news/insider-trading-news/pegasystems-director-dianne-ledingham-sells-29321-in-company-stock-93CH-5069232",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-05T21:15:44+00:00",
-   "tickers": [
-    "PEGA"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8852,6 +8853,7 @@
   "CTSH": "Cognizant Technology Solutions",
   "PFSI": "PennyMac Financial Services",
   "QQQ": "Invesco QQQ Trust, Series 1",
+  "ARWR": "Arrowhead Pharmaceuticals",
   "ICE": "Intercontinental Exchange",
   "TD": "The Toronto-Dominion Bank",
   "APO": "Apollo Global Management",
@@ -8866,6 +8868,7 @@
   "CEG": "Constellation Energy",
   "CRWD": "CrowdStrike Holdings",
   "ABT": "Abbott Laboratories",
+  "RNA": "Avidity Biosciences",
   "WTRG": "Essential Utilities",
   "BRK-A": "Berkshire Hathaway",
   "MRVL": "Marvell Technology",
@@ -8917,7 +8920,6 @@
   "ARM": "Arm Holdings",
   "BYD": "Boyd Gaming",
   "LCID": "Lucid Group",
-  "PEGA": "Pegasystems",
   "YUM": "Yum! Brands",
   "AAPL": "Apple Watch",
   "AMZN": "Whole Foods",
