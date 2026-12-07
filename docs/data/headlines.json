@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T05:36:27.909575+00:00",
+ "generated": "2026-12-07T05:41:13.459988+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -456,6 +456,20 @@
    "published": "2026-12-07T04:15:55+00:00",
    "tickers": [],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "1b843b4f8a92",
+   "title": "South Korean battery maker LG Energy Solution shuts down global production following a cyberattack - AP News",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSUhXZWNPckVKTnU3TzJ0UGtzOUVHQkRWa2llTXc1R2hZbFFrUTBNNmhPa2xESk9zUDYtSDB1RXF5N2RWU192STlwSmZDS25UbW9VclFxcTUxMEdCMjdpT21vSUtvcDU0U2x0cVBxQVBCbzhRY3BZcV9CeEpwUmNuRXNBRUY5blV0MkhjdmQ5bHY1b1l1Rko1TA?oc=5",
+   "summary": "South Korean battery maker LG Energy Solution shuts down global production following a cyberattack&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-07T04:14:00+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -7127,6 +7141,22 @@
    "tag_v": 2
   },
   {
+   "id": "d031f2a13924",
+   "title": "Air Products and Chemicals Sees 2027 Earnings Growth Slow Despite Strong Core Business",
+   "link": "https://www.nasdaq.com/articles/air-products-and-chemicals-sees-2027-earnings-growth-slow-despite-strong-core-business",
+   "summary": "Air Products and Chemicals (NYSE:APD) expects earnings growth to moderate in 2027 as flat income from joint ventures, a higher tax rate and increased interest expense offset stronger growth in its core industrial gases business, CEO Eduardo Menezes said at a conference. The comp",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-06T05:12:14+00:00",
+   "tickers": [
+    "APD"
+   ],
+   "type": "earnings",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
    "id": "ac9c95672641",
    "title": "Polls close in Gambia, where voters use marbles not ballots and President Barrow seeks a third term - AP News",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUjZBVTIxZEJ0NmpOMzNFNmdYTGNxSkJpbUhrcVhITm1UT1JldVJ2RnFEMXRLUmN5RDA5cGc0X2syNFpUdU5aTVlyZmdWLXg1Y2tjLWpQc20xa3ZNVG5DOW0xYms0dWxGYmU0dVNaT2lKaGJSakhjMzV2VHNERHFTNHlUNDg4YUxzdm1PNXk0c1NkZjZqcWVVQg?oc=5",
@@ -8793,34 +8823,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "4444b82f2461",
-   "title": "Genpact's 2027 Outlook: Advancing a Digital Pivot to Scale High-Value AI Solutions",
-   "link": "https://www.nasdaq.com/articles/genpacts-2027-outlook-advancing-digital-pivot-scale-high-value-ai-solutions",
-   "summary": "Key PointsGenpact is successfully pivoting toward high-growth agentic AI and advanced technology solutions.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-05T22:25:56+00:00",
-   "tickers": [],
-   "type": "guidance",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "4d17b873755b",
-   "title": "SpaceX 2027 Outlook: Key Catalysts, Major Risks, and My Year-End Price Target",
-   "link": "https://www.nasdaq.com/articles/spacex-2027-outlook-key-catalysts-major-risks-and-my-year-end-price-target",
-   "summary": "Key PointsSpace Exploration Technologies has a significant opportunity to grow its AI infrastructure business next year while it continues to advance Starship and Terafab.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-05T22:25:02+00:00",
-   "tickers": [],
-   "type": "analyst",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8831,6 +8833,7 @@
   "CTSH": "Cognizant Technology Solutions",
   "PFSI": "PennyMac Financial Services",
   "QQQ": "Invesco QQQ Trust, Series 1",
+  "APD": "Air Products and Chemicals",
   "ARWR": "Arrowhead Pharmaceuticals",
   "ICE": "Intercontinental Exchange",
   "TD": "The Toronto-Dominion Bank",
