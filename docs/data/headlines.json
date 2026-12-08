@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-08T23:41:01.405075+00:00",
+ "generated": "2026-12-08T23:46:22.014300+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "4b9aca02c290",
+   "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+   "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+   "summary": "China spent more than $5 trillion on industrial policy from 2019 to 2024, over five times the U.S., according to CSIS.",
+   "source": "CNBC Economy",
+   "category": "macro",
+   "domain": "cnbc.com",
+   "published": "2026-12-08T23:41:07+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "9bc03c497847",
    "title": "GameStop exits Bitcoin position with $328.7 mln sale in Q3",
@@ -94,6 +108,22 @@
    "published": "2026-12-08T23:27:00+00:00",
    "tickers": [],
    "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "d6c8c22291fc",
+   "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
+   "link": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
+   "summary": "General Motors CEO and Chair Mary Barra on Tuesday said she has no immediate plans to retire from the Detroit automaker.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-08T23:26:02+00:00",
+   "tickers": [
+    "GM"
+   ],
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -2577,6 +2607,20 @@
    "published": "2026-12-08T21:59:42+00:00",
    "tickers": [],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "ac322c794947",
+   "title": "The manager of famed Haiti hotel that gangs destroyed ponders its future - AP News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN0FIWkhQZFJjaUp6RGx5UnRmakd0Nm5lMjBKRC1HdmRyWTFZTWY5eDFUR19qVXk2XzU1VmxnSDUxbEQ5a3BvbjRxZzVleU1NVHFERE1Vc3JoVEJmY2FUSXNzUTdBOUFwZDJOX1ZQUUlyM09nemNZeHJ4Q19PWXFncS1LNHZhcDZlUzlNOXJmVHJkd1FZbHJtdGFBMWdfSlk?oc=5",
+   "summary": "The manager of famed Haiti hotel that gangs destroyed ponders its future&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-08T21:59:00+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8990,50 +9034,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "10d2ec801354",
-   "title": "Is Nvidia a Buy Before 2026 Ends? 2 Things to Watch in December.",
-   "link": "https://www.nasdaq.com/articles/nvidia-buy-2026-ends-2-things-watch-december",
-   "summary": "Key PointsNvidia CEO Jensen Huang appeared before the Senate Banking Committee on Dec. 3, where he was questioned on topics ranging from his personal conduct to alleged illegal chip smuggling.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-08T18:57:02+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "5b1260e36839",
-   "title": "Toll Brothers Says Spring 2027 Housing Recovery Remains Possible",
-   "link": "https://www.benzinga.com/markets/large-cap/26/12/63970709/toll-brothers-says-spring-2027-housing-recovery-remains-possible",
-   "summary": "Toll Brothers Inc. (NYSE:TOL) reported mixed fourth-quarter results, as stronger-than-expected revenue offset an earnings miss amid margin pressures and challenging housing market conditions. Following the results, Citizens analyst James McCanless reiterated a Market Outperform rating on the stock and maintained a $175 price forecast on Tuesday. Earnings Snapshot Fourth-quarter revenue reached $3.63 billion, exceeding the consensus estimate of $3.52 billion. Earnings of $4.11 per share fell shor",
-   "source": "Benzinga",
-   "category": "stocks",
-   "domain": "benzinga.com",
-   "published": "2026-12-08T18:56:41+00:00",
-   "tickers": [
-    "TOL"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "4558942151b7",
-   "title": "Nike has lost nearly half its value this year. Why I'm buying the stock now",
-   "link": "https://www.cnbc.com/2026/12/08/kevin-simpson-buying-nike-stock.html",
-   "summary": "Nike's renewed focus on sports and early signs of a turnaround make the stock worth a closer look, says investor Kevin Simpson.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-08T18:56:25+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9123,6 +9123,7 @@
   "HBM": "Hudbay Minerals",
   "WGS": "GeneDx Holdings",
   "DOX": "Amdocs Limited",
+  "GM": "General Motors",
   "HD": "The Home Depot",
   "IR": "Ingersoll Rand",
   "META": "Meta Platforms",
