@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T10:41:37.808166+00:00",
+ "generated": "2026-12-08T10:46:11.203590+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -1995,6 +1995,23 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "b229d7684b1c",
+   "title": "New Strong Sell Stocks for December 8th",
+   "link": "https://www.nasdaq.com/articles/new-strong-sell-stocks-december-8th",
+   "summary": "ABG, BSX and BFAM have been added to the Zacks Rank #5 (Strong Sell) List on December 8th, 2026.",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-08T08:19:00+00:00",
+   "tickers": [
+    "BSX",
+    "BFAM"
+   ],
+   "type": "stocks",
+   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -8821,22 +8838,6 @@
    "type": "earnings",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "ec697579e001",
-   "title": "West Declares Quarterly Dividend | WST Stock News",
-   "link": "https://www.stocktitan.net/news/WST/west-declares-quarterly-1mwwsl62gb8e.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-07T22:53:00+00:00",
-   "tickers": [
-    "WST"
-   ],
-   "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8878,6 +8879,7 @@
   "NYT": "The New York Times",
   "STM": "STMicroelectronics",
   "TT": "Trane Technologies",
+  "BSX": "Boston Scientific",
   "CACC": "Credit Acceptance",
   "DELL": "Dell Technologies",
   "HOOD": "Robinhood Markets",
