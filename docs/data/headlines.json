@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T02:46:31.764584+00:00",
+ "generated": "2026-12-08T02:51:46.255286+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -1966,20 +1966,6 @@
    "published": "2026-12-08T00:27:00+00:00",
    "tickers": [],
    "type": "offering",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "fa4d2fee330b",
-   "title": "Thomas Begay, one of the last Navajo Code Talkers, leaves a legacy of courage - AP News",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORzVXNDVzQWRoXzBlRVJELXp0NUE4cWp4WjktaUdVYzhKcndlMFF1Y0kwX1ROY213TVZ4ZndoR0czVF9XRnZQeDNWUk0wSVJXamNDYVU5VUxpd0FrUGxyczdTMzRDem9GNkRucjJDdm9WY1VBT3dGbHd5SDgyUjZTMU4zWmU4MXcweG1ZSUE2MkktYWpDR0xQUW81cFQ?oc=5",
-   "summary": "Thomas Begay, one of the last Navajo Code Talkers, leaves a legacy of courage&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-08T00:26:00+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8929,6 +8915,23 @@
    "type": "ma",
    "sentiment": "neutral",
    "tag_v": 2
+  },
+  {
+   "id": "5047cd5b8cec",
+   "title": "GameStop Could Swing By $963 Million After Earnings",
+   "link": "https://www.benzinga.com/markets/options/26/12/63936085/gamestop-could-swing-by-963-million-after-earnings",
+   "summary": "Earnings are back in focus on Tuesday, with a Benzinga-selected slate that spans specialty retail, semiconductors software and defense tech. With guidance and forward demand signals often doing as much work as the headline numbers, options pricing can offer a clean read on how much volatility traders are bracing for, according to Benzinga Pro. The marquee name on this list is Synopsys, but the biggest implied swing is saved for the final section as the countdown runs from the calmest setup to th",
+   "source": "Benzinga",
+   "category": "stocks",
+   "domain": "benzinga.com",
+   "published": "2026-12-07T20:34:36+00:00",
+   "tickers": [
+    "GME",
+    "SNPS"
+   ],
+   "type": "earnings",
+   "sentiment": "neutral",
+   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9047,7 +9050,9 @@
   "AZO": "AutoZone",
   "DASH": "DoorDash",
   "DUOL": "Duolingo",
+  "GME": "GameStop",
   "GOOG": "Alphabet",
+  "SNPS": "Synopsys",
   "AES": "The AES",
   "CMCSA": "Comcast",
   "EFX": "Equifax",
