@@ -1,8 +1,25 @@
 {
- "generated": "2026-12-08T02:56:04.148947+00:00",
+ "generated": "2026-12-08T03:01:52.433828+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "c2641087e018",
+   "title": "Post recalls cereals sold at Walmart, Aldi, Amazon after reports of choking, dental injuries",
+   "link": "https://www.foxbusiness.com/economy/post-recalls-cereals-sold-walmart-aldi-amazon-after-reports-choking-dental-injuries",
+   "summary": "Post Consumer Brands recalled 22 cereals sold at Walmart, Amazon, Aldi and more over a potential choking hazard linked to hard clumps at one plant.",
+   "source": "Fox Business Econ",
+   "category": "macro",
+   "domain": "foxbusiness.com",
+   "published": "2026-12-08T02:55:37+00:00",
+   "tickers": [
+    "WMT",
+    "AMZN"
+   ],
+   "type": "macro",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
   {
    "id": "74e4c626b800",
    "title": "China’s November imports grow at fastest pace in over five years, outpacing exports for second month",
@@ -14,6 +31,81 @@
    "published": "2026-12-08T02:50:33+00:00",
    "tickers": [],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "866bfbd5a824",
+   "title": "Stocks Settle Sharply Lower as Tech Weakness Weighs",
+   "link": "https://www.nasdaq.com/articles/stocks-settle-sharply-lower-tech-weakness-weighs",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) closed down -1.02% on Monday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.67%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -1.64%. December E-mini S&amp;P futures (ESZ26 ) fell -1.04%, and December E-mini Nasdaq futures...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-08T02:49:20+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "38362015aca5",
+   "title": "Cotton Closes Monday on a Mixed Note",
+   "link": "https://www.nasdaq.com/articles/cotton-closes-monday-mixed-note",
+   "summary": "Cotton futures closed the Monday session with contracts mixed, as front months were steady to 63 points higher and other contracts down 7 to 53 points. Crude oil was down $1.92 per barrel on the session to $81.23, with the US dollar index $0.266 lower on the day. The Seam...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-08T02:42:59+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "45b1278d2c1f",
+   "title": "Wheat Slip Lower on Monday, as Exports Remain Slow",
+   "link": "https://www.nasdaq.com/articles/wheat-slip-lower-monday-exports-remain-slow",
+   "summary": "The wheat complex was lower across the three markets on Monday. Chicago SRW futures posted 4 to 5 ¾ cent losses on the session. KC wheat futures were 1 to 4 ¼ cents lower to start the week, with thinly traded December up 3 cents. MPLS Spring wheat futures saw...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-08T02:42:59+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "54feb7a99b93",
+   "title": "Sugar Prices Tumble as Supply Concerns Ease",
+   "link": "https://www.nasdaq.com/articles/sugar-prices-tumble-supply-concerns-ease",
+   "summary": "March NY world sugar #11 (SBH27 ) closed down -0.46 (-2.54%) on Monday, and March London ICE white sugar #5 (SWH27 ) closed down -10.60 (-2.06%). Sugar prices extended last week’s decline on Monday, falling to 1.5-week lows. Sugar prices have been under pressure since last Tuesday when India’s Sugar...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-08T02:42:58+00:00",
+   "tickers": [
+    "ICE"
+   ],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "b334fedeaffa",
+   "title": "Dollar Pressured Ahead of the Tue/Wed FOMC Meeting",
+   "link": "https://www.nasdaq.com/articles/dollar-pressured-ahead-tue-wed-fomc-meeting",
+   "summary": "The dollar index (DXY00 ) fell by -0.24% on Monday. The dollar slid Monday amid weakness in T-note yields, which weakened the dollar’s interest rate differentials. The dollar is also being undercut by negative carryover from last Friday’s weaker-than-expected Nov payroll report, which could keep the Fed from aggressively tightening...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-08T02:42:58+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -43,67 +135,6 @@
    "tickers": [],
    "type": "earnings",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "54feb7a99b93",
-   "title": "Sugar Prices Tumble as Supply Concerns Ease",
-   "link": "https://www.nasdaq.com/articles/sugar-prices-tumble-supply-concerns-ease",
-   "summary": "March NY world sugar #11 (SBH27 ) closed down -0.46 (-2.54%) on Monday, and March London ICE white sugar #5 (SWH27 ) closed down -10.60 (-2.06%). Sugar prices extended last week’s decline on Monday, falling to 1.5-week lows. Sugar prices have been under pressure since last Tuesday when India’s Sugar...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-08T02:36:38+00:00",
-   "tickers": [
-    "ICE"
-   ],
-   "type": "stocks",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "38362015aca5",
-   "title": "Cotton Closes Monday on a Mixed Note",
-   "link": "https://www.nasdaq.com/articles/cotton-closes-monday-mixed-note",
-   "summary": "Cotton futures closed the Monday session with contracts mixed, as front months were steady to 63 points higher and other contracts down 7 to 53 points. Crude oil was down $1.92 per barrel on the session to $81.23, with the US dollar index $0.266 lower on the day. The Seam...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-08T02:36:38+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "866bfbd5a824",
-   "title": "Stocks Settle Sharply Lower as Tech Weakness Weighs",
-   "link": "https://www.nasdaq.com/articles/stocks-settle-sharply-lower-tech-weakness-weighs",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) closed down -1.02% on Monday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.67%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -1.64%. December E-mini S&amp;P futures (ESZ26 ) fell -1.04%, and December E-mini Nasdaq futures...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-08T02:36:38+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "type": "stocks",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "45b1278d2c1f",
-   "title": "Wheat Slip Lower on Monday, as Exports Remain Slow",
-   "link": "https://www.nasdaq.com/articles/wheat-slip-lower-monday-exports-remain-slow",
-   "summary": "The wheat complex was lower across the three markets on Monday. Chicago SRW futures posted 4 to 5 ¾ cent losses on the session. KC wheat futures were 1 to 4 ¼ cents lower to start the week, with thinly traded December up 3 cents. MPLS Spring wheat futures saw...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-08T02:36:38+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -442,7 +473,7 @@
    "source": "CBS MoneyWatch",
    "category": "macro",
    "domain": "cbsnews.com",
-   "published": "2026-12-08T02:04:41+00:00",
+   "published": "2026-12-08T02:04:00+00:00",
    "tickers": [],
    "type": "macro",
    "sentiment": "neutral",
@@ -1351,20 +1382,6 @@
    "tag_v": 2
   },
   {
-   "id": "309c3b3c36a6",
-   "title": "Schumer says Democrats will launch majority with bills on stock trading, healthcare and tariffs - AP News",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaFdSSHZCTTNORXM3bXRobXlaSlJmTUNaNHFWblNVem9QazV2ZlUwWmdGOEJscFdwQlRtdGdEMVJJV0RwNjRPQ0RnLXRnQkRFYlpBQ0gtcV94VnMxVlZyNGZ2VWlZeTJRQnk4Q0hHbk1CSGZsdTBqaWtGVXMzdG1FazhoMmphNXdhWmFMR2UyaXZHM1VF?oc=5",
-   "summary": "Schumer says Democrats will launch majority with bills on stock trading, healthcare and tariffs&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-08T01:00:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "2cb4ad610b3e",
    "title": "GD Culture Group Limited Receives Nasdaq Notice of Delinquency",
    "link": "https://www.nasdaq.com/articles/gd-culture-group-limited-receives-nasdaq-notice-delinquency",
@@ -1994,6 +2011,20 @@
    "published": "2026-12-08T00:27:00+00:00",
    "tickers": [],
    "type": "offering",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "fa4d2fee330b",
+   "title": "Thomas Begay, one of the last Navajo Code Talkers, leaves a legacy of courage - AP News",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORzVXNDVzQWRoXzBlRVJELXp0NUE4cWp4WjktaUdVYzhKcndlMFF1Y0kwX1ROY213TVZ4ZndoR0czVF9XRnZQeDNWUk0wSVJXamNDYVU5VUxpd0FrUGxyczdTMzRDem9GNkRucjJDdm9WY1VBT3dGbHd5SDgyUjZTMU4zWmU4MXcweG1ZSUE2MkktYWpDR0xQUW81cFQ?oc=5",
+   "summary": "Thomas Begay, one of the last Navajo Code Talkers, leaves a legacy of courage&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-08T00:26:00+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -4329,6 +4360,20 @@
    "tag_v": 2
   },
   {
+   "id": "309c3b3c36a6",
+   "title": "Schumer says Democrats will launch majority with bills on stock trading, healthcare and tariffs - AP News",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaFdSSHZCTTNORXM3bXRobXlaSlJmTUNaNHFWblNVem9QazV2ZlUwWmdGOEJscFdwQlRtdGdEMVJJV0RwNjRPQ0RnLXRnQkRFYlpBQ0gtcV94VnMxVlZyNGZ2VWlZeTJRQnk4Q0hHbk1CSGZsdTBqaWtGVXMzdG1FazhoMmphNXdhWmFMR2UyaXZHM1VF?oc=5",
+   "summary": "Schumer says Democrats will launch majority with bills on stock trading, healthcare and tariffs&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-07T22:29:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "412171738456",
    "title": "Tesla Lost $170 Billion in Value as SpaceX Deal Collapsed, and Analysts Cut Price Targets by Up to 21%. Should You Sell?",
    "link": "https://www.nasdaq.com/articles/tesla-lost-170-billion-value-spacex-deal-collapsed-and-analysts-cut-price-targets-21",
@@ -4978,20 +5023,6 @@
    "published": "2026-12-07T22:09:02+00:00",
    "tickers": [],
    "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "b334fedeaffa",
-   "title": "Dollar Pressured Ahead of the Tue/Wed FOMC Meeting",
-   "link": "https://www.nasdaq.com/articles/dollar-pressured-ahead-tue-wed-fomc-meeting",
-   "summary": "The dollar index (DXY00 ) fell by -0.24% on Monday. The dollar slid Monday amid weakness in T-note yields, which weakened the dollar’s interest rate differentials. The dollar is also being undercut by negative carryover from last Friday’s weaker-than-expected Nov payroll report, which could keep the Fed from aggressively tightening...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-07T22:06:38+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8895,38 +8926,6 @@
     "CME"
    ],
    "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "879477481bf3",
-   "title": "Stocks fall as Tesla and SpaceX scrap merger talks, Nvidia pressured again: Live updates",
-   "link": "https://www.cnbc.com/2026/12/06/stock-market-today-live-updates.html",
-   "summary": "Traders are watching for fresh signals for the path of interest rates in 2027.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-07T20:37:55+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "type": "ma",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "20f56088cdba",
-   "title": "Tesla, SpaceX suddenly end mega-merger talks over valuation deadlock",
-   "link": "https://www.investing.com/news/stock-market-news/tesla-spacex-end-merger-talks-5070553",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-07T20:36:37+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "type": "ma",
    "sentiment": "neutral",
    "tag_v": 2
   }
