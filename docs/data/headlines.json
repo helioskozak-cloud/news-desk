@@ -1,8 +1,57 @@
 {
- "generated": "2026-12-08T17:11:38.639317+00:00",
+ "generated": "2026-12-08T17:16:30.712253+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "3c6cebe8dd02",
+   "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+   "link": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+   "summary": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-08T17:13:26+00:00",
+   "tickers": [
+    "MSFT"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "4a4261441aac",
+   "title": "Dollar General quietly changes what shoppers can find in stores",
+   "link": "https://www.thestreet.com/retail/dollar-general-quietly-changes-what-shoppers-can-find-in-stores",
+   "summary": "The discount retailer has removed 100s of product varieties over the past two years and is pursuing further reductions.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-08T17:13:00+00:00",
+   "tickers": [
+    "DG"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "8667ffa04f6d",
+   "title": "Flozic Brings Its AI Agent Builder to ChatGPT and Claude, Letting Anyone Build AI Agents and App Automations Just by Describing Them",
+   "link": "https://www.prnewswire.com/news-releases/flozic-brings-its-ai-agent-builder-to-chatgpt-and-claude-letting-anyone-build-ai-agents-and-app-automations-just-by-describing-them-302960860.html",
+   "summary": "The new ChatGPT app and Claude connector design, connect, test and deploy chatbots, voice agents and multi-step workflows across Gmail, Google Sheets, Slack, WhatsApp and hundreds of other apps, without leaving the conversation. NOIDA, India, Dec. 8, 2026 /PRNewswire/ -- Flozic, the AI...",
+   "source": "PR Newswire All",
+   "category": "press",
+   "domain": "prnewswire.com",
+   "published": "2026-12-08T17:09:00+00:00",
+   "tickers": [
+    "GOOGL",
+    "META"
+   ],
+   "type": "press",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "4d65560c12f3",
    "title": "What's Going On With SpaceX Stock Tuesday?",
@@ -736,6 +785,20 @@
    "tag_v": 2
   },
   {
+   "id": "cc89b29af476",
+   "title": "Justice Department: Three defendants charged with conspiring to divert U.S. technology to China",
+   "link": "https://www.cnbc.com/video/2026/12/08/justice-department-three-defendants-charged-with-conspiring-to-divert-u-s-technology-to-china.html",
+   "summary": "CNBC's Eamon Javers joins 'Squawk on the Street' with the latest news surrounding Nvidia and semiconductors.",
+   "source": "CNBC Investing",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-08T16:44:39+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
    "id": "8c727484d56e",
    "title": "US NSA says it is collaborating with AI firms to defend against foreign spies",
    "link": "https://www.investing.com/news/stock-market-news/us-national-security-agency-says-it-is-collaborating-with-ai-companies-to-defend-against-foreign-spies-5074203",
@@ -1017,6 +1080,20 @@
    "published": "2026-12-08T16:33:00+00:00",
    "tickers": [],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "cf3673e63eee",
+   "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanN1LWF4TzltU0tsRW1LaG5OcHNrOXN2dVlMcG8ta2JRS3NjalVSTk1Bc0xFS09sTVRPSVAyYUc5X2xxZkxaTGlfZzY5VndRZzlSYWVsOU1XeVVBRnhfUDFkekRtclVmSlJLTzN0YVZKaS1XeDFnWHBKZnUzS3JGTHNSRmxCM0V2Yzh3UDZVSkdfR2VyeE5UR3Vya1NhN1JJNFRRSmk2MExXWDg?oc=5",
+   "summary": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-08T16:32:00+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -1829,20 +1906,6 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "cf3673e63eee",
-   "title": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanN1LWF4TzltU0tsRW1LaG5OcHNrOXN2dVlMcG8ta2JRS3NjalVSTk1Bc0xFS09sTVRPSVAyYUc5X2xxZkxaTGlfZzY5VndRZzlSYWVsOU1XeVVBRnhfUDFkekRtclVmSlJLTzN0YVZKaS1XeDFnWHBKZnUzS3JGTHNSRmxCM0V2Yzh3UDZVSkdfR2VyeE5UR3Vya1NhN1JJNFRRSmk2MExXWDg?oc=5",
-   "summary": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-08T16:05:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -3980,22 +4043,6 @@
    "tag_v": 2
   },
   {
-   "id": "3c6cebe8dd02",
-   "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-   "link": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
-   "summary": "Governments will inevitably step in and protect people from unsafe artificial intelligence, Smith argued.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-08T15:07:35+00:00",
-   "tickers": [
-    "MSFT"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "98c3ccddfecd",
    "title": "Lineage stock hits 52-week low at 30.85 USD",
    "link": "https://www.investing.com/news/company-news/lineage-stock-hits-52week-low-at-3085-usd-93CH-5074111",
@@ -5174,6 +5221,20 @@
    "tickers": [],
    "type": "macro",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "ac73c1b5270c",
+   "title": "Zelenskyy urges pressure on Russia after Trump threatened to cut US aid to Ukraine - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTXM5UFB0Mi00WFlGbFVJTEZkSjc3RzdsQzNoTEZvT05ldG9ONjhvdExobHNLQlNfdmNDSzBpblR4cHVPdDNic09xeE1RMXJnTjlrenJyR3ozQmxuQ1ZjRFBUUjU5MTFzUmdzNzgxQTdZUzNWV2t2RGhQSUlEUV9aMHQ3RGVpVkJVZ1hBZHR5Wjluc0RVZXVtbGltb0dvOEQwQ0J6RlNyTzg?oc=5",
+   "summary": "Zelenskyy urges pressure on Russia after Trump threatened to cut US aid to Ukraine&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-08T14:43:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -7917,6 +7978,20 @@
    "tag_v": 2
   },
   {
+   "id": "1926123fd402",
+   "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
+   "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-08T13:51:08+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "a82c0aa7d535",
    "title": "Allot Ltd. Announces Chief Financial Officer Transition",
    "link": "https://www.nasdaq.com/articles/allot-ltd-announces-chief-financial-officer-transition",
@@ -8982,76 +9057,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "591ea2831ffe",
-   "title": "FF EAI Robotics Ecosystem (FFR) Announces Initiation of Research Coverage by Litchfield Hills Research with Buy Rating and $4 Price Target | FFR Stock News",
-   "link": "https://www.stocktitan.net/news/FFR/ff-eai-robotics-ecosystem-ffr-announces-initiation-of-research-etb1ddo1p5k4.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-08T13:30:00+00:00",
-   "tickers": [],
-   "type": "analyst",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "259f904418f9",
-   "title": "5E Advanced Materials to Discuss Searles Lake Tungsten Opportunity at AEMA 2026 Annual Meeting | FEAM Stock News",
-   "link": "https://www.stocktitan.net/news/FEAM/5e-advanced-materials-to-discuss-searles-lake-tungsten-opportunity-yhpwgzu1r460.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-08T13:30:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "042840b97bb0",
-   "title": "Fortun Holdings Announces Completion of Due Diligence and Credit Committee Approval for Proposed $10 Million Non-Dilutive Credit Facility | FRTU Stock News",
-   "link": "https://www.stocktitan.net/news/FRTU/fortun-holdings-announces-completion-of-due-diligence-and-credit-2n6a9hivhp57.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-08T13:30:00+00:00",
-   "tickers": [],
-   "type": "fda",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "27a2b3935c91",
-   "title": "Join Alliance Entertainment's Live Investor Webinar: Capitalizing on the Evolution of Physical Entertainment into a Premium Collectibles Market | AENT Stock News",
-   "link": "https://www.stocktitan.net/news/AENT/join-alliance-entertainment-s-live-investor-webinar-capitalizing-on-9kdbuh3xtf0t.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-08T13:30:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "16733e440abd",
-   "title": "Snail Games Indie Publishing Branch Highlights West Hunt Update 1.7, Harbor Playtest, and Upcoming Steam Events | SNAL Stock News",
-   "link": "https://www.stocktitan.net/news/SNAL/snail-games-indie-publishing-branch-highlights-west-hunt-update-1-7-13y7xkk330x4.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-08T13:30:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9157,6 +9162,7 @@
   "VRT": "Vertiv Holdings",
   "WDC": "Western Digital",
   "AMT": "American Tower",
+  "DG": "Dollar General",
   "GLXY": "Galaxy Digital",
   "META": "Meta Platforms",
   "NEE": "NextEra Energy",
