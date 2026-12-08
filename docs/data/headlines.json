@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-08T04:21:36.755350+00:00",
+ "generated": "2026-12-08T04:26:19.366424+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "74e4c626b800",
+   "title": "China’s November import growth hit five-year high, outpacing exports for second month",
+   "link": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+   "summary": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-08T04:22:53+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "0760db3ac320",
    "title": "Tocvan Announces Upsizing of Non-Brokered Private Placement Offering up to $3 Million | TCVNF Stock News",
@@ -150,6 +164,22 @@
    "tag_v": 2
   },
   {
+   "id": "8d79e09882f8",
+   "title": "Archer and Joby Both Bought Their Way Into Defense. The Pentagon Could Decide Which eVTOL Stock Survives.",
+   "link": "https://www.nasdaq.com/articles/archer-and-joby-both-bought-their-way-defense-pentagon-could-decide-which-evtol-stock",
+   "summary": "Key PointsArcher Aviation and Joby Aviation are looking to create businesses around electric vertical take-off and landing vehicles.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-08T03:59:02+00:00",
+   "tickers": [
+    "JOBY"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "38a95e87751d",
    "title": "Australia’s central bank holds rates, policy to stay restrictive",
    "link": "https://www.investing.com/news/economy-news/australias-central-bank-holds-rates-policy-to-stay-restrictive-5072413",
@@ -160,6 +190,22 @@
    "published": "2026-12-08T03:54:17+00:00",
    "tickers": [],
    "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "e14c47011b3d",
+   "title": "Alliant Energy: 3 Key Takeaways for Long-Term Investors",
+   "link": "https://www.nasdaq.com/articles/alliant-energy-3-key-takeaways-long-term-investors",
+   "summary": "Key PointsAlliant raised its four-year capital expenditure plan 19% to $15.9 billion.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-08T03:53:42+00:00",
+   "tickers": [
+    "LNT"
+   ],
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -338,20 +384,6 @@
    "published": "2026-12-08T03:36:43+00:00",
    "tickers": [],
    "type": "ma",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "74e4c626b800",
-   "title": "China’s November imports grow at fastest pace in over five years, outpacing exports for second month",
-   "link": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
-   "summary": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-08T03:33:40+00:00",
-   "tickers": [],
-   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8845,36 +8877,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "fd39d0ca5de6",
-   "title": "Freight stocks sector analysis: FedEx screens best on value",
-   "link": "https://www.investing.com/news/stock-market-news/freight-stocks-sector-analysis-fedex-screens-best-on-value-93CH-5071747",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-07T21:01:51+00:00",
-   "tickers": [
-    "FDX"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "25e7ffa460bc",
-   "title": "Prediction: This Is How Nvidia Stock Will Do in 2027",
-   "link": "https://www.nasdaq.com/articles/prediction-how-nvidia-stock-will-do-2027",
-   "summary": "Key PointsThe tech stock has been struggling this year, but 2027 could be worse.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-07T21:01:01+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8937,10 +8939,12 @@
   "TRI": "Thomson Reuters",
   "WDC": "Western Digital",
   "GLXY": "Galaxy Digital",
+  "LNT": "Alliant Energy",
   "MS": "Morgan Stanley",
   "NAMM": "Namib Minerals",
   "AVAV": "AeroVironment",
   "CB": "Chubb Limited",
+  "JOBY": "Joby Aviation",
   "LLY": "Eli Lilly and",
   "RRX": "Regal Rexnord",
   "TOL": "Toll Brothers",
@@ -9000,7 +9004,6 @@
   "SRE": "Sempra",
   "VSAT": "Viasat",
   "ETN": "Eaton",
-  "FDX": "FedEx",
   "FRMI": "Fermi",
   "INTC": "Intel",
   "OKE": "ONEOK",
