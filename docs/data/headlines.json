@@ -1,8 +1,36 @@
 {
- "generated": "2026-12-08T04:11:29.178707+00:00",
+ "generated": "2026-12-08T04:16:33.537890+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "d981bbf04014",
+   "title": "Asian shares edge higher as AI concerns weigh; oil, Aussie dollar fall",
+   "link": "https://www.investing.com/news/economy-news/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall-5072303",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-08T04:12:22+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "fb7832b163c9",
+   "title": "Why is Shenzhen Camsense Technologies stock surging today?",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-shenzhen-camsense-technologies-stock-surging-today-93CH-5072441",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-08T04:08:46+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "da42d17733a8",
    "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
@@ -14,6 +42,22 @@
    "published": "2026-12-08T04:08:35+00:00",
    "tickers": [],
    "type": "macro",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "0ba1e2a4cc6f",
+   "title": "Asian currencies mixed as dollar firms; RBA holds, won rally reverses",
+   "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-firms-rba-holds-won-rally-reverses-5072440",
+   "summary": "",
+   "source": "Investing Forex",
+   "category": "fx",
+   "domain": "investing.com",
+   "published": "2026-12-08T04:05:20+00:00",
+   "tickers": [
+    "RBA"
+   ],
+   "type": "fx",
    "sentiment": "positive",
    "tag_v": 2
   },
@@ -48,17 +92,45 @@
    "tag_v": 2
   },
   {
-   "id": "01224c5ae093",
-   "title": "Exelon: 3 Key Takeaways for Long-Term Investors",
-   "link": "https://www.nasdaq.com/articles/exelon-3-key-takeaways-long-term-investors",
-   "summary": "Key PointsExelon narrowed full-year operating earnings guidance to $2.85 to $2.91 per share.",
-   "source": "NASDAQ Markets",
+   "id": "fb090a254fce",
+   "title": "Trinity Capital director Ronald E. Estes buys $8,268 in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/trinity-capital-director-ronald-e-estes-buys-8268-in-stock-93CH-5072436",
+   "summary": "",
+   "source": "Investing.com",
    "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-08T03:48:47+00:00",
+   "domain": "investing.com",
+   "published": "2026-12-08T04:01:27+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "199547dfa3ca",
+   "title": "Rubrik director Ravi Mhatre reports $261,362 stock sale",
+   "link": "https://www.investing.com/news/insider-trading-news/rubrik-director-ravi-mhatre-reports-261362-stock-sale-93CH-5072435",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-08T04:01:02+00:00",
    "tickers": [
-    "EXC"
+    "RBRK"
    ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "26a828f1f5e5",
+   "title": "C1 fund director Scott A. Reed buys $77,300 in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/c1-fund-director-scott-a-reed-buys-77300-in-stock-93CH-5072434",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-08T04:00:45+00:00",
+   "tickers": [],
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
@@ -71,9 +143,25 @@
    "source": "Investing.com",
    "category": "markets",
    "domain": "investing.com",
-   "published": "2026-12-08T03:48:35+00:00",
+   "published": "2026-12-08T03:54:17+00:00",
    "tickers": [],
    "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "01224c5ae093",
+   "title": "Exelon: 3 Key Takeaways for Long-Term Investors",
+   "link": "https://www.nasdaq.com/articles/exelon-3-key-takeaways-long-term-investors",
+   "summary": "Key PointsExelon narrowed full-year operating earnings guidance to $2.85 to $2.91 per share.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-08T03:48:47+00:00",
+   "tickers": [
+    "EXC"
+   ],
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -1375,20 +1463,6 @@
    "tag_v": 2
   },
   {
-   "id": "d981bbf04014",
-   "title": "Asian shares extend slump as AI jitters weigh; oil, Aussie dollar fall",
-   "link": "https://www.investing.com/news/economy-news/asian-shares-extend-slump-as-ai-jitters-weigh-oil-aussie-dollar-fall-5072303",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-08T01:48:21+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
    "id": "30753f615ad3",
    "title": "CNBC's The China Connection newsletter: The rising dilemma for global companies",
    "link": "https://www.cnbc.com/2026/12/07/china-business-dilemma-global-companies.html",
@@ -2658,20 +2732,6 @@
    "published": "2026-12-08T00:27:00+00:00",
    "tickers": [],
    "type": "offering",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "fa4d2fee330b",
-   "title": "Thomas Begay, one of the last Navajo Code Talkers, leaves a legacy of courage - AP News",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORzVXNDVzQWRoXzBlRVJELXp0NUE4cWp4WjktaUdVYzhKcndlMFF1Y0kwX1ROY213TVZ4ZndoR0czVF9XRnZQeDNWUk0wSVJXamNDYVU5VUxpd0FrUGxyczdTMzRDem9GNkRucjJDdm9WY1VBT3dGbHd5SDgyUjZTMU4zWmU4MXcweG1ZSUE2MkktYWpDR0xQUW81cFQ?oc=5",
-   "summary": "Thomas Begay, one of the last Navajo Code Talkers, leaves a legacy of courage&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-08T00:26:00+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8815,68 +8875,6 @@
    "type": "dividend",
    "sentiment": "positive",
    "tag_v": 2
-  },
-  {
-   "id": "6dff8fd2c6ff",
-   "title": "Trump officials issue a ban on synthetic kratom but spare plant favored by supplement industry - AP News",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQXzVLZnVsTFYxRnVuS0dGTmZZTzMtMUQ0OXQ0ZDJxdk44LTFHSFNCN1NQdEUySV9EYWhtMUxEalYxMW9ua0NmRFNoYTI0LU04cjNHNEx2Ujk2Z1AtQ0tNazJpZTZ5d1lfUTRHcmthaFJQWjhnV3hnc1FkZm1KRlJ0Rk5zcmdfQTMzMnRpY09TMHJjbzJEVzYyQw?oc=5",
-   "summary": "Trump officials issue a ban on synthetic kratom but spare plant favored by supplement industry&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-07T21:01:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "63621b206132",
-   "title": "Comfort Systems USA director sells $1.19M in company stock",
-   "link": "https://www.investing.com/news/insider-trading-news/comfort-systems-usa-director-sells-119m-in-company-stock-93CH-5071743",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-07T21:00:54+00:00",
-   "tickers": [
-    "FIX"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "f3259180cc39",
-   "title": "Notable Two Hundred Day Moving Average Cross - AME",
-   "link": "https://www.nasdaq.com/articles/notable-two-hundred-day-moving-average-cross-ame",
-   "summary": "In trading on Monday, shares of AMETEK Inc (Symbol: AME) crossed below their 200 day moving average of $235.38, changing hands as low as $234.45 per share. AMETEK Inc shares are currently trading down about 2.8% on the day. The chart below shows the one year performance of AME",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-07T21:00:12+00:00",
-   "tickers": [
-    "AME"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "8c4f2704634b",
-   "title": "Elon Musk sends strong signal to Tesla and SpaceX stock investors",
-   "link": "https://www.thestreet.com/investing/stocks/elon-musk-tesla-spacex-stock-signal",
-   "summary": "Two massive bets are testing Wall Street's patience.",
-   "source": "TheStreet",
-   "category": "stocks",
-   "domain": "thestreet.com",
-   "published": "2026-12-07T21:00:00+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8910,7 +8908,6 @@
   "CRWD": "CrowdStrike Holdings",
   "RVMD": "Revolution Medicines",
   "SMCI": "Super Micro Computer",
-  "FIX": "Comfort Systems USA",
   "IP": "International Paper",
   "CACI": "CACI International",
   "COGT": "Cogent Biosciences",
@@ -8993,11 +8990,11 @@
   "WMT": "Walmart",
   "NFLX": "Netflix",
   "SPY": "SPY ETF",
-  "AME": "AMETEK",
   "CPRT": "Copart",
   "EXC": "Exelon",
   "MAT": "Mattel",
   "MTZ": "MasTec",
+  "RBRK": "Rubrik",
   "RDDT": "Reddit",
   "RMD": "ResMed",
   "SRE": "Sempra",
