@@ -1,8 +1,36 @@
 {
- "generated": "2026-12-08T03:21:22.475688+00:00",
+ "generated": "2026-12-08T03:26:08.547207+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "a34068b93486",
+   "title": "Australia charges man over alleged China foreign interference",
+   "link": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html",
+   "summary": "Australian authorities charged a 40-year-old man accused of collecting information for China's Ministry of State Security.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-08T03:23:27+00:00",
+   "tickers": [],
+   "type": "legal",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "74e4c626b800",
+   "title": "China’s November imports grow at fastest pace in over five years, outpacing exports for second month",
+   "link": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+   "summary": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-08T03:22:06+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "866bfbd5a824",
    "title": "Stocks Settle Sharply Lower as Tech Weakness Weighs",
@@ -11,13 +39,55 @@
    "source": "NASDAQ Stocks",
    "category": "stocks",
    "domain": "nasdaq.com",
-   "published": "2026-12-08T03:14:46+00:00",
+   "published": "2026-12-08T03:21:09+00:00",
    "tickers": [
     "SPY",
     "QQQ"
    ],
    "type": "stocks",
    "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "38362015aca5",
+   "title": "Cotton Closes Monday on a Mixed Note",
+   "link": "https://www.nasdaq.com/articles/cotton-closes-monday-mixed-note",
+   "summary": "Cotton futures closed the Monday session with contracts mixed, as front months were steady to 63 points higher and other contracts down 7 to 53 points. Crude oil was down $1.92 per barrel on the session to $81.23, with the US dollar index $0.266 lower on the day. The Seam...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-08T03:21:09+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "bb9c984cee3c",
+   "title": "Corn Holding Steady on Monday with a Bounce in Exports",
+   "link": "https://www.nasdaq.com/articles/corn-holding-steady-monday-bounce-exports",
+   "summary": "Corn futures are trading with contracts holding steady to fractionally mixed, with nearbys the firmest. The CmdtyView national average Cash Corn price is up 1 1/2 cents at $4.20 1/2. There were 7 delivery notices against December corn on Friday evening. FGIS Export Inspections data showed corn export shipments at...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-08T03:21:08+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "35c86899f3a8",
+   "title": "Soybeans Holding onto Modest Monday Weakness, Despite Export Business",
+   "link": "https://www.nasdaq.com/articles/soybeans-holding-modest-monday-weakness-despite-export-business",
+   "summary": "Soybeans are showing fractional to 2 cent losses in the front months on Monday, with new crop November up ¼ cent. The cmdtyView national average Cash Bean price is down 3/4 cents at $12.04 3/4. Soymeal futures are up $2.50 to $2.80 at midday, with Soy Oil futures 145 to...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-08T03:21:08+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -49,34 +119,6 @@
    "tag_v": 2
   },
   {
-   "id": "bb9c984cee3c",
-   "title": "Corn Holding Steady on Monday with a Bounce in Exports",
-   "link": "https://www.nasdaq.com/articles/corn-holding-steady-monday-bounce-exports",
-   "summary": "Corn futures are trading with contracts holding steady to fractionally mixed, with nearbys the firmest. The CmdtyView national average Cash Corn price is up 1 1/2 cents at $4.20 1/2. There were 7 delivery notices against December corn on Friday evening. FGIS Export Inspections data showed corn export shipments at...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-08T03:14:45+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "74e4c626b800",
-   "title": "China’s November imports grow at fastest pace in over five years, outpacing exports for second month",
-   "link": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
-   "summary": "China's export growth slowed more than expected in November, while imports rose at the fastest pace since May 2021.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-08T03:13:55+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "361486833868",
    "title": "Why SpaceX's stock could get bumpy",
    "link": "https://www.thestreet.com/investing/stocks/spacex-stock-lockup-expiration",
@@ -85,34 +127,6 @@
    "category": "stocks",
    "domain": "thestreet.com",
    "published": "2026-12-08T03:07:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "a34068b93486",
-   "title": "Australia charges man over alleged China foreign interference",
-   "link": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html",
-   "summary": "Australian authorities charged a 40-year-old man accused of collecting information for China's Ministry of State Security.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-08T03:05:00+00:00",
-   "tickers": [],
-   "type": "legal",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "38362015aca5",
-   "title": "Cotton Closes Monday on a Mixed Note",
-   "link": "https://www.nasdaq.com/articles/cotton-closes-monday-mixed-note",
-   "summary": "Cotton futures closed the Monday session with contracts mixed, as front months were steady to 63 points higher and other contracts down 7 to 53 points. Crude oil was down $1.92 per barrel on the session to $81.23, with the US dollar index $0.266 lower on the day. The Seam...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-08T03:02:20+00:00",
    "tickers": [],
    "type": "stocks",
    "sentiment": "neutral",
@@ -135,20 +149,6 @@
    "tag_v": 2
   },
   {
-   "id": "35c86899f3a8",
-   "title": "Soybeans Holding onto Modest Monday Weakness, Despite Export Business",
-   "link": "https://www.nasdaq.com/articles/soybeans-holding-modest-monday-weakness-despite-export-business",
-   "summary": "Soybeans are showing fractional to 2 cent losses in the front months on Monday, with new crop November up ¼ cent. The cmdtyView national average Cash Bean price is down 3/4 cents at $12.04 3/4. Soymeal futures are up $2.50 to $2.80 at midday, with Soy Oil futures 145 to...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-08T03:02:20+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "881b7648bcaf",
    "title": "Some Nvidia directors want more time to submit delayed 10-Q, Semafor reports",
    "link": "https://www.investing.com/news/stock-market-news/some-nvidia-directors-want-more-time-to-submit-delayed-10q-semafor-reports-5072374",
@@ -160,6 +160,22 @@
    "tickers": [],
    "type": "8k",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "97d7d697c51a",
+   "title": "Tesla Stock Plunged After the SpaceX Merger Talks Ended. History Says What Usually Follows a Drop This Steep.",
+   "link": "https://www.nasdaq.com/articles/tesla-stock-plunged-after-spacex-merger-talks-ended-history-says-what-usually-follows-drop",
+   "summary": "Key PointsTesla said Monday that it had ended merger talks with SpaceX after the two companies couldn't agree on terms.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-08T02:57:02+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "type": "ma",
+   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -5185,6 +5201,20 @@
    "tag_v": 2
   },
   {
+   "id": "db18a54f1fe8",
+   "title": "US temporarily halts avocado inspections in western Mexico over protests - AP News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMTk5ZUw2YUhjMlBQZ3Y5c0VScGxUV3F5Y1BRTXhENUlNOERZb3prZ21SWmlwZTBJT3hnV3ZfdVhNS1VOR25NS3dqSnZ2QTRoOXZic0lIM3dNdVd1UnNnOEQtS3FRN2w3MDJtN0tONERwNFpiN0ZtVTI3eDM3ZmxzYXYtanNxdGVHUm1leEJHSWMwc2lPSjhMNmVvYVloOU0?oc=5",
+   "summary": "US temporarily halts avocado inspections in western Mexico over protests&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-07T22:12:35+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
    "id": "eb936b81d435",
    "title": "Analysis-US defense tech boom heads for shakeout as startups fight for Pentagon dollars",
    "link": "https://www.investing.com/news/stock-market-news/analysisus-defense-tech-boom-heads-for-shakeout-as-startups-fight-for-pentagon-dollars-5071682",
@@ -6104,20 +6134,6 @@
    "tickers": [],
    "type": "earnings",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "db18a54f1fe8",
-   "title": "US temporarily halts avocado inspections in western Mexico over protests - AP News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMTk5ZUw2YUhjMlBQZ3Y5c0VScGxUV3F5Y1BRTXhENUlNOERZb3prZ21SWmlwZTBJT3hnV3ZfdVhNS1VOR25NS3dqSnZ2QTRoOXZic0lIM3dNdVd1UnNnOEQtS3FRN2w3MDJtN0tONERwNFpiN0ZtVTI3eDM3ZmxzYXYtanNxdGVHUm1leEJHSWMwc2lPSjhMNmVvYVloOU0?oc=5",
-   "summary": "US temporarily halts avocado inspections in western Mexico over protests&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-07T21:40:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -8883,20 +8899,6 @@
     "BAC"
    ],
    "type": "press",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "c56b53b9ae3d",
-   "title": "Veea and NovaGen Longevity Sign Definitive Share Exchange Agreement | VEEA Stock News",
-   "link": "https://www.stocktitan.net/news/VEEA/veea-and-nova-gen-longevity-sign-definitive-share-exchange-1rzjwhjtucox.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-07T20:50:00+00:00",
-   "tickers": [],
-   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   }
