@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-08T04:01:32.591544+00:00",
+ "generated": "2026-12-08T04:06:36.756264+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "1e9acb27959d",
+   "title": "Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
+   "link": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
+   "summary": "The major averages fell on Monday as Nvidia and Tesla sold off sharply.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-08T04:04:07+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "type": "markets",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "a34068b93486",
+   "title": "Australia charges man who allegedly hired private investigator to spy for China",
+   "link": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html",
+   "summary": "Australian authorities charged a 40-year-old man accused of collecting information for China's Ministry of State Security.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-08T04:02:20+00:00",
+   "tickers": [],
+   "type": "legal",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
   {
    "id": "38a95e87751d",
    "title": "Australia’s central bank holds rates, policy to stay restrictive",
@@ -194,22 +224,6 @@
    "tag_v": 2
   },
   {
-   "id": "1e9acb27959d",
-   "title": "Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
-   "link": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
-   "summary": "The major averages fell on Monday as Nvidia and Tesla sold off sharply.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-08T03:36:16+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "type": "markets",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
    "id": "74e4c626b800",
    "title": "China’s November imports grow at fastest pace in over five years, outpacing exports for second month",
    "link": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
@@ -263,20 +277,6 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "a34068b93486",
-   "title": "Australia charges man over alleged China foreign interference",
-   "link": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html",
-   "summary": "Australian authorities charged a 40-year-old man accused of collecting information for China's Ministry of State Security.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-08T03:23:27+00:00",
-   "tickers": [],
-   "type": "legal",
-   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -2656,6 +2656,20 @@
    "published": "2026-12-08T00:27:00+00:00",
    "tickers": [],
    "type": "offering",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "fa4d2fee330b",
+   "title": "Thomas Begay, one of the last Navajo Code Talkers, leaves a legacy of courage - AP News",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORzVXNDVzQWRoXzBlRVJELXp0NUE4cWp4WjktaUdVYzhKcndlMFF1Y0kwX1ROY213TVZ4ZndoR0czVF9XRnZQeDNWUk0wSVJXamNDYVU5VUxpd0FrUGxyczdTMzRDem9GNkRucjJDdm9WY1VBT3dGbHd5SDgyUjZTMU4zWmU4MXcweG1ZSUE2MkktYWpDR0xQUW81cFQ?oc=5",
+   "summary": "Thomas Begay, one of the last Navajo Code Talkers, leaves a legacy of courage&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-08T00:26:00+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8863,22 +8877,6 @@
    "type": "press",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "e34919228cf3",
-   "title": "Bruce Broussard to Succeed H. Edward Hanway as Independent Chair of the Marsh Board of Directors | MRSH Stock News",
-   "link": "https://www.stocktitan.net/news/MRSH/bruce-broussard-to-succeed-h-edward-hanway-as-independent-chair-of-vbhuq22sfq5b.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-07T21:00:00+00:00",
-   "tickers": [
-    "MRSH"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8890,7 +8888,6 @@
   "WST": "West Pharmaceutical Services",
   "QQQ": "Invesco QQQ Trust, Series 1",
   "AEIS": "Advanced Energy Industries",
-  "MRSH": "Marsh & McLennan Companies",
   "ICE": "Intercontinental Exchange",
   "JEF": "Jefferies Financial Group",
   "LYB": "LyondellBasell Industries",
