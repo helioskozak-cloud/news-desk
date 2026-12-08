@@ -1,8 +1,24 @@
 {
- "generated": "2026-12-08T00:11:26.712618+00:00",
+ "generated": "2026-12-08T00:16:02.361864+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "1e9acb27959d",
+   "title": "Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
+   "link": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
+   "summary": "The major averages fell on Monday as Nvidia and Tesla sold off sharply.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-08T00:14:12+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "type": "markets",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
   {
    "id": "f5cf37ee9e20",
    "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
@@ -37,6 +53,20 @@
    "tag_v": 2
   },
   {
+   "id": "5aa60c926dc3",
+   "title": "Watch Morgan Brennan’s full interview with the Pentagon’s Emil Michael",
+   "link": "https://www.cnbc.com/video/2026/12/07/watch-morgan-brennans-full-interview-with-the-pentagons-emil-michael.html",
+   "summary": "CNBC’s Morgan Brennan spoke with Emil Michael, the U.S. Under Secretary of Defense for Research and Engineering, at the Reagan National Defense Forum about the Pentagon’s 2027 tech priorities, from AI and low-cost drones to biomanufacturing. Michael urged companies to upgrade their encryption for the quantum era and said American open-source AI models, including Nvidia’s, are critical to national security.",
+   "source": "CNBC Investing",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-08T00:03:21+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "699c1f1c07b8",
    "title": "Why CoreWeave, not Microsoft, takes Bloomberg's deepest cut",
    "link": "https://www.thestreet.com/investing/why-coreweave-not-microsoft-takes-deepest-cut",
@@ -52,6 +82,20 @@
    ],
    "type": "stocks",
    "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "fa4d2fee330b",
+   "title": "Thomas Begay, one of the last Navajo Code Talkers, leaves a legacy of courage - AP News",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORzVXNDVzQWRoXzBlRVJELXp0NUE4cWp4WjktaUdVYzhKcndlMFF1Y0kwX1ROY213TVZ4ZndoR0czVF9XRnZQeDNWUk0wSVJXamNDYVU5VUxpd0FrUGxyczdTMzRDem9GNkRucjJDdm9WY1VBT3dGbHd5SDgyUjZTMU4zWmU4MXcweG1ZSUE2MkktYWpDR0xQUW81cFQ?oc=5",
+   "summary": "Thomas Begay, one of the last Navajo Code Talkers, leaves a legacy of courage&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-08T00:02:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -259,22 +303,6 @@
     "MDLN"
    ],
    "type": "legal",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "1e9acb27959d",
-   "title": "Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
-   "link": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
-   "summary": "The major averages fell on Monday as Nvidia and Tesla sold off sharply.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-07T23:49:47+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "type": "markets",
    "sentiment": "negative",
    "tag_v": 2
   },
@@ -701,20 +729,6 @@
    "tag_v": 2
   },
   {
-   "id": "fa4d2fee330b",
-   "title": "Thomas Begay, one of the last Navajo Code Talkers, leaves a legacy of courage - AP News",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORzVXNDVzQWRoXzBlRVJELXp0NUE4cWp4WjktaUdVYzhKcndlMFF1Y0kwX1ROY213TVZ4ZndoR0czVF9XRnZQeDNWUk0wSVJXamNDYVU5VUxpd0FrUGxyczdTMzRDem9GNkRucjJDdm9WY1VBT3dGbHd5SDgyUjZTMU4zWmU4MXcweG1ZSUE2MkktYWpDR0xQUW81cFQ?oc=5",
-   "summary": "Thomas Begay, one of the last Navajo Code Talkers, leaves a legacy of courage&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-07T23:34:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "95e1a4838a8f",
    "title": "Amazon favored to build UK’s biggest data center in Teesside- ITV",
    "link": "https://www.investing.com/news/stock-market-news/amazon-favored-to-build-uks-biggest-data-center-in-teesside-itv-5072152",
@@ -788,6 +802,20 @@
     "GE"
    ],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "607fb00816ae",
+   "title": "Swaths of the South picking up the pieces after violent storms destroy homes and businesses - AP News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNY2pKZmsyQkt1M3RnSjlvRHlSZ1dVN3Rwem5FYlFRR2V4TXJoWUNjLUlDRFROY1pnZHZucUNkalBFSDJ5SkVZNThqdkVJT3Q2ZVY5bmNsWFh2MFgxRmRKTXlJWUFiUTRnUTlTeDJWSHZ1eHRIRVdLeVYybnJwWUNoQmN6YjdwcUdwa191UkJGdVo5V3BnRC1fLVB3cGxCYjA?oc=5",
+   "summary": "Swaths of the South picking up the pieces after violent storms destroy homes and businesses&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-07T23:27:00+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -994,6 +1022,20 @@
     "UVIX"
    ],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "6d17cc073526",
+   "title": "New York gunman showed 'no mercy' in killing 10 Black people, prosecutor says in death penalty case - AP News",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdDhKN05xVXZvSHhFRUdJOHBSd0I5MW92cGdOU09YZUliMnk2cUphVGZld3VJRXRjdDF1eEVneFNxRFp0azNadGoyUWhVX3hhZ0s3WThndnljbVliR0VpdWt6X3ZNOTRPY3dWTTRXVjg0bDI5NEVyQktDWnZ2NWdPMDRvTjZ1WFNCMzUxQ1UxWUUweEp3eXZDSUhLV1doamVXU1VhMFlHeE9sUnQ1R1Fr?oc=5",
+   "summary": "New York gunman showed 'no mercy' in killing 10 Black people, prosecutor says in death penalty case&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-07T23:14:00+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -2715,6 +2757,20 @@
    "published": "2026-12-07T22:11:01+00:00",
    "tickers": [],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "cdb7d24f1307",
+   "title": "A former South African soccer player is found dead in Johannesburg, police say - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRDUtVGZ1d2xXMnJSUDB4bkFLZzM2TG9rbGhVekZuZmhQOFVpZDVhX3NET2dFNjRoblJzSzUxWkFRb3htWlRyby0wdmNGQW9iRnFmYkJYTWp1amF2WnY3UFVVM2tJRDE2RXVZaVFQalFaYnkxd21VZW5YVnVkcnY5VmpVajRvT05zUGVPTjE2c2dYYkk3bVBGX0pkTzlwT1dpUDVF?oc=5",
+   "summary": "A former South African soccer player is found dead in Johannesburg, police say&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-07T22:10:00+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -4777,7 +4833,7 @@
   },
   {
    "id": "48bda588e40a",
-   "title": "Clark Howard says never buy this from Costco",
+   "title": "Money expert warns Costco shoppers about a big-ticket purchase",
    "link": "https://www.thestreet.com/retail/clark-howard-says-never-buy-this-from-costco",
    "summary": "The financial personality and radio host loves Costco, but has one big warning.",
    "source": "TheStreet",
@@ -4788,7 +4844,7 @@
     "COST"
    ],
    "type": "stocks",
-   "sentiment": "neutral",
+   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -5932,20 +5988,6 @@
    "tag_v": 2
   },
   {
-   "id": "6dff8fd2c6ff",
-   "title": "Trump officials issue a ban on synthetic kratom but spare plant favored by supplement industry - AP News",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQXzVLZnVsTFYxRnVuS0dGTmZZTzMtMUQ0OXQ0ZDJxdk44LTFHSFNCN1NQdEUySV9EYWhtMUxEalYxMW9ua0NmRFNoYTI0LU04cjNHNEx2Ujk2Z1AtQ0tNazJpZTZ5d1lfUTRHcmthaFJQWjhnV3hnc1FkZm1KRlJ0Rk5zcmdfQTMzMnRpY09TMHJjbzJEVzYyQw?oc=5",
-   "summary": "Trump officials issue a ban on synthetic kratom but spare plant favored by supplement industry&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-07T21:01:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "63621b206132",
    "title": "Comfort Systems USA director sells $1.19M in company stock",
    "link": "https://www.investing.com/news/insider-trading-news/comfort-systems-usa-director-sells-119m-in-company-stock-93CH-5071743",
@@ -6889,20 +6931,6 @@
    "tag_v": 2
   },
   {
-   "id": "607fb00816ae",
-   "title": "Swaths of the South picking up the pieces after violent storms destroy homes and businesses - AP News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNY2pKZmsyQkt1M3RnSjlvRHlSZ1dVN3Rwem5FYlFRR2V4TXJoWUNjLUlDRFROY1pnZHZucUNkalBFSDJ5SkVZNThqdkVJT3Q2ZVY5bmNsWFh2MFgxRmRKTXlJWUFiUTRnUTlTeDJWSHZ1eHRIRVdLeVYybnJwWUNoQmN6YjdwcUdwa191UkJGdVo5V3BnRC1fLVB3cGxCYjA?oc=5",
-   "summary": "Swaths of the South picking up the pieces after violent storms destroy homes and businesses&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-07T20:28:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "1cfa42871c9b",
    "title": "Brazil’s Gol set for slower growth in 2026, flat capacity in early 2027, sources say",
    "link": "https://www.investing.com/news/stock-market-news/brazils-gol-set-for-slower-growth-in-2026-flat-capacity-in-early-2027-sources-say-5071663",
@@ -7304,20 +7332,6 @@
    "tag_v": 2
   },
   {
-   "id": "6d17cc073526",
-   "title": "New York gunman showed 'no mercy' in killing 10 Black people, prosecutor says in death penalty case - AP News",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdDhKN05xVXZvSHhFRUdJOHBSd0I5MW92cGdOU09YZUliMnk2cUphVGZld3VJRXRjdDF1eEVneFNxRFp0azNadGoyUWhVX3hhZ0s3WThndnljbVliR0VpdWt6X3ZNOTRPY3dWTTRXVjg0bDI5NEVyQktDWnZ2NWdPMDRvTjZ1WFNCMzUxQ1UxWUUweEp3eXZDSUhLV1doamVXU1VhMFlHeE9sUnQ1R1Fr?oc=5",
-   "summary": "New York gunman showed 'no mercy' in killing 10 Black people, prosecutor says in death penalty case&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-07T20:01:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "3101449f0d74",
    "title": "Dollar eases before likely Fed rate hike this week",
    "link": "https://www.investing.com/news/economy-news/dollar-stands-tall-as-traders-turn-to-the-fed-5069827",
@@ -7419,6 +7433,20 @@
    ],
    "type": "markets",
    "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "b3435a6ea73f",
+   "title": "One Extraordinary Photo: Framing the Sun - AP News",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9EZjFweWVQcTlWZVNfLTBhQTZlSE94QTVwLUY4SjJlTTRuN1pKZXF3ZkRlNEsxQnBMQi1OaGtRTWJZcTUzbi1uX1lMWnZ3ZW5XQ0NMNVhzY0t6SmlaOGVjbUtaYUxDNjA4NmRWSXk2aGVQbEs5dnlSTw?oc=5",
+   "summary": "One Extraordinary Photo: Framing the Sun&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-07T19:56:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -8969,36 +8997,6 @@
    "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "01aae1a76af0",
-   "title": "What's Next for Lennar Corporation Shareholders After 6.73% Stock Drop? Glancy Prongay Wolke & Rotter LLP Explains Securities Fraud Class Action Lead Plaintiff Deadline",
-   "link": "https://www.prnewswire.com/news-releases/whats-next-for-lennar-corporation-shareholders-after-6-73-stock-drop-glancy-prongay-wolke--rotter-llp-explains-securities-fraud-class-action-lead-plaintiff-deadline-302958751.html",
-   "summary": "Complaint alleges Lennar Corporation misled investors between February 7, 2025 and October 2, 2026; investors may seek lead plaintiff role by January 11, 2027 LOS ANGELES, Dec. 7, 2026 /PRNewswire/ -- Glancy Prongay Wolke & Rotter LLP (\"Glancy\") announced today that the class action...",
-   "source": "PR Newswire All",
-   "category": "press",
-   "domain": "prnewswire.com",
-   "published": "2026-12-07T18:40:00+00:00",
-   "tickers": [
-    "LEN"
-   ],
-   "type": "legal",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "3349774465e3",
-   "title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
-   "link": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
-   "summary": "The Federal Reserve is widely expected to raise its benchmark interest rate by a quarter percentage point at its December meeting.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-07T18:39:32+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "positive",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9147,7 +9145,6 @@
   "AME": "AMETEK",
   "BTG": "B2Gold",
   "CPRT": "Copart",
-  "LEN": "Lennar",
   "MAT": "Mattel",
   "MTZ": "MasTec",
   "RDDT": "Reddit",
