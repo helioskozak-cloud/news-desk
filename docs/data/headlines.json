@@ -1,8 +1,24 @@
 {
- "generated": "2026-12-08T23:26:16.929491+00:00",
+ "generated": "2026-12-08T23:31:17.453299+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "4bafdb4132d1",
+   "title": "Amazon has a compact 4-tier corner bookshelf for $18",
+   "link": "https://www.thestreet.com/deals/furinno-turn-n-tube-4-tier-corner-bookshelf-amazon-sale",
+   "summary": "\"This shelf is very sturdy and versatile.\"",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-08T23:30:00+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "087fbc7d24a2",
    "title": "Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push",
@@ -167,6 +183,20 @@
    "tag_v": 2
   },
   {
+   "id": "12d3f39e4fc1",
+   "title": "Dollar Firms Before Wednesday’s Fed Decision",
+   "link": "https://www.nasdaq.com/articles/dollar-firms-wednesdays-fed-decision",
+   "summary": "The dollar index (DXY00 ) rose by +0.09% on Tuesday. The dollar moved higher on Tuesday, supported by positive US economic news: Q3 nonfarm productivity was revised higher, and Q3 unit labor costs were revised lower. The dollar also has support on expectations that the Fed will raise the fed...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-08T23:10:55+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "8d7860d77c41",
    "title": "Robusta Coffee Sinks on Robust Global Supplies",
    "link": "https://www.nasdaq.com/articles/robusta-coffee-sinks-robust-global-supplies",
@@ -192,6 +222,37 @@
    "domain": "nasdaq.com",
    "published": "2026-12-08T23:10:54+00:00",
    "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "36dccf77702d",
+   "title": "Crude Oil Prices Pressured by Dollar Strength and Risk-Off Sentiment",
+   "link": "https://www.nasdaq.com/articles/crude-oil-prices-pressured-dollar-strength-and-risk-sentiment",
+   "summary": "January WTI crude oil (CLF27 ) is down -0.25 (-0.31%) today, and January RBOB gasoline (RBF27 ) is up +0.0228 (+0.94%). Crude oil and gasoline prices gave up an early advance today and are mixed. Crude prices erased early gains and moved lower as the dollar strengthened and after stocks...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-08T23:10:54+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "368f9bed7022",
+   "title": "Stocks Edge Higher as Nvidia Stabilizes",
+   "link": "https://www.nasdaq.com/articles/stocks-edge-higher-nvidia-stabilizes",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) is up +0.63% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.34%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +1.19%. December E-mini S&amp;P futures (ESZ26 ) are up +0.55%, and December E-mini Nasdaq futures...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-08T23:10:54+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
@@ -327,34 +388,6 @@
    "published": "2026-12-08T23:02:54+00:00",
    "tickers": [],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "12d3f39e4fc1",
-   "title": "Dollar Firms Before Wednesday’s Fed Decision",
-   "link": "https://www.nasdaq.com/articles/dollar-firms-wednesdays-fed-decision",
-   "summary": "The dollar index (DXY00 ) rose by +0.09% on Tuesday. The dollar moved higher on Tuesday, supported by positive US economic news: Q3 nonfarm productivity was revised higher, and Q3 unit labor costs were revised lower. The dollar also has support on expectations that the Fed will raise the fed...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-08T23:00:59+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "36dccf77702d",
-   "title": "Crude Oil Prices Pressured by Dollar Strength and Risk-Off Sentiment",
-   "link": "https://www.nasdaq.com/articles/crude-oil-prices-pressured-dollar-strength-and-risk-sentiment",
-   "summary": "January WTI crude oil (CLF27 ) is down -0.25 (-0.31%) today, and January RBOB gasoline (RBF27 ) is up +0.0228 (+0.94%). Crude oil and gasoline prices gave up an early advance today and are mixed. Crude prices erased early gains and moved lower as the dollar strengthened and after stocks...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-08T23:00:58+00:00",
-   "tickers": [],
-   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -946,23 +979,6 @@
    ],
    "type": "stocks",
    "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "368f9bed7022",
-   "title": "Stocks Edge Higher as Nvidia Stabilizes",
-   "link": "https://www.nasdaq.com/articles/stocks-edge-higher-nvidia-stabilizes",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) is up +0.63% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.34%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +1.19%. December E-mini S&amp;P futures (ESZ26 ) are up +0.55%, and December E-mini Nasdaq futures...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-08T22:44:11+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -2843,6 +2859,22 @@
    "published": "2026-12-08T21:43:09+00:00",
    "tickers": [],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "4acbb824fa9b",
+   "title": "In Arkansas county, ardent Trump supporters join efforts to release a man detained by ICE - AP News",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMFBZRy01OFo1SVd6b3RwMEZfSjZHRXVXVW53WEtxbUgyUDdfR1U5cHBUeENnSG8wZTFBODNLR0ZQbkJUNHBnRHo4R0FURTMwbllRMnRuNFlLYThpUFhFVm5uT1dNTXpsY3FReDU3U3NLR1Vjems1MDNJeXBZZUJoSkNOOEpuU1o3bS1rT3RMTE9EbzNxRmx4RWxxS0ZrQzMtdmFidThPYTZoQzl6?oc=5",
+   "summary": "In Arkansas county, ardent Trump supporters join efforts to release a man detained by ICE&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-08T21:43:00+00:00",
+   "tickers": [
+    "ICE"
+   ],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8610,20 +8642,6 @@
    "tag_v": 2
   },
   {
-   "id": "ac73c1b5270c",
-   "title": "Zelenskyy urges US to put more pressure on Russia after Trump threatens to cut aid to Ukraine - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTXM5UFB0Mi00WFlGbFVJTEZkSjc3RzdsQzNoTEZvT05ldG9ONjhvdExobHNLQlNfdmNDSzBpblR4cHVPdDNic09xeE1RMXJnTjlrenJyR3ozQmxuQ1ZjRFBUUjU5MTFzUmdzNzgxQTdZUzNWV2t2RGhQSUlEUV9aMHQ3RGVpVkJVZ1hBZHR5Wjluc0RVZXVtbGltb0dvOEQwQ0J6RlNyTzg?oc=5",
-   "summary": "Zelenskyy urges US to put more pressure on Russia after Trump threatens to cut aid to Ukraine&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-08T19:01:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
    "id": "c1643191c62d",
    "title": "FOMC decision, existing home sales, and oil inventories due Wednesday",
    "link": "https://www.investing.com/news/stock-market-news/fomc-decision-existing-home-sales-and-oil-inventories-due-wednesday-93CH-5074434",
@@ -9027,20 +9045,6 @@
    ],
    "type": "press",
    "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "8f7d221fb0c3",
-   "title": "Anthropic bars Claude use for new methods to break encryption",
-   "link": "https://www.investing.com/news/stock-market-news/anthropic-bars-claude-use-for-new-methods-to-break-encryption-5074418",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-08T18:42:51+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
    "tag_v": 2
   }
  ],
