@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T19:26:26.838984+00:00",
+ "generated": "2026-12-09T19:31:26.679013+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -11,10 +11,44 @@
    "source": "CNBC Top",
    "category": "markets",
    "domain": "cnbc.com",
-   "published": "2026-12-09T19:24:43+00:00",
+   "published": "2026-12-09T19:30:06+00:00",
    "tickers": [],
    "type": "macro",
    "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "478c5693d279",
+   "title": "Walmart's 6-sided pop-up gazebo goes up in minutes and looks more expensive than it is",
+   "link": "https://www.thestreet.com/deals/gvdv-hexagonal-pop-up-gazebo-walmart-sale",
+   "summary": "It features mosquito nets on all sides and blocks 99% of harmful UV rays.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-09T19:30:00+00:00",
+   "tickers": [
+    "WMT"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "52936c3e0220",
+   "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+   "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+   "summary": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-09T19:29:48+00:00",
+   "tickers": [
+    "RIVN",
+    "TSLA",
+    "UBER"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -25,9 +59,81 @@
    "source": "CNBC Top",
    "category": "markets",
    "domain": "cnbc.com",
-   "published": "2026-12-09T19:23:24+00:00",
+   "published": "2026-12-09T19:29:26+00:00",
    "tickers": [],
    "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "c273887d62de",
+   "title": "Fed raises rates despite Trump's push for cuts",
+   "link": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
+   "summary": "Fed officials hiked interest rates for a second time this year despite White House pressure to lower borrowing costs.",
+   "source": "CBS MoneyWatch",
+   "category": "macro",
+   "domain": "cbsnews.com",
+   "published": "2026-12-09T19:28:18+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "9a1e9ba6f7c8",
+   "title": "Tax-loss selling is adding to the pain for these stocks. It could be a buying opportunity",
+   "link": "https://www.cnbc.com/2026/12/09/tax-loss-selling-stocks-evercore-says-could-rebound-.html",
+   "summary": "Stocks that are victims to tax-loss selling could present a buying opportunity.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-09T19:27:32+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "02c69f2e0262",
+   "title": "MEET THE TEAM: GAMG COO AND CMO ANDREW ROINIOTIS AND CIO PHIL KANG BRING DECADES OF EXPERIENCE ACROSS ENTREPRENEURSHIP, INSTITUTIONAL FINANCE, CAPITAL MARKETS AND BUSINESS DEVELOPMENT | GAMG Stock News",
+   "link": "https://www.stocktitan.net/news/GAMG/meet-the-team-gamg-coo-and-cmo-andrew-roiniotis-and-cio-phil-kang-0w8bbq5uo4ir.html",
+   "summary": "",
+   "source": "Stock Titan",
+   "category": "stocks",
+   "domain": "stocktitan.net",
+   "published": "2026-12-09T19:27:00+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "ca7cdc209b1e",
+   "title": "Stavtar Appoints Former FIS Capital Markets CTO Randy Guy as Chief Technology Officer",
+   "link": "https://www.prnewswire.com/news-releases/stavtar-appoints-former-fis-capital-markets-cto-randy-guy-as-chief-technology-officer-302962393.html",
+   "summary": "Guy brings 25 years of global technology leadership, including senior leadership roles at FIS and DTCC, to Stavtar as the company accelerates investment in its Business Spend Management platform. NEW YORK, Dec. 9, 2026 /PRNewswire/ -- Stavtar, a leading provider of Business Spend...",
+   "source": "PR Newswire All",
+   "category": "press",
+   "domain": "prnewswire.com",
+   "published": "2026-12-09T19:26:00+00:00",
+   "tickers": [
+    "FIS"
+   ],
+   "type": "press",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "58622a88723e",
+   "title": "MEET THE TEAM: GAMG GENERAL COUNSEL AND SECRETARY ERIK CARLSON AND CHIEF GROWTH OFFICER STEVEN HORNE BRING DECADES OF EXPERIENCE ACROSS CORPORATE LAW, INSTITUTIONAL FINANCE AND STRATEGIC PARTNERSHIPS | GAMG Stock News",
+   "link": "https://www.stocktitan.net/news/GAMG/meet-the-team-gamg-general-counsel-and-secretary-erik-carlson-and-lvyi3kqw8dqn.html",
+   "summary": "",
+   "source": "Stock Titan",
+   "category": "stocks",
+   "domain": "stocktitan.net",
+   "published": "2026-12-09T19:24:00+00:00",
+   "tickers": [],
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -43,20 +149,6 @@
    "tickers": [],
    "type": "macro",
    "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "c273887d62de",
-   "title": "Fed raises rates despite Trump's push for cuts",
-   "link": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
-   "summary": "Fed officials hiked interest rates for a second time this year despite White House pressure to lower borrowing costs.",
-   "source": "CBS MoneyWatch",
-   "category": "macro",
-   "domain": "cbsnews.com",
-   "published": "2026-12-09T19:18:55+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -1396,24 +1488,6 @@
    ],
    "type": "markets",
    "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "52936c3e0220",
-   "title": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
-   "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-   "summary": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-09T18:31:49+00:00",
-   "tickers": [
-    "RIVN",
-    "TSLA",
-    "UBER"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -2811,20 +2885,6 @@
    "published": "2026-12-09T17:37:45+00:00",
    "tickers": [],
    "type": "stocks",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "204636931758",
-   "title": "Trump emails Federal Reserve officials to call for lower rates; Fed likely to lift rates Wednesday - AP News",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
-   "summary": "Trump emails Federal Reserve officials to call for lower rates; Fed likely to lift rates Wednesday&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-09T17:37:00+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "negative",
    "tag_v": 2
   },
@@ -4265,6 +4325,20 @@
    ],
    "type": "stocks",
    "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "204636931758",
+   "title": "Trump emails Federal Reserve officials to call for lower rates; Fed likely to lift rates Wednesday - AP News",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
+   "summary": "Trump emails Federal Reserve officials to call for lower rates; Fed likely to lift rates Wednesday&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-09T16:36:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -8929,78 +9003,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "8c0ea145a050",
-   "title": "Cosan S.A. Enters into Share Purchase Agreement for Sale of 10.00% of Rumo S.A. Share Capital",
-   "link": "https://www.nasdaq.com/articles/cosan-sa-enters-share-purchase-agreement-sale-1000-rumo-sa-share-capital",
-   "summary": "Cosan S.A. announced that it entered into a Share Purchase Agreement with COFCO International Brasil S.A. for the sale of 10.00% of the total share capital of its investee Rumo S.A. for a total amount of approximately R$3.42 billion. The transaction is divided into two tranches.",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T14:19:12+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "c71e31bb9fc9",
-   "title": "Acacia Research Corporation Announces $10 Million Stock Repurchase Program",
-   "link": "https://www.nasdaq.com/articles/acacia-research-corporation-announces-10-million-stock-repurchase-program",
-   "summary": "On December 7, 2026, the Board of Directors of Acacia Research Corporation approved a stock repurchase program authorizing the company to repurchase up to an aggregate of $10 million of its common stock. The program has no set time limit and does not require the company to acquir",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T14:19:11+00:00",
-   "tickers": [],
-   "type": "dividend",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "6e0d18ad78e4",
-   "title": "NRSInsights’ November 2026 Retail Same-Store Sales Report | IDT Stock News",
-   "link": "https://www.stocktitan.net/news/IDT/nrs-insights-november-2026-retail-same-store-sales-3zh9jus2ugpr.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-09T14:18:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "74c1e0857596",
-   "title": "Campbell's Beats Earnings Estimates, Bets on Price Hikes and Cost Cuts to Rebuild Margins as Inflation Persists",
-   "link": "https://www.benzinga.com/markets/earnings/26/12/63990431/campbells-beats-earnings-estimates-bets-on-price-hikes-and-cost-cuts-to-rebuild-margins-as-inflation-persists",
-   "summary": "The Campbell&#8217;s Company (NASDAQ:CPB) shares rose Wednesday after the company reported better-than-expected fiscal first-quarter results and reaffirmed its full-year guidance, despite a dynamic consumer and inflationary backdrop. Adjusted earnings of 45 cents per share exceeded the consensus estimate of 41 cents but declined 41.6% from 77 cents a year earlier. Sales fell 1.3% to $2.643 billion, but topped the Street&#8217;s view for $2.567 billion. Campbell’s Earnings Snapshot Organic sales ",
-   "source": "Benzinga",
-   "category": "stocks",
-   "domain": "benzinga.com",
-   "published": "2026-12-09T14:15:57+00:00",
-   "tickers": [
-    "CPB"
-   ],
-   "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "16012d04e08c",
-   "title": "Why is Petco Health and Wellness stock tumbling today?",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-petco-health-and-wellness-stock-tumbling-today-93CH-5076719",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-09T14:15:15+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9089,7 +9091,6 @@
   "STNG": "Scorpio Tankers",
   "HPQ": "Hewlett-Packard",
   "CNH": "CNH Industrial",
-  "CPB": "The Campbell's",
   "IR": "Ingersoll Rand",
   "META": "Meta Platforms",
   "MS": "Morgan Stanley",
