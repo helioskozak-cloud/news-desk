@@ -1,8 +1,25 @@
 {
- "generated": "2026-12-09T23:46:15.201175+00:00",
+ "generated": "2026-12-09T23:51:31.535623+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "2e6b2ff47b80",
+   "title": "Tech giant that warned about your passwords now sells the fix",
+   "link": "https://www.thestreet.com/technology/ibm-aws-quantum-encryption-fix",
+   "summary": "IBM's CEO said companies have about two years to act. Now IBM and Amazon Web Services are putting engineers inside firms to do the work.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-09T23:47:00+00:00",
+   "tickers": [
+    "IBM",
+    "AMZN"
+   ],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
   {
    "id": "439cca26284c",
    "title": "Baseball super-agent Scott Boras: It's good business when major market teams acquire star players",
@@ -14,6 +31,53 @@
    "published": "2026-12-09T23:44:08+00:00",
    "tickers": [],
    "type": "ma",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "b2f1b006db66",
+   "title": "Commodity Index Rebalancing Supportive for Coffee Prices",
+   "link": "https://www.nasdaq.com/articles/commodity-index-rebalancing-supportive-coffee-prices",
+   "summary": "March arabica coffee (KCH26 ) closed up +5.05 (+1.87%) on Wednesday, and January ICE robusta coffee (RMF27 ) closed up +63 (+2.32%). Coffee prices moved higher on Wednesday, with arabica posting a 1-week high. The outlook for additional buying by passive investment funds linked to an annual commodity index rebalancing...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T23:42:32+00:00",
+   "tickers": [
+    "ICE"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "f767e6debc6b",
+   "title": "Stocks Higher as FOMC Decision Awaited",
+   "link": "https://www.nasdaq.com/articles/stocks-higher-fomc-decision-awaited",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) is up +0.25%, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.35%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +0.40%. December E-mini S&amp;P futures (ESZ26 ) are up +0.32%, and December E-mini Nasdaq futures (NQZ26...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T23:42:32+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "b85f8407c5d2",
+   "title": "Cotton Rallying on Wednesday",
+   "link": "https://www.nasdaq.com/articles/cotton-rallying-wednesday-2",
+   "summary": "Cotton futures are rally on Wednesday, with contracts 188 to 215 points higher at midday. Crude oil is down just 6 cents per barrel on the session to $82.23, with the US dollar index $0.010 lower on the day. The Seam reported 6,331 bales sold on December 8 at an...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T23:42:32+00:00",
+   "tickers": [],
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -179,22 +243,6 @@
    "tickers": [
     "SPY",
     "QQQ"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "b2f1b006db66",
-   "title": "Commodity Index Rebalancing Supportive for Coffee Prices",
-   "link": "https://www.nasdaq.com/articles/commodity-index-rebalancing-supportive-coffee-prices",
-   "summary": "March arabica coffee (KCH26 ) closed up +5.05 (+1.87%) on Wednesday, and January ICE robusta coffee (RMF27 ) closed up +63 (+2.32%). Coffee prices moved higher on Wednesday, with arabica posting a 1-week high. The outlook for additional buying by passive investment funds linked to an annual commodity index rebalancing...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T23:24:57+00:00",
-   "tickers": [
-    "ICE"
    ],
    "type": "stocks",
    "sentiment": "neutral",
@@ -866,23 +914,6 @@
    "tickers": [],
    "type": "stocks",
    "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "f767e6debc6b",
-   "title": "Stocks Higher as FOMC Decision Awaited",
-   "link": "https://www.nasdaq.com/articles/stocks-higher-fomc-decision-awaited",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) is up +0.25%, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.35%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +0.40%. December E-mini S&amp;P futures (ESZ26 ) are up +0.32%, and December E-mini Nasdaq futures (NQZ26...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T23:00:43+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "type": "macro",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -2200,6 +2231,20 @@
    "tag_v": 2
   },
   {
+   "id": "204636931758",
+   "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure - AP News",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
+   "summary": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-09T22:12:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
    "id": "39497075213b",
    "title": "Brookfield Renewable units rise after unitholders approve corporate simplification",
    "link": "https://www.investing.com/news/stock-market-news/brookfield-renewable-units-rise-after-unitholders-approve-corporate-simplification-5077657",
@@ -3333,6 +3378,20 @@
    "tag_v": 2
   },
   {
+   "id": "91120398e51a",
+   "title": "An Ohio mother has been charged in the fatal shooting of 2 girls who fought with her daughter - AP News",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYU40d0w3a2psWEFTdi1uRUtZd2hETTM1QmQwY09zNXVSTmhJa2dqUGZTSl85RWZ6RkZnX2ZpZkJ4ZWVNcWFxODhUdi1hOXZDVE9RZ21KdGp3V1I5c19Qa3FnVkdaZnRoN1JtQ1UxaU9Qc3VFc1hVWHNiUXFNS2s2RWdlYm1HXy1Saks3c3BTSVM0REhRTGFXQjlFcUpGQQ?oc=5",
+   "summary": "An Ohio mother has been charged in the fatal shooting of 2 girls who fought with her daughter&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-09T21:47:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
    "id": "24f6ad9c3cea",
    "title": "Stocks making the biggest moves Wednesday: Micron surges on buyback hopes",
    "link": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html",
@@ -3635,20 +3694,6 @@
    "published": "2026-12-09T21:36:29+00:00",
    "tickers": [],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "b85f8407c5d2",
-   "title": "Cotton Rallying on Wednesday",
-   "link": "https://www.nasdaq.com/articles/cotton-rallying-wednesday-2",
-   "summary": "Cotton futures are rally on Wednesday, with contracts 188 to 215 points higher at midday. Crude oil is down just 6 cents per barrel on the session to $82.23, with the US dollar index $0.010 lower on the day. The Seam reported 6,331 bales sold on December 8 at an...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T21:35:27+00:00",
-   "tickers": [],
-   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -4807,20 +4852,6 @@
    "tickers": [],
    "type": "stocks",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "204636931758",
-   "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure - AP News",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
-   "summary": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-09T21:15:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -8911,36 +8942,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "e5904e15f390",
-   "title": "Petco: 3 Key Takeaways for Long-Term Investors",
-   "link": "https://www.nasdaq.com/articles/petco-3-key-takeaways-long-term-investors",
-   "summary": "Key PointsPetco expects fourth-quarter net sales to fall 1% to 2%.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T18:55:36+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "8f49b796f047",
-   "title": "RxERP Names Former Omnicom CIO Jason Cohen as Chief Transformation Officer | OMC Stock News",
-   "link": "https://www.stocktitan.net/news/OMC/rx-erp-names-former-omnicom-cio-jason-cohen-as-chief-transformation-wy1emc0m519x.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-09T18:55:00+00:00",
-   "tickers": [
-    "OMC"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9030,7 +9031,6 @@
   "LLY": "Eli Lilly and",
   "MT": "ArcelorMittal",
   "O": "Realty Income",
-  "OMC": "Omnicom Group",
   "WFC": "Wells Fargo &",
   "IDCC": "InterDigital",
   "RBC": "RBC Bearings",
