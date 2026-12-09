@@ -1,8 +1,57 @@
 {
- "generated": "2026-12-09T06:01:11.736936+00:00",
+ "generated": "2026-12-09T06:06:06.009957+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "ff7163595388",
+   "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+   "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+   "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-09T06:03:11+00:00",
+   "tickers": [
+    "JPM",
+    "IBM",
+    "GS"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "8d1c584b60e0",
+   "title": "Bitmine Immersion Technologies (BMNR) annuncia che le partecipazioni in ETH hanno raggiunto 6,10 milioni di token e che il valore complessivo delle disponibilità in criptovalute, liquidità e titoli negoziabili ammonta a 9,5 miliardi di dollari",
+   "link": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-annuncia-che-le-partecipazioni-in-eth-hanno-raggiunto-6-10-milioni-di-token-e-che-il-valore-complessivo-delle-disponibilita-in-criptovalute-liquidita-e-titoli-negoziabili-ammonta-a-9-5-miliar-302961550.html",
+   "summary": "Bitmine possiede il 4,99% dell'offerta complessiva di ETH, pari a 122,3 milioni di token, raggiungendo in soli 17 mesi il 99% dell'obiettivo \"Alchemy of 5%\" Il 7 ottobre Bitmine ha pubblicato il messaggio del Presidente intitolato \"Crypto Bull Underway — This Cycle Likely the Largest\"...",
+   "source": "PR Newswire All",
+   "category": "press",
+   "domain": "prnewswire.com",
+   "published": "2026-12-09T06:01:00+00:00",
+   "tickers": [
+    "BMNR",
+    "ETH"
+   ],
+   "type": "press",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "8eaef11142d3",
+   "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
+   "link": "https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html",
+   "summary": "From fiscal consolidation at home to a retreat from military aggression abroad, potential new leader Gadi Eisenkot's ambitions may clash with political reality.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-09T06:00:01+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "f221a3c851de",
    "title": "Walmart’s $30 4-tier slim storage cart is perfect for 'awkward spaces'",
@@ -8818,50 +8867,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "5cd426d33dbc",
-   "title": "Dawson Geophysical Company Sets 2026 Annual Meeting of Shareholders for December 21, 2026",
-   "link": "https://www.nasdaq.com/articles/dawson-geophysical-company-sets-2026-annual-meeting-shareholders-december-21-2026",
-   "summary": "On December 2, 2026, the Board of Directors of Dawson Geophysical Company set Monday, December 21, 2026, at 10:00 a.m. Central Time, as the date of the Company&rsquo;s 2026 annual meeting of shareholders, which will be held virtually. This date replaces the December 15, 2026 date",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-08T21:19:29+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "c70176119294",
-   "title": "Cohen & Steers Announces Preliminary Assets Under Management and Net Flows for November 2026 | CNS Stock News",
-   "link": "https://www.stocktitan.net/news/CNS/cohen-steers-announces-preliminary-assets-under-management-and-net-sknxkqa9izc7.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-08T21:19:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "0f191e054b33",
-   "title": "Bristol Myers Squibb Announces Dividend Increase | BMY Stock News",
-   "link": "https://www.stocktitan.net/news/BMY/bristol-myers-squibb-announces-dividend-2ggf5pzso604.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-08T21:16:00+00:00",
-   "tickers": [
-    "BMY"
-   ],
-   "type": "dividend",
-   "sentiment": "positive",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8869,8 +8874,10 @@
   "BTC": "Grayscale Bitcoin Mini Trust (BTC)",
   "CM": "Canadian Imperial Bank of Commerce",
   "FDN": "First Trust DJ Internet Index Fund",
+  "IBM": "International Business Machines",
   "OLLI": "Ollie's Bargain Outlet Holdings",
   "TIGO": "Millicom International Cellular",
+  "BMNR": "Bitmine Immersion Technologies",
   "BR": "Broadridge Financial Solutions",
   "HII": "Huntington Ingalls Industries",
   "MLTX": "MoonLake Immunotherapeutics",
@@ -8889,7 +8896,6 @@
   "VZ": "Verizon Communications",
   "ORC": "Orchid Island Capital",
   "BAX": "Baxter International",
-  "BMY": "Bristol-Myers Squibb",
   "CRWD": "CrowdStrike Holdings",
   "EW": "Edwards Lifesciences",
   "IMO": "Imperial Oil Limited",
