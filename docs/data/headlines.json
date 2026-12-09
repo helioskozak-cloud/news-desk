@@ -1,8 +1,24 @@
 {
- "generated": "2026-12-09T10:31:24.330469+00:00",
+ "generated": "2026-12-09T10:36:06.251449+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "739521e2bdfc",
+   "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
+   "link": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
+   "summary": "Spotify is set to reduce its workforce by about 5%, as part of a broader shake-up of its organization which could see further cuts next year.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-09T10:33:14+00:00",
+   "tickers": [
+    "SPOT"
+   ],
+   "type": "markets",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
   {
    "id": "59db259fd172",
    "title": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
@@ -262,6 +278,23 @@
    "tag_v": 2
   },
   {
+   "id": "7edcb68e01df",
+   "title": "Stock Indexes Rebound as Software and Cybersecurity Stocks Rally",
+   "link": "https://www.nasdaq.com/articles/stock-indexes-rebound-software-and-cybersecurity-stocks-rally",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) closed up +0.48% on Tuesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.63%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +0.90%. December E-mini S&amp;P futures (ESZ26 ) rose +0.38%, and December E-mini Nasdaq futures...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T10:10:41+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
+   "type": "stocks",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
    "id": "a6b107d4e546",
    "title": "FG Communities Holdings Inc. Acquires Manufactured Housing Community in Johnson City, Tennessee | FGC Stock News",
    "link": "https://www.stocktitan.net/news/FGC/fg-communities-holdings-inc-acquires-manufactured-housing-community-egdu38ch5co1.html",
@@ -365,23 +398,6 @@
    ],
    "type": "markets",
    "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "7edcb68e01df",
-   "title": "Stock Indexes Rebound as Software and Cybersecurity Stocks Rally",
-   "link": "https://www.nasdaq.com/articles/stock-indexes-rebound-software-and-cybersecurity-stocks-rally",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) closed up +0.48% on Tuesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.63%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +0.90%. December E-mini S&amp;P futures (ESZ26 ) rose +0.38%, and December E-mini Nasdaq futures...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T10:04:04+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "type": "stocks",
-   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -8836,22 +8852,6 @@
    "type": "upgrade",
    "sentiment": "positive",
    "tag_v": 2
-  },
-  {
-   "id": "a52d03b31798",
-   "title": "Robinhood Markets vs. Interactive Brokers: Interactive Brokers Had Higher Revenue in Eight of Eight Quarters",
-   "link": "https://www.nasdaq.com/articles/robinhood-markets-vs-interactive-brokers-interactive-brokers-had-higher-revenue-eight",
-   "summary": "Key PointsInteractive Brokers currently looks stronger on revenue and was higher in eight of eight quarters.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-08T22:58:07+00:00",
-   "tickers": [
-    "HOOD"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8903,7 +8903,6 @@
   "ZBRA": "Zebra Technologies",
   "RBLX": "Roblox Corporation",
   "ATEC": "Alphatec Holdings",
-  "HOOD": "Robinhood Markets",
   "LITE": "Lumentum Holdings",
   "MHK": "Mohawk Industries",
   "QUBT": "Quantum Computing",
