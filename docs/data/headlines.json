@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T07:01:45.807001+00:00",
+ "generated": "2026-12-09T07:06:12.597042+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -56,6 +56,22 @@
    "published": "2026-12-09T07:00:00+00:00",
    "tickers": [],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "654e79f484fb",
+   "title": "Quobly amplía su ronda de financiación Serie A hasta los 140 millones de euros",
+   "link": "https://www.prnewswire.com/news-releases/quobly-amplia-su-ronda-de-financiacion-serie-a-hasta-los-140-millones-de-euros-302961148.html",
+   "summary": "Quobly amplía su ronda de financiación Serie A hasta los 140 millones de euros (152 millones de dólares) para acelerar la comercialización de sus ordenadores cuánticos basados en silicio La incorporación de ISALT, ALC Capital y el French Defense Innovation Fund (FID) marca una nueva etapa...",
+   "source": "PR Newswire All",
+   "category": "press",
+   "domain": "prnewswire.com",
+   "published": "2026-12-09T07:00:00+00:00",
+   "tickers": [
+    "ALC"
+   ],
+   "type": "press",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -4802,9 +4818,9 @@
   },
   {
    "id": "c845f7545f36",
-   "title": "Asian communities from US to China remain rattled by deadly attack on Chinese chef in NY subway - AP News",
+   "title": "The brutal killing of a Chinese chef in NYC brings back COVID-era fears for Asian Americans - AP News",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOWc3dFpnMHpZckszTWNHOTlIaC1PRlRxRWhNOEtWRnhncHBfcmZKaXlReU5yLUdFenlDYWtDMTVlWDV2Zjc4TWNWbXlodEZ0Z1ZvMGlQM3VqM0FvU3VyOXV6TnY2ZjhwWURDZ1VXY2UzWk95SWd4QXg0MmZieXJheXRmeFZ1WFFFZzVGMEI0UTl0YjBPaTFfMWNZZlhEMGpNTTVGVA?oc=5",
-   "summary": "Asian communities from US to China remain rattled by deadly attack on Chinese chef in NY subway&nbsp;&nbsp;AP News",
+   "summary": "The brutal killing of a Chinese chef in NYC brings back COVID-era fears for Asian Americans&nbsp;&nbsp;AP News",
    "source": "AP Business",
    "category": "macro",
    "domain": "news.google.com",
@@ -8844,20 +8860,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "d46ef3d6e523",
-   "title": "ISRA Makes Bullish Cross Above Critical Moving Average",
-   "link": "https://www.nasdaq.com/articles/isra-makes-bullish-cross-above-critical-moving-average",
-   "summary": "In trading on Tuesday, shares of the VanEck Israel ETF (Symbol: ISRA) crossed above their 200 day moving average of $64.98, changing hands as high as $65.47 per share. VanEck Israel shares are currently trading up about 2% on the day. The chart below shows the one year perform",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-08T21:30:45+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8986,6 +8988,7 @@
   "DXCM": "DexCom",
   "PATH": "UiPath",
   "AA": "Alcoa",
+  "ALC": "Alcon",
   "AMGN": "Amgen",
   "BRZE": "Braze",
   "FDX": "FedEx",
