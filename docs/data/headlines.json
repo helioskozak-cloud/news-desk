@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T22:36:13.401760+00:00",
+ "generated": "2026-12-09T22:41:24.166198+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -11,9 +11,155 @@
    "source": "CNBC Top",
    "category": "markets",
    "domain": "cnbc.com",
-   "published": "2026-12-09T22:33:07+00:00",
+   "published": "2026-12-09T22:39:36+00:00",
    "tickers": [],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "93e8bbe76fdb",
+   "title": "Kohl's solves a major customer pain point",
+   "link": "https://www.thestreet.com/retail/kohls-solves-a-major-customer-pain-point",
+   "summary": "Target should take notice and make the same move.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-09T22:37:00+00:00",
+   "tickers": [
+    "KSS"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "c11e8e4fc5b3",
+   "title": "Pres. Trump reacts to Federal Reserve rate hike",
+   "link": "https://www.cnbc.com/video/2026/12/09/pres-trump-reacts-to-federal-reserve-rate-hike.html",
+   "summary": "CNBC's Eamon Javers joins 'Closing Bell Overtime' with the latest from the White House.",
+   "source": "CNBC Investing",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-09T22:35:47+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "52936c3e0220",
+   "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+   "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+   "summary": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-09T22:35:23+00:00",
+   "tickers": [
+    "RIVN",
+    "TSLA",
+    "UBER"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "f9ebdb1a92aa",
+   "title": "Earnings call transcript: Daktronics Q2 2026 shares sink after mixed results",
+   "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-daktronics-q2-2026-shares-sink-after-mixed-results-93CH-5077726",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-09T22:35:19+00:00",
+   "tickers": [],
+   "type": "earnings",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "194265dfd059",
+   "title": "Earnings call transcript: Oxford Industries Q3 2026 miss sparks sharp selloff",
+   "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-oxford-industries-q3-2026-miss-sparks-sharp-selloff-93CH-5077724",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-09T22:35:09+00:00",
+   "tickers": [],
+   "type": "earnings",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "19819c032a37",
+   "title": "Telescope Innovations Engages Oak Hill Financial Inc. for Marketing and Investor Relations Services | TELIF Stock News",
+   "link": "https://www.stocktitan.net/news/TELIF/telescope-innovations-engages-oak-hill-financial-inc-for-marketing-empouqpo4lxb.html",
+   "summary": "",
+   "source": "Stock Titan",
+   "category": "stocks",
+   "domain": "stocktitan.net",
+   "published": "2026-12-09T22:35:00+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "bf81b407c82f",
+   "title": "Mag Mile Capital Reports Third Quarter 2026 Revenue Growth of 221% and Return to Profitability; Announces Investment in Next-Generation AI Platform, OrigynAI | MMCP Stock News",
+   "link": "https://www.stocktitan.net/news/MMCP/mag-mile-capital-reports-third-quarter-2026-revenue-growth-of-221-o03gzzf56pyt.html",
+   "summary": "",
+   "source": "Stock Titan",
+   "category": "stocks",
+   "domain": "stocktitan.net",
+   "published": "2026-12-09T22:34:00+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "a093310178f0",
+   "title": "US defense bill sets record spending, drops Israel and Pentagon rename plans",
+   "link": "https://www.investing.com/news/economy-news/us-defense-bill-sets-record-spending-drops-israel-and-pentagon-rename-plans-93CH-5077720",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-09T22:33:58+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "5ef676ccd937",
+   "title": "Bitcoin pares gains after Fed forecasts two rate hikes in 2027, remains above $50k",
+   "link": "https://www.investing.com/news/cryptocurrency-news/bitcoin-steadies-at-47k-with-fed-rate-hike-in-focus-gamestop-dumps-all-its-coins-5075286",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-09T22:33:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "27aeefb5cb78",
+   "title": "Becton Dickinson issues €500 million in 3.901% notes due 2029",
+   "link": "https://www.investing.com/news/sec-filings/becton-dickinson-issues-500-million-in-3901-notes-due-2029-93CH-5077718",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-09T22:32:20+00:00",
+   "tickers": [],
+   "type": "offering",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -48,6 +194,34 @@
    "tag_v": 2
   },
   {
+   "id": "2398561a40f9",
+   "title": "Ieh Corp CEO Dave Offerman sells $540,000 in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/ieh-corp-ceo-dave-offerman-sells-540000-in-common-stock-93CH-5077717",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-09T22:31:25+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "ac25d94e0cff",
+   "title": "Circle Internet CEO Jeremy Allaire sells $2.87M in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/circle-internet-ceo-jeremy-allaire-sells-287m-in-company-stock-93CH-5077715",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-09T22:31:07+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "06cf5030c3ec",
    "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
    "link": "https://www.cnbc.com/2026/12/09/gundlach-credit-deterioration-fed-rate-hike.html",
@@ -62,20 +236,45 @@
    "tag_v": 2
   },
   {
-   "id": "c125230c87b5",
-   "title": "Stocks Slip on Unanimous Fed Rate Hike",
-   "link": "https://www.nasdaq.com/articles/stocks-slip-unanimous-fed-rate-hike",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) is down -0.69%, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.74%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.24%. December E-mini S&amp;P futures (ESZ26 ) are down -0.78%, and December E-mini Nasdaq futures (NQZ26...",
-   "source": "NASDAQ Stocks",
+   "id": "5ad0b3dfde8d",
+   "title": "Why is MBX Biosciences stock sliding in after-hours trading today?",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-mbx-biosciences-stock-sliding-in-afterhours-trading-today-93CH-5077713",
+   "summary": "",
+   "source": "Investing Stock",
    "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T22:30:13+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "type": "macro",
-   "sentiment": "positive",
+   "domain": "investing.com",
+   "published": "2026-12-09T22:31:04+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "52472b952bad",
+   "title": "Sino Lion Ventures sells $5.9M stake in Indaptus Therapeutics",
+   "link": "https://www.investing.com/news/insider-trading-news/sino-lion-ventures-sells-59m-stake-in-indaptus-therapeutics-93CH-5077711",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-09T22:30:55+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "9bd6cb753e2a",
+   "title": "Virtus Investment director buys $226,000 in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/virtus-investment-director-buys-226000-in-common-stock-93CH-5077712",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-09T22:30:55+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -211,6 +410,22 @@
    "tag_v": 2
   },
   {
+   "id": "1d59c5a49126",
+   "title": "Casey's (CASY) Q2 2027 Earnings Call Transcript",
+   "link": "https://www.nasdaq.com/articles/caseys-casy-q2-2027-earnings-call-transcript",
+   "summary": "@media (max-width: 768px) { .image-container { width: 100% !important; float: none !important; margin: 0 0 1rem 0 !important; } } Image source: The Mo",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T22:28:01+00:00",
+   "tickers": [
+    "CASY"
+   ],
+   "type": "earnings",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "552ba55927f6",
    "title": "Bitcoin’s Quantum Scare Offers ‘Incredible Opportunity,’ Franklin Templeton Exec Says",
    "link": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64020124/bitcoins-quantum-scare-offers-incredible-opportunity-franklin-templeton-exec-says",
@@ -243,14 +458,28 @@
    "tag_v": 2
   },
   {
-   "id": "f42f68d0db12",
-   "title": "Crude Oil Prices Erase Early Gains on a Bearish EIA Inventory Report",
-   "link": "https://www.nasdaq.com/articles/crude-oil-prices-erase-early-gains-bearish-eia-inventory-report",
-   "summary": "January WTI crude oil (CLF27 ) closed down -0.28 (-0.34%) on Wednesday, and January RBOB gasoline (RBF27 ) closed up +0.0020 (+0.08%). Crude oil and gasoline prices settled mixed on Wednesday. Crude prices gave up an early advance on Wednesday and moved lower on a bearish EIA inventory report. Crude...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
+   "id": "2fbdc15cd6f5",
+   "title": "The Federal Reserve Raises Interest Rates Again, With More Hikes Expected in 2027",
+   "link": "https://www.nasdaq.com/articles/federal-reserve-raises-interest-rates-again-more-hikes-expected-2027",
+   "summary": "Key PointsToday the Fed lifted its benchmark rate to a range of 4% to 4.25%, its second hike since September.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
    "domain": "nasdaq.com",
-   "published": "2026-12-09T22:24:55+00:00",
+   "published": "2026-12-09T22:27:01+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "f709bbf42c0c",
+   "title": "Australia says strong-arming social media firms is starting to work",
+   "link": "https://www.investing.com/news/stock-market-news/australia-says-strongarming-social-media-firms-is-starting-to-work-5075075",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-09T22:24:43+00:00",
    "tickers": [],
    "type": "stocks",
    "sentiment": "positive",
@@ -284,6 +513,55 @@
    "tickers": [],
    "type": "macro",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "0ae119254ed2",
+   "title": "Interactive Brokers Group vs. Upstart: Which Stock Is a Better Buy?",
+   "link": "https://www.nasdaq.com/articles/interactive-brokers-group-vs-upstart-which-stock-better-buy",
+   "summary": "Key PointsInteractive Brokers Group operates a highly automated global brokerage model with a broad international footprint.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T22:23:53+00:00",
+   "tickers": [
+    "IBKR",
+    "UPST"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "9c4d1555cbd7",
+   "title": "Stock Market Today, Dec. 9: Rivian Automotive Falls After Autonomy Day Showcases Hands-Free Driving",
+   "link": "https://www.nasdaq.com/articles/stock-market-today-dec-9-rivian-automotive-falls-after-autonomy-day-showcases-hands-free",
+   "summary": "Rivian Automotive (NASDAQ:RIVN) , an electric pickup and SUV maker with a growing commercial delivery business, closed at $10.81, down 8.70%. Rivian fell after its Autonomy &amp; AI Day showcased hands-free driving, a robotaxi plan, and new software features; investors are now wa",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T22:23:21+00:00",
+   "tickers": [
+    "RIVN"
+   ],
+   "type": "markets",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "689097f06504",
+   "title": "Stock Market Today, Dec. 9: Chewy Stock Surges 28% as Earnings Beat and $1.25 Billion Buyback Ignite a Rally",
+   "link": "https://www.nasdaq.com/articles/stock-market-today-dec-9-chewy-stock-surges-28-earnings-beat-and-125-billion-buyback",
+   "summary": "Chewy (NYSE:CHWY) shares skyrocketed 28.29% Wednesday, Dec. 9, closing at $26.39 after the online pet retailer reported better-than-expected third-quarter earnings and raised its full-year sales outlook. Strong growth in its Autoship subscription program and an expanded share rep",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T22:23:04+00:00",
+   "tickers": [
+    "CHWY"
+   ],
+   "type": "earnings",
+   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -379,6 +657,22 @@
    "tag_v": 2
   },
   {
+   "id": "a2b766f50998",
+   "title": "Citigroup adds Warburg Pincus chairman Charles Kaye to board",
+   "link": "https://www.investing.com/news/stock-market-news/citigroup-adds-warburg-pincus-chairman-charles-kaye-to-board-5077674",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-09T22:18:40+00:00",
+   "tickers": [
+    "C"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "4f98cbbb246e",
    "title": "KIMPTON MAKES A SPLASH ON THE MEXICAN CARIBBEAN COAST WITH OPENING OF KIMPTON TRES RÍOS RIVIERA MAYA RESORT | IHG Stock News",
    "link": "https://www.stocktitan.net/news/IHG/kimpton-makes-a-splash-on-the-mexican-caribbean-coast-with-opening-oix8ufjamtvv.html",
@@ -439,6 +733,20 @@
    "tag_v": 2
   },
   {
+   "id": "c602a25f5456",
+   "title": "CrossAmerica Partners stock falls after 24% distribution cut",
+   "link": "https://www.investing.com/news/stock-market-news/crossamerica-partners-stock-falls-after-24-distribution-cut-5077665",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-09T22:15:36+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
    "id": "a59496efee3c",
    "title": "Dollar Slips as T-note Yields Fall",
    "link": "https://www.nasdaq.com/articles/dollar-slips-t-note-yields-fall",
@@ -469,6 +777,36 @@
    "tag_v": 2
   },
   {
+   "id": "6535baf0970e",
+   "title": "Chinese brands take aim at Australia’s beloved ’ute’ trucks",
+   "link": "https://www.investing.com/news/stock-market-news/chinese-brands-take-aim-at-australias-beloved-ute-trucks-5077660",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-09T22:12:42+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "39497075213b",
+   "title": "Brookfield Renewable units rise after unitholders approve corporate simplification",
+   "link": "https://www.investing.com/news/stock-market-news/brookfield-renewable-units-rise-after-unitholders-approve-corporate-simplification-5077657",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-09T22:11:30+00:00",
+   "tickers": [
+    "BN"
+   ],
+   "type": "stocks",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
    "id": "f3890316aa04",
    "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
    "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
@@ -496,6 +834,36 @@
    ],
    "type": "stocks",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "3bb3cc7cb684",
+   "title": "Stock Market Today, Dec. 9: Micron Jumps as CHIPS Act Buyback Restriction Expires",
+   "link": "https://www.nasdaq.com/articles/stock-market-today-dec-9-micron-jumps-chips-act-buyback-restriction-expires",
+   "summary": "Micron Technology (NASDAQ:MU), a memory and storage chip maker, closed at $739.08, up 11.13%. The shares rose after its two-year CHIPS Act buyback restriction expired, opening a larger repurchase authorization. Investors are awaiting the company's Dec. 17 fiscal first quarter ear",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T22:09:41+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "type": "dividend",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "f42f68d0db12",
+   "title": "Crude Oil Prices Erase Early Gains on a Bearish EIA Inventory Report",
+   "link": "https://www.nasdaq.com/articles/crude-oil-prices-erase-early-gains-bearish-eia-inventory-report",
+   "summary": "January WTI crude oil (CLF27 ) closed down -0.28 (-0.34%) on Wednesday, and January RBOB gasoline (RBF27 ) closed up +0.0020 (+0.08%). Crude oil and gasoline prices settled mixed on Wednesday. Crude prices gave up an early advance on Wednesday and moved lower on a bearish EIA inventory report. Crude...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T22:09:38+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -864,6 +1232,23 @@
    "tag_v": 2
   },
   {
+   "id": "c125230c87b5",
+   "title": "Stocks Slip on Unanimous Fed Rate Hike",
+   "link": "https://www.nasdaq.com/articles/stocks-slip-unanimous-fed-rate-hike",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) is down -0.69%, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.74%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.24%. December E-mini S&amp;P futures (ESZ26 ) are down -0.78%, and December E-mini Nasdaq futures (NQZ26...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T22:04:17+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
+   "type": "macro",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
    "id": "f767e6debc6b",
    "title": "Stocks Higher as FOMC Decision Awaited",
    "link": "https://www.nasdaq.com/articles/stocks-higher-fomc-decision-awaited",
@@ -877,6 +1262,22 @@
     "QQQ"
    ],
    "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "f00aac700fbf",
+   "title": "Adobe Q4 Earnings Edges YoY; Revenue Up 11%",
+   "link": "https://www.nasdaq.com/articles/adobe-q4-earnings-edges-yoy-revenue-11",
+   "summary": "(RTTNews) - Adobe Inc. (ADBE), the global technology major, on Wednesday reported fourth-quarter earnings that rose marginally year over year on higher revenue.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T22:03:46+00:00",
+   "tickers": [
+    "ADBE"
+   ],
+   "type": "earnings",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -909,6 +1310,34 @@
    "tag_v": 2
   },
   {
+   "id": "86bea91043ba",
+   "title": "Napco: 3 Key Takeaways for Long-Term Investors",
+   "link": "https://www.nasdaq.com/articles/napco-3-key-takeaways-long-term-investors",
+   "summary": "Key PointsNet revenue reached a first-quarter record of $50 million.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T22:02:01+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "d502473b798a",
+   "title": "2 Reasons the 2027 Social Security COLA May Fall Short",
+   "link": "https://www.nasdaq.com/articles/2-reasons-2027-social-security-cola-may-fall-short",
+   "summary": "Key PointsSocial Security benefits are set to increase 3.6% in 2027.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T22:02:01+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
    "id": "2eb3088efc96",
    "title": "House advances government shutdown patch, as Senate mulls dueling proposal",
    "link": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
@@ -934,6 +1363,22 @@
    "tickers": [],
    "type": "offering",
    "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "c3e7f45ebfb1",
+   "title": "Stock Market Today, Dec. 9: Nasdaq Gains as Micron Soars 11% Despite Fed's Warning of More Rate Hikes",
+   "link": "https://www.nasdaq.com/articles/stock-market-today-dec-9-nasdaq-gains-micron-soars-11-despite-feds-warning-more-rate-hikes",
+   "summary": "After a volatile day, Wall Street finished slightly higher Wednesday, Dec. 9, as investors weighed the Federal Reserve's latest interest rate hike and its hawkish outlook for 2027. The Nasdaq Composite (NASDAQINDEX:^IXIC) edged up 0.16% to 24,063, supported by strength in semicon",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T22:01:02+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "type": "macro",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -1171,6 +1616,20 @@
    "tag_v": 2
   },
   {
+   "id": "6042c3a97b91",
+   "title": "Kodak Revives Microfilm Amid Growing Data Storage Demand",
+   "link": "https://www.nasdaq.com/articles/kodak-revives-microfilm-amid-growing-data-storage-demand",
+   "summary": "(RTTNews) - Eastman Kodak (KODK) is bringing back microfilm products as government agencies, universities and libraries seek reliable ways to preserve records amid growing concerns over cyberattacks and digital storage vulnerabilities.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T21:56:46+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "393d14c6404e",
    "title": "Equitable Bank increases prime rate",
    "link": "https://www.prnewswire.com/news-releases/equitable-bank-increases-prime-rate-302962529.html",
@@ -1237,7 +1696,7 @@
    "title": "BMO Increases US$ Prime Lending Rate to 7.25 Percent",
    "link": "https://www.prnewswire.com/news-releases/bmo-increases-us-prime-lending-rate-to-7-25-percent-302962526.html",
    "summary": "CHICAGO, Dec. 9, 2026 /PRNewswire/ -- BMO today announced that it is increasing its US$ prime lending rate from 7.00 percent to 7.25 percent, effective December 10, 2026. About BMO Financial Group BMO Financial Group is the eighth largest bank in North America by assets, with total assets...",
-   "source": "PR Newswire All",
+   "source": "PR Newswire Fin",
    "category": "press",
    "domain": "prnewswire.com",
    "published": "2026-12-09T21:54:00+00:00",
@@ -1300,7 +1759,7 @@
    "source": "NASDAQ Markets",
    "category": "markets",
    "domain": "nasdaq.com",
-   "published": "2026-12-09T21:53:04+00:00",
+   "published": "2026-12-09T21:53:08+00:00",
    "tickers": [
     "TDG",
     "COR"
@@ -1605,20 +2064,6 @@
    "tag_v": 2
   },
   {
-   "id": "c11e8e4fc5b3",
-   "title": "Pres. Trump reacts to Federal Reserve rate hike",
-   "link": "https://www.cnbc.com/video/2026/12/09/pres-trump-reacts-to-federal-reserve-rate-hike.html",
-   "summary": "CNBC's Eamon Javers joins 'Closing Bell Overtime' with the latest from the White House.",
-   "source": "CNBC Investing",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-09T21:44:14+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
    "id": "584d8304e0c2",
    "title": "Campbell's (CPB) Q1 2027 Earnings Call Transcript",
    "link": "https://www.nasdaq.com/articles/campbells-cpb-q1-2027-earnings-call-transcript",
@@ -1780,13 +2225,13 @@
   },
   {
    "id": "3e6a69e44ee6",
-   "title": "New 401(k) rule opens door to investing in riskier investments",
+   "title": "New 401(k) rule opens door to investing in riskier assets",
    "link": "https://www.cbsnews.com/news/401k-rule-change-retirement-savings-alternative-investment/",
    "summary": "A new federal rule gives 401(k) plans more room to offer riskier investment options. Here are the pros and cons for employees.",
    "source": "CBS MoneyWatch",
    "category": "macro",
    "domain": "cbsnews.com",
-   "published": "2026-12-09T21:38:39+00:00",
+   "published": "2026-12-09T21:38:00+00:00",
    "tickers": [],
    "type": "macro",
    "sentiment": "neutral",
@@ -3458,20 +3903,6 @@
     "DOV"
    ],
    "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "204636931758",
-   "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure - AP News",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
-   "summary": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-09T21:15:00+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "positive",
    "tag_v": 2
   },
@@ -5829,6 +6260,20 @@
    "tag_v": 2
   },
   {
+   "id": "c96db69ce5f5",
+   "title": "Israel’s Gadi Eisenkot strikes deal with ultra-Orthodox party, boosting bid to become prime minister - AP News",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOS0k2b2o1eEpSanJ0OGpmSnltVHZxVHdzUWtyX0d2ZmZXbnZNNFZ6TEphRWxUZkpXU2EybjFwYmdFSXRvdUFuTUZrN3N3NUU3QjBBa3ViX1Jjd1l1dTVXaXBFbUNmUHJqdEhEZ3l1WDRSc0ZIVTE3RC0xYzk4YUt1di1ya0lWTDlDb1BlUFYwVmEzekwyRmY5d0x4YTZaQUdvMHpXQkQ2d3VfbWdFUi0zajF5LWdhSmg4aXF2TTlB?oc=5",
+   "summary": "Israel’s Gadi Eisenkot strikes deal with ultra-Orthodox party, boosting bid to become prime minister&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-09T20:09:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "15df518a5631",
    "title": "Blue Owl at Goldman Sachs 2026 U.S. Financial Services Conference: growth push",
    "link": "https://www.investing.com/news/transcripts/blue-owl-at-goldman-sachs-2026-us-financial-services-conference-growth-push-93CH-5077298",
@@ -6017,6 +6462,20 @@
    "tickers": [],
    "type": "guidance",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "c6b20620112c",
+   "title": "Canadian Prime Minister Mark Carney will skip Toronto rally for Indian Prime Minister Narendra Modi - AP News",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTjdmX2dLX0dmZHZ5dVdVQUYtOUJWenIwZS03V2pmTDRTdWp2bGM2VlhtTjdpUmZEQXR6ei14cWlGcVRKUHowSFhtdGdCNVp6ZlNzM1QtMk9HWm81ellKM3NzVERZQ1dSTnZIbFAwT0JUTWtkTS1kTm1nMjVPSkNFel9zdEVfaTUtQ1JTSFJkckxDMml3R3Z0cVFKSTYtWW84VGRra0RZU0I1UEJ1TWc?oc=5",
+   "summary": "Canadian Prime Minister Mark Carney will skip Toronto rally for Indian Prime Minister Narendra Modi&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-09T19:57:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -6258,6 +6717,20 @@
    "tag_v": 2
   },
   {
+   "id": "204636931758",
+   "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure - AP News",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
+   "summary": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-09T19:47:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
    "id": "52b5555668fd",
    "title": "Bitcoin Bear Benjamin Cowen Turns Buyer: 'Hard to Be Overly Bearish'",
    "link": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64012299/bitcoin-bear-benjamin-cowen-turns-buyer-hard-to-be-overly-bearish",
@@ -6354,24 +6827,6 @@
    "published": "2026-12-09T19:38:43+00:00",
    "tickers": [],
    "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "52936c3e0220",
-   "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
-   "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-   "summary": "Ahead of its \"Autonomy & AI Day\" event, the EV maker also showed the design for a driverless rideshare vehicle that it expects to deploy with Uber in 2028",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-09T19:38:02+00:00",
-   "tickers": [
-    "RIVN",
-    "TSLA",
-    "UBER"
-   ],
-   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8530,468 +8985,6 @@
    "type": "markets",
    "sentiment": "positive",
    "tag_v": 2
-  },
-  {
-   "id": "792eb49fe2c5",
-   "title": "Social Security’s Biggest Raise Since 2023 Arrives in January. Here’s the Catch for Retirees.",
-   "link": "https://www.nasdaq.com/articles/social-securitys-biggest-raise-2023-arrives-january-heres-catch-retirees",
-   "summary": "Key PointsSocial Security benefits rise 3.6% in January, the largest cost-of-living adjustment since 2023.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T18:05:01+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "30fb0088a3dd",
-   "title": "The death of one of the last surviving Native American Code Talkers spotlights hundreds who served - AP News",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaE5rTk1UQVk1VVB4SlFPU0ItY0VrQUpIWDZIUlZaNWZBcVVxRzNuZWlXSnQxNGNrYWUwbGdLMFR1czBoc3loUU9OVGoyLTRmQmRWOWloRFRBRHNKZDdKa1lkcTFRSV9rSExEdmNpbmZhXzcwbVRTUFJlTm5zdUVwUXFLQWZZOXlFankxTEx1UHZEMTRBTXdmS2NjRVU1UHo2T3lsSGJtanpfVWdn?oc=5",
-   "summary": "The death of one of the last surviving Native American Code Talkers spotlights hundreds who served&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-09T18:05:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "17678ffb2495",
-   "title": "Merck KGaA Completes Acquisition Of Rapid Micro Biosystems",
-   "link": "https://www.nasdaq.com/articles/merck-kgaa-completes-acquisition-rapid-micro-biosystems",
-   "summary": "(RTTNews) - Merck KGaA (MRK.DE), a German science and technology company, on Wednesday announced having completed the acquisition of Rapid Micro Biosystems, Inc., for US$0.75 per share in cash.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T18:03:59+00:00",
-   "tickers": [
-    "MRK",
-    "DE"
-   ],
-   "type": "ma",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "e4f76db17af1",
-   "title": "Sen. Josh Hawley set to propose 1-year moratorium on U.S. data centers, NBC reports",
-   "link": "https://www.cnbc.com/video/2026/12/09/sen-josh-hawley-set-to-bill-to-propose-1-year-moratorium-on-u-s-data-centers.html",
-   "summary": "CNBC's Scott Wapner reports the latest news surrounding artificial intelligence policy.",
-   "source": "CNBC Investing",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-09T18:01:52+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "a97a3b923d73",
-   "title": "Canada Nickel Welcomes Federal Recognition of Proposed Swiss Steel Group Partnership",
-   "link": "https://www.prnewswire.com/news-releases/canada-nickel-welcomes-federal-recognition-of-proposed-swiss-steel-group-partnership-302961878.html",
-   "summary": "OTTAWA, ON, Dec. 9, 2026 /PRNewswire/ -- Canada Nickel Company Inc. (\"Canada Nickel\" or the \"Company\") (TSXV: CNC) (OTCQB: CNIKF) welcomed the inclusion of its proposed strategic partnership with Swiss Steel Group in an announcement today in Ottawa by the Honourable Tim Hodgson, Minister...",
-   "source": "PR Newswire All",
-   "category": "press",
-   "domain": "prnewswire.com",
-   "published": "2026-12-09T18:00:00+00:00",
-   "tickers": [
-    "CNC"
-   ],
-   "type": "press",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "f2828fa7ac15",
-   "title": "Canada Nickel Welcomes Federal Recognition of Proposed Swiss Steel Group Partnership | CNIKF Stock News",
-   "link": "https://www.stocktitan.net/news/CNIKF/canada-nickel-welcomes-federal-recognition-of-proposed-swiss-steel-t0wjqt9oxgpi.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-09T18:00:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "ee515740116d",
-   "title": "Troilus-Hitachi-Wajax Partnership Featured in Canada’s G7 Critical Minerals Alliance Announcement | CHXMF Stock News",
-   "link": "https://www.stocktitan.net/news/CHXMF/troilus-hitachi-wajax-partnership-featured-in-canada-s-g7-critical-i3j29itt6agn.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-09T18:00:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "c0b4c47d9222",
-   "title": "Captiva Verde Announces a Strategic Relationship with LEMA Power | CPIVF Stock News",
-   "link": "https://www.stocktitan.net/news/CPIVF/captiva-verde-announces-a-strategic-relationship-with-lema-964nj34y66yc.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-09T17:59:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "215476581a43",
-   "title": "Dollar Strength and Soaring ICE Inventories Weigh on Cocoa Prices",
-   "link": "https://www.nasdaq.com/articles/dollar-strength-and-soaring-ice-inventories-weigh-cocoa-prices",
-   "summary": "March ICE NY cocoa (CCH27 ) closed down -93 (-1.68%) on Tuesday, and March ICE London cocoa #7 (CAH27 ) closed down -54 (-1.21%). Cocoa prices gave up early gains on Tuesday and settled lower as a stronger dollar prompted long liquidation in cocoa futures. Abundant cocoa supplies are also...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T17:55:27+00:00",
-   "tickers": [
-    "ICE"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "908c27048985",
-   "title": "Soybeans Close Tuesday on a High Note",
-   "link": "https://www.nasdaq.com/articles/soybeans-close-tuesday-high-note",
-   "summary": "Soybeans posted 1 ¼ to 7 ¾ cent gains on Tuesday, closing near the highs across the front months. The cmdtyView national average Cash Bean price was up 11 cents at $12.11. Soymeal futures slipped into the close, down 70 cents to $2.10, with Soy Oil futures 47 to 53...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T17:55:27+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "1be39db08c93",
-   "title": "Wheat Weakness Pushing to Wednesday AM Trade",
-   "link": "https://www.nasdaq.com/articles/wheat-weakness-pushing-wednesday-am-trade",
-   "summary": "Wheat is under pressure on Wednesday morning, with losses of 2 to 5 cents. The wheat complex was mixed across the three exchanges on Tuesday, with most contracts weaker. Chicago SRW futures were steady to 3 cents lower, with exception to nearby December, up ½. Open interest was up 7,940...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T17:55:27+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "91ef8a1e0414",
-   "title": "Viasat's Big Space Ambitions Start With 160 Satellites and Could Reach 2,800",
-   "link": "https://www.benzinga.com/markets/equities/26/12/64006384/viasats-big-space-ambitions-start-with-160-satellites-and-could-reach-2800",
-   "summary": "Viasat Inc. (NASDAQ:VSAT) announced Wednesday that it secured a technology contract worth up to $2.6 billion from Equatys, a satellite infrastructure company it co-founded with UAE-based Space42. The multiyear contract creates a significant revenue growth opportunity for Viasat&#8217;s Defense and Advanced Technologies segment. It also expands the company&#8217;s presence in the growing direct-to-device satellite connectivity market. Viasat to Build 160 Satellites Under the agreement, Viasat wil",
-   "source": "Benzinga",
-   "category": "stocks",
-   "domain": "benzinga.com",
-   "published": "2026-12-09T17:54:36+00:00",
-   "tickers": [
-    "VSAT"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "a511473a4fe7",
-   "title": "Minaurum Silver Significantly Grows Alamos Project Inferred Resource by 98% to 109 Million Ounces Silver Equivalent at 328 g/t AgEq | MMRGF Stock News",
-   "link": "https://www.stocktitan.net/news/MMRGF/minaurum-silver-significantly-grows-alamos-project-inferred-resource-8bdyy4q00lqv.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-09T17:51:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "f3f2c82928bf",
-   "title": "Nscale drops $1.65 billion Anyscale deal, plans joint service launch",
-   "link": "https://www.investing.com/news/stock-market-news/nscale-drops-165-billion-anyscale-deal-plans-joint-service-launch-5076001",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-09T17:49:38+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "ee75030b2676",
-   "title": "Silver Bullet Mines Corp. Completes First 250 Tons DSO Material | SBMCF Stock News",
-   "link": "https://www.stocktitan.net/news/SBMCF/silver-bullet-mines-corp-completes-first-250-tons-dso-8pxfop6nzjot.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-09T17:49:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "9668cde585a1",
-   "title": "Weekly share repurchase program transaction details | SBFFF Stock News",
-   "link": "https://www.stocktitan.net/news/SBFFF/weekly-share-repurchase-program-transaction-o3s150vpshht.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-09T17:49:00+00:00",
-   "tickers": [],
-   "type": "dividend",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "5415aa4dc640",
-   "title": "Jones Soda Co. Voluntarily Delists from the Canadian Securities Exchange | JSDA Stock News",
-   "link": "https://www.stocktitan.net/news/JSDA/jones-soda-co-voluntarily-delists-from-the-canadian-securities-qkvvufp0bob4.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-09T17:48:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "222eec25d721",
-   "title": "Jack Henry Investigation Notice: SueWallSt Notifies Investors of Pending Investigation Into Jack Henry (JKHY)",
-   "link": "https://www.prnewswire.com/news-releases/jack-henry-investigation-notice-suewallst-notifies-investors-of-pending-investigation-into-jack-henry-jkhy-302962218.html",
-   "summary": "Jack Henry shares fell as the market looked past reaffirmed long-term growth targets and reacted to the CEO's warning that unbudgeted quantum computing costs could arrive in 2027 and 2028. SueWallSt notifies investors of a pending investigation into on behalf of JKHY shareholders who lost...",
-   "source": "PR Newswire All",
-   "category": "press",
-   "domain": "prnewswire.com",
-   "published": "2026-12-09T17:47:00+00:00",
-   "tickers": [
-    "JKHY"
-   ],
-   "type": "legal",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "4e20c8a94456",
-   "title": "Soybeans Close Tuesday on a High Note",
-   "link": "https://www.nasdaq.com/articles/soybeans-close-tuesday-high-note-0",
-   "summary": "Soybeans are trading with Tuesday morning gains of 7 to 8 cents. Futures posted 1 ¼ to 7 ¾ cent gains on Tuesday, closing near the highs across the front months. Open interest was down 2,022 contracts on Tuesday, a 12,600 contracts were rolling out of the January contract.The cmdtyView...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T17:45:29+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "b561eb484142",
-   "title": "Datadog at Barclays conference: ai and cloud complexity fuel growth",
-   "link": "https://www.investing.com/news/transcripts/datadog-at-barclays-conference-ai-and-cloud-complexity-fuel-growth-93CH-5077071",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-09T17:44:32+00:00",
-   "tickers": [
-    "BCS",
-    "DDOG"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "985778ced6ec",
-   "title": "TD Cowen names its 2027 large-cap top pick in MedTech",
-   "link": "https://www.investing.com/news/stock-market-news/td-cowen-names-its-2027-largecap-top-pick-inmedtech-5077070",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-09T17:44:28+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "79c7b97e3296",
-   "title": "Equinix at Wells Fargo TMT Summit: betting on ai ecosystem edge",
-   "link": "https://www.investing.com/news/transcripts/equinix-at-wells-fargo-tmt-summit-betting-on-ai-ecosystem-edge-93CH-5077069",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-09T17:44:15+00:00",
-   "tickers": [
-    "WFC",
-    "EQIX"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "5c44ad7cd935",
-   "title": "Marvell at Barclays tech conference: merger bets on ai optics",
-   "link": "https://www.investing.com/news/transcripts/marvell-at-barclays-tech-conference-merger-bets-on-ai-optics-93CH-5077068",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-09T17:44:03+00:00",
-   "tickers": [
-    "BCS",
-    "MRVL"
-   ],
-   "type": "ma",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "07d6bcec886c",
-   "title": "Starbucks Stock Just Hit a 20-Month High. Is Wall Street Getting Ahead of Itself?",
-   "link": "https://www.nasdaq.com/articles/starbucks-stock-just-hit-20-month-high-wall-street-getting-ahead-itself",
-   "summary": "Key PointsStarbucks&rsquo; comparable sales grew 7.2% last quarter, its fifth straight quarter of growth.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T17:44:01+00:00",
-   "tickers": [
-    "SBUX"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "2ec378e6ce30",
-   "title": "Corning vs. Honeywell Technologies: Which Stock Is a Better Buy for 2027?",
-   "link": "https://www.nasdaq.com/articles/corning-vs-honeywell-technologies-which-stock-better-buy-2027",
-   "summary": "Key PointsCorning is a leader in advanced materials science with a strong focus on glass and ceramic innovations for the tech and automotive sectors.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T17:44:01+00:00",
-   "tickers": [
-    "HON",
-    "GLW"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "c8eddd5f1d4d",
-   "title": "Eli Lilly Is Near a Record High. Novo Nordisk Is Down 70%. Here's My Honest Take on Both",
-   "link": "https://www.nasdaq.com/articles/eli-lilly-near-record-high-novo-nordisk-down-70-heres-my-honest-take-both",
-   "summary": "Key PointsEli Lilly is the leader in the GLP-1 weight-loss drug market and is using its success to diversify.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T17:44:01+00:00",
-   "tickers": [
-    "LLY",
-    "NVO"
-   ],
-   "type": "markets",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "7a16e540f2e5",
-   "title": "Nexstar at wells fargo tmt summit: political ad strength offsets pressure",
-   "link": "https://www.investing.com/news/transcripts/nexstar-at-wells-fargo-tmt-summit-political-ad-strength-offsets-pressure-93CH-5077067",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-09T17:43:57+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "bb883b549638",
-   "title": "Bank of Canada hikes rates, says it is well placed to manage risks",
-   "link": "https://www.investing.com/news/economy-news/bank-of-canada-hikes-rates-says-it-is-well-placed-to-manage-risks-5076856",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-09T17:43:23+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "0f252093112f",
-   "title": "Heritage to Present at Sidoti Virtual Year End Conference | HRTG Stock News",
-   "link": "https://www.stocktitan.net/news/HRTG/heritage-to-present-at-sidoti-virtual-year-end-5okpueinhsi5.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-09T17:43:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "b583e795cba3",
-   "title": "US giants eat further into Europe’s investment market",
-   "link": "https://www.investing.com/news/stock-market-news/us-giants-eat-further-into-europes-investment-market-5076832",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-09T17:42:39+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "52ff8c4f40d7",
-   "title": "Polymarket’s $1 billion fundraising held up as new CFO settles in",
-   "link": "https://www.investing.com/news/stock-market-news/polymarkets-1-billionfundraise-faces-roadblock-ft-reports-5075478",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-09T17:42:23+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9014,6 +9007,7 @@
   "BTDR": "Bitdeer Technologies Group",
   "HPE": "Hewlett Packard Enterprise",
   "CNI": "Canadian National Railway",
+  "IBKR": "Interactive Brokers Group",
   "ICE": "Intercontinental Exchange",
   "JEF": "Jefferies Financial Group",
   "NLY": "Annaly Capital Management",
@@ -9022,8 +9016,6 @@
   "CFG": "Citizens Financial Group",
   "ARR": "ARMOUR Residential REIT",
   "GS": "The Goldman Sachs Group",
-  "HON": "Honeywell International",
-  "JKHY": "Jack Henry & Associates",
   "RCL": "Royal Caribbean Cruises",
   "AMD": "Advanced Micro Devices",
   "CASY": "Casey's General Stores",
@@ -9044,7 +9036,6 @@
   "EQH": "Equitable Holdings",
   "HIMS": "Hims & Hers Health",
   "LUV": "Southwest Airlines",
-  "MRVL": "Marvell Technology",
   "ORA": "Ormat Technologies",
   "PANW": "Palo Alto Networks",
   "SCHW": "The Charles Schwab",
@@ -9068,9 +9059,9 @@
   "KDP": "Keurig Dr Pepper",
   "LH": "Labcorp Holdings",
   "LOW": "Lowe's Companies",
-  "NVO": "Novo Nordisk A/S",
   "OWL": "Blue Owl Capital",
   "THC": "Tenet Healthcare",
+  "UPST": "Upstart Holdings",
   "AGNC": "AGNC Investment",
   "BAC": "Bank of America",
   "COIN": "Coinbase Global",
@@ -9109,7 +9100,6 @@
   "YUM": "Yum! Brands",
   "AAPL": "Apple Watch",
   "AMZN": "Whole Foods",
-  "DDOG": "Datadog Inc",
   "BA": "The Boeing",
   "BN": "Brookfield",
   "BX": "Blackstone",
@@ -9122,7 +9112,6 @@
   "SPGI": "S&P Global",
   "WT": "WisdomTree",
   "MSFT": "Office 365",
-  "DE": "John Deere",
   "ALB": "Albemarle",
   "AMBA": "Ambarella",
   "BC": "Brunswick",
@@ -9132,7 +9121,6 @@
   "CRWV": "CoreWeave",
   "DDS": "Dillard's",
   "DT": "Dynatrace",
-  "SBUX": "Starbucks",
   "WELL": "Welltower",
   "ADBE": "Photoshop",
   "APH": "Amphenol",
@@ -9146,14 +9134,10 @@
   "MTB": "M&T Bank",
   "PLD": "Prologis",
   "CMCSA": "Comcast",
-  "CNC": "Centene",
   "COR": "Cencora",
   "EFX": "Equifax",
-  "EQIX": "Equinix",
   "GLOB": "Globant",
-  "GLW": "Corning",
   "MDLN": "Medline",
-  "MRK": "Merck &",
   "PEP": "PepsiCo",
   "SNDK": "Sandisk",
   "WMT": "Walmart",
@@ -9161,12 +9145,12 @@
   "ALMS": "Alumis",
   "CCJ": "Cameco",
   "DVA": "DaVita",
+  "KSS": "Kohl's",
   "LEN": "Lennar",
   "NTAP": "NetApp",
   "ORCL": "Oracle",
   "SAP": "SAP SE",
   "STE": "STERIS",
-  "VSAT": "Viasat",
   "AMGN": "Amgen",
   "BRZE": "Braze",
   "CHWY": "Chewy",
