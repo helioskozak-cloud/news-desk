@@ -1,8 +1,36 @@
 {
- "generated": "2026-12-09T19:21:19.223253+00:00",
+ "generated": "2026-12-09T19:26:26.838984+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "2cd3fac4f22b",
+   "title": "Fed hikes rates and signals two more coming in 2027. Watch Chairman Warsh live",
+   "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+   "summary": "Follow live updates on the Federal Reserve's December interest rate decision, economic projections and what they mean for markets and consumers.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-09T19:24:43+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "5cfeb200e34e",
+   "title": "Dow drops 400 points after Fed forecasts two more hikes next year: Live updates",
+   "link": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
+   "summary": "Traders awaited the Federal Reserve's final interest rate decision of the year later in the session.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-09T19:23:24+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "81aaf588bd39",
    "title": "The Fed raised interest rates for the second time this year. Here's what it could mean for your credit card debt",
@@ -59,34 +87,6 @@
    ],
    "type": "markets",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "5cfeb200e34e",
-   "title": "Dow drops 400 points after Fed forecasts two more hikes next year: Live updates",
-   "link": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
-   "summary": "Traders awaited the Federal Reserve's final interest rate decision of the year later in the session.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-09T19:17:17+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "2cd3fac4f22b",
-   "title": "Fed approves rate hike, signals two more coming in 2027 despite Trump's protests: Live updates",
-   "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
-   "summary": "Follow live updates on the Federal Reserve's December interest rate decision, economic projections and what they mean for markets and consumers.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-09T19:17:01+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -264,22 +264,6 @@
    "tag_v": 2
   },
   {
-   "id": "a29037ee0c33",
-   "title": "Coffee Prices Climb on the Outlook for Commodity Index Buying",
-   "link": "https://www.nasdaq.com/articles/coffee-prices-climb-outlook-commodity-index-buying",
-   "summary": "March arabica coffee (KCH26 ) is up +5.10 (+1.89%) today, and January ICE robusta coffee (RMF27 ) is up +68 (+2.50%). Coffee prices are moving higher today, with arabica posting a 1-week high. The outlook for additional buying by passive investment funds linked to an annual commodity index rebalancing is...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T19:11:14+00:00",
-   "tickers": [
-    "ICE"
-   ],
-   "type": "guidance",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
    "id": "d515ac647814",
    "title": "Dollar Weakness Boosts Sugar Prices",
    "link": "https://www.nasdaq.com/articles/dollar-weakness-boosts-sugar-prices-1",
@@ -292,6 +276,22 @@
     "ICE"
    ],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "a01f6c77ef0b",
+   "title": "Nu vs. S&P Global: Which Stock Is a Better Buy for 2027?",
+   "link": "https://www.nasdaq.com/articles/nu-vs-sp-global-which-stock-better-buy-2027",
+   "summary": "Key PointsNu grew revenue by about 49% in the 12 months ended Sept. 30, 2026, as its digital bank expanded into the U.S.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T19:10:08+00:00",
+   "tickers": [
+    "SPGI"
+   ],
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -1245,6 +1245,22 @@
    "tag_v": 2
   },
   {
+   "id": "a29037ee0c33",
+   "title": "Coffee Prices Climb on the Outlook for Commodity Index Buying",
+   "link": "https://www.nasdaq.com/articles/coffee-prices-climb-outlook-commodity-index-buying",
+   "summary": "March arabica coffee (KCH26 ) is up +5.10 (+1.89%) today, and January ICE robusta coffee (RMF27 ) is up +68 (+2.50%). Coffee prices are moving higher today, with arabica posting a 1-week high. The outlook for additional buying by passive investment funds linked to an annual commodity index rebalancing is...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T18:40:03+00:00",
+   "tickers": [
+    "ICE"
+   ],
+   "type": "guidance",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
    "id": "0d1369a1c739",
    "title": "Crude Oil Prices Gain on Escalation of Attacks on Tankers in the Persian Gulf",
    "link": "https://www.nasdaq.com/articles/crude-oil-prices-gain-escalation-attacks-tankers-persian-gulf",
@@ -1617,14 +1633,14 @@
    "title": "Wednesday's ETF with Unusual Volume: VEGI",
    "link": "https://www.nasdaq.com/articles/wednesdays-etf-unusual-volume-vegi",
    "summary": "The iShares MSCI Agriculture Producers ETF is seeing unusually high volume in afternoon trading Wednesday, with over 607,000 shares traded versus three month average volume of about 35,000. Shares of VEGI were up about 1% on the day. Components of that ETF with the highest vol",
-   "source": "NASDAQ Markets",
-   "category": "markets",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
    "domain": "nasdaq.com",
    "published": "2026-12-09T18:21:14+00:00",
    "tickers": [
     "MSCI"
    ],
-   "type": "markets",
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -1647,14 +1663,14 @@
    "title": "Wednesday's ETF Movers: PWRD, GTOP",
    "link": "https://www.nasdaq.com/articles/wednesdays-etf-movers-pwrd-gtop",
    "summary": "In trading on Wednesday, the TCW Transform Systems ETF is outperforming other ETFs, up about 2.9% on the day. Components of that ETF showing particular strength include shares of Modexus Solutions, up about 23.2% and shares of Mirion Technologies, up about 4.9% on the day. And",
-   "source": "NASDAQ Markets",
-   "category": "markets",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
    "domain": "nasdaq.com",
    "published": "2026-12-09T18:19:53+00:00",
    "tickers": [
     "MIR"
    ],
-   "type": "markets",
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -2795,6 +2811,20 @@
    "published": "2026-12-09T17:37:45+00:00",
    "tickers": [],
    "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "204636931758",
+   "title": "Trump emails Federal Reserve officials to call for lower rates; Fed likely to lift rates Wednesday - AP News",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
+   "summary": "Trump emails Federal Reserve officials to call for lower rates; Fed likely to lift rates Wednesday&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-09T17:37:00+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "negative",
    "tag_v": 2
   },
@@ -4238,20 +4268,6 @@
    "tag_v": 2
   },
   {
-   "id": "204636931758",
-   "title": "Trump emails Federal Reserve officials to call for lower rates; Fed likely to lift rates Wednesday - AP News",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
-   "summary": "Trump emails Federal Reserve officials to call for lower rates; Fed likely to lift rates Wednesday&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-09T16:36:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
    "id": "a76e326cf51d",
    "title": "Poland stocks higher at close of trade; WIG30 up 0.40%",
    "link": "https://www.investing.com/news/stock-market-news/poland-stocks-higher-at-close-of-trade-wig30-up-040-5076984",
@@ -4308,6 +4324,20 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "e2e28b958f2f",
+   "title": "Canada unveils new foreign policy to cut US reliance, building on Carney’s Davos speech - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVGF2RTZHSTBoT1JnRFZTc2dUNkY4RXBZMkV2SkdfS0JEVkFESWRRTWNmV3JfUzg3RlFWMWdlZEhHZXRuNzZaY1FzRklOalZuQ0RaTkFybTNES2xpMEw1bV9DMEVIdmcyVzVYckFodzJFcXVhUW5MLU5pYk5qT0diV1B2aUJWSV93ZzFDSlpHMVFkR19Yb05XOVBLX21DYXEyVHUyQXlHT2U3dw?oc=5",
+   "summary": "Canada unveils new foreign policy to cut US reliance, building on Carney’s Davos speech&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-09T16:34:24+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -6345,7 +6375,7 @@
    "source": "CBS MoneyWatch",
    "category": "macro",
    "domain": "cbsnews.com",
-   "published": "2026-12-09T15:25:29+00:00",
+   "published": "2026-12-09T15:25:00+00:00",
    "tickers": [],
    "type": "macro",
    "sentiment": "neutral",
@@ -8971,38 +9001,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "f41df0446511",
-   "title": "Walmart’s slim 5-tier storage cabinet has adjustable shelves and 1 cupboard",
-   "link": "https://www.thestreet.com/deals/ktaxon-tall-slim-storage-cabinet-walmart-sale-december-2026",
-   "summary": "It's great for bathrooms and kitchens.",
-   "source": "TheStreet",
-   "category": "stocks",
-   "domain": "thestreet.com",
-   "published": "2026-12-09T14:15:00+00:00",
-   "tickers": [
-    "WMT"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "f5a685acf0e5",
-   "title": "Co-Diagnostics' Joint Venture CoSara Diagnostics Receives CDSCO Clearance in India for Point-of-Care PCR Tuberculosis Test, Launching a New Chapter in Global Molecular Diagnostics",
-   "link": "https://www.prnewswire.com/news-releases/co-diagnostics-joint-venture-cosara-diagnostics-receives-cdsco-clearance-in-india-for-point-of-care-pcr-tuberculosis-test-launching-a-new-chapter-in-global-molecular-diagnostics-302961477.html",
-   "summary": "Clearance Marks First Diagnostic Test on Co-Diagnostics' Next-Generation Point-of-Care PCR Pro® Platform, Culminating a Five-Year Development Effort Clinical Study Demonstrates 97.3% Sensitivity and 96.0% Specificity for CoSara® PCR MTB Test Management to Participate in Virtual Fireside...",
-   "source": "PR Newswire All",
-   "category": "press",
-   "domain": "prnewswire.com",
-   "published": "2026-12-09T14:15:00+00:00",
-   "tickers": [
-    "MTB"
-   ],
-   "type": "press",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9136,6 +9134,7 @@
   "BX": "Blackstone",
   "CRM": "Salesforce",
   "MCD": "McDonald's",
+  "SPGI": "S&P Global",
   "STLA": "Stellantis",
   "WT": "WisdomTree",
   "MSFT": "Office 365",
