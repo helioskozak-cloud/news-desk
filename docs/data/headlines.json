@@ -1,22 +1,8 @@
 {
- "generated": "2026-12-09T19:46:40.629774+00:00",
+ "generated": "2026-12-09T19:50:59.360755+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
-  {
-   "id": "c273887d62de",
-   "title": "Fed raises rates despite Trump's push for cuts",
-   "link": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
-   "summary": "Fed officials hiked interest rates for a second time this year despite White House pressure to lower borrowing costs.",
-   "source": "CBS MoneyWatch",
-   "category": "macro",
-   "domain": "cbsnews.com",
-   "published": "2026-12-09T19:45:14+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
   {
    "id": "2cd3fac4f22b",
    "title": "Fed hikes rates and signals two more coming in 2027. Watch Chairman Warsh live",
@@ -25,10 +11,38 @@
    "source": "CNBC Top",
    "category": "markets",
    "domain": "cnbc.com",
-   "published": "2026-12-09T19:45:10+00:00",
+   "published": "2026-12-09T19:49:59+00:00",
    "tickers": [],
    "type": "macro",
    "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "c273887d62de",
+   "title": "Fed raises rates despite Trump's push for cuts",
+   "link": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/",
+   "summary": "Fed officials hiked interest rates for a second time this year despite White House pressure to lower borrowing costs.",
+   "source": "CBS MoneyWatch",
+   "category": "macro",
+   "domain": "cbsnews.com",
+   "published": "2026-12-09T19:46:30+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "e71e93cb577f",
+   "title": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
+   "link": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
+   "summary": "The Trump administration has been working closely with acting President Delcy Rodriguez, a senior insider in the authoritarian Maduro regime.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-09T19:45:38+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -104,38 +118,6 @@
    "tag_v": 2
   },
   {
-   "id": "a29037ee0c33",
-   "title": "Coffee Prices Climb on the Outlook for Commodity Index Buying",
-   "link": "https://www.nasdaq.com/articles/coffee-prices-climb-outlook-commodity-index-buying",
-   "summary": "March arabica coffee (KCH26 ) is up +5.10 (+1.89%) today, and January ICE robusta coffee (RMF27 ) is up +68 (+2.50%). Coffee prices are moving higher today, with arabica posting a 1-week high. The outlook for additional buying by passive investment funds linked to an annual commodity index rebalancing is...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T19:39:34+00:00",
-   "tickers": [
-    "ICE"
-   ],
-   "type": "guidance",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "2a9aa0efd552",
-   "title": "Abundant Cocoa Supplies Weigh on Prices",
-   "link": "https://www.nasdaq.com/articles/abundant-cocoa-supplies-weigh-prices-0",
-   "summary": "March ICE NY cocoa (CCH27 ) is down -36 (-0.66%) today, and March ICE London cocoa #7 (CAH27 ) is down -1 (-0.02%). Cocoa prices are under pressure today amid signs of abundant cocoa supplies. ICE cocoa inventories have steadily increased since the start of the year, climbing to a...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T19:39:34+00:00",
-   "tickers": [
-    "ICE"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "c125230c87b5",
    "title": "Stocks Slip on Unanimous Fed Rate Hike",
    "link": "https://www.nasdaq.com/articles/stocks-slip-unanimous-fed-rate-hike",
@@ -150,23 +132,6 @@
    ],
    "type": "macro",
    "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "f767e6debc6b",
-   "title": "Stocks Higher as FOMC Decision Awaited",
-   "link": "https://www.nasdaq.com/articles/stocks-higher-fomc-decision-awaited",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) is up +0.25%, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.35%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +0.40%. December E-mini S&amp;P futures (ESZ26 ) are up +0.32%, and December E-mini Nasdaq futures (NQZ26...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T19:39:33+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "type": "macro",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -258,6 +223,23 @@
     "WMT"
    ],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "f767e6debc6b",
+   "title": "Stocks Higher as FOMC Decision Awaited",
+   "link": "https://www.nasdaq.com/articles/stocks-higher-fomc-decision-awaited",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) is up +0.25%, the Dow Jones Industrial Average ($DOWI ) (DIA ) is up +0.35%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +0.40%. December E-mini S&amp;P futures (ESZ26 ) are up +0.32%, and December E-mini Nasdaq futures (NQZ26...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T19:28:56+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -392,6 +374,22 @@
    ],
    "type": "markets",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "a29037ee0c33",
+   "title": "Coffee Prices Climb on the Outlook for Commodity Index Buying",
+   "link": "https://www.nasdaq.com/articles/coffee-prices-climb-outlook-commodity-index-buying",
+   "summary": "March arabica coffee (KCH26 ) is up +5.10 (+1.89%) today, and January ICE robusta coffee (RMF27 ) is up +68 (+2.50%). Coffee prices are moving higher today, with arabica posting a 1-week high. The outlook for additional buying by passive investment funds linked to an annual commodity index rebalancing is...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T19:17:12+00:00",
+   "tickers": [
+    "ICE"
+   ],
+   "type": "guidance",
+   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -1361,6 +1359,22 @@
     "PANW"
    ],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "2a9aa0efd552",
+   "title": "Abundant Cocoa Supplies Weigh on Prices",
+   "link": "https://www.nasdaq.com/articles/abundant-cocoa-supplies-weigh-prices-0",
+   "summary": "March ICE NY cocoa (CCH27 ) is down -36 (-0.66%) today, and March ICE London cocoa #7 (CAH27 ) is down -1 (-0.02%). Cocoa prices are under pressure today amid signs of abundant cocoa supplies. ICE cocoa inventories have steadily increased since the start of the year, climbing to a...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T18:46:27+00:00",
+   "tickers": [
+    "ICE"
+   ],
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8994,20 +9008,6 @@
    "published": "2026-12-09T14:26:49+00:00",
    "tickers": [],
    "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "f42ef4c8c8c9",
-   "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
-   "link": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
-   "summary": "CNBC's revamped offerings will give users access to on-air and digital reporting as well as AI-powered tools, including stock recommendations and a chatbot.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-09T14:24:02+00:00",
-   "tickers": [],
-   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   }
