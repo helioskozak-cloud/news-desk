@@ -1,8 +1,53 @@
 {
- "generated": "2026-12-09T05:21:04.788474+00:00",
+ "generated": "2026-12-09T05:26:09.085380+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "7edcb68e01df",
+   "title": "Stock Indexes Rebound as Software and Cybersecurity Stocks Rally",
+   "link": "https://www.nasdaq.com/articles/stock-indexes-rebound-software-and-cybersecurity-stocks-rally",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) closed up +0.48% on Tuesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.63%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +0.90%. December E-mini S&amp;P futures (ESZ26 ) rose +0.38%, and December E-mini Nasdaq futures...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T05:16:43+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
+   "type": "stocks",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "12d3f39e4fc1",
+   "title": "Dollar Firms Before Wednesday’s Fed Decision",
+   "link": "https://www.nasdaq.com/articles/dollar-firms-wednesdays-fed-decision",
+   "summary": "The dollar index (DXY00 ) rose by +0.09% on Tuesday. The dollar moved higher on Tuesday, supported by positive US economic news: Q3 nonfarm productivity was revised higher, and Q3 unit labor costs were revised lower. The dollar also has support on expectations that the Fed will raise the fed...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T05:16:42+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "6119e27518b7",
+   "title": "Wheat Posting Mixed Trade on Tuesday",
+   "link": "https://www.nasdaq.com/articles/wheat-posting-mixed-trade-tuesday",
+   "summary": "The wheat complex is mixed across the three exchanges on Tuesday. Chicago SRW futures are down 1 to 2 cents, with exception to nearby December. There were 28 deliveries issued against December CBT wheat overnight. KC wheat futures are steady to fractionally higher at midday. There were 27 deliveries issued...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T05:16:42+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "85f34e15eb21",
    "title": "Amazon is selling memory foam slippers for $10",
@@ -70,6 +115,20 @@
    "category": "stocks",
    "domain": "investing.com",
    "published": "2026-12-09T05:12:35+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "0b0ff2933796",
+   "title": "Corn Faces Tuesday Pressure",
+   "link": "https://www.nasdaq.com/articles/corn-faces-tuesday-pressure",
+   "summary": "Corn futures closed the Tuesday session on a weaker note, with contracts down 3 ½ to 6 ¼ cents on the day and near session lows. The CmdtyView national average Cash Corn price was down 3 1/2 cents at $4.15 3/4. Census data was released this morning, with a total...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T05:09:43+00:00",
    "tickers": [],
    "type": "stocks",
    "sentiment": "neutral",
@@ -311,20 +370,6 @@
    "tag_v": 2
   },
   {
-   "id": "0b0ff2933796",
-   "title": "Corn Faces Tuesday Pressure",
-   "link": "https://www.nasdaq.com/articles/corn-faces-tuesday-pressure",
-   "summary": "Corn futures closed the Tuesday session on a weaker note, with contracts down 3 ½ to 6 ¼ cents on the day and near session lows. The CmdtyView national average Cash Corn price was down 3 1/2 cents at $4.15 3/4. Census data was released this morning, with a total...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T04:40:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "e6622b00633c",
    "title": "Oil prices inch up amid shipping risks, even as US crude stocks rise",
    "link": "https://www.investing.com/news/commodities-news/oil-edges-lower-as-us-crude-and-fuel-inventories-rise-5075188",
@@ -504,20 +549,6 @@
    "tag_v": 2
   },
   {
-   "id": "12d3f39e4fc1",
-   "title": "Dollar Firms Before Wednesday’s Fed Decision",
-   "link": "https://www.nasdaq.com/articles/dollar-firms-wednesdays-fed-decision",
-   "summary": "The dollar index (DXY00 ) rose by +0.09% on Tuesday. The dollar moved higher on Tuesday, supported by positive US economic news: Q3 nonfarm productivity was revised higher, and Q3 unit labor costs were revised lower. The dollar also has support on expectations that the Fed will raise the fed...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T04:21:22+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "94422bef5c85",
    "title": "Indian Shares Modestly Higher In Early Trade",
    "link": "https://www.nasdaq.com/articles/indian-shares-modestly-higher-early-trade-3",
@@ -629,37 +660,6 @@
    "tickers": [
     "ICE"
    ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "7edcb68e01df",
-   "title": "Stock Indexes Rebound as Software and Cybersecurity Stocks Rally",
-   "link": "https://www.nasdaq.com/articles/stock-indexes-rebound-software-and-cybersecurity-stocks-rally",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) closed up +0.48% on Tuesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.63%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +0.90%. December E-mini S&amp;P futures (ESZ26 ) rose +0.38%, and December E-mini Nasdaq futures...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T04:09:39+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "6119e27518b7",
-   "title": "Wheat Posting Mixed Trade on Tuesday",
-   "link": "https://www.nasdaq.com/articles/wheat-posting-mixed-trade-tuesday",
-   "summary": "The wheat complex is mixed across the three exchanges on Tuesday. Chicago SRW futures are down 1 to 2 cents, with exception to nearby December. There were 28 deliveries issued against December CBT wheat overnight. KC wheat futures are steady to fractionally higher at midday. There were 27 deliveries issued...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T04:03:38+00:00",
-   "tickers": [],
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
@@ -1161,20 +1161,6 @@
    "tag_v": 2
   },
   {
-   "id": "dfa9c19ee8e4",
-   "title": "AOC isn't running for president. Which other Bernie Sanders loyalists are stepping into the void? - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWFowTUJndV9wb1NDOGkzYVZueHNCR2d5cEY5enlYWVoybm9MSmM5d3VKV0FYTEVIaUxOUTZCSm1XU0haNm9OR1BLN3NEaGpqZGhrNTV1dmxzcm9wNk5oM0NZU05NV0pBTk9KbEU3MV9jUHJxNGNwLVJpdkQzbldjX0ZpUFZLcTM3djhGd25BUTQzVVh3RnVHQmlWQkR5SHlGWEl3?oc=5",
-   "summary": "AOC isn't running for president. Which other Bernie Sanders loyalists are stepping into the void?&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-09T03:19:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "b494f725741a",
    "title": "TOMI Environmental Solutions, Inc. Dismisses Independent Accounting Firm and Engages BPM LLP",
    "link": "https://www.nasdaq.com/articles/tomi-environmental-solutions-inc-dismisses-independent-accounting-firm-and-engages-bpm-llp",
@@ -1357,6 +1343,20 @@
    "published": "2026-12-09T03:07:34+00:00",
    "tickers": [],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "63d662e6e6d6",
+   "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOS1keEJkR3lrMzAtWEFLMkZDUlZ3VDBSZTVSV3E5Vy1aV0tlbWZ3MTVraXhWbXBXRnBpdjgwS3VJdVBUMk83Y2NRYklvcnY2YjJFclBsTGR3LWxweHJkMVR1dTJPdmUxWTBQZ2xTVEpxQ1dhRHBnb0M2LUhMS3QyQkU0eGFFZnJmTW9nM3dZYnV1Y20tWTlWdGVkY01oeEJ4VzNuNDBkQklCbUtiQ1hvUk4yc1l5N2ZmVElv?oc=5",
+   "summary": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-09T03:04:00+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -1877,20 +1877,6 @@
     "BRZE"
    ],
    "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "63d662e6e6d6",
-   "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOS1keEJkR3lrMzAtWEFLMkZDUlZ3VDBSZTVSV3E5Vy1aV0tlbWZ3MTVraXhWbXBXRnBpdjgwS3VJdVBUMk83Y2NRYklvcnY2YjJFclBsTGR3LWxweHJkMVR1dTJPdmUxWTBQZ2xTVEpxQ1dhRHBnb0M2LUhMS3QyQkU0eGFFZnJmTW9nM3dZYnV1Y20tWTlWdGVkY01oeEJ4VzNuNDBkQklCbUtiQ1hvUk4yc1l5N2ZmVElv?oc=5",
-   "summary": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-09T02:15:00+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -2761,22 +2747,6 @@
     "ATEC"
    ],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "4acbb824fa9b",
-   "title": "In Arkansas county, ardent Trump supporters join efforts to release a man detained by ICE - AP News",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMFBZRy01OFo1SVd6b3RwMEZfSjZHRXVXVW53WEtxbUgyUDdfR1U5cHBUeENnSG8wZTFBODNLR0ZQbkJUNHBnRHo4R0FURTMwbllRMnRuNFlLYThpUFhFVm5uT1dNTXpsY3FReDU3U3NLR1Vjems1MDNJeXBZZUJoSkNOOEpuU1o3bS1rT3RMTE9EbzNxRmx4RWxxS0ZrQzMtdmFidThPYTZoQzl6?oc=5",
-   "summary": "In Arkansas county, ardent Trump supporters join efforts to release a man detained by ICE&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-09T01:20:00+00:00",
-   "tickers": [
-    "ICE"
-   ],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -4908,6 +4878,22 @@
    "tickers": [],
    "type": "earnings",
    "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "4acbb824fa9b",
+   "title": "In Arkansas county, ardent Trump supporters join efforts to release a man detained by ICE - AP News",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMFBZRy01OFo1SVd6b3RwMEZfSjZHRXVXVW53WEtxbUgyUDdfR1U5cHBUeENnSG8wZTFBODNLR0ZQbkJUNHBnRHo4R0FURTMwbllRMnRuNFlLYThpUFhFVm5uT1dNTXpsY3FReDU3U3NLR1Vjems1MDNJeXBZZUJoSkNOOEpuU1o3bS1rT3RMTE9EbzNxRmx4RWxxS0ZrQzMtdmFidThPYTZoQzl6?oc=5",
+   "summary": "In Arkansas county, ardent Trump supporters join efforts to release a man detained by ICE&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-08T23:06:00+00:00",
+   "tickers": [
+    "ICE"
+   ],
+   "type": "macro",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -8868,6 +8854,20 @@
    ],
    "type": "earnings",
    "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "eb746f392e32",
+   "title": "FDIC's Travis Hill: We're very focused on interest rate risk",
+   "link": "https://www.cnbc.com/video/2026/12/08/fdics-travis-hill-were-very-focused-on-interest-rate-risk.html",
+   "summary": "CNBC’s Leslie Picker and Travis Hill, FDIC Chairman, join 'Closing Bell' to discuss Indiana-based United Fidelity being put into FDIC receivership, a potential Fed rate hike this week, cyber risks, and more.",
+   "source": "CNBC Investing",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-08T21:13:54+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
    "tag_v": 2
   }
  ],
