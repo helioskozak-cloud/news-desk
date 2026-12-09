@@ -1,20 +1,34 @@
 {
- "generated": "2026-12-09T20:42:56.356915+00:00",
+ "generated": "2026-12-09T20:46:02.688251+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
   {
    "id": "5cfeb200e34e",
-   "title": "Dow drops 400 points after Fed forecasts two more hikes next year: Live updates",
+   "title": "Dow drops 250 points after Fed forecasts two more hikes next year: Live updates",
    "link": "https://www.cnbc.com/2026/12/08/stock-market-today-live-updates.html",
    "summary": "Traders awaited the Federal Reserve's final interest rate decision of the year later in the session.",
    "source": "CNBC Top",
    "category": "markets",
    "domain": "cnbc.com",
-   "published": "2026-12-09T20:39:03+00:00",
+   "published": "2026-12-09T20:44:58+00:00",
    "tickers": [],
    "type": "macro",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "2cd3fac4f22b",
+   "title": "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests",
+   "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+   "summary": "Inside the Federal Reserve's December interest rate decision, economic projections and impact on markets and consumers as the central bank faces presidential pressure.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-09T20:42:51+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -31,20 +45,6 @@
    ],
    "type": "legal",
    "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "2cd3fac4f22b",
-   "title": "Fed raises rates, signals two more hikes in 2027; Warsh says inflation isn’t worsening: Live updates",
-   "link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
-   "summary": "Inside the Federal Reserve's December interest rate decision, economic projections and impact on markets and consumers as the central bank faces presidential pressure.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-09T20:37:51+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -293,10 +293,70 @@
    "tag_v": 2
   },
   {
+   "id": "a2b36220c102",
+   "title": "Wheat Falls to New Lows on Wednesday",
+   "link": "https://www.nasdaq.com/articles/wheat-falls-new-lows-wednesday",
+   "summary": "The wheat complex is trading with continued weakness on Wednesday. Chicago SRW futures are trading with 8 to 10 cent losses at midday. KC wheat futures are down 7 to 9 cents so far on the day. MPLS Spring wheat futures are 4 to 7 cents lower across the front...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T20:23:45+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "17e540e639fb",
+   "title": "Soybeans Extending Gains to Wednesday",
+   "link": "https://www.nasdaq.com/articles/soybeans-extending-gains-wednesday",
+   "summary": "Soybeans are posting 7 to 12 cent gains across most contracts on Tuesday. The cmdtyView national average Cash Bean price is up 11 1/4 cents at $12.22 1/4. Soymeal futures are down $1.90 to $2.80, withSoy Oil futures 47 points higher. USDA reported a private export sale of 132,000 MT...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T20:23:45+00:00",
+   "tickers": [
+    "MT"
+   ],
+   "type": "stocks",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
    "id": "018ca64dbd70",
    "title": "Corn Faces Tuesday Pressure",
    "link": "https://www.nasdaq.com/articles/corn-faces-tuesday-pressure-0",
    "summary": "Corn is showing fractionally higher trade early on Wednesday. Futures closed the Tuesday session on a weaker note, with contracts down 3 ½ to 6 ¼ cents on the day and near session lows. Open interest was up 2,747 contracts, mainly in the March contract. There were another 16 deliveries...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T20:23:44+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "2a9aa0efd552",
+   "title": "Abundant Cocoa Supplies Weigh on Prices",
+   "link": "https://www.nasdaq.com/articles/abundant-cocoa-supplies-weigh-prices-0",
+   "summary": "March ICE NY cocoa (CCH27 ) is down -36 (-0.66%) today, and March ICE London cocoa #7 (CAH27 ) is down -1 (-0.02%). Cocoa prices are under pressure today amid signs of abundant cocoa supplies. ICE cocoa inventories have steadily increased since the start of the year, climbing to a...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T20:23:44+00:00",
+   "tickers": [
+    "ICE"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "c33e8902dced",
+   "title": "Cotton Closes Mixed on Tuesday",
+   "link": "https://www.nasdaq.com/articles/cotton-closes-mixed-tuesday-0",
+   "summary": "Cotton futures held firm on Tuesday, with contracts closing 6 points lower in some nearbys to 60 points higher in some deferreds. December expired at the clsoe. Crude oil was up 69 cents per barrel on the session to $82.28, with the US dollar index $0.075 higher on the day....",
    "source": "NASDAQ Stocks",
    "category": "stocks",
    "domain": "nasdaq.com",
@@ -541,6 +601,67 @@
    "tag_v": 2
   },
   {
+   "id": "b85f8407c5d2",
+   "title": "Cotton Rallying on Wednesday",
+   "link": "https://www.nasdaq.com/articles/cotton-rallying-wednesday-2",
+   "summary": "Cotton futures are rally on Wednesday, with contracts 188 to 215 points higher at midday. Crude oil is down just 6 cents per barrel on the session to $82.23, with the US dollar index $0.010 lower on the day. The Seam reported 6,331 bales sold on December 8 at an...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T20:14:46+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "9c78e02fce73",
+   "title": "Corn Posting Midweek Gains",
+   "link": "https://www.nasdaq.com/articles/corn-posting-midweek-gains",
+   "summary": "Corn futures are trading with 3 to 5 cent gains across most contracts at midday. There were another 16 deliveries notices against December corn issued overnight. The CmdtyView national average Cash Corn price is up 4 3/4 cents at $4.20 3/4. Weekly EIA data showed ethanol production in the week...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T20:14:46+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "c125230c87b5",
+   "title": "Stocks Slip on Unanimous Fed Rate Hike",
+   "link": "https://www.nasdaq.com/articles/stocks-slip-unanimous-fed-rate-hike",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) is down -0.69%, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.74%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.24%. December E-mini S&amp;P futures (ESZ26 ) are down -0.78%, and December E-mini Nasdaq futures (NQZ26...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T20:14:45+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
+   "type": "macro",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "d515ac647814",
+   "title": "Dollar Weakness Boosts Sugar Prices",
+   "link": "https://www.nasdaq.com/articles/dollar-weakness-boosts-sugar-prices-1",
+   "summary": "March NY world sugar #11 (SBH27 ) is up +0.14 (+0.80%) today, and March London ICE white sugar #5 (SWH27 ) is up +3.20 (+0.63%). Sugar prices are moving higher today as a weaker dollar spurs some light short covering. On Tuesday, sugar prices fell to 2-week lows on signs...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-09T20:14:45+00:00",
+   "tickers": [
+    "ICE"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "c6bf595c22fa",
    "title": "Rivian starts limited rollout of Point to Point assisted driving tech",
    "link": "https://www.investing.com/news/stock-market-news/rivian-starts-limited-rollout-of-point-to-point-assisted-driving-tech-5077169",
@@ -613,65 +734,6 @@
    "published": "2026-12-09T20:11:45+00:00",
    "tickers": [],
    "type": "analyst",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "a2b36220c102",
-   "title": "Wheat Falls to New Lows on Wednesday",
-   "link": "https://www.nasdaq.com/articles/wheat-falls-new-lows-wednesday",
-   "summary": "The wheat complex is trading with continued weakness on Wednesday. Chicago SRW futures are trading with 8 to 10 cent losses at midday. KC wheat futures are down 7 to 9 cents so far on the day. MPLS Spring wheat futures are 4 to 7 cents lower across the front...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T20:10:10+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "b85f8407c5d2",
-   "title": "Cotton Rallying on Wednesday",
-   "link": "https://www.nasdaq.com/articles/cotton-rallying-wednesday-2",
-   "summary": "Cotton futures are rally on Wednesday, with contracts 188 to 215 points higher at midday. Crude oil is down just 6 cents per barrel on the session to $82.23, with the US dollar index $0.010 lower on the day. The Seam reported 6,331 bales sold on December 8 at an...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T20:10:10+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "9c78e02fce73",
-   "title": "Corn Posting Midweek Gains",
-   "link": "https://www.nasdaq.com/articles/corn-posting-midweek-gains",
-   "summary": "Corn futures are trading with 3 to 5 cent gains across most contracts at midday. There were another 16 deliveries notices against December corn issued overnight. The CmdtyView national average Cash Corn price is up 4 3/4 cents at $4.20 3/4. Weekly EIA data showed ethanol production in the week...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T20:10:09+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "c125230c87b5",
-   "title": "Stocks Slip on Unanimous Fed Rate Hike",
-   "link": "https://www.nasdaq.com/articles/stocks-slip-unanimous-fed-rate-hike",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) is down -0.69%, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.74%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is down -0.24%. December E-mini S&amp;P futures (ESZ26 ) are down -0.78%, and December E-mini Nasdaq futures (NQZ26...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T20:10:09+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "type": "macro",
    "sentiment": "positive",
    "tag_v": 2
   },
@@ -897,54 +959,6 @@
    "tag_v": 2
   },
   {
-   "id": "17e540e639fb",
-   "title": "Soybeans Extending Gains to Wednesday",
-   "link": "https://www.nasdaq.com/articles/soybeans-extending-gains-wednesday",
-   "summary": "Soybeans are posting 7 to 12 cent gains across most contracts on Tuesday. The cmdtyView national average Cash Bean price is up 11 1/4 cents at $12.22 1/4. Soymeal futures are down $1.90 to $2.80, withSoy Oil futures 47 points higher. USDA reported a private export sale of 132,000 MT...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T19:59:47+00:00",
-   "tickers": [
-    "MT"
-   ],
-   "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "2a9aa0efd552",
-   "title": "Abundant Cocoa Supplies Weigh on Prices",
-   "link": "https://www.nasdaq.com/articles/abundant-cocoa-supplies-weigh-prices-0",
-   "summary": "March ICE NY cocoa (CCH27 ) is down -36 (-0.66%) today, and March ICE London cocoa #7 (CAH27 ) is down -1 (-0.02%). Cocoa prices are under pressure today amid signs of abundant cocoa supplies. ICE cocoa inventories have steadily increased since the start of the year, climbing to a...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T19:59:47+00:00",
-   "tickers": [
-    "ICE"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "d515ac647814",
-   "title": "Dollar Weakness Boosts Sugar Prices",
-   "link": "https://www.nasdaq.com/articles/dollar-weakness-boosts-sugar-prices-1",
-   "summary": "March NY world sugar #11 (SBH27 ) is up +0.14 (+0.80%) today, and March London ICE white sugar #5 (SWH27 ) is up +3.20 (+0.63%). Sugar prices are moving higher today as a weaker dollar spurs some light short covering. On Tuesday, sugar prices fell to 2-week lows on signs...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T19:59:47+00:00",
-   "tickers": [
-    "ICE"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "a29037ee0c33",
    "title": "Coffee Prices Climb on the Outlook for Commodity Index Buying",
    "link": "https://www.nasdaq.com/articles/coffee-prices-climb-outlook-commodity-index-buying",
@@ -958,20 +972,6 @@
    ],
    "type": "guidance",
    "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "c33e8902dced",
-   "title": "Cotton Closes Mixed on Tuesday",
-   "link": "https://www.nasdaq.com/articles/cotton-closes-mixed-tuesday-0",
-   "summary": "Cotton futures held firm on Tuesday, with contracts closing 6 points lower in some nearbys to 60 points higher in some deferreds. December expired at the clsoe. Crude oil was up 69 cents per barrel on the session to $82.28, with the US dollar index $0.075 higher on the day....",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T19:59:46+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -1357,6 +1357,20 @@
    "tickers": [],
    "type": "stocks",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "204636931758",
+   "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure - AP News",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
+   "summary": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-09T19:47:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -2128,20 +2142,6 @@
    ],
    "type": "markets",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "204636931758",
-   "title": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure - AP News",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
-   "summary": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-09T19:06:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -4791,20 +4791,6 @@
    "tag_v": 2
   },
   {
-   "id": "923178fc5cab",
-   "title": "US stocks drift as the countdown ticks toward the Federal Reserve's announcement on interest rates - AP News",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUldzR2tSNlVxNUtCd1paQUxqMlc0Zzk1aHk2a0tqRE1fX0U5bWtXWnpqa1M2Y0V1X21rcF9DbnZHMWIzV2Y3SXVsS1JFbFBnV0c1Nk0zUUREdFpQUEV3cFBpSWtVWXhUaW8wMXVjNEZ5ZUxqc1NmXzVyVENxRThDMGVhTTA1azE2U1RQLTBhTjZKQk0?oc=5",
-   "summary": "US stocks drift as the countdown ticks toward the Federal Reserve's announcement on interest rates&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-09T17:12:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "b8b7ccea438c",
    "title": "Broadcom set to report earnings as Wall Street grows more skeptical of AI buildout",
    "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
@@ -5239,6 +5225,20 @@
    "tickers": [
     "TOL"
    ],
+   "type": "macro",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "e2e28b958f2f",
+   "title": "Canada unveils new foreign policy to cut US reliance, building on Carney’s Davos speech - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVGF2RTZHSTBoT1JnRFZTc2dUNkY4RXBZMkV2SkdfS0JEVkFESWRRTWNmV3JfUzg3RlFWMWdlZEhHZXRuNzZaY1FzRklOalZuQ0RaTkFybTNES2xpMEw1bV9DMEVIdmcyVzVYckFodzJFcXVhUW5MLU5pYk5qT0diV1B2aUJWSV93ZzFDSlpHMVFkR19Yb05XOVBLX21DYXEyVHUyQXlHT2U3dw?oc=5",
+   "summary": "Canada unveils new foreign policy to cut US reliance, building on Carney’s Davos speech&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-09T16:56:00+00:00",
+   "tickers": [],
    "type": "macro",
    "sentiment": "negative",
    "tag_v": 2
@@ -5701,20 +5701,6 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "e2e28b958f2f",
-   "title": "Canada unveils new foreign policy to cut US reliance, building on Carney’s Davos speech - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVGF2RTZHSTBoT1JnRFZTc2dUNkY4RXBZMkV2SkdfS0JEVkFESWRRTWNmV3JfUzg3RlFWMWdlZEhHZXRuNzZaY1FzRklOalZuQ0RaTkFybTNES2xpMEw1bV9DMEVIdmcyVzVYckFodzJFcXVhUW5MLU5pYk5qT0diV1B2aUJWSV93ZzFDSlpHMVFkR19Yb05XOVBLX21DYXEyVHUyQXlHT2U3dw?oc=5",
-   "summary": "Canada unveils new foreign policy to cut US reliance, building on Carney’s Davos speech&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-09T16:34:24+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -9021,20 +9007,6 @@
     "GOOGL"
    ],
    "type": "press",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "916d85b1c790",
-   "title": "BQE Water Announces Renewal of Normal Course Issuer Bid | BTQNF Stock News",
-   "link": "https://www.stocktitan.net/news/BTQNF/bqe-water-announces-renewal-of-normal-course-issuer-0e7su2fgd9rq.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-09T15:00:00+00:00",
-   "tickers": [],
-   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   }
