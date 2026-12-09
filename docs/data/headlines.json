@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-09T17:06:37.510785+00:00",
+ "generated": "2026-12-09T17:11:33.369866+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "4b5134044057",
+   "title": "Ground beef prices jumped 400%, and inflation isn't the whole story",
+   "link": "https://www.thestreet.com/retail/ground-beef-prices-jumped-400-and-inflation-isnt-the-whole-story",
+   "summary": "New consumer data reveals how many households are ditching steak and burgers for chicken, pork, and canned proteins.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-09T17:06:40+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "24f6ad9c3cea",
+   "title": "Stocks making the biggest moves midday: Micron surges on buyback hopes",
+   "link": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html",
+   "summary": "Follow along as CNBC covers the biggest stock market moves of the day.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-09T17:05:30+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "type": "dividend",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
   {
    "id": "90dc902f05ea",
    "title": "Berry crunch cereals sold nationwide recalled due to choking risk",
@@ -15,22 +45,6 @@
    "tickers": [],
    "type": "macro",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "24f6ad9c3cea",
-   "title": "Stocks making the biggest moves midday: Micron surges on buyback hopes",
-   "link": "https://www.cnbc.com/2026/12/09/stocks-moving-the-most-today-live-updates.html",
-   "summary": "Follow along as CNBC covers the biggest stock market moves of the day.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-09T17:01:16+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "type": "dividend",
-   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -61,6 +75,22 @@
    "tickers": [],
    "type": "fda",
    "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "93636c487d89",
+   "title": "Alger’s Dan Chung is long AI despite sell-off. What he’s betting on in 2027",
+   "link": "https://www.cnbc.com/2026/12/09/dan-chungs-ai-stock-picks-anthropic-tsmc-and-more.html",
+   "summary": "Alger CEO Dan Chung remains bullish on AI after the sell-off, highlighting Anthropic, TSMC, cybersecurity and other long-term opportunities.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-09T17:00:01+00:00",
+   "tickers": [
+    "TSM"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -8964,36 +8994,6 @@
    "type": "dividend",
    "sentiment": "positive",
    "tag_v": 2
-  },
-  {
-   "id": "3780a8f136c1",
-   "title": "Photronics, Inc. Reports Full Year and Fourth Quarter Fiscal 2026 Results",
-   "link": "https://www.nasdaq.com/articles/photronics-inc-reports-full-year-and-fourth-quarter-fiscal-2026-results",
-   "summary": "Photronics, Inc. reported its financial results for the full year and fourth quarter of fiscal year 2026 ended October 31, 2026. For the full year, the company generated revenue of $871.4 million, representing an increase of 2.6% year-over-year, alongside an operating margin of 2",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T13:08:56+00:00",
-   "tickers": [],
-   "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "63f5c11f9232",
-   "title": "Bread Financial Holdings, Inc. Provides Performance Update for November 2026",
-   "link": "https://www.nasdaq.com/articles/bread-financial-holdings-inc-provides-performance-update-november-2026",
-   "summary": "Bread Financial Holdings, Inc. provided a performance update for the period ended November 30, 2026. For the month ended November 30, 2026, the company reported end-of-credit card and other loans of $ 19,420 million, compared to $ 18,094 million for the month ended November 30, 2",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-09T13:08:55+00:00",
-   "tickers": [
-    "BFH"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9005,6 +9005,7 @@
   "QUAL": "iShares MSCI USA Quality Factor ETF",
   "BTC": "Grayscale Bitcoin Mini Trust (BTC)",
   "IEI": "iShares 3-7 Year Treasury Bond ETF",
+  "TSM": "Taiwan Semiconductor Manufacturing",
   "CHKP": "Check Point Software Technologies",
   "PNC": "The PNC Financial Services Group",
   "IBM": "International Business Machines",
