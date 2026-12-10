@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T04:56:22.041725+00:00",
+ "generated": "2026-12-10T05:01:43.795313+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -58,23 +58,6 @@
     "VLTO"
    ],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "0e9d003c01d4",
-   "title": "Stocks Recover as Chipmakers Rally and Bond Yields Fall",
-   "link": "https://www.nasdaq.com/articles/stocks-recover-chipmakers-rally-and-bond-yields-fall",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) closed up +0.01% on Wednesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.01%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +0.60%. December E-mini S&amp;P futures (ESZ26 ) rose +0.02%, and December E-mini Nasdaq futures...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-10T04:44:05+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -424,6 +407,23 @@
    "published": "2026-12-10T04:00:56+00:00",
    "tickers": [],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "0e9d003c01d4",
+   "title": "Stocks Recover as Chipmakers Rally and Bond Yields Fall",
+   "link": "https://www.nasdaq.com/articles/stocks-recover-chipmakers-rally-and-bond-yields-fall",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) closed up +0.01% on Wednesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -0.01%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +0.60%. December E-mini S&amp;P futures (ESZ26 ) rose +0.02%, and December E-mini Nasdaq futures...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-10T03:55:23+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -3386,20 +3386,6 @@
    "tickers": [],
    "type": "stocks",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "e2e28b958f2f",
-   "title": "Canada unveils new foreign policy to cut US reliance, building on Carney’s Davos speech - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVGF2RTZHSTBoT1JnRFZTc2dUNkY4RXBZMkV2SkdfS0JEVkFESWRRTWNmV3JfUzg3RlFWMWdlZEhHZXRuNzZaY1FzRklOalZuQ0RaTkFybTNES2xpMEw1bV9DMEVIdmcyVzVYckFodzJFcXVhUW5MLU5pYk5qT0diV1B2aUJWSV93ZzFDSlpHMVFkR19Yb05XOVBLX21DYXEyVHUyQXlHT2U3dw?oc=5",
-   "summary": "Canada unveils new foreign policy to cut US reliance, building on Carney’s Davos speech&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-10T00:29:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -8851,6 +8837,23 @@
    "type": "dividend",
    "sentiment": "negative",
    "tag_v": 2
+  },
+  {
+   "id": "fe19e4ce6f12",
+   "title": "BofA spots trouble ahead for Vera Therapeutics",
+   "link": "https://www.thestreet.com/investing/stocks/bofa-spots-trouble-ahead-for-vera-therapeutics",
+   "summary": "Kidney doctors surveyed by Bank of America expect Vera's new drug to face tough competition.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-09T21:17:00+00:00",
+   "tickers": [
+    "VERA",
+    "BAC"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8909,6 +8912,7 @@
   "RIVN": "Rivian Automotive",
   "TXN": "Texas Instruments",
   "UBER": "Uber Technologies",
+  "VERA": "Vera Therapeutics",
   "BMO": "Bank of Montreal",
   "COST": "Costco Wholesale",
   "LOW": "Lowe's Companies",
