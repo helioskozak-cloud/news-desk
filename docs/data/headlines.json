@@ -1,8 +1,24 @@
 {
- "generated": "2026-12-11T13:31:28.541579+00:00",
+ "generated": "2026-12-11T13:36:19.541392+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "7531dff6341a",
+   "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+   "link": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+   "summary": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-11T13:32:37+00:00",
+   "tickers": [
+    "MSFT"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "fdbf8b6614b4",
    "title": "Columbia's fleece jacket is ultra plush and water repellent",
@@ -306,6 +322,20 @@
    "published": "2026-12-11T13:30:00+00:00",
    "tickers": [],
    "type": "fda",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "c5f666c2d37f",
+   "title": "Support for government stock-trading ban and corruption concerns grip post-election America, CNBC survey finds",
+   "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+   "summary": "Forty-eight percent of registered voters believe the most crucial issue for the incoming Congress should be a ban on government officials owning stocks.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-11T13:29:35+00:00",
+   "tickers": [],
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -1251,22 +1281,6 @@
    "published": "2026-12-11T13:00:00+00:00",
    "tickers": [],
    "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "7531dff6341a",
-   "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-   "link": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
-   "summary": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-11T12:59:53+00:00",
-   "tickers": [
-    "MSFT"
-   ],
-   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8851,22 +8865,6 @@
    "type": "markets",
    "sentiment": "negative",
    "tag_v": 2
-  },
-  {
-   "id": "3615e1f4fa87",
-   "title": "Hogs Post Thursday Weakness",
-   "link": "https://www.nasdaq.com/articles/hogs-post-thursday-weakness",
-   "summary": "Lean hog futures closed with losses of 35 to 75 cents on Thursday, with nearby December up a tick. USDA’s national base hog price reported at $34.74 in the Thursday PM report, up $1.26 from the day prior. The CME Lean Hog Index was back up 96 cents on December...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-11T03:23:03+00:00",
-   "tickers": [
-    "CME"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8981,7 +8979,6 @@
   "ALB": "Albemarle",
   "BC": "Brunswick",
   "C": "Citigroup",
-  "CME": "CME Group",
   "CRWV": "CoreWeave",
   "APP": "AppLovin",
   "AVGO": "Broadcom",
