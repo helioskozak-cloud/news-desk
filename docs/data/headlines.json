@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T00:11:07.841494+00:00",
+ "generated": "2026-12-11T00:16:29.313618+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -11,9 +11,26 @@
    "source": "CNBC Top",
    "category": "markets",
    "domain": "cnbc.com",
-   "published": "2026-12-11T00:09:36+00:00",
+   "published": "2026-12-11T00:14:21+00:00",
    "tickers": [],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "9e091d17f197",
+   "title": "Amid Growing Concerns Over SI/AI Risks, Public- and Private-Sector Experts Align on Technical Solutions",
+   "link": "https://www.prnewswire.com/news-releases/amid-growing-concerns-over-siai-risks-public--and-private-sector-experts-align-on-technical-solutions-302964019.html",
+   "summary": "As a new Congress arrives, Atalanta and the Department of Energy's National Laboratories convene technical leaders from Hugging Face, AWS, and others to identify and advance practical recommendations for maintaining human control over SI/AI. Written by: Atalanta Newsroom WASHINGTON, Dec....",
+   "source": "PR Newswire All",
+   "category": "press",
+   "domain": "prnewswire.com",
+   "published": "2026-12-11T00:08:00+00:00",
+   "tickers": [
+    "ALGN",
+    "AMZN"
+   ],
+   "type": "press",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -87,6 +104,20 @@
    "tickers": [],
    "type": "stocks",
    "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "e8413c993ec8",
+   "title": "Nat-Gas Prices Soar on Expected US Cold Spell",
+   "link": "https://www.nasdaq.com/articles/nat-gas-prices-soar-expected-us-cold-spell",
+   "summary": "January Nymex natural gas (NGF27 ) closed up +0.326 (+8.94%) on Thursday. Jan nat-gas prices soared to a 10.25-month high on Thursday and settled sharply higher. The outlook for colder US temperatures later this month that could potentially boost heating demand for nat-gas sparked fund short covering in nat-gas futures...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-10T23:48:31+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -208,17 +239,47 @@
    "tag_v": 2
   },
   {
-   "id": "e8413c993ec8",
-   "title": "Nat-Gas Prices Soar on Expected US Cold Spell",
-   "link": "https://www.nasdaq.com/articles/nat-gas-prices-soar-expected-us-cold-spell",
-   "summary": "January Nymex natural gas (NGF27 ) closed up +0.326 (+8.94%) on Thursday. Jan nat-gas prices soared to a 10.25-month high on Thursday and settled sharply higher. The outlook for colder US temperatures later this month that could potentially boost heating demand for nat-gas sparked fund short covering in nat-gas futures...",
+   "id": "a8a3731f2559",
+   "title": "COPT Defense Properties Elects Mark E. Shaffer to Board of Trustees",
+   "link": "https://www.nasdaq.com/articles/copt-defense-properties-elects-mark-e-shaffer-board-trustees",
+   "summary": "COPT Defense Properties announced that its Board of Trustees elected Mark E. Shaffer to serve on the Company's Board, effective January 1, 2027. Mr. Shaffer's term on the Board will expire at the Company's 2027 annual shareholder meeting, at which time he is expected to stand for",
    "source": "NASDAQ Stocks",
    "category": "stocks",
    "domain": "nasdaq.com",
-   "published": "2026-12-10T23:39:16+00:00",
+   "published": "2026-12-10T23:39:25+00:00",
    "tickers": [],
    "type": "stocks",
-   "sentiment": "positive",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "3e135aded206",
+   "title": "The Hanover Insurance Group, Inc. Appoints Richard W. Lavey as President and Chief Executive Officer",
+   "link": "https://www.nasdaq.com/articles/hanover-insurance-group-inc-appoints-richard-w-lavey-president-and-chief-executive-officer",
+   "summary": "On December 10, 2026, the Board of Directors of The Hanover Insurance Group, Inc. appointed Richard W. Lavey, the Company&rsquo;s CEO-Elect and Executive Vice President, Chief Operating Officer, to serve as President and Chief Executive Officer of the Company, effective January 1",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-10T23:39:25+00:00",
+   "tickers": [
+    "THG"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "07335715ca57",
+   "title": "Tidewater Inc. Announces Leadership Transition",
+   "link": "https://www.nasdaq.com/articles/tidewater-inc-announces-leadership-transition",
+   "summary": "Tidewater Inc. announced that its board of directors appointed Christopher T. Weber as President, Chief Executive Officer, and a member of the Board, effective January 1, 2027. Mr. Weber will succeed Quintin V. Kneen, who will retire from his position as President, Chief Executiv",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-10T23:39:25+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -4952,6 +5013,20 @@
    "tag_v": 2
   },
   {
+   "id": "dabe962ac9e4",
+   "title": "Players reject MLB’s proposal to shorten season in first meeting since lockout - AP News",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWUFqOER3dGdUQ2ZuOXh6OWliVHM4M0Rtc3l3NzdLbnp6QzJuU1BKZFpSRDhtZi1RVmxaMkh3SzFKNFliOHhGYjduNnQ5cE1VaVkyR2RHMklDSmVxR2dwR3F2SzZWMzZIV2VRdnRvZTVqMUNhckx3NVl5dmppVW9KTm84RnVhU09iWldGN0RyMA?oc=5",
+   "summary": "Players reject MLB’s proposal to shorten season in first meeting since lockout&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-10T21:14:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "30e1e3cbd8a7",
    "title": "BigCommerce enables direct checkout in Google AI Search and Gemini",
    "link": "https://www.investing.com/news/company-news/bigcommerce-enables-direct-checkout-in-google-ai-search-and-gemini-93CH-5080359",
@@ -7929,20 +8004,6 @@
    "tag_v": 2
   },
   {
-   "id": "dabe962ac9e4",
-   "title": "Players reject MLB’s proposal to shorten season in first meeting since lockout - AP News",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWUFqOER3dGdUQ2ZuOXh6OWliVHM4M0Rtc3l3NzdLbnp6QzJuU1BKZFpSRDhtZi1RVmxaMkh3SzFKNFliOHhGYjduNnQ5cE1VaVkyR2RHMklDSmVxR2dwR3F2SzZWMzZIV2VRdnRvZTVqMUNhckx3NVl5dmppVW9KTm84RnVhU09iWldGN0RyMA?oc=5",
-   "summary": "Players reject MLB’s proposal to shorten season in first meeting since lockout&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-10T19:48:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "b13de1429004",
    "title": "The stock at the center of the AI collapse is cracking. Options traders are pouncing",
    "link": "https://www.cnbc.com/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html",
@@ -8892,64 +8953,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "81e3e23bf7c1",
-   "title": "Hackers are getting bolder. I'm buying more of this cybersecurity stock",
-   "link": "https://www.cnbc.com/2026/12/10/hackers-are-getting-bolder-im-buying-more-of-this-cybersecurity-stock.html",
-   "summary": "Investor Todd Gordon is betting on Cloudflare to benefit from growing cybersecurity threats and the rise of AI agents.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-10T19:01:16+00:00",
-   "tickers": [
-    "NET"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "eb531e5b09d8",
-   "title": "IEA report, Fed speakers, and rig count among events due Friday",
-   "link": "https://www.investing.com/news/stock-market-news/iea-report-fed-speakers-and-rig-count-among-events-due-friday-93CH-5080161",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-10T19:00:52+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "0a2b4c08648e",
-   "title": "Nvidia stock sinks below where it stood before Huang’s surprise comeback",
-   "link": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html",
-   "summary": "Jensen Huang's sudden rehiring at Nvidia last month sent the stock soaring. Less than three weeks later, that rally has been erased.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-10T19:00:41+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "c41a70035a85",
-   "title": "Johnson Outdoors set to report earnings Friday",
-   "link": "https://www.investing.com/news/stock-market-news/johnson-outdoors-set-to-report-earnings-friday-93CH-5080159",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-10T19:00:28+00:00",
-   "tickers": [],
-   "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8968,6 +8971,7 @@
   "IJH": "iShares Core S&P Mid-Cap ETF",
   "FIGR": "Figure Technology Solutions",
   "QQQ": "Invesco QQQ Trust, Series 1",
+  "THG": "The Hanover Insurance Group",
   "AMC": "AMC Entertainment Holdings",
   "ADP": "Automatic Data Processing",
   "AEO": "American Eagle Outfitters",
@@ -9019,6 +9023,7 @@
   "RPM": "RPM International",
   "TMDX": "TransMedics Group",
   "WU": "The Western Union",
+  "ALGN": "Align Technology",
   "BKNG": "Booking Holdings",
   "BMO": "Bank of Montreal",
   "CLF": "Cleveland-Cliffs",
