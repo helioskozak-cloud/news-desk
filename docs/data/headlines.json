@@ -1,19 +1,22 @@
 {
- "generated": "2026-12-11T18:21:22.882291+00:00",
+ "generated": "2026-12-11T18:26:16.188835+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
   {
-   "id": "3f70575c8412",
-   "title": "Trump blames the Federal Reserve for stocks slumping. Is he right?",
-   "link": "https://www.cbsnews.com/news/trump-stock-market-selloff-federal-reserve-warsh/",
-   "summary": "The Fed is signaling that policymakers won't come to the stock market's rescue, according to Wall Street analysts. That's rattling investors.",
-   "source": "CBS MoneyWatch",
-   "category": "macro",
-   "domain": "cbsnews.com",
-   "published": "2026-12-11T18:17:28+00:00",
-   "tickers": [],
-   "type": "macro",
+   "id": "4e7afb6fb0aa",
+   "title": "Stocks making the biggest moves Friday: Broadcom, United Airlines, CoreWeave, Principal Financial & more",
+   "link": "https://www.cnbc.com/2026/12/11/stocks-moving-the-most-today-live-updates.html",
+   "summary": "Follow along as CNBC highlights the biggest stock market moves of the day.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-11T18:22:46+00:00",
+   "tickers": [
+    "CRWV",
+    "AVGO"
+   ],
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -25,9 +28,39 @@
    "source": "CNBC Top",
    "category": "markets",
    "domain": "cnbc.com",
-   "published": "2026-12-11T18:17:10+00:00",
+   "published": "2026-12-11T18:22:05+00:00",
    "tickers": [],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "65fa1b236c5c",
+   "title": "Robinhood Pulls In $9B as Crypto Trading Slumps, Prediction Markets Boom",
+   "link": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64088796/robinhood-pulls-in-9b-as-crypto-trading-slumps-prediction-markets-boom",
+   "summary": "Robinhood Markets (NASDAQ:HOOD) pulled in $9 billion in net deposits in November, even as crypto trading volume sank 48% from a year ago and bets on prediction market contracts more than doubled, the company reported Thursday. Deposits Keep Growing Even as Customer Count Dips Net deposits came in at $9 billion for the month, a 28% annualized growth rate against October&#8217;s asset base: MetricNovemberChange (M/M)Change (Y/Y)Total platform assets$362.9B-5%+12%Cash and deposit balances$18.3B+12%",
+   "source": "Benzinga",
+   "category": "stocks",
+   "domain": "benzinga.com",
+   "published": "2026-12-11T18:22:01+00:00",
+   "tickers": [
+    "HOOD"
+   ],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "3f70575c8412",
+   "title": "Trump blames the Federal Reserve for stocks slumping. Is he right?",
+   "link": "https://www.cbsnews.com/news/trump-stock-market-selloff-federal-reserve-warsh/",
+   "summary": "The Fed is signaling that policymakers won't come to the stock market's rescue, according to Wall Street analysts. That's rattling investors.",
+   "source": "CBS MoneyWatch",
+   "category": "macro",
+   "domain": "cbsnews.com",
+   "published": "2026-12-11T18:17:28+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -224,20 +257,6 @@
    "tag_v": 2
   },
   {
-   "id": "e9456fee7d17",
-   "title": "Dollar Fades As T-note Yields Drop on Oil Plunge",
-   "link": "https://www.nasdaq.com/articles/dollar-fades-t-note-yields-drop-oil-plunge",
-   "summary": "The dollar index (DXY00 ) is down -0.27% today on weaker US interest rate differentials tied to today’s more than -6% plunge in WTI oil prices. The 10-year T-note yield is down -3 bp as the plunge in oil prices pushes inflation expectations lower. Jan WTI crude oil prices (CLF27...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-11T17:59:11+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
    "id": "5b5a3e9471b8",
    "title": "Congress gets closer to averting government shutdown after Senate vote",
    "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
@@ -256,15 +275,29 @@
    "title": "Friday Sector Leaders: Airlines, Apparel Stores",
    "link": "https://www.nasdaq.com/articles/friday-sector-leaders-airlines-apparel-stores",
    "summary": "In trading on Friday, airlines shares were relative leaders, up on the day by about 6.4%. Leading the group were shares of Frontier Group Holdings, up about 17.3% and shares of JetBlue Airways up about 15.2% on the day. Also showing relative strength are apparel stores shares,",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
+   "source": "NASDAQ Markets",
+   "category": "markets",
    "domain": "nasdaq.com",
    "published": "2026-12-11T17:56:59+00:00",
    "tickers": [
     "JBLU"
    ],
-   "type": "stocks",
+   "type": "markets",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "3ab9116c07a9",
+   "title": "Swiss Market Ends Weak Again",
+   "link": "https://www.nasdaq.com/articles/swiss-market-ends-weak-again",
+   "summary": "(RTTNews) - Swiss stocks stayed weak right through the trading session on Friday with investors largely staying reluctant to make big moves amid concerns the U.S. Federal Reserve will further tighten its monetary stance to help control inflation.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-11T17:56:13+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -272,8 +305,8 @@
    "title": "Daily Dividend Report: PM,MRVL,WU,TRN,ZTS,PFE,AMAT",
    "link": "https://www.nasdaq.com/articles/daily-dividend-report-pmmrvlwutrnztspfeamat",
    "summary": "The Board of Directors of Philip Morris International declared a regular quarterly dividend of $1.60 per common share, payable on January 20, 2027, to shareholders of record as of December 24, 2026. The ex-dividend date is December 24, 2026. Marvell Technology announced a quart",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
+   "source": "NASDAQ Markets",
+   "category": "markets",
    "domain": "nasdaq.com",
    "published": "2026-12-11T17:56:01+00:00",
    "tickers": [
@@ -291,14 +324,14 @@
    "title": "S&P 500 Analyst Moves: AIZ",
    "link": "https://www.nasdaq.com/articles/sp-500-analyst-moves-aiz-0",
    "summary": "The latest tally of analyst opinions from the major brokerage houses shows that among the components of the S&amp;P 500 index, Assurant is now the #66 analyst pick, moving up by 1 spot. This rank is formed by averaging the analyst opinions for each component from each b",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
+   "source": "NASDAQ Markets",
+   "category": "markets",
    "domain": "nasdaq.com",
    "published": "2026-12-11T17:55:45+00:00",
    "tickers": [
     "AIZ"
    ],
-   "type": "stocks",
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -317,6 +350,48 @@
     "ETH"
    ],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "252335cc676b",
+   "title": "Stitch Fix: 3 Key Takeaways for Long-Term Investors",
+   "link": "https://www.nasdaq.com/articles/stitch-fix-3-key-takeaways-long-term-investors",
+   "summary": "Key PointsActive clients fell 0.3% sequentially, with another decline expected next quarter.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-11T17:55:24+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "0130f84eb8d1",
+   "title": "3 Overlooked Semiconductor Stocks to Buy Now",
+   "link": "https://www.nasdaq.com/articles/3-overlooked-semiconductor-stocks-buy-now",
+   "summary": "Key PointsMaxLinear is posting excellent revenue growth from its data center segment as hyperscalers continue to buy its optical interconnect chips.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-11T17:55:02+00:00",
+   "tickers": [],
+   "type": "ma",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "aa400cfad5dd",
+   "title": "BRC: 3 Key Takeaways for Long-Term Investors",
+   "link": "https://www.nasdaq.com/articles/brc-3-key-takeaways-long-term-investors",
+   "summary": "Key PointsBRC launched Project CORE to sharpen focus on bagged coffee and pods.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-11T17:55:02+00:00",
+   "tickers": [],
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -341,12 +416,12 @@
    "title": "See How Skeena Resources Ranks Among Analysts' Top Metals Picks",
    "link": "https://www.nasdaq.com/articles/see-how-skeena-resources-ranks-among-analysts-top-metals-picks",
    "summary": "A study of analyst recommendations at the major brokerages shows that Skeena Resources Ltd (Symbol: SKE) is the #37 broker analyst pick, on average, out of the 50 stocks making up the Metals Channel Global Mining Titans Index, according to Metals Channel. The Metals Channel Glo",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
+   "source": "NASDAQ Markets",
+   "category": "markets",
    "domain": "nasdaq.com",
    "published": "2026-12-11T17:54:52+00:00",
    "tickers": [],
-   "type": "stocks",
+   "type": "markets",
    "sentiment": "positive",
    "tag_v": 2
   },
@@ -404,6 +479,20 @@
    "tickers": [],
    "type": "stocks",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "e9456fee7d17",
+   "title": "Dollar Fades As T-note Yields Drop on Oil Plunge",
+   "link": "https://www.nasdaq.com/articles/dollar-fades-t-note-yields-drop-oil-plunge",
+   "summary": "The dollar index (DXY00 ) is down -0.27% today on weaker US interest rate differentials tied to today’s more than -6% plunge in WTI oil prices. The 10-year T-note yield is down -3 bp as the plunge in oil prices pushes inflation expectations lower. Jan WTI crude oil prices (CLF27...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-11T17:52:58+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -509,6 +598,55 @@
    "tag_v": 2
   },
   {
+   "id": "212425ee0cb4",
+   "title": "Warren Buffett's Favorite Stock Market Indicator Just Hit an All-Time High. Here's What That Means for Investors",
+   "link": "https://www.nasdaq.com/articles/warren-buffetts-favorite-stock-market-indicator-just-hit-all-time-high-heres-what-means",
+   "summary": "Key PointsThe Buffett indicator stands above the 200% level the Oracle of Omaha called playing with fire.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-11T17:50:02+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "type": "markets",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "b77143d6f5b8",
+   "title": "Coca-Cola, Costco, Colgate-Palmolive, and Procter & Gamble Are Up Over 23% in 2026. Here's My Top Buy for 2027.",
+   "link": "https://www.nasdaq.com/articles/coca-cola-costco-colgate-palmolive-and-procter-gamble-are-over-23-2026-heres-my-top-buy",
+   "summary": "Key PointsCostco is growing fastest, but its stock already prices in a lot of that success.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-11T17:50:02+00:00",
+   "tickers": [
+    "CL",
+    "PG",
+    "KO",
+    "COST"
+   ],
+   "type": "markets",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "290a49212819",
+   "title": "The Best 3 Nuclear Energy Stocks to Buy in 2027 and Hold for Decades",
+   "link": "https://www.nasdaq.com/articles/best-3-nuclear-energy-stocks-buy-2027-and-hold-decades",
+   "summary": "Key PointsCameco is one of the world&rsquo;s largest uranium miners.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-11T17:50:02+00:00",
+   "tickers": [],
+   "type": "ma",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "a8ee5ac825ca",
    "title": "US Senate advances stopgap bill to avert weekend government shutdown",
    "link": "https://www.investing.com/news/economy-news/us-senate-advances-stopgap-bill-to-avert-weekend-government-shutdown-5082472",
@@ -560,23 +698,6 @@
    "domain": "investing.com",
    "published": "2026-12-11T17:48:30+00:00",
    "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "4e7afb6fb0aa",
-   "title": "Stocks making the biggest moves midday: Broadcom, United Airlines, CoreWeave, Principal Financial & more",
-   "link": "https://www.cnbc.com/2026/12/11/stocks-moving-the-most-today-live-updates.html",
-   "summary": "Follow along as CNBC highlights the biggest stock market moves of the day.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-11T17:48:21+00:00",
-   "tickers": [
-    "CRWV",
-    "AVGO"
-   ],
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
@@ -741,12 +862,12 @@
    "title": "CGGE: ETF Inflow Alert",
    "link": "https://www.nasdaq.com/articles/cgge-etf-inflow-alert",
    "summary": "Looking today at week-over-week shares outstanding changes among the universe of ETFs covered at ETF Channel, one standout is the Capital Group Global Equity ETF (Symbol: CGGE) where we have detected an approximate $297.6 million dollar inflow -- that's a 9.3% increase week over",
-   "source": "NASDAQ Markets",
-   "category": "markets",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
    "domain": "nasdaq.com",
    "published": "2026-12-11T17:41:19+00:00",
    "tickers": [],
-   "type": "markets",
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -755,14 +876,14 @@
    "title": "Avantis International Small Cap Value ETF Experiences Big Inflow",
    "link": "https://www.nasdaq.com/articles/avantis-international-small-cap-value-etf-experiences-big-inflow",
    "summary": "Looking today at week-over-week shares outstanding changes among the universe of ETFs covered at ETF Channel, one standout is the Avantis International Small Cap Value ETF (Symbol: AVDV) where we have detected an approximate $329.4 million dollar inflow -- that's a 1.7% increase",
-   "source": "NASDAQ Markets",
-   "category": "markets",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
    "domain": "nasdaq.com",
    "published": "2026-12-11T17:41:15+00:00",
    "tickers": [
     "AVDV"
    ],
-   "type": "markets",
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -771,14 +892,14 @@
    "title": "Noteworthy ETF Outflows: MAGS",
    "link": "https://www.nasdaq.com/articles/noteworthy-etf-outflows-mags",
    "summary": "Looking today at week-over-week shares outstanding changes among the universe of ETFs covered at ETF Channel, one standout is the Roundhill Magnificent Seven ETF (Symbol: MAGS) where we have detected an approximate $205.8 million dollar outflow -- that's a 4.5% decrease week ov",
-   "source": "NASDAQ Markets",
-   "category": "markets",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
    "domain": "nasdaq.com",
    "published": "2026-12-11T17:41:11+00:00",
    "tickers": [
     "MAGS"
    ],
-   "type": "markets",
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -787,14 +908,14 @@
    "title": "Avantis U.S. Small Cap Value ETF Experiences Big Inflow",
    "link": "https://www.nasdaq.com/articles/avantis-us-small-cap-value-etf-experiences-big-inflow-1",
    "summary": "Looking today at week-over-week shares outstanding changes among the universe of ETFs covered at ETF Channel, one standout is the Avantis U.S. Small Cap Value ETF (Symbol: AVUV) where we have detected an approximate $488.2 million dollar inflow -- that's a 1.6% increase week ove",
-   "source": "NASDAQ Markets",
-   "category": "markets",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
    "domain": "nasdaq.com",
    "published": "2026-12-11T17:41:08+00:00",
    "tickers": [
     "AVUV"
    ],
-   "type": "markets",
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -803,14 +924,14 @@
    "title": "iShares Russell Mid-Cap ETF Experiences Big Inflow",
    "link": "https://www.nasdaq.com/articles/ishares-russell-mid-cap-etf-experiences-big-inflow-0",
    "summary": "Looking today at week-over-week shares outstanding changes among the universe of ETFs covered at ETF Channel, one standout is the iShares Russell Mid-Cap ETF (Symbol: IWR) where we have detected an approximate $313.4 million dollar inflow -- that's a 0.6% increase week over week",
-   "source": "NASDAQ Markets",
-   "category": "markets",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
    "domain": "nasdaq.com",
    "published": "2026-12-11T17:41:04+00:00",
    "tickers": [
     "IWR"
    ],
-   "type": "markets",
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -819,14 +940,14 @@
    "title": "VTIP: ETF Inflow Alert",
    "link": "https://www.nasdaq.com/articles/vtip-etf-inflow-alert",
    "summary": "Looking today at week-over-week shares outstanding changes among the universe of ETFs covered at ETF Channel, one standout is the Vanguard Short-Term Inflation-Protected Securities ETF (Symbol: VTIP) where we have detected an approximate $302.4 million dollar inflow -- that's a",
-   "source": "NASDAQ Markets",
-   "category": "markets",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
    "domain": "nasdaq.com",
    "published": "2026-12-11T17:41:00+00:00",
    "tickers": [
     "VTIP"
    ],
-   "type": "markets",
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8895,124 +9016,6 @@
    "type": "dividend",
    "sentiment": "positive",
    "tag_v": 2
-  },
-  {
-   "id": "ba8862c02cca",
-   "title": "Corcept Receives Extension of FDA Review Period for Its New Drug Application for Relacorilant to Treat Patients with Hypercortisolism | CORT Stock News",
-   "link": "https://www.stocktitan.net/news/CORT/corcept-receives-extension-of-fda-review-period-for-its-new-drug-xm9ovjak2yf6.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-11T13:00:00+00:00",
-   "tickers": [
-    "CORT"
-   ],
-   "type": "fda",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "f65f8d325a15",
-   "title": "Allison Worldwide Appoints Scott Wilson as Inaugural Member of European Advisory Board | STGW Stock News",
-   "link": "https://www.stocktitan.net/news/STGW/allison-worldwide-appoints-scott-wilson-as-inaugural-member-of-udw7o8ttj2ks.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-11T13:00:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "7e599f12da4d",
-   "title": "Silexion and NeuroSense Announce Strategic Collaboration and License Agreement to Develop Novel Therapies for Glioblastoma | SLXN Stock News",
-   "link": "https://www.stocktitan.net/news/SLXN/silexion-and-neuro-sense-announce-strategic-collaboration-and-t3bus1o4xnql.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-11T13:00:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "891c2526825a",
-   "title": "Serve Robotics and T-Mobile Announce Strategic Partnership to Advance Physical AI with 5G-Advanced Connectivity | SERV Stock News",
-   "link": "https://www.stocktitan.net/news/SERV/serve-robotics-and-t-mobile-announce-strategic-partnership-to-gaq0svn04ykf.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-11T13:00:00+00:00",
-   "tickers": [
-    "SERV"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "07b33d16da4e",
-   "title": "Milestone Pharmaceuticals Receives Positive CHMP Opinion for Etripamil Nasal Spray for the Treatment of PSVT in Europe | MIST Stock News",
-   "link": "https://www.stocktitan.net/news/MIST/milestone-pharmaceuticals-receives-positive-chmp-opinion-for-fv2t6pccie1v.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-11T13:00:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "7d8070964474",
-   "title": "NewGen Global Limited Announces $1.5 Million Registered Direct Offering | NIVF Stock News",
-   "link": "https://www.stocktitan.net/news/NIVF/new-gen-global-limited-announces-1-5-million-registered-direct-woww4yt7aiuv.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-11T13:00:00+00:00",
-   "tickers": [],
-   "type": "offering",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "03f50fb2199f",
-   "title": "KANZHUN LIMITED Announces Re-Designation of Director | BZ Stock News",
-   "link": "https://www.stocktitan.net/news/BZ/kanzhun-limited-announces-re-designation-of-u9s9svab9uxh.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-11T13:00:00+00:00",
-   "tickers": [
-    "BZ"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "398cbdb3cfc6",
-   "title": "Amneal Launches Ready-to-Use Sodium Bicarbonate Injection IV Bags | AMRX Stock News",
-   "link": "https://www.stocktitan.net/news/AMRX/amneal-launches-ready-to-use-sodium-bicarbonate-injection-iv-3rjxr67lpzwc.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-11T13:00:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9062,6 +9065,7 @@
   "CORT": "Corcept Therapeutics",
   "CRWD": "CrowdStrike Holdings",
   "LII": "Lennox International",
+  "PG": "The Procter & Gamble",
   "ABT": "Abbott Laboratories",
   "BIRK": "Birkenstock Holding",
   "CAI": "Caris Life Sciences",
@@ -9078,6 +9082,7 @@
   "CL": "Colgate-Palmolive",
   "DELL": "Dell Technologies",
   "GIL": "Gildan Activewear",
+  "HOOD": "Robinhood Markets",
   "JNJ": "Johnson & Johnson",
   "MU": "Micron Technology",
   "QUBT": "Quantum Computing",
@@ -9098,7 +9103,6 @@
   "ASTS": "AST SpaceMobile",
   "AXON": "Axon Enterprise",
   "BAC": "Bank of America",
-  "BZ": "Kanzhun Limited",
   "COIN": "Coinbase Global",
   "JBLU": "JetBlue Airways",
   "LDOS": "Leidos Holdings",
