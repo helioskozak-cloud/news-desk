@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-11T08:46:00.938275+00:00",
+ "generated": "2026-12-11T08:51:34.023216+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "b5eaf39ee840",
+   "title": "Oil prices fall 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+   "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+   "summary": "Oil prices around 5% on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-11T08:44:12+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "ba571bb89868",
    "title": "Novo Nordisk Foundation names new board chair",
@@ -145,6 +159,22 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "79a64fe6a749",
+   "title": "Lockheed Martin Wins New $4 Billion F-35 Contract Modification",
+   "link": "https://www.nasdaq.com/articles/lockheed-martin-wins-new-4-billion-f-35-contract-modification",
+   "summary": "Key PointsThis is the third year in a row that the company has received such an award.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-11T08:15:08+00:00",
+   "tickers": [
+    "LMT"
+   ],
+   "type": "markets",
+   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -2209,20 +2239,6 @@
    "tickers": [],
    "type": "macro",
    "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "b5eaf39ee840",
-   "title": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-   "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-   "summary": "Oil prices declined as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-11T04:27:10+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -8811,20 +8827,6 @@
    "type": "markets",
    "sentiment": "negative",
    "tag_v": 2
-  },
-  {
-   "id": "883defce89e2",
-   "title": "Why is International Money Express stock rallying today?",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-international-money-express-stock-rallying-today-93CH-5080518",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-10T21:52:01+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8883,6 +8885,7 @@
   "BAC": "Bank of America",
   "DIS": "The Walt Disney",
   "GPOR": "Gulfport Energy",
+  "LMT": "Lockheed Martin",
   "LNG": "Cheniere Energy",
   "LVS": "Las Vegas Sands",
   "PL": "Planet Labs PBC",
