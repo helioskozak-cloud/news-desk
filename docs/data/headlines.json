@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T14:26:23.863251+00:00",
+ "generated": "2026-12-12T14:31:04.303177+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -16,6 +16,20 @@
     "LOW"
    ],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "b6ca71351741",
+   "title": "Mitek: 3 Key Takeaways for Long-Term Investors",
+   "link": "https://www.nasdaq.com/articles/mitek-3-key-takeaways-long-term-investors",
+   "summary": "Key PointsMitek expects fiscal 2027 revenue growth of 4% to 9%.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-12T14:16:10+00:00",
+   "tickers": [],
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -49,6 +63,37 @@
    ],
    "type": "dividend",
    "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "a1cf906a9cd8",
+   "title": "Methode Electronics: 3 Key Takeaways for Long-Term Investors",
+   "link": "https://www.nasdaq.com/articles/methode-electronics-3-key-takeaways-long-term-investors",
+   "summary": "Key PointsManagement lowered fiscal 2027 adjusted EBITDA guidance to $67 million to $72 million.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-12T14:12:11+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "6711f785c3d3",
+   "title": "This Warren Buffett Quote From 1993 Explains Exactly Why Berkshire Hathaway Made Alphabet Its Biggest Investment of 2026",
+   "link": "https://www.nasdaq.com/articles/warren-buffett-quote-1993-explains-exactly-why-berkshire-hathaway-made-alphabet-its",
+   "summary": "Key PointsWarren Buffett explained the one thing that makes for a great business to own.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-12T14:10:02+00:00",
+   "tickers": [
+    "BRK-A",
+    "GOOG"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -8789,50 +8834,6 @@
    "type": "dividend",
    "sentiment": "positive",
    "tag_v": 2
-  },
-  {
-   "id": "1a74c4b38cf6",
-   "title": "Femasys Inc. Announces Board of Directors Changes and Appointment of Karen Zaderej",
-   "link": "https://www.nasdaq.com/articles/femasys-inc-announces-board-directors-changes-and-appointment-karen-zaderej",
-   "summary": "On December 9, 2026, Alistair Milnes resigned as a director of Femasys Inc., effective as of that date, with no dispute or disagreement reported regarding operations, policies, or practices.",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-11T21:59:30+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "fa8f8a986ae6",
-   "title": "Why Chewy Stock Surged This Week",
-   "link": "https://www.nasdaq.com/articles/why-chewy-stock-surged-week",
-   "summary": "Key PointsOnline retailer Chewy posted a 32.1% gain this week after third-quarter profit and full-year guidance topped expectations.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-11T21:58:36+00:00",
-   "tickers": [
-    "CHWY"
-   ],
-   "type": "markets",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "27fc190cd29b",
-   "title": "Nike Is the Dow's Biggest Loser of 2026. Is It a Buy Before 2027?",
-   "link": "https://www.nasdaq.com/articles/nike-dows-biggest-loser-2026-it-buy-2027",
-   "summary": "Key PointsNike&rsquo;s stock was nearly cut in half this year.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-11T21:58:01+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8950,6 +8951,7 @@
   "ENB": "Enbridge",
   "FTNT": "Fortinet",
   "GME": "GameStop",
+  "GOOG": "Alphabet",
   "MTB": "M&T Bank",
   "CMCSA": "Comcast",
   "CVNA": "Carvana",
@@ -8968,7 +8970,6 @@
   "RDDT": "Reddit",
   "RMD": "ResMed",
   "AFL": "Aflac",
-  "CHWY": "Chewy",
   "FNB": "F.N.B",
   "INTC": "Intel",
   "KKR": "KKR &",
