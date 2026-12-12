@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T17:01:37.521010+00:00",
+ "generated": "2026-12-12T17:06:12.419304+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -14,6 +14,22 @@
    "published": "2026-12-12T17:00:06+00:00",
    "tickers": [
     "BTC"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "c7a6773f4e26",
+   "title": "Planet Labs Is Putting More Into Orbit Than Wall Street Is Pricing In",
+   "link": "https://www.nasdaq.com/articles/planet-labs-putting-more-orbit-wall-street-pricing",
+   "summary": "Planet Labs&rsquo; (NYSE: PL) stock price has fallen back to Earth, now down nearly 80% from its 52-week high, and it may be a good time to buy again. Aside from contract timing, which can produce spotty results relative to consensus, the company is growing, its business has been vali",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-12T16:45:00+00:00",
+   "tickers": [
+    "PL"
    ],
    "type": "stocks",
    "sentiment": "neutral",
@@ -149,6 +165,23 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "25e421f1108e",
+   "title": "KKR & Co. Tops Fundraising Goal With $330 Billion, Sees Record Investor Returns",
+   "link": "https://www.nasdaq.com/articles/kkr-co-tops-fundraising-goal-330-billion-sees-record-investor-returns",
+   "summary": "TPG Built a Record Year, Then Lost 40%&mdash;Is the Selloff Overdone? KKR & Co. Inc. (NYSE:KKR) has raised $330 billion toward its 2024-2026 fundraising goal, surpassing its $300 billion target before the end of the period, Co-CEO Joe Bae said at a conference. Bae said the alternative",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-12T16:12:09+00:00",
+   "tickers": [
+    "KKR",
+    "TPG"
+   ],
+   "type": "stocks",
+   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -8841,34 +8874,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "d0f05aca574e",
-   "title": "Parks! America, Inc. Reports Fourth Fiscal Quarter and Full Year Fiscal Year 2026 Financial Results",
-   "link": "https://www.nasdaq.com/articles/parks-america-inc-reports-fourth-fiscal-quarter-and-full-year-fiscal-year-2026-financial",
-   "summary": "Parks! America, Inc. reported its financial results for the fourth fiscal quarter and fiscal year ended September 27, 2026. For the 52 weeks ended September 27, 2026, the Company generated consolidated total revenue of $ 10,610,545, compared to $ 10,471,575 for the 52 weeks ended",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-11T22:29:31+00:00",
-   "tickers": [],
-   "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "833a185a7ae3",
-   "title": "Scilex Holding Company Enters Into Second Amendment to Increase Revolving Line of Credit with Vivasor, Inc.",
-   "link": "https://www.nasdaq.com/articles/scilex-holding-company-enters-second-amendment-increase-revolving-line-credit-vivasor-inc",
-   "summary": "On December 9, 2026, Scilex Holding Company entered into an amendment to the promissory note with Vivasor, Inc., identified as the Second Amendment, which increased the maximum aggregate principal amount of the uncommitted revolving line of credit from $30,000,000 to $36,000,000.",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-11T22:29:21+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8941,6 +8946,7 @@
   "GILD": "Gilead Sciences",
   "LDOS": "Leidos Holdings",
   "PAYC": "Paycom Software",
+  "PL": "Planet Labs PBC",
   "WGS": "GeneDx Holdings",
   "B": "Barrick Mining",
   "DG": "Dollar General",
