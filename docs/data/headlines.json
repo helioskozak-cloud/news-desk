@@ -1,8 +1,24 @@
 {
- "generated": "2026-12-12T21:36:13.735180+00:00",
+ "generated": "2026-12-12T21:41:29.925701+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "b01c158f5c4e",
+   "title": "Anthropic raises a red flag weeks before training its next model",
+   "link": "https://www.thestreet.com/technology/anthropic-ai-risk-uncertain-amodei-huang-zuckerberg",
+   "summary": "CEO Dario Amodei says the bosses of Nvidia and Meta misread the technology. Anthropic's newest risk disclosure suggests why he's sounding the alarm now.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-12T21:37:00+00:00",
+   "tickers": [
+    "META"
+   ],
+   "type": "stocks",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
   {
    "id": "86de49438f13",
    "title": "Russia stocks lower at close of trade; MOEX Russia Index unchanged",
@@ -61,6 +77,23 @@
    ],
    "type": "earnings",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "41ec5f8afa9b",
+   "title": "Sandisk Sees Strong AI Data Center Demand as Consumer Market Softens",
+   "link": "https://www.nasdaq.com/articles/sandisk-sees-strong-ai-data-center-demand-consumer-market-softens",
+   "summary": "Tyson Foods' Earnings Beat Hides a Warning for Consumer Staples Dividend InvestorsSandisk (NASDAQ:SNDK) executives said demand from major data center customers remains strong even as the market for consumer devices has softened, highlighting how long-term supply agreements are ch",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-12T21:12:07+00:00",
+   "tickers": [
+    "SNDK",
+    "TSN"
+   ],
+   "type": "stocks",
+   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -1282,6 +1315,20 @@
    "tag_v": 2
   },
   {
+   "id": "1926123fd402",
+   "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
+   "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-12T17:15:54+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "95eab1610674",
    "title": "Uranium Energy CFO buys $52,000 in company stock",
    "link": "https://www.investing.com/news/insider-trading-news/uranium-energy-cfo-buys-52000-in-company-stock-93CH-5083616",
@@ -1690,20 +1737,6 @@
    "published": "2026-12-12T16:07:46+00:00",
    "tickers": [],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "1926123fd402",
-   "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
-   "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-12T16:06:26+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8845,34 +8878,6 @@
    "type": "legal",
    "sentiment": "negative",
    "tag_v": 2
-  },
-  {
-   "id": "b088c0c7f821",
-   "title": "QuickLogic Corporation Enters into Fifth Amendment to Corporate Headquarters Lease",
-   "link": "https://www.nasdaq.com/articles/quicklogic-corporation-enters-fifth-amendment-corporate-headquarters-lease",
-   "summary": "On December 8, 2026, QuickLogic Corporation entered into the fifth amendment to its standard industrial commercial multi-tenant lease with Lundy Associates, LLC for its corporate headquarters located at 2220 Lundy Avenue San Jose, California. Under the Fifth Amendment, the Compan",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-11T23:39:32+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "27fed0fb94bc",
-   "title": "McEwen Inc. Announces Strategic Project Status for Los Azules and Q4 Operational Updates",
-   "link": "https://www.nasdaq.com/articles/mcewen-inc-announces-strategic-project-status-los-azules-and-q4-operational-updates",
-   "summary": "On December 9, 2026, McEwen Inc. announced that its 46.3%-owned subsidiary, McEwen Copper Inc., received Strategic Project status from the European Commission for its 100%-owned Los Azules copper project in San Juan, Argentina, under the European Union's Critical Raw Materials Ac",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-11T23:39:31+00:00",
-   "tickers": [],
-   "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8967,6 +8972,7 @@
   "NVDA": "Grace Hopper",
   "NU": "Nu Holdings",
   "S": "SentinelOne",
+  "TSN": "Tyson Foods",
   "AAPL": "Apple Watch",
   "AMZN": "Whole Foods",
   "SHOP": "Shopify Inc",
