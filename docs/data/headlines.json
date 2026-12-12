@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T00:31:29.351952+00:00",
+ "generated": "2026-12-12T00:35:59.747368+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -553,6 +553,20 @@
    "tickers": [],
    "type": "stocks",
    "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "812030748be8",
+   "title": "19-year-old man kills 1 and injures another in a ‘targeted attack’ at a Milwaukee mosque, police say - AP News",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNHFOeGJieHJ0VTIyTGlFQWNlWTJqMUxkRThSUDBsRzlhUzdSa25vMUlzT1hlMWFLcWpxR29LMjhSSXdhQjhkVEI1VHdhUVhZc3BOTi1sWW9nS04yYlV0d3FMLXhsYk9PcnhVdk9jWGswWkFaVDdLTmI2bF96dlBZSURqNUo2cjMydGNMa3phZ3ZDV2FQQWhwdw?oc=5",
+   "summary": "19-year-old man kills 1 and injures another in a ‘targeted attack’ at a Milwaukee mosque, police say&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-11T23:47:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -1746,20 +1760,6 @@
    ],
    "type": "legal",
    "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "812030748be8",
-   "title": "Shooting that killed 1 person at a Milwaukee mosque was a ‘targeted attack,’ police say - AP News",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNHFOeGJieHJ0VTIyTGlFQWNlWTJqMUxkRThSUDBsRzlhUzdSa25vMUlzT1hlMWFLcWpxR29LMjhSSXdhQjhkVEI1VHdhUVhZc3BOTi1sWW9nS04yYlV0d3FMLXhsYk9PcnhVdk9jWGswWkFaVDdLTmI2bF96dlBZSURqNUo2cjMydGNMa3phZ3ZDV2FQQWhwdw?oc=5",
-   "summary": "Shooting that killed 1 person at a Milwaukee mosque was a ‘targeted attack,’ police say&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-11T22:37:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -6517,6 +6517,22 @@
    "tag_v": 2
   },
   {
+   "id": "56085875dd7a",
+   "title": "Stellantis reverses sale of idled Canadian auto plant despite shifting Jeep production plans to US - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbU9NSXMwalhvN09kTGpWMUVxbDZDQVhQN2FZLS0xMEEyT25raWVXX2xNV1VtcTIxN1B1OFZHQTQ1RzZvV3lwVGNYUkE3QWJrUTA5X2RMYkQ3ek45RXBMUFR3azdlMkZ4M3d3R0JmQzBVVENOQVZaX1lhTElYWXg2TVN4ZGhmU2syRWwzdG9FbEViTi02clloWENhRjZHd3gtM3c?oc=5",
+   "summary": "Stellantis reverses sale of idled Canadian auto plant despite shifting Jeep production plans to US&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-11T19:58:00+00:00",
+   "tickers": [
+    "STLA"
+   ],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "5b4ba51ed79f",
    "title": "Retiring in 2027? 3 Strategies for Making Your Money Last",
    "link": "https://www.nasdaq.com/articles/retiring-2027-3-strategies-making-your-money-last",
@@ -8884,22 +8900,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "54dc43b85cca",
-   "title": "Noteworthy ETF Outflows: MAGS",
-   "link": "https://www.nasdaq.com/articles/noteworthy-etf-outflows-mags",
-   "summary": "Looking today at week-over-week shares outstanding changes among the universe of ETFs covered at ETF Channel, one standout is the Roundhill Magnificent Seven ETF (Symbol: MAGS) where we have detected an approximate $205.8 million dollar outflow -- that's a 4.5% decrease week ov",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-11T17:41:11+00:00",
-   "tickers": [
-    "MAGS"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8910,7 +8910,6 @@
   "DFAC": "Dimensional U.S. Core Equity 2 ETF",
   "KWEB": "KraneShares CSI China Internet ETF",
   "DB": "Deutsche Bank Aktiengesellschaft",
-  "MAGS": "Roundhill Magnificent Seven ETF",
   "BMNR": "Bitmine Immersion Technologies",
   "JBHT": "J.B. Hunt Transport Services",
   "FDL": "First Trust Morningstar ETF",
@@ -9028,6 +9027,7 @@
   "DTE": "DTE Energy",
   "KR": "The Kroger",
   "MCD": "McDonald's",
+  "STLA": "Stellantis",
   "WT": "WisdomTree",
   "PARA": "Paramount+",
   "BC": "Brunswick",
