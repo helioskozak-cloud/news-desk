@@ -1,8 +1,26 @@
 {
- "generated": "2026-12-12T13:16:09.076737+00:00",
+ "generated": "2026-12-12T13:21:21.231214+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "232d8ebf5dd8",
+   "title": "Dollar General takes on Walmart, Amazon with new delivery service",
+   "link": "https://www.thestreet.com/retail/dollar-general-takes-on-walmart-amazon-with-new-delivery-service",
+   "summary": "The company plans a subscription service that leverages its 21,000-store network.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-12T13:17:00+00:00",
+   "tickers": [
+    "DG",
+    "WMT",
+    "AMZN"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "b81236185ec5",
    "title": "After avoiding bankruptcy, J.Jill slashes store openings",
@@ -14,6 +32,20 @@
    "published": "2026-12-12T13:07:00+00:00",
    "tickers": [],
    "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "6795545b564c",
+   "title": "BeOne’s zanubrutinib combo cuts MCL progression risk by 43%",
+   "link": "https://www.investing.com/news/company-news/beones-zanubrutinib-combo-cuts-mcl-progression-risk-by-43-93CH-5083553",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-12T13:04:35+00:00",
+   "tickers": [],
+   "type": "markets",
    "sentiment": "negative",
    "tag_v": 2
   },
@@ -8793,36 +8825,6 @@
    "type": "ma",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "f6f46c7c111b",
-   "title": "Snowflake named TD Cowen’s top software pick for 2027 as AI demand drives growth",
-   "link": "https://www.investing.com/news/stock-market-news/snowflake-named-td-cowens-top-software-pick-for-2027-as-ai-demand-drives-growth-5082716",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-11T21:31:39+00:00",
-   "tickers": [
-    "SNOW"
-   ],
-   "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "bf55450cf875",
-   "title": "Metaplanet buys $2.5 million of Superplanet preferred shares",
-   "link": "https://www.investing.com/news/insider-trading-news/metaplanet-buys-25-million-of-superplanet-preferred-shares-93CH-5082713",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-11T21:31:12+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8890,6 +8892,7 @@
   "PAYC": "Paycom Software",
   "WGS": "GeneDx Holdings",
   "B": "Barrick Mining",
+  "DG": "Dollar General",
   "ENPH": "Enphase Energy",
   "GM": "General Motors",
   "KMB": "Kimberly-Clark",
@@ -8926,7 +8929,6 @@
   "MDT": "Medtronic",
   "OGN": "Organon &",
   "SBUX": "Starbucks",
-  "SNOW": "Snowflake",
   "SOLV": "Solventum",
   "WELL": "Welltower",
   "AVGO": "Broadcom",
