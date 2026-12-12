@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-12T22:36:04.146591+00:00",
+ "generated": "2026-12-12T22:41:06.845251+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "438faa79368e",
+   "title": "Soybeans Fading Lower on Friday",
+   "link": "https://www.nasdaq.com/articles/soybeans-fading-lower-friday",
+   "summary": "Soybeans are trading with fractional to 3 cent losses at midday. The cmdtyView national average Cash Bean price is down 2 cents at $12.15. Soymeal futures are up $1.90 to $2 in the front months, with Soy Oil futures 141 points lower. Heading oil being down $0.11 is adding pressure....",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-12T22:30:05+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "a2d8cf308a1a",
+   "title": "Corn Slipping Lower into the Weekend",
+   "link": "https://www.nasdaq.com/articles/corn-slipping-lower-weekend",
+   "summary": "Corn futures are trading with contracts fractionally to 3 cents lower across the front months at midday. There were 19 deliveries against December corn overnight. The CmdtyView national average Cash Corn price is up 1/4 cents at $4.07. USDA reported a private export sale of 351,000 MT of sorghum to...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-12T22:30:04+00:00",
+   "tickers": [
+    "MT"
+   ],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
   {
    "id": "2c4da7db4e06",
    "title": "40-year-old pizza chain shuts classic location and over 100 units",
@@ -18,33 +48,63 @@
    "tag_v": 2
   },
   {
-   "id": "438faa79368e",
-   "title": "Soybeans Fading Lower on Friday",
-   "link": "https://www.nasdaq.com/articles/soybeans-fading-lower-friday",
-   "summary": "Soybeans are trading with fractional to 3 cent losses at midday. The cmdtyView national average Cash Bean price is down 2 cents at $12.15. Soymeal futures are up $1.90 to $2 in the front months, with Soy Oil futures 141 points lower. Heading oil being down $0.11 is adding pressure....",
+   "id": "1bf5040a20db",
+   "title": "Sugar Prices Close Higher Despite the Plunge in Crude Oil Prices",
+   "link": "https://www.nasdaq.com/articles/sugar-prices-close-higher-despite-plunge-crude-oil-prices",
+   "summary": "March NY world sugar #11 (SBH27 ) on Friday closed up +0.12 (+0.69%), and March London ICE white sugar #5 (SWH27 ) closed up +3.50 (+0.70%). March NY sugar prices fell to an early 2.5-week low on Friday but then rebounded on apparent pre-weekend short covering after the sell-off over...",
    "source": "NASDAQ Stocks",
    "category": "stocks",
    "domain": "nasdaq.com",
-   "published": "2026-12-12T22:10:52+00:00",
-   "tickers": [],
+   "published": "2026-12-12T22:23:37+00:00",
+   "tickers": [
+    "ICE"
+   ],
    "type": "stocks",
    "sentiment": "negative",
    "tag_v": 2
   },
   {
-   "id": "a2d8cf308a1a",
-   "title": "Corn Slipping Lower into the Weekend",
-   "link": "https://www.nasdaq.com/articles/corn-slipping-lower-weekend",
-   "summary": "Corn futures are trading with contracts fractionally to 3 cents lower across the front months at midday. There were 19 deliveries against December corn overnight. The CmdtyView national average Cash Corn price is up 1/4 cents at $4.07. USDA reported a private export sale of 351,000 MT of sorghum to...",
+   "id": "e8b9cf4094be",
+   "title": "Europe is winning on the things money can’t buy. Here is how?",
+   "link": "https://www.investing.com/news/economy-news/europe-is-winning-on-the-things-money-cant-buy-here-is-how-5083721",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-12T22:15:58+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "aeb391fab5dc",
+   "title": "Motorola Solutions Sees $14.25 Billion in 2027 Revenue as Drone Demand Grows",
+   "link": "https://www.nasdaq.com/articles/motorola-solutions-sees-1425-billion-2027-revenue-drone-demand-grows",
+   "summary": "Axon vs. Motorola: Which Public Safety Stock Has More Upside After Q3 Earnings?Motorola Solutions (NYSE:MSI) expects revenue to reach $14.25 billion in 2027, up a little more than 9% from the just over $13 billion anticipated for 2026, Chief Financial Officer Jason Winkler said a",
    "source": "NASDAQ Stocks",
    "category": "stocks",
    "domain": "nasdaq.com",
-   "published": "2026-12-12T22:10:52+00:00",
+   "published": "2026-12-12T22:12:12+00:00",
    "tickers": [
-    "MT"
+    "MSI"
    ],
    "type": "stocks",
-   "sentiment": "negative",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "b5506b7aaa42",
+   "title": "Protest against Israel’s new government leads to arrests, and more Mideast news - AP News",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObVA0M21rakJyU2JJd3hyd093QWVMZGtTWmVldGxXbkIzNVl3blMyczhULXpWQkNDcW5fd3dwdWoyWkN1YXIxM2taLVVKNk1sNjMzZzltNWpFR0wyS1JLN2dfZVgtUVZlRWp5LWN6SkgtenVFMEtkUTNqSU54MHFvbXZ4QUgtTmI0LXFnQg?oc=5",
+   "summary": "Protest against Israel’s new government leads to arrests, and more Mideast news&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-12T22:11:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -223,20 +283,6 @@
     "NFLX"
    ],
    "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "b5506b7aaa42",
-   "title": "Protest against Israel’s new government leads to arrests, and more Mideast news - AP News",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObVA0M21rakJyU2JJd3hyd093QWVMZGtTWmVldGxXbkIzNVl3blMyczhULXpWQkNDcW5fd3dwdWoyWkN1YXIxM2taLVVKNk1sNjMzZzltNWpFR0wyS1JLN2dfZVgtUVZlRWp5LWN6SkgtenVFMEtkUTNqSU54MHFvbXZ4QUgtTmI0LXFnQg?oc=5",
-   "summary": "Protest against Israel’s new government leads to arrests, and more Mideast news&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-12T21:40:00+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -1081,6 +1127,20 @@
    "tag_v": 2
   },
   {
+   "id": "1926123fd402",
+   "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
+   "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-12T19:13:56+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "6e681228c960",
    "title": "Your Social Security Check Is Getting a 3.6% Raise in January 2027. Here's What Could Eat Into It.",
    "link": "https://www.nasdaq.com/articles/your-social-security-check-getting-36-raise-january-2027-heres-what-could-eat-it",
@@ -1596,20 +1656,6 @@
    ],
    "type": "ma",
    "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "1926123fd402",
-   "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
-   "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-12T17:15:54+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -8841,50 +8887,6 @@
    "published": "2026-12-12T00:01:03+00:00",
    "tickers": [],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "35c4d383343f",
-   "title": "Hewlett Packard Enterprise evp Fidelma Russo sells $1.86M in stock",
-   "link": "https://www.investing.com/news/insider-trading-news/hewlett-packard-enterprise-evp-fidelma-russo-sells-186m-in-stock-93CH-5082958",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-12T00:01:02+00:00",
-   "tickers": [
-    "HPE"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "6d9e19666351",
-   "title": "Saba Capital sells $37,875 in PIMCO Dynamic Income shares",
-   "link": "https://www.investing.com/news/insider-trading-news/saba-capital-sells-37875-in-pimco-dynamic-income-shares-93CH-5082957",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-12T00:00:38+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "b97b04e25ee2",
-   "title": "PMV Pharmaceuticals, Inc. Files Prospectus Supplement for At-the-Market Offering of Up to $75,000,000 of Common Stock",
-   "link": "https://www.nasdaq.com/articles/pmv-pharmaceuticals-inc-files-prospectus-supplement-market-offering-75000000-common-stock",
-   "summary": "On December 11, 2026, PMV Pharmaceuticals, Inc. filed a prospectus supplement with the Securities and Exchange Commission in connection with the offer and sale of up to $75,000,000 of its common stock pursuant to an Open Market Sale Agreement previously entered into on October 4,",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-11T23:59:14+00:00",
-   "tickers": [],
-   "type": "offering",
    "sentiment": "neutral",
    "tag_v": 2
   }
