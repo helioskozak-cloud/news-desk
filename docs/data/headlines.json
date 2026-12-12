@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-12T05:31:30.011260+00:00",
+ "generated": "2026-12-12T05:36:18.300043+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "d8152e135dca",
+   "title": "Ramaco Resources officer Evan Jenkins buys $50,000 in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/ramaco-resources-officer-evan-jenkins-buys-50000-in-stock-93CH-5083279",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-12T05:31:05+00:00",
+   "tickers": [
+    "METC"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "7aa6b244ff10",
+   "title": "Axos Financial director sells $172,614 in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/axos-financial-director-sells-172614-in-common-stock-93CH-5083273",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-12T05:15:54+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "b5d13227a115",
    "title": "M&T Bank Targets 17% Return in 2027 While Boosting Technology Investment",
@@ -8818,36 +8848,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "06e46d56794a",
-   "title": "Public Storage's Preferred Series H Shares Cross 7% Yield Mark",
-   "link": "https://www.nasdaq.com/articles/public-storages-preferred-series-h-shares-cross-7-yield-mark",
-   "summary": "In trading on Friday, shares of Public Storage's 5.60% Cumulative Preferred Share of Beneficial Interest, Series H (Symbol: PSA.PRH) were yielding above the 7% mark based on its quarterly dividend (annualized to $1.40), with shares changing hands as low as $19.92 on the day.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-11T20:13:24+00:00",
-   "tickers": [
-    "PSA"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "afeb5ac085b4",
-   "title": "Analysis-Nvidia trades chip sales for rentals, taking on risks of aging hardware",
-   "link": "https://www.investing.com/news/economy-news/analysisnvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware-5082576",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-11T20:12:40+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8905,6 +8905,7 @@
   "COST": "Costco Wholesale",
   "HWM": "Howmet Aerospace",
   "JPM": "JPMorgan Chase &",
+  "METC": "Ramaco Resources",
   "RCAT": "Red Cat Holdings",
   "THC": "Tenet Healthcare",
   "VRSK": "Verisk Analytics",
@@ -8924,7 +8925,6 @@
   "KMB": "Kimberly-Clark",
   "LBRT": "Liberty Energy",
   "META": "Meta Platforms",
-  "PSA": "Public Storage",
   "QBTS": "D-Wave Quantum",
   "NET": "Cloudflare Inc",
   "EG": "Everest Group",
