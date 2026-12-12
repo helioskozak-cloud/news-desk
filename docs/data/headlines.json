@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-12T22:11:11.005850+00:00",
+ "generated": "2026-12-12T22:16:11.146046+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "438faa79368e",
+   "title": "Soybeans Fading Lower on Friday",
+   "link": "https://www.nasdaq.com/articles/soybeans-fading-lower-friday",
+   "summary": "Soybeans are trading with fractional to 3 cent losses at midday. The cmdtyView national average Cash Bean price is down 2 cents at $12.15. Soymeal futures are up $1.90 to $2 in the front months, with Soy Oil futures 141 points lower. Heading oil being down $0.11 is adding pressure....",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-12T22:10:52+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "a2d8cf308a1a",
+   "title": "Corn Slipping Lower into the Weekend",
+   "link": "https://www.nasdaq.com/articles/corn-slipping-lower-weekend",
+   "summary": "Corn futures are trading with contracts fractionally to 3 cents lower across the front months at midday. There were 19 deliveries against December corn overnight. The CmdtyView national average Cash Corn price is up 1/4 cents at $4.07. USDA reported a private export sale of 351,000 MT of sorghum to...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-12T22:10:52+00:00",
+   "tickers": [
+    "MT"
+   ],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
   {
    "id": "4de259d70c56",
    "title": "Trump signs funding bill to avoid government shutdown",
@@ -1406,6 +1436,20 @@
    "tag_v": 2
   },
   {
+   "id": "1926123fd402",
+   "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
+   "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-12T17:47:21+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "c84bfdcadedd",
    "title": "Johnson & Johnson's DARZALEX FASPRO Shows Long-Term Results In Newly Diagnosed Multiple Myeloma",
    "link": "https://www.nasdaq.com/articles/johnson-johnsons-darzalex-faspro-shows-long-term-results-newly-diagnosed-multiple-myeloma",
@@ -1479,20 +1523,6 @@
    ],
    "type": "ma",
    "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "1926123fd402",
-   "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
-   "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-12T17:15:54+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -8857,34 +8887,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "6a04aaa62892",
-   "title": "ChronoScale Holdings launches $200 million Series D preferred stock offering",
-   "link": "https://www.investing.com/news/sec-filings/chronoscale-holdings-launches-200-million-series-d-preferred-stock-offering-93CH-5082948",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-11T23:49:48+00:00",
-   "tickers": [],
-   "type": "offering",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "4ce6b989ea54",
-   "title": "Playboy Announces Pricing of $16 Million Offering Above the Market Close with Long Term Institutional Investors",
-   "link": "https://www.nasdaq.com/articles/playboy-announces-pricing-16-million-offering-above-market-close-long-term-institutional",
-   "summary": "Playboy, Inc. entered into securities purchase agreements with institutional investors to sell an aggregate of 11,428,571 shares of common stock at an offering price of $1.40 per share in a registered direct offering. In a concurrent private placement, the company also agreed to",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-11T23:48:57+00:00",
-   "tickers": [],
-   "type": "offering",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8970,6 +8972,7 @@
   "EG": "Everest Group",
   "KO": "The Coca-Cola",
   "LLY": "Eli Lilly and",
+  "MT": "ArcelorMittal",
   "WFC": "Wells Fargo &",
   "UNH": "United Health",
   "STT": "State Street",
