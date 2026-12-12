@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T04:41:08.267874+00:00",
+ "generated": "2026-12-12T04:45:57.035213+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -62,6 +62,22 @@
    "tag_v": 2
   },
   {
+   "id": "41bf4b586694",
+   "title": "Hogs Rally into the Weekend",
+   "link": "https://www.nasdaq.com/articles/hogs-rally-weekend-1",
+   "summary": "Lean hog futures posted gains of $1.12 to $2.27 across the board, with December up 27 cents. February was up $1.77 the week. December futures expire on Monday. USDA’s national base hog price reported at $33.49 in the Friday PM report, down $1.25 from the day prior. The CME Lean...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-12T04:17:26+00:00",
+   "tickers": [
+    "CME"
+   ],
+   "type": "stocks",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
    "id": "666f0f29fee8",
    "title": "Landmark Bancorp director Mark J. Kohlrus buys $14,104 in stock",
    "link": "https://www.investing.com/news/insider-trading-news/landmark-bancorp-director-mark-j-kohlrus-buys-14104-in-stock-93CH-5083223",
@@ -100,6 +116,23 @@
    "published": "2026-12-12T04:15:46+00:00",
    "tickers": [],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "ff1a47edcb1d",
+   "title": "Humana Targets $42 in 2028 Earnings as Medicare Advantage Growth Boosts Outlook",
+   "link": "https://www.nasdaq.com/articles/humana-targets-42-2028-earnings-medicare-advantage-growth-boosts-outlook",
+   "summary": "UnitedHealth Just Gave Wall Street a Clearer Turnaround SignalHumana (NYSE:HUM) is targeting adjusted earnings of at least $20 per share in 2027 and at least $42 per share in 2028, saying stronger-than-expected Medicare Advantage membership growth, improved quality ratings and a",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-12T04:12:05+00:00",
+   "tickers": [
+    "HUM",
+    "UNH"
+   ],
+   "type": "earnings",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -2190,22 +2223,6 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "41bf4b586694",
-   "title": "Hogs Rally into the Weekend",
-   "link": "https://www.nasdaq.com/articles/hogs-rally-weekend-1",
-   "summary": "Lean hog futures posted gains of $1.12 to $2.27 across the board, with December up 27 cents. February was up $1.77 the week. December futures expire on Monday. USDA’s national base hog price reported at $33.49 in the Friday PM report, down $1.25 from the day prior. The CME Lean...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-12T00:43:22+00:00",
-   "tickers": [
-    "CME"
-   ],
-   "type": "stocks",
-   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -8835,20 +8852,6 @@
    "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "36bacb8f0f4c",
-   "title": "All-time high 200,000-point offer: Here are 5 ways to get $1,500+ in value from your Hilton credit card bonus and benefits",
-   "link": "https://www.cnbc.com/select/how-to-get-value-from-a-hilton-card/",
-   "summary": "You can use the Hilton Aspire's welcome bonus and its Free Night Reward to book a luxury weekend getaway worth $3,000+ at certain properties.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-11T20:06:33+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "positive",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8936,6 +8939,7 @@
   "MT": "ArcelorMittal",
   "SU": "Suncor Energy",
   "WFC": "Wells Fargo &",
+  "UNH": "United Health",
   "IREN": "IREN Limited",
   "RL": "Ralph Lauren",
   "STT": "State Street",
@@ -8988,6 +8992,7 @@
   "WMT": "Walmart",
   "NFLX": "Netflix",
   "SPY": "SPY ETF",
+  "HUM": "Humana",
   "MAT": "Mattel",
   "PATH": "UiPath",
   "RDDT": "Reddit",
