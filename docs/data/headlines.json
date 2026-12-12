@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T14:06:18.502671+00:00",
+ "generated": "2026-12-12T14:11:18.374693+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -48,6 +48,22 @@
     "COGT"
    ],
    "type": "earnings",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "d88309fdef09",
+   "title": "Uranium Energy: 3 Key Takeaways for Long-Term Investors",
+   "link": "https://www.nasdaq.com/articles/uranium-energy-3-key-takeaways-long-term-investors",
+   "summary": "Key PointsSecond-quarter uranium production is expected to increase 50% over first-quarter levels.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-12T13:47:27+00:00",
+   "tickers": [
+    "UEC"
+   ],
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8807,20 +8823,6 @@
    "type": "stocks",
    "sentiment": "positive",
    "tag_v": 2
-  },
-  {
-   "id": "438faa79368e",
-   "title": "Soybeans Fading Lower on Friday",
-   "link": "https://www.nasdaq.com/articles/soybeans-fading-lower-friday",
-   "summary": "Soybeans are trading with fractional to 3 cent losses at midday. The cmdtyView national average Cash Bean price is down 2 cents at $12.15. Soymeal futures are up $1.90 to $2 in the front months, with Soy Oil futures 141 points lower. Heading oil being down $0.11 is adding pressure....",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-11T21:47:34+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "negative",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8897,6 +8899,7 @@
   "KMB": "Kimberly-Clark",
   "LBRT": "Liberty Energy",
   "META": "Meta Platforms",
+  "UEC": "Uranium Energy",
   "EG": "Everest Group",
   "JOBY": "Joby Aviation",
   "KO": "The Coca-Cola",
