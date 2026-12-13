@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T22:31:32.826089+00:00",
+ "generated": "2026-12-13T22:36:11.352185+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -105,6 +105,22 @@
    "tickers": [],
    "type": "earnings",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "2c7334aa0cf4",
+   "title": "Cameco's Stock Price Has Dropped 52% From Its 52-Week High. The Next Contracts May Matter More Than the Last Ones.",
+   "link": "https://www.nasdaq.com/articles/camecos-stock-price-has-dropped-52-its-52-week-high-next-contracts-may-matter-more-last",
+   "summary": "Key PointsFrom its 52-week high, Cameco's stock price has sunk by roughly 52%.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-13T22:05:02+00:00",
+   "tickers": [
+    "CCJ"
+   ],
+   "type": "markets",
+   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -8892,23 +8908,6 @@
    "type": "markets",
    "sentiment": "positive",
    "tag_v": 2
-  },
-  {
-   "id": "54f5ea0be3fa",
-   "title": "This Unstoppable Cybersecurity ETF Has Obliterated the S&P 500 in 2026, but Is It Still a Buy Heading Into 2027?",
-   "link": "https://www.nasdaq.com/articles/unstoppable-cybersecurity-etf-has-obliterated-sp-500-2026-it-still-buy-heading-2027",
-   "summary": "Key PointsThe First Trust Nasdaq Cybersecurity ETF invests in 45 of the cybersecurity industry's best vendors, including CrowdStrike and Palo Alto Networks.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-12T14:26:01+00:00",
-   "tickers": [
-    "PANW",
-    "CRWD"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8934,7 +8933,6 @@
   "VZ": "Verizon Communications",
   "KEYS": "Keysight Technologies",
   "PLTR": "Palantir Technologies",
-  "CRWD": "CrowdStrike Holdings",
   "PG": "The Procter & Gamble",
   "BIRK": "Birkenstock Holding",
   "FIX": "Comfort Systems USA",
@@ -8944,7 +8942,6 @@
   "BRK-A": "Berkshire Hathaway",
   "MSI": "Motorola Solutions",
   "NYT": "The New York Times",
-  "PANW": "Palo Alto Networks",
   "SCHW": "The Charles Schwab",
   "RBLX": "Roblox Corporation",
   "BEAM": "Beam Therapeutics",
@@ -9032,6 +9029,7 @@
   "NFLX": "Netflix",
   "SPY": "SPY ETF",
   "ABBV": "AbbVie",
+  "CCJ": "Cameco",
   "INCY": "Incyte",
   "INSM": "Insmed",
   "NTAP": "NetApp",
