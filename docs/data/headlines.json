@@ -1,8 +1,25 @@
 {
- "generated": "2026-12-13T06:26:22.146038+00:00",
+ "generated": "2026-12-13T06:31:23.362061+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "179c3ca450a2",
+   "title": "KLA Sees Chip Equipment Market Topping $200 Billion in 2027, Expects to Outgrow It",
+   "link": "https://www.nasdaq.com/articles/kla-sees-chip-equipment-market-topping-200-billion-2027-expects-outgrow-it",
+   "summary": "3 AI Winners, 3 Very Different Paths to Higher MarginsKLA (NASDAQ:KLAC) expects the market for wafer fabrication equipment to exceed $200 billion in 2027 and believes it is positioned to grow faster than that market, executives said during a discussion with Wells Fargo semiconduc",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-13T06:12:11+00:00",
+   "tickers": [
+    "KLAC",
+    "WFC"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "f81a2223ea96",
    "title": "Community West Bancshares director buys $46,070 in stock",
@@ -74,6 +91,22 @@
     "FIX"
    ],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "a5c6674e7e63",
+   "title": "Is Carnival Stock a Buy Ahead of Fiscal Q4 Earnings?",
+   "link": "https://www.nasdaq.com/articles/carnival-stock-buy-ahead-fiscal-q4-earnings",
+   "summary": "Key PointsThe company has beaten estimates in each of the last four quarters.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-13T05:25:02+00:00",
+   "tickers": [
+    "CCL"
+   ],
+   "type": "earnings",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8841,37 +8874,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "f7bbc848039a",
-   "title": "Appeals court says US improperly withheld California highway funding",
-   "link": "https://www.investing.com/news/economy-news/court-says-us-improperly-withheld-california-highway-funding-5082416",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-12T01:18:35+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "3123a60ef3d1",
-   "title": "Johnson Controls International plc Announces Retirement of Jean Blackwell",
-   "link": "https://www.nasdaq.com/articles/johnson-controls-international-plc-announces-retirement-jean-blackwell",
-   "summary": "On December 9, 2026, Jean Blackwell notified the Board of Directors of Johnson Controls International plc that she will not seek re-election at the end of her term and will retire at the 2027 Annual General Meeting of Shareholders scheduled to be held on March 3, 2027. Her retire",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-12T01:18:30+00:00",
-   "tickers": [
-    "JCI",
-    "NVDA"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8880,7 +8882,6 @@
   "TSM": "Taiwan Semiconductor Manufacturing",
   "VYM": "Vanguard High Dividend Yield ETF",
   "IBM": "International Business Machines",
-  "JCI": "Johnson Controls International",
   "SCHD": "Schwab US Dividend Equity ETF",
   "FXI": "iShares China Large-Cap ETF",
   "QQQ": "Invesco QQQ Trust, Series 1",
@@ -8979,6 +8980,7 @@
   "APP": "AppLovin",
   "AVGO": "Broadcom",
   "BCS": "Barclays",
+  "CCL": "Carnival",
   "ENB": "Enbridge",
   "FTNT": "Fortinet",
   "GME": "GameStop",
@@ -9012,6 +9014,7 @@
   "KKR": "KKR &",
   "RHHBY": "Roche",
   "EBAY": "eBay",
-  "IONQ": "IonQ"
+  "IONQ": "IonQ",
+  "KLAC": "KLA"
  }
 }
