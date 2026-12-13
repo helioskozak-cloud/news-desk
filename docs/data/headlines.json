@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T04:46:25.285580+00:00",
+ "generated": "2026-12-13T04:51:12.081930+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -44,6 +44,22 @@
    "published": "2026-12-13T04:12:07+00:00",
    "tickers": [],
    "type": "guidance",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "e880afa2b83e",
+   "title": "Medtronic Pulled Off the Largest Spin-Off in Medtech History. Here's What Comes Next",
+   "link": "https://www.nasdaq.com/articles/medtronic-pulled-largest-spin-medtech-history-heres-what-comes-next",
+   "summary": "Key PointsMedtronic is one of the world's largest medical device makers.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-13T04:05:02+00:00",
+   "tickers": [
+    "MDT"
+   ],
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8857,20 +8873,6 @@
    "type": "markets",
    "sentiment": "negative",
    "tag_v": 2
-  },
-  {
-   "id": "86f66e2b8d32",
-   "title": "Fuse Battery Proposes Shares-for-Debt Transactions | FSBMF Stock News",
-   "link": "https://www.stocktitan.net/news/FSBMF/fuse-battery-proposes-shares-for-debt-21gb1soi94b0.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-12T01:00:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8973,6 +8975,7 @@
   "C": "Citigroup",
   "CME": "CME Group",
   "CRWV": "CoreWeave",
+  "MDT": "Medtronic",
   "SBUX": "Starbucks",
   "SOLV": "Solventum",
   "WELL": "Welltower",
