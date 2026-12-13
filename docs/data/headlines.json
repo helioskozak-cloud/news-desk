@@ -1,8 +1,24 @@
 {
- "generated": "2026-12-13T01:51:14.595201+00:00",
+ "generated": "2026-12-13T01:56:26.224366+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "1ffb67622d88",
+   "title": "Citi Trends director buys $36,200 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/citi-trends-director-buys-36200-in-company-stock-93CH-5083773",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-13T01:45:49+00:00",
+   "tickers": [
+    "C"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "001ea013acdd",
    "title": "Don McLean, who wrote the masterpiece eulogy ‘American Pie,’ dies at 81 - AP News",
@@ -15,6 +31,34 @@
    "tickers": [],
    "type": "macro",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "6e31c2edc3f2",
+   "title": "Cotton Shrug Off Outside Pressure to Head Higher into the Weekend",
+   "link": "https://www.nasdaq.com/articles/cotton-shrug-outside-pressure-head-higher-weekend",
+   "summary": "Cotton futures closed with mixed trade but front month gains of 27 to 130 points, shrugging off some outside pressure. Deferreds were down 4 to 17 cents, as March was still up 312 points on the week. Crude oil was down $4.96 per barrel on the session to $76.95, with...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-13T01:41:17+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "731bdff40fd7",
+   "title": "Dollar Fades As T-note Yields Drop on Oil Plunge",
+   "link": "https://www.nasdaq.com/articles/dollar-fades-t-note-yields-drop-oil-plunge-0",
+   "summary": "The dollar index (DXY00 ) fell -0.17% on Friday on weaker US interest rate differentials tied to the -5.8% plunge in January WTI oil prices. The 10-year T-note yield fell -2 bp as the plunge in oil prices pushed inflation expectations lower. Jan WTI crude oil prices (CLF27 ) fell...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-13T01:41:17+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -43,6 +87,23 @@
    "domain": "nasdaq.com",
    "published": "2026-12-13T01:30:59+00:00",
    "tickers": [],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "ffdcc7b4a41b",
+   "title": "Stocks Rebound as Oil Prices Plunge",
+   "link": "https://www.nasdaq.com/articles/stocks-rebound-oil-prices-plunge",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) rose +0.29% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) fell -0.22%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) rose +1.15%. December E-mini S&amp;P futures (ESZ26 ) rose +0.19%, and December E-mini Nasdaq futures (NQZ26 ) roes...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-13T01:30:59+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
    "type": "stocks",
    "sentiment": "negative",
    "tag_v": 2
@@ -94,37 +155,6 @@
    "tag_v": 2
   },
   {
-   "id": "6e31c2edc3f2",
-   "title": "Cotton Shrug Off Outside Pressure to Head Higher into the Weekend",
-   "link": "https://www.nasdaq.com/articles/cotton-shrug-outside-pressure-head-higher-weekend",
-   "summary": "Cotton futures closed with mixed trade but front month gains of 27 to 130 points, shrugging off some outside pressure. Deferreds were down 4 to 17 cents, as March was still up 312 points on the week. Crude oil was down $4.96 per barrel on the session to $76.95, with...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-13T01:18:14+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "ffdcc7b4a41b",
-   "title": "Stocks Rebound as Oil Prices Plunge",
-   "link": "https://www.nasdaq.com/articles/stocks-rebound-oil-prices-plunge",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) rose +0.29% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) fell -0.22%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) rose +1.15%. December E-mini S&amp;P futures (ESZ26 ) rose +0.19%, and December E-mini Nasdaq futures (NQZ26 ) roes...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-13T01:18:14+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "type": "stocks",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
    "id": "20f8b34162e3",
    "title": "Corn Fades Lower into the Weekend",
    "link": "https://www.nasdaq.com/articles/corn-fades-lower-weekend-1",
@@ -136,6 +166,20 @@
    "tickers": [],
    "type": "stocks",
    "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "b1bb57746e5a",
+   "title": "Huge blasts level Serbian explosives factory, killing at least 11 and injuring more than 1,770 - AP News",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT1NENlJnc0t2U2tLYVdERmcyMVBMblFMSWxkS2Z6cTZNT1RTaktBazNDVzFTUzJlS0JiaVd1aEstZUpfcXh6d1hGNDVNYU5zMEVXb0gwaEJQcENFM09QSW9tam5qNU1MdlI5U2pLRHRzb2VrR2s1SWxINkM4ejAtMTdoX2F1cmNRbG9ycnpCdy14YlBhUDhkSEJqRQ?oc=5",
+   "summary": "Huge blasts level Serbian explosives factory, killing at least 11 and injuring more than 1,770&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-13T01:03:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -164,20 +208,6 @@
    "tickers": [],
    "type": "stocks",
    "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "b1bb57746e5a",
-   "title": "Huge blasts level Serbian explosives factory, killing at least 11 and injuring more than 1,770 - AP News",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT1NENlJnc0t2U2tLYVdERmcyMVBMblFMSWxkS2Z6cTZNT1RTaktBazNDVzFTUzJlS0JiaVd1aEstZUpfcXh6d1hGNDVNYU5zMEVXb0gwaEJQcENFM09QSW9tam5qNU1MdlI5U2pLRHRzb2VrR2s1SWxINkM4ejAtMTdoX2F1cmNRbG9ycnpCdy14YlBhUDhkSEJqRQ?oc=5",
-   "summary": "Huge blasts level Serbian explosives factory, killing at least 11 and injuring more than 1,770&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-13T00:54:22+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -250,20 +280,6 @@
    "tickers": [],
    "type": "macro",
    "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "731bdff40fd7",
-   "title": "Dollar Fades As T-note Yields Drop on Oil Plunge",
-   "link": "https://www.nasdaq.com/articles/dollar-fades-t-note-yields-drop-oil-plunge-0",
-   "summary": "The dollar index (DXY00 ) fell -0.17% on Friday on weaker US interest rate differentials tied to the -5.8% plunge in January WTI oil prices. The 10-year T-note yield fell -2 bp as the plunge in oil prices pushed inflation expectations lower. Jan WTI crude oil prices (CLF27 ) fell...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-13T00:17:40+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -8862,22 +8878,6 @@
    "published": "2026-12-12T00:30:42+00:00",
    "tickers": [],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "db4998bbdea4",
-   "title": "Walmart has a large mid-century modern entertainment stand with shelves, cabinets, and lighting for $100",
-   "link": "https://www.thestreet.com/deals/bestier-large-entertainment-stand-walmart-sale",
-   "summary": "\"It's easy to assemble, cozy, and looks nice.\"",
-   "source": "TheStreet",
-   "category": "stocks",
-   "domain": "thestreet.com",
-   "published": "2026-12-12T00:30:00+00:00",
-   "tickers": [
-    "WMT"
-   ],
-   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   }
