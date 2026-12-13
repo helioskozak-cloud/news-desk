@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T17:46:14.662111+00:00",
+ "generated": "2026-12-13T17:51:02.790001+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -112,6 +112,22 @@
    "published": "2026-12-13T17:15:00+00:00",
    "tickers": [
     "WMT"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "6cf7cedd2261",
+   "title": "Franco-Nevada Bets $2.75 Billion on Rio Tinto's Utah Silver Stream",
+   "link": "https://www.nasdaq.com/articles/franco-nevada-bets-275-billion-rio-tintos-utah-silver-stream",
+   "summary": "Why Rising Rates Could Break the Bull Market Before AI Spending Can Save ItFranco-Nevada (NYSE:FNV) plans to pay Rio Tinto $2.75 billion upfront for a silver stream tied to the Kennecott Copper operation in Utah, adding a long-term source of precious metals exposure to its portfo",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-13T17:12:21+00:00",
+   "tickers": [
+    "FNV"
    ],
    "type": "stocks",
    "sentiment": "neutral",
@@ -2173,6 +2189,20 @@
    "tag_v": 2
   },
   {
+   "id": "1926123fd402",
+   "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
+   "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-13T12:24:48+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "70f54e008ec5",
    "title": "The AI Sell-Off Puts &quot;Magnificent Seven&quot; Spending Under the Microscope. Meta Platforms Has the Most to Prove.",
    "link": "https://www.nasdaq.com/articles/ai-sell-puts-magnificent-seven-spending-under-microscope-meta-platforms-has-most-prove",
@@ -2467,20 +2497,6 @@
     "BRK-A"
    ],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "1926123fd402",
-   "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
-   "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-13T11:12:38+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8901,22 +8917,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "469cd194625e",
-   "title": "XPO chief executive Mario Harik sells $379,760 in company stock",
-   "link": "https://www.investing.com/news/insider-trading-news/xpo-chief-executive-mario-harik-sells-379760-in-company-stock-93CH-5083504",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-12T12:01:02+00:00",
-   "tickers": [
-    "XPO"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8990,6 +8990,7 @@
   "MS": "Morgan Stanley",
   "NEE": "NextEra Energy",
   "UEC": "Uranium Energy",
+  "FNV": "Franco-Nevada",
   "KO": "The Coca-Cola",
   "LLY": "Eli Lilly and",
   "MT": "ArcelorMittal",
