@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T22:06:08.910258+00:00",
+ "generated": "2026-12-13T22:11:19.647677+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -63,6 +63,22 @@
    ],
    "type": "dividend",
    "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "74321f24395b",
+   "title": "Cocoa Pressured by Rising ICE Inventories",
+   "link": "https://www.nasdaq.com/articles/cocoa-pressured-rising-ice-inventories",
+   "summary": "March ICE NY cocoa (CCH27 ) on Friday closed down -51 (-0.98%), and March ICE London cocoa #7 (CAH27 ) closed down -8 (-0.19%). Cocoa prices fell on Friday as NY cocoa saw technical selling upon falling to a 3-week low. Cocoa prices are being undercut by abundant cocoa inventories....",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-13T21:49:37+00:00",
+   "tickers": [
+    "ICE"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -824,14 +840,14 @@
    "title": "Intercontinental Exchange CEO Sees Energy Growth as Markets Brace for a Risk-Filled 2027",
    "link": "https://www.nasdaq.com/articles/intercontinental-exchange-ceo-sees-energy-growth-markets-brace-risk-filled-2027",
    "summary": "Want Private-Market Access to Kalshi and Polymarket? Try This ETFIntercontinental Exchange (NYSE:ICE) sees its core energy business as a leading source of growth heading into 2027, even as the exchange operator invests in artificial intelligence infrastructure, tokenized trading",
-   "source": "NASDAQ Markets",
-   "category": "markets",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
    "domain": "nasdaq.com",
    "published": "2026-12-13T19:12:15+00:00",
    "tickers": [
     "ICE"
    ],
-   "type": "markets",
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8896,20 +8912,6 @@
     "GOOG"
    ],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "59a5e05d185a",
-   "title": "European airlines reel from wave of data breaches",
-   "link": "https://www.investing.com/news/stock-market-news/european-airlines-reel-from-wave-of-data-breaches-5083574",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-12T14:08:19+00:00",
-   "tickers": [],
-   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   }
