@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T14:51:19.326837+00:00",
+ "generated": "2026-12-13T14:56:13.701432+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -2097,6 +2097,24 @@
    "published": "2026-12-13T09:00:00+00:00",
    "tickers": [
     "AMZN"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "2418d8d7182e",
+   "title": "Are These 3 Gold and Silver Mining ETFs Worth Buying After the 2026 Sell-Off?",
+   "link": "https://www.marketbeat.com/articles/are-these-3-gold-and-silver-mining-etfs-worth-buying-after-the-2026-sell-off/",
+   "summary": "Amid Fed rate moves and a tough year for gold and silver prices, GDX, GDXJ, and SIL offer mining-stock ETF options with differing concentration and risk profiles.",
+   "source": "MarketBeat",
+   "category": "stocks",
+   "domain": "marketbeat.com",
+   "published": "2026-12-13T08:55:00+00:00",
+   "tickers": [
+    "GDX",
+    "GDXJ",
+    "SIL"
    ],
    "type": "stocks",
    "sentiment": "neutral",
@@ -5282,20 +5300,6 @@
    "tag_v": 2
   },
   {
-   "id": "b323c77b6323",
-   "title": "At G20, Trump is expected to dine with Xi, meet with Erdogan and sign a trade deal with Vietnam - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQmtVYmdubzRUc0dudDM4bDNCRHZObmJQckxHeUV0SUhhWk1PUndmNWpYcDdlVzYxMkpTSW5rTC1MdGlEd2ZaM0kyQi1WQmE3bm5uN3k1MmloTTVaSHRQZWQydTRnQlI3NXRfdmxiZ1VvUzlwcnI3R2lmaEYwVVdkWFhaMnRxSEhVa1hjQXFMNUt3bl91MTctYU01cmR3RmRJTEh3?oc=5",
-   "summary": "At G20, Trump is expected to dine with Xi, meet with Erdogan and sign a trade deal with Vietnam&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-12T18:24:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "957277b66330",
    "title": "Bitcoin in the AI age: How real is the attack vector?",
    "link": "https://www.investing.com/news/forex-news/bitcoin-in-the-ai-age-how-real-is-the-attack-vector-5083629",
@@ -5514,6 +5518,20 @@
    "published": "2026-12-12T17:35:01+00:00",
    "tickers": [],
    "type": "ma",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "b323c77b6323",
+   "title": "At G20, Trump is expected to dine with Xi, meet with Erdogan and sign a trade deal with Vietnam - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQmtVYmdubzRUc0dudDM4bDNCRHZObmJQckxHeUV0SUhhWk1PUndmNWpYcDdlVzYxMkpTSW5rTC1MdGlEd2ZaM0kyQi1WQmE3bm5uN3k1MmloTTVaSHRQZWQydTRnQlI3NXRfdmxiZ1VvUzlwcnI3R2lmaEYwVVdkWFhaMnRxSEhVa1hjQXFMNUt3bl91MTctYU01cmR3RmRJTEh3?oc=5",
+   "summary": "At G20, Trump is expected to dine with Xi, meet with Erdogan and sign a trade deal with Vietnam&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-12T17:34:46+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8886,20 +8904,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "c31ed08577f0",
-   "title": "Anwar hails China’s ‘fairer’ trade as Malaysia opens a major Beijing-backed rail link - AP News",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZ3A0QVBLLUpPLWFaQWdvZ2RjUm1sRVNLcHpWMnJTSlYySVB1UzJTWGlxN2lfY0JHUl9tRTV1MWp3aFdlN3JkUDhZa2otUHdoMlNpVWw0YUU0QnpDUU4wOEl5clhMZWxGLTlYc3Y2azRRbGhVSUp6VTdNQi1QbDlSb054cWd0SHpzSnhCdTYzbw?oc=5",
-   "summary": "Anwar hails China’s ‘fairer’ trade as Malaysia opens a major Beijing-backed rail link&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-12T09:02:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8908,9 +8912,11 @@
   "TSM": "Taiwan Semiconductor Manufacturing",
   "VYM": "Vanguard High Dividend Yield ETF",
   "IBM": "International Business Machines",
+  "GDXJ": "VanEck Junior Gold Miners ETF",
   "SCHD": "Schwab US Dividend Equity ETF",
   "FXI": "iShares China Large-Cap ETF",
   "QQQ": "Invesco QQQ Trust, Series 1",
+  "SIL": "Global X Silver Miners ETF",
   "ARWR": "Arrowhead Pharmaceuticals",
   "ICE": "Intercontinental Exchange",
   "PFG": "Principal Financial Group",
@@ -8919,6 +8925,7 @@
   "AMD": "Advanced Micro Devices",
   "CDNS": "Cadence Design Systems",
   "CMG": "Chipotle Mexican Grill",
+  "GDX": "VanEck Gold Miners ETF",
   "MDLZ": "Mondelez International",
   "VB": "Vanguard Small-Cap ETF",
   "HBAN": "Huntington Bancshares",
