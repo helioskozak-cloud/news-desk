@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T12:21:29.501152+00:00",
+ "generated": "2026-12-13T12:26:26.408997+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -1159,6 +1159,24 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "15fe84357808",
+   "title": "Trump's Renewable Energy Pivot Could Be a Boon for These 3 Energy Stocks",
+   "link": "https://www.marketbeat.com/articles/trumps-renewable-energy-pivot-could-be-a-boon-for-these-3-energy-stocks/",
+   "summary": "After BAAJA's passage eased renewable permitting, NextEra Energy, Quanta Services, and First Solar stand to benefit from rising data center-driven electricity demand and grid build-out.",
+   "source": "MarketBeat",
+   "category": "stocks",
+   "domain": "marketbeat.com",
+   "published": "2026-12-13T06:25:00+00:00",
+   "tickers": [
+    "PWR",
+    "NEE",
+    "FSLR"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -4003,20 +4021,6 @@
    "tag_v": 2
   },
   {
-   "id": "b323c77b6323",
-   "title": "At G20, Trump is expected to dine with Xi, meet with Erdogan and sign a trade deal with Vietnam - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQmtVYmdubzRUc0dudDM4bDNCRHZObmJQckxHeUV0SUhhWk1PUndmNWpYcDdlVzYxMkpTSW5rTC1MdGlEd2ZaM0kyQi1WQmE3bm5uN3k1MmloTTVaSHRQZWQydTRnQlI3NXRfdmxiZ1VvUzlwcnI3R2lmaEYwVVdkWFhaMnRxSEhVa1hjQXFMNUt3bl91MTctYU01cmR3RmRJTEh3?oc=5",
-   "summary": "At G20, Trump is expected to dine with Xi, meet with Erdogan and sign a trade deal with Vietnam&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-12T18:24:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "957277b66330",
    "title": "Bitcoin in the AI age: How real is the attack vector?",
    "link": "https://www.investing.com/news/forex-news/bitcoin-in-the-ai-age-how-real-is-the-attack-vector-5083629",
@@ -4235,6 +4239,20 @@
    "published": "2026-12-12T17:35:01+00:00",
    "tickers": [],
    "type": "ma",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "b323c77b6323",
+   "title": "At G20, Trump is expected to dine with Xi, meet with Erdogan and sign a trade deal with Vietnam - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQmtVYmdubzRUc0dudDM4bDNCRHZObmJQckxHeUV0SUhhWk1PUndmNWpYcDdlVzYxMkpTSW5rTC1MdGlEd2ZaM0kyQi1WQmE3bm5uN3k1MmloTTVaSHRQZWQydTRnQlI3NXRfdmxiZ1VvUzlwcnI3R2lmaEYwVVdkWFhaMnRxSEhVa1hjQXFMNUt3bl91MTctYU01cmR3RmRJTEh3?oc=5",
+   "summary": "At G20, Trump is expected to dine with Xi, meet with Erdogan and sign a trade deal with Vietnam&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-12T17:34:46+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8863,22 +8881,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "5ed1e908b21d",
-   "title": "IonQ director John W. Raymond sells $75,000 in stock",
-   "link": "https://www.investing.com/news/insider-trading-news/ionq-director-john-w-raymond-sells-75000-in-stock-93CH-5083180",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-12T03:30:54+00:00",
-   "tickers": [
-    "IONQ"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8942,12 +8944,14 @@
   "GILD": "Gilead Sciences",
   "HBM": "Hudbay Minerals",
   "PL": "Planet Labs PBC",
+  "PWR": "Quanta Services",
   "TEL": "TE Connectivity",
   "WGS": "GeneDx Holdings",
   "ALLY": "Ally Financial",
   "DG": "Dollar General",
   "GM": "General Motors",
   "META": "Meta Platforms",
+  "NEE": "NextEra Energy",
   "UEC": "Uranium Energy",
   "KO": "The Coca-Cola",
   "LLY": "Eli Lilly and",
@@ -8959,6 +8963,7 @@
   "UBS": "UBS Group AG",
   "TSLA": "Supercharger",
   "NVDA": "Grace Hopper",
+  "FSLR": "First Solar",
   "NU": "Nu Holdings",
   "S": "SentinelOne",
   "TSN": "Tyson Foods",
