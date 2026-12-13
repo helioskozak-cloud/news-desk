@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T21:41:08.396859+00:00",
+ "generated": "2026-12-13T21:46:30.542124+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -14,6 +14,36 @@
    "published": "2026-12-13T21:37:00+00:00",
    "tickers": [
     "SCHW"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "a25cc5af66d4",
+   "title": "Cotton Shrugging Off Outside Pressure for Midday Gains",
+   "link": "https://www.nasdaq.com/articles/cotton-shrugging-outside-pressure-midday-gains",
+   "summary": "Cotton futures are trading with contracts 80 to 100 points higher on the session, shrugging off some outside pressure. Crude oil is down $4.65 per barrel on the session to $77.27, with the US dollar index $0.110 lower on the day. Crop Production data showed yield down 32 lbs/ac to...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-13T21:36:51+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "5ca7454736ca",
+   "title": "Coffee Prices Pressured by Report of Lagging Brazilian Selling",
+   "link": "https://www.nasdaq.com/articles/coffee-prices-pressured-report-lagging-brazilian-selling",
+   "summary": "March arabica coffee (KCH26 ) on Friday closed down -2.45 (-0.89%), and January ICE robusta coffee (RMF27 ) closed down -116 (-4.22%). March arabica coffee prices edged to a 2-week high Friday but then moved lower on pre-weekend selling a Brazilian coffee sales report from Safras & Mercado. Coffee prices...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-13T21:36:51+00:00",
+   "tickers": [
+    "ICE"
    ],
    "type": "stocks",
    "sentiment": "neutral",
@@ -92,6 +122,22 @@
    "published": "2026-12-13T21:13:06+00:00",
    "tickers": [],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "8908a5adb22e",
+   "title": "Synchrony Financial Sees Path to Double-Digit EPS Growth in 2027 as Consumers Hold Up",
+   "link": "https://www.nasdaq.com/articles/synchrony-financial-sees-path-double-digit-eps-growth-2027-consumers-hold",
+   "summary": "Synchrony Faces a Renewed 10% Rate-Cap Threat&mdash;Is the Risk Already Priced In?Synchrony Financial (NYSE:SYF) executives said consumer spending and credit performance remain resilient, while outlining a path to double-digit earnings-per-share growth in 2027 that depends partly on th",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-13T21:12:10+00:00",
+   "tickers": [
+    "SYF"
+   ],
+   "type": "earnings",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -5846,20 +5892,6 @@
    "tag_v": 2
   },
   {
-   "id": "a25cc5af66d4",
-   "title": "Cotton Shrugging Off Outside Pressure for Midday Gains",
-   "link": "https://www.nasdaq.com/articles/cotton-shrugging-outside-pressure-midday-gains",
-   "summary": "Cotton futures are trading with contracts 80 to 100 points higher on the session, shrugging off some outside pressure. Crude oil is down $4.65 per barrel on the session to $77.27, with the US dollar index $0.110 lower on the day. Crop Production data showed yield down 32 lbs/ac to...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-12T22:55:52+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
    "id": "0853cdf78dae",
    "title": "Warren Buffett’s Greatest Investing Lessons and What’s Next for Berkshire Hathaway",
    "link": "https://www.nasdaq.com/articles/warren-buffetts-greatest-investing-lessons-and-whats-next-berkshire-hathaway",
@@ -8886,34 +8918,6 @@
    "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "7473ee43f593",
-   "title": "Earnings call transcript: Butler National posts strong Q2 2027 growth as shares fall",
-   "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-butler-national-posts-strong-q2-2027-growth-as-shares-fall-93CH-5083572",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-12T13:38:45+00:00",
-   "tickers": [],
-   "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "92ec73043caa",
-   "title": "The sell-off in these stocks may have gone too far after market’s steep pullback",
-   "link": "https://www.cnbc.com/2026/12/12/the-sell-off-in-these-stocks-may-have-gone-too-far.html",
-   "summary": "The S&amp;P 500 finished Friday in the green despite a negative week. Some stocks may be poised for rebounds after all the selling.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-12T13:35:11+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8944,6 +8948,7 @@
   "PG": "The Procter & Gamble",
   "BIRK": "Birkenstock Holding",
   "FIX": "Comfort Systems USA",
+  "SYF": "Synchrony Financial",
   "VKTX": "Viking Therapeutics",
   "WTRG": "Essential Utilities",
   "BRK-A": "Berkshire Hathaway",
