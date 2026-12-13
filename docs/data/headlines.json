@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T16:31:36.642188+00:00",
+ "generated": "2026-12-13T16:36:17.413595+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -16,6 +16,20 @@
     "TSLA"
    ],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "b392682394dc",
+   "title": "Artivion officer Amy Horton sells $125,401 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/artivion-officer-amy-horton-sells-125401-in-company-stock-93CH-5084019",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-13T16:15:49+00:00",
+   "tickers": [],
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -2284,6 +2298,22 @@
    "published": "2026-12-13T10:42:02+00:00",
    "tickers": [],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "0263dc5962c5",
+   "title": "Verizon Digs In: An $8 Billion Strategy to Fend Off Satellite Competition",
+   "link": "https://www.marketbeat.com/articles/verizon-digs-in-an-8-billion-strategy-to-fend-off-satellite-competition/",
+   "summary": "Verizon agreed to acquire fiber provider Fidium for $6.5 billion and buy wireless spectrum from Array Digital Infrastructure for $1.5 billion, expanding its network amid rising debt and dividend concerns.",
+   "source": "MarketBeat",
+   "category": "stocks",
+   "domain": "marketbeat.com",
+   "published": "2026-12-13T10:35:00+00:00",
+   "tickers": [
+    "VZ"
+   ],
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8875,38 +8905,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "99da2491371a",
-   "title": "Huntington Bancshares Reaffirms 2027 EPS Outlook, Sees Growth Despite Competition",
-   "link": "https://www.nasdaq.com/articles/huntington-bancshares-reaffirms-2027-eps-outlook-sees-growth-despite-competition",
-   "summary": "Small Price Tags, Big Potential: 4 Stocking-Stuffer Stocks Under $20Huntington Bancshares (NASDAQ:HBAN) executives said they remain confident in the bank&rsquo;s earnings outlook for 2027, pointing to growth in newer markets and fee-generating businesses while acknowledging economic un",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-12T11:12:10+00:00",
-   "tickers": [
-    "HBAN"
-   ],
-   "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "4c3d455e5f74",
-   "title": "Why Netflix Could Be a Big Winner in 2027",
-   "link": "https://www.nasdaq.com/articles/why-netflix-could-be-big-winner-2027",
-   "summary": "Key PointsNetflix stock is down about 38% this year, even though third-quarter revenue grew 12%.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-12T11:11:01+00:00",
-   "tickers": [
-    "NFLX"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8932,7 +8930,7 @@
   "CMG": "Chipotle Mexican Grill",
   "GDX": "VanEck Gold Miners ETF",
   "MDLZ": "Mondelez International",
-  "HBAN": "Huntington Bancshares",
+  "VZ": "Verizon Communications",
   "KEYS": "Keysight Technologies",
   "LHX": "L3Harris Technologies",
   "LSCC": "Lattice Semiconductor",
