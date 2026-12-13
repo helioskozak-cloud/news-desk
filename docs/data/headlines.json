@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T21:31:16.088421+00:00",
+ "generated": "2026-12-13T21:36:05.557526+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -47,6 +47,22 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "fb0cee86555c",
+   "title": "Visa Raised Its Dividend 16% After Buying Back $20.5 Billion of Stock",
+   "link": "https://www.nasdaq.com/articles/visa-raised-its-dividend-16-after-buying-back-205-billion-stock",
+   "summary": "Key PointsDividends cost the company a fraction of what it spends on buybacks.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-13T21:05:01+00:00",
+   "tickers": [
+    "V"
+   ],
+   "type": "dividend",
+   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -790,6 +806,20 @@
    "tag_v": 2
   },
   {
+   "id": "459523ed5dba",
+   "title": "The deadly blast in Serbia follows fires and other incidents at European defense sites - AP News",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOHRyTDRlTndmQnFDVFBvY1ZwaHdXNVpjdmZkQ2N2VXBoV19VUFFrMjJWVkxOWldBTEVtb21xQ19JMV8yb0Z1cVhIZWdzQXlfZFN1cUl2UUZwQzhmTHZTXzJHODNKcDBoc1ZubEdEOWdkRGN6RXdRRVlJYkp4VXlVRzVPU0FtaENLT21HckQzalpOYk1OTXlQSVRPUzNqak5uZ1VqVw?oc=5",
+   "summary": "The deadly blast in Serbia follows fires and other incidents at European defense sites&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-13T18:22:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "f946bd9c2945",
    "title": "Viking Therapeutics Has Rebounded 41% in Recent Weeks. Here's My Honest Take on Whether the Stock Is Still a Buy.",
    "link": "https://www.nasdaq.com/articles/viking-therapeutics-has-rebounded-41-recent-weeks-heres-my-honest-take-whether-stock-still",
@@ -1513,20 +1543,6 @@
    ],
    "type": "stocks",
    "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "459523ed5dba",
-   "title": "The deadly blast in Serbia follows fires and other incidents at European defense sites - AP News",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOHRyTDRlTndmQnFDVFBvY1ZwaHdXNVpjdmZkQ2N2VXBoV19VUFFrMjJWVkxOWldBTEVtb21xQ19JMV8yb0Z1cVhIZWdzQXlfZFN1cUl2UUZwQzhmTHZTXzJHODNKcDBoc1ZubEdEOWdkRGN6RXdRRVlJYkp4VXlVRzVPU0FtaENLT21HckQzalpOYk1OTXlQSVRPUzNqak5uZ1VqVw?oc=5",
-   "summary": "The deadly blast in Serbia follows fires and other incidents at European defense sites&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-13T16:09:37+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -8896,20 +8912,6 @@
    "type": "offering",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "1afb721b8894",
-   "title": "Ellsworth Growth & Income Fund president buys $10,250 in stock",
-   "link": "https://www.investing.com/news/insider-trading-news/ellsworth-growth--income-fund-president-buys-10250-in-stock-93CH-5083566",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-12T13:30:54+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9046,6 +9048,7 @@
   "KKR": "KKR &",
   "RHHBY": "Roche",
   "IONQ": "IonQ",
+  "V": "Visa",
   "KLAC": "KLA"
  }
 }
