@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T13:11:00.311984+00:00",
+ "generated": "2026-12-13T13:16:30.854814+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -1418,6 +1418,22 @@
    "published": "2026-12-13T07:20:02+00:00",
    "tickers": [],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "6e1f70c7e382",
+   "title": "Anthropic's Latest Wall Street Backers See a Future Far Beyond Claude Code",
+   "link": "https://www.marketbeat.com/articles/anthropics-latest-wall-street-backers-see-a-future-far-beyond-claude-code/",
+   "summary": "Rosenblatt and Evercore initiated coverage of Anthropic (NASDAQ: ANT) with bullish ratings, citing enterprise growth potential, though its $1.5 trillion valuation and heavy spending leave little room for error.",
+   "source": "MarketBeat",
+   "category": "stocks",
+   "domain": "marketbeat.com",
+   "published": "2026-12-13T07:15:00+00:00",
+   "tickers": [
+    "EVR"
+   ],
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -3484,20 +3500,6 @@
    "tag_v": 2
   },
   {
-   "id": "6c6d61f21a7d",
-   "title": "'Tragically predictable' attack at Milwaukee mosque caps a year of trauma and triumph for US Muslims - AP News",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLUZkeDhHbUlrazZjR2szV2o2WVFqS3RpMVVKOEFMMmNnNEU4SVZQc3VZTU1nWVBjRzBCSWdBOFdpZHQweVI3MmlpaURiV2dGX1hlNHhGMW9RdEttcV9HMVRXaFJ0dVlGR0V6VlRyODhUV0V6cXo1T29CN0I4VDFEWnFfNm1fUU4wc0l6bENJbWZzbldaZTRJYXhlT1BtZXJqbGVObmZkem04a2JTb1htTHZwS3d1SE15ejRyT2Jn?oc=5",
-   "summary": "'Tragically predictable' attack at Milwaukee mosque caps a year of trauma and triumph for US Muslims&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-12T20:56:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "e296e37ec218",
    "title": "Projected Neocloud Spending Was Just Slashed by 40%. These 3 AI Stocks Are the Biggest Winners.",
    "link": "https://www.nasdaq.com/articles/projected-neocloud-spending-was-just-slashed-40-these-3-ai-stocks-are-biggest-winners",
@@ -4217,6 +4219,20 @@
    "category": "macro",
    "domain": "news.google.com",
    "published": "2026-12-12T18:59:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "6c6d61f21a7d",
+   "title": "'Tragically predictable' attack at Milwaukee mosque caps a year of trauma and triumph for US Muslims - AP News",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLUZkeDhHbUlrazZjR2szV2o2WVFqS3RpMVVKOEFMMmNnNEU4SVZQc3VZTU1nWVBjRzBCSWdBOFdpZHQweVI3MmlpaURiV2dGX1hlNHhGMW9RdEttcV9HMVRXaFJ0dVlGR0V6VlRyODhUV0V6cXo1T29CN0I4VDFEWnFfNm1fUU4wc0l6bENJbWZzbldaZTRJYXhlT1BtZXJqbGVObmZkem04a2JTb1htTHZwS3d1SE15ejRyT2Jn?oc=5",
+   "summary": "'Tragically predictable' attack at Milwaukee mosque caps a year of trauma and triumph for US Muslims&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-12T18:56:35+00:00",
    "tickers": [],
    "type": "macro",
    "sentiment": "neutral",
@@ -8876,22 +8892,6 @@
    "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "11b7f87d81f1",
-   "title": "La FDA aprueba Foundayo (orforglipron) de Lilly, una pastilla GLP-1 de una vez al día, para adultos con diabetes tipo 2",
-   "link": "https://www.prnewswire.com/news-releases/la-fda-aprueba-foundayo-orforglipron-de-lilly-una-pastilla-glp-1-de-una-vez-al-dia-para-adultos-con-diabetes-tipo-2-811490084.html",
-   "summary": "En dos estudios comparativos directos Fase 3 en adultos con diabetes tipo 2, Foundayo (9 mg y 17.2 mg) demostró gran reducción del A1C y mayor pérdida de peso que Rybelsus® (semaglutida oral de 7 mg y 14 mg), disponible como la pastilla de Ozempic® y Farxiga® (dapagliflozina de 10 mg)...",
-   "source": "PR Newswire All",
-   "category": "press",
-   "domain": "prnewswire.com",
-   "published": "2026-12-12T04:32:00+00:00",
-   "tickers": [
-    "LLY"
-   ],
-   "type": "fda",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9000,6 +9000,7 @@
   "BP": "BP p.l.c",
   "CCL": "Carnival",
   "ENB": "Enbridge",
+  "EVR": "Evercore",
   "GME": "GameStop",
   "GOOG": "Alphabet",
   "MTB": "M&T Bank",
