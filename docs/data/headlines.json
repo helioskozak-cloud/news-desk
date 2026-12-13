@@ -1,8 +1,41 @@
 {
- "generated": "2026-12-13T08:16:28.412232+00:00",
+ "generated": "2026-12-13T08:21:20.732645+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "7d7145ae3336",
+   "title": "AstraZeneca eyes $10 billion Rhythm deal to boost rare disease business - FT",
+   "link": "https://www.investing.com/news/company-news/astrazeneca-eyes-10-billion-rhythm-deal-to-boost-rare-disease-business--ft-5083865",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-13T08:06:41+00:00",
+   "tickers": [
+    "AZN"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "ffdcc7b4a41b",
+   "title": "Stocks Rebound as Oil Prices Plunge",
+   "link": "https://www.nasdaq.com/articles/stocks-rebound-oil-prices-plunge",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) rose +0.29% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) fell -0.22%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) rose +1.15%. December E-mini S&amp;P futures (ESZ26 ) rose +0.19%, and December E-mini Nasdaq futures (NQZ26 ) roes...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-13T08:04:01+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
   {
    "id": "310e1c91c424",
    "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
@@ -130,23 +163,6 @@
    "published": "2026-12-13T06:30:55+00:00",
    "tickers": [],
    "type": "markets",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "ffdcc7b4a41b",
-   "title": "Stocks Rebound as Oil Prices Plunge",
-   "link": "https://www.nasdaq.com/articles/stocks-rebound-oil-prices-plunge",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) rose +0.29% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) fell -0.22%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) rose +1.15%. December E-mini S&amp;P futures (ESZ26 ) rose +0.19%, and December E-mini Nasdaq futures (NQZ26 ) roes...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-13T06:27:59+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "type": "stocks",
    "sentiment": "negative",
    "tag_v": 2
   },
@@ -8853,20 +8869,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "9f19707f6c4a",
-   "title": "Universal Technical Institute officer sells $236,168 in stock",
-   "link": "https://www.investing.com/news/insider-trading-news/universal-technical-institute-officer-sells-236168-in-stock-93CH-5083085",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-12T01:45:45+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8951,6 +8953,7 @@
   "TSN": "Tyson Foods",
   "AAPL": "Apple Watch",
   "AMZN": "Whole Foods",
+  "AZN": "AstraZeneca",
   "SHOP": "Shopify Inc",
   "BA": "The Boeing",
   "CMS": "CMS Energy",
