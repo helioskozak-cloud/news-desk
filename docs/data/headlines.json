@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T00:46:14.764797+00:00",
+ "generated": "2026-12-14T00:51:32.736536+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -11,7 +11,7 @@
    "source": "CNBC Top",
    "category": "markets",
    "domain": "cnbc.com",
-   "published": "2026-12-14T00:39:33+00:00",
+   "published": "2026-12-14T00:46:35+00:00",
    "tickers": [],
    "type": "markets",
    "sentiment": "positive",
@@ -66,6 +66,23 @@
    "tag_v": 2
   },
   {
+   "id": "ffdcc7b4a41b",
+   "title": "Stocks Rebound as Oil Prices Plunge",
+   "link": "https://www.nasdaq.com/articles/stocks-rebound-oil-prices-plunge",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) rose +0.29% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) fell -0.22%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) rose +1.15%. December E-mini S&amp;P futures (ESZ26 ) rose +0.19%, and December E-mini Nasdaq futures (NQZ26 ) roes...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-14T00:27:11+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
    "id": "93653bbf7c03",
    "title": "Microsoft flags outage in Azure services",
    "link": "https://www.investing.com/news/stock-market-news/microsoft-flags-outage-in-azure-services-5084153",
@@ -79,23 +96,6 @@
    ],
    "type": "stocks",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "ffdcc7b4a41b",
-   "title": "Stocks Rebound as Oil Prices Plunge",
-   "link": "https://www.nasdaq.com/articles/stocks-rebound-oil-prices-plunge",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) rose +0.29% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) fell -0.22%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) rose +1.15%. December E-mini S&amp;P futures (ESZ26 ) rose +0.19%, and December E-mini Nasdaq futures (NQZ26 ) roes...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-14T00:20:47+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "type": "stocks",
-   "sentiment": "negative",
    "tag_v": 2
   },
   {
