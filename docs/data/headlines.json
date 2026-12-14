@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-14T00:36:09.924959+00:00",
+ "generated": "2026-12-14T00:41:10.227372+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "522115ee4ee6",
+   "title": "Stock futures rise following a losing week for traders: Live updates",
+   "link": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+   "summary": "The 30-stock Dow dropped 3.5% last week, for its second straight weekly decline. The S&amp;P 500 also posted back-to-back weekly losses, sliding 3.2%.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-14T00:39:33+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
   {
    "id": "11f8ab1467ba",
    "title": "Expro to Acquire Baker Hughes’ Subsea &amp; Flexibles Businesses, Creating a New Global Leader in Integrated Offshore and Subsea Solutions",
@@ -52,20 +66,19 @@
    "tag_v": 2
   },
   {
-   "id": "ffdcc7b4a41b",
-   "title": "Stocks Rebound as Oil Prices Plunge",
-   "link": "https://www.nasdaq.com/articles/stocks-rebound-oil-prices-plunge",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) rose +0.29% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) fell -0.22%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) rose +1.15%. December E-mini S&amp;P futures (ESZ26 ) rose +0.19%, and December E-mini Nasdaq futures (NQZ26 ) roes...",
-   "source": "NASDAQ Stocks",
+   "id": "93653bbf7c03",
+   "title": "Microsoft flags outage in Azure services",
+   "link": "https://www.investing.com/news/stock-market-news/microsoft-flags-outage-in-azure-services-5084153",
+   "summary": "",
+   "source": "Investing Stock",
    "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-14T00:20:47+00:00",
+   "domain": "investing.com",
+   "published": "2026-12-14T00:20:53+00:00",
    "tickers": [
-    "SPY",
-    "QQQ"
+    "MSFT"
    ],
    "type": "stocks",
-   "sentiment": "negative",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -111,6 +124,39 @@
    "tag_v": 2
   },
   {
+   "id": "ffdcc7b4a41b",
+   "title": "Stocks Rebound as Oil Prices Plunge",
+   "link": "https://www.nasdaq.com/articles/stocks-rebound-oil-prices-plunge",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) rose +0.29% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) fell -0.22%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) rose +1.15%. December E-mini S&amp;P futures (ESZ26 ) rose +0.19%, and December E-mini Nasdaq futures (NQZ26 ) roes...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-14T00:15:54+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "2b6d1b89b10a",
+   "title": "Saba Capital sells $1.56M of BlackRock ESG Capital allocation",
+   "link": "https://www.investing.com/news/insider-trading-news/saba-capital-sells-156m-of-blackrock-esg-capital-allocation-93CH-5084151",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-14T00:15:47+00:00",
+   "tickers": [
+    "BLK"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "bf35f94e0668",
    "title": "Wix.com Bets on Base44 AI Growth as Core Business Stays Flat",
    "link": "https://www.nasdaq.com/articles/wixcom-bets-base44-ai-growth-core-business-stays-flat",
@@ -139,20 +185,6 @@
     "PLTR"
    ],
    "type": "dividend",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "522115ee4ee6",
-   "title": "Stock futures rise following a losing week for traders: Live updates",
-   "link": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
-   "summary": "The 30-stock Dow dropped 3.5% last week, for its second straight weekly decline. The S&amp;P 500 also posted back-to-back weekly losses, sliding 3.2%.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-14T00:09:03+00:00",
-   "tickers": [],
-   "type": "markets",
    "sentiment": "positive",
    "tag_v": 2
   },
@@ -347,6 +379,20 @@
    "category": "macro",
    "domain": "news.google.com",
    "published": "2026-12-13T23:39:43+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "f874b2342538",
+   "title": "Australia marks first Hanukkah attack anniversary as fear and trauma linger for Jews - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX042NzQ1azdKRFp2MjhGcXc3Y2o3YTlVUHN5Yk9nd1NqTERsd1pCY1c4RTJSVUg4dkJwYnpISW1mZHhra0hFRHd3RWd2TXM2NFZHRGg4SVdhWjU1SE5JOWEyVXBITk5SNkM2LUUyc2tCRk83NGtubFdldUJyREFEbjRnODQ0WVlLOFRtRlRyQmNKMmZKZzJBVTRrSEw5dy1YNGpyRWFYbUdxWUwwS29NWDY2QQ?oc=5",
+   "summary": "Australia marks first Hanukkah attack anniversary as fear and trauma linger for Jews&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-13T23:38:00+00:00",
    "tickers": [],
    "type": "macro",
    "sentiment": "neutral",
@@ -1420,20 +1466,6 @@
    "published": "2026-12-13T20:36:04+00:00",
    "tickers": [],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "f874b2342538",
-   "title": "Australia marks first Hanukkah attack anniversary as fear and trauma linger for Jews - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX042NzQ1azdKRFp2MjhGcXc3Y2o3YTlVUHN5Yk9nd1NqTERsd1pCY1c4RTJSVUg4dkJwYnpISW1mZHhra0hFRHd3RWd2TXM2NFZHRGg4SVdhWjU1SE5JOWEyVXBITk5SNkM2LUUyc2tCRk83NGtubFdldUJyREFEbjRnODQ0WVlLOFRtRlRyQmNKMmZKZzJBVTRrSEw5dy1YNGpyRWFYbUdxWUwwS29NWDY2QQ?oc=5",
-   "summary": "Australia marks first Hanukkah attack anniversary as fear and trauma linger for Jews&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-13T20:36:00+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8880,34 +8912,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "1983b5542c45",
-   "title": "Iran widens shipping attacks beyond Hormuz to Fujairah anchorage",
-   "link": "https://www.investing.com/news/economy-news/iran-war-threatens-gulf-shipping-as-tehran-tightens-hormuz-restrictions-5083324",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-12T16:25:38+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "786afa72d931",
-   "title": "Trump to host Xi for dinner at end of G20 summit",
-   "link": "https://www.investing.com/news/commodities-news/trump-to-host-xi-fordinner-at-end-of-g20-summit-5083591",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-12T16:24:23+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9008,6 +9012,7 @@
   "MCD": "McDonald's",
   "RKLB": "Rocket Lab",
   "MSFT": "Office 365",
+  "BLK": "BlackRock",
   "C": "Citigroup",
   "CLS": "Celestica",
   "CME": "CME Group",
