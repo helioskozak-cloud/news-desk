@@ -1,8 +1,55 @@
 {
- "generated": "2026-12-14T14:41:42.462414+00:00",
+ "generated": "2026-12-14T14:46:37.189646+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "1fbd7d74704b",
+   "title": "Stocks making the biggest moves Monday: Anthropic, Costco, Principal Financial & more",
+   "link": "https://www.cnbc.com/2026/12/14/stocks-making-big-moves-today-live-updates.html",
+   "summary": "Follow along as CNBC highlights the biggest stock moves of the day.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-14T14:44:39+00:00",
+   "tickers": [
+    "COST"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "83449717005e",
+   "title": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
+   "link": "https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html",
+   "summary": "CNBC is now accepting nominations for its 15th annual Disruptor 50 list.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-14T14:40:55+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "9246bdc21bba",
+   "title": "Week ahead: G20 talks, AI-linked earnings and Lutnick on the Hill",
+   "link": "https://www.foxbusiness.com/economy/week-ahead-g20-talks-ai-linked-earnings-lutnick-hill",
+   "summary": "World leaders gather in Florida for G20 talks, Oracle and Micron report earnings, fresh inflation and housing data arrive, and Howard Lutnick faces Senate questioning.",
+   "source": "Fox Business Econ",
+   "category": "macro",
+   "domain": "foxbusiness.com",
+   "published": "2026-12-14T14:39:48+00:00",
+   "tickers": [
+    "MU",
+    "ORCL"
+   ],
+   "type": "earnings",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "8570d0daa02d",
    "title": "Der Global BC Summit 2026 verbindet technologische Innovationen mit der Zukunft der Solaranwendungen",
@@ -46,6 +93,22 @@
     "JPM"
    ],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "18ddf377bc9c",
+   "title": "Is Now a Good Time to Buy Apple (AAPL) Stock?",
+   "link": "https://www.nasdaq.com/articles/now-good-time-buy-apple-aapl-stock",
+   "summary": "Key PointsApple is the most valuable company on earth, with a market capitalization near $5 trillion.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-14T14:35:02+00:00",
+   "tickers": [
+    "AAPL"
+   ],
+   "type": "ma",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -304,22 +367,6 @@
    "domain": "cnbc.com",
    "published": "2026-12-14T14:23:20+00:00",
    "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "1fbd7d74704b",
-   "title": "Stocks making the biggest moves Monday: Anthropic, Costco, Principal Financial & more",
-   "link": "https://www.cnbc.com/2026/12/14/stocks-making-big-moves-today-live-updates.html",
-   "summary": "Follow along as CNBC highlights the biggest stock moves of the day.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-14T14:22:32+00:00",
-   "tickers": [
-    "COST"
-   ],
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
@@ -651,6 +698,23 @@
    "domain": "nasdaq.com",
    "published": "2026-12-14T14:17:57+00:00",
    "tickers": [],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "ffdcc7b4a41b",
+   "title": "Stocks Rebound as Oil Prices Plunge",
+   "link": "https://www.nasdaq.com/articles/stocks-rebound-oil-prices-plunge",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) rose +0.29% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) fell -0.22%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) rose +1.15%. December E-mini S&amp;P futures (ESZ26 ) rose +0.19%, and December E-mini Nasdaq futures (NQZ26 ) roes...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-14T14:17:57+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
    "type": "stocks",
    "sentiment": "negative",
    "tag_v": 2
@@ -1827,23 +1891,6 @@
    "tag_v": 2
   },
   {
-   "id": "ffdcc7b4a41b",
-   "title": "Stocks Rebound as Oil Prices Plunge",
-   "link": "https://www.nasdaq.com/articles/stocks-rebound-oil-prices-plunge",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) rose +0.29% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) fell -0.22%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) rose +1.15%. December E-mini S&amp;P futures (ESZ26 ) rose +0.19%, and December E-mini Nasdaq futures (NQZ26 ) roes...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-14T13:55:35+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "type": "stocks",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
    "id": "438faa79368e",
    "title": "Soybeans Fading Lower on Friday",
    "link": "https://www.nasdaq.com/articles/soybeans-fading-lower-friday",
@@ -2212,20 +2259,6 @@
    "published": "2026-12-14T13:44:00+00:00",
    "tickers": [],
    "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "83449717005e",
-   "title": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
-   "link": "https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html",
-   "summary": "CNBC is now accepting nominations for its 15th annual Disruptor 50 list.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-14T13:43:44+00:00",
-   "tickers": [],
-   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8912,39 +8945,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "1bfeac42d3e7",
-   "title": "What's Going On With Broadcom Stock Monday?",
-   "link": "https://www.benzinga.com/markets/tech/26/12/64109496/whats-going-on-with-broadcom-stock-monday-12",
-   "summary": "Broadcom Inc. (NASDAQ:AVGO) stock was little changed in Monday&rsquo;s premarket trading as investors assessed the chipmaker&rsquo;s strong quarterly earnings, higher artificial intelligence revenue outlook, and potential opportunities arising from uncertainty surrounding NVIDIA Corp. (NASDAQ:NVDA).Nasdaq futures are up 0.09% while S&amp;P 500 futures have gained 0.34%.Broadcom Beats Quarterly Estimates, Raises AI Revenue OutlookBroadcom reported fiscal fourth-quarter adjusted earnings of $3.91 ",
-   "source": "Benzinga",
-   "category": "stocks",
-   "domain": "benzinga.com",
-   "published": "2026-12-14T11:17:24+00:00",
-   "tickers": [
-    "AVGO",
-    "NVDA"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "75269d3a8b4d",
-   "title": "Kohlbrand & Allen Dentistry in Rockledge, Florida Launches New Website",
-   "link": "https://www.prnewswire.com/news-releases/kohlbrand--allen-dentistry-in-rockledge-florida-launches-new-website-302964662.html",
-   "summary": "The Rockledge dental practice, led by uncle-nephew team Ronald Kohlbrand, DDS and Jeffrey Allen, DMD, launches a redesigned website highlighting more than 30 years of care and advanced 3D printing technology in Brevard County. ROCKLEDGE, Fla., Dec. 14, 2026 /PRNewswire/ -- Kohlbrand &...",
-   "source": "PR Newswire All",
-   "category": "press",
-   "domain": "prnewswire.com",
-   "published": "2026-12-14T11:17:00+00:00",
-   "tickers": [
-    "DDS"
-   ],
-   "type": "press",
-   "sentiment": "positive",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9080,7 +9080,6 @@
   "BC": "Brunswick",
   "C": "Citigroup",
   "CRWV": "CoreWeave",
-  "DDS": "Dillard's",
   "MDT": "Medtronic",
   "WHR": "Whirlpool",
   "AVGO": "Broadcom",
