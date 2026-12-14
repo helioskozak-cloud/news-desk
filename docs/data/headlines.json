@@ -1,8 +1,50 @@
 {
- "generated": "2026-12-14T09:56:28.328827+00:00",
+ "generated": "2026-12-14T10:01:16.920684+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "522115ee4ee6",
+   "title": "Stock futures rise following a losing week for traders: Live updates",
+   "link": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+   "summary": "The 30-stock Dow dropped 3.5% last week, clocking its second straight weekly decline. The S&amp;P 500 also posted back-to-back weekly losses, sliding 3.2%.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-14T09:57:08+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "87563c7b83c0",
+   "title": "Dollar nudges higher as traders await slew of key central bank decisions",
+   "link": "https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-14T09:54:58+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "480d56757bd7",
+   "title": "Wall Street bullish on Anthropic as analysts initiate coverage after IPO",
+   "link": "https://www.investing.com/news/stock-market-news/wall-street-bullish-on-anthropic-as-analysts-initiate-coverage-after-ipo-5084729",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-14T09:54:23+00:00",
+   "tickers": [],
+   "type": "analyst",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "5eeea157c8dd",
    "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
@@ -12,6 +54,20 @@
    "category": "markets",
    "domain": "cnbc.com",
    "published": "2026-12-14T09:53:41+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "9680481da2cb",
+   "title": "Rio Tinto unveils $12 billion capital release plan, targets faster copper grow",
+   "link": "https://www.investing.com/news/company-news/rio-tinto-unveils-12-billion-capital-release-plan-targets-faster-copper-grow-5084728",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-14T09:50:11+00:00",
    "tickers": [],
    "type": "markets",
    "sentiment": "neutral",
@@ -32,6 +88,22 @@
    "tag_v": 2
   },
   {
+   "id": "f42864ff77cf",
+   "title": "Microsoft outage hits India’s IndiGo, disrupting hundreds of flights",
+   "link": "https://www.investing.com/news/stock-market-news/indias-indigo-cancels-over-230-flights-delays-870-due-to-microsoft-service-outage-5084308",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-14T09:48:21+00:00",
+   "tickers": [
+    "MSFT"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "e4375f2759fe",
    "title": "BP Strikes $3.6 Billion Deal to Shed North Sea Business",
    "link": "https://www.benzinga.com/markets/asset-sales/26/12/64108260/bp-strikes-3-6-billion-deal-to-shed-north-sea-business",
@@ -42,6 +114,52 @@
    "published": "2026-12-14T09:47:10+00:00",
    "tickers": [
     "BP"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "e952359b5642",
+   "title": "Verizon executive sells $54,978 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/verizon-executive-sells-54978-in-company-stock-93CH-5084726",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-14T09:45:49+00:00",
+   "tickers": [
+    "VZ"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "ca92e0c67994",
+   "title": "Why is Vanda Pharmaceuticals stock sliding today?",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-vanda-pharmaceuticals-stock-sliding-today-93CH-5084723",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-14T09:40:19+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "f25a062635f4",
+   "title": "Why is Rhythm Pharmaceuticals stock surging today?",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-rhythm-pharmaceuticals-stock-surging-today-93CH-5084722",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-14T09:38:31+00:00",
+   "tickers": [
+    "RYTM"
    ],
    "type": "stocks",
    "sentiment": "neutral",
@@ -76,22 +194,6 @@
     "MRK"
    ],
    "type": "press",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "f42864ff77cf",
-   "title": "Microsoft outage hits India’s IndiGo, disrupting hundreds of flights",
-   "link": "https://www.investing.com/news/stock-market-news/indias-indigo-cancels-over-230-flights-delays-870-due-to-microsoft-service-outage-5084308",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-14T09:30:41+00:00",
-   "tickers": [
-    "MSFT"
-   ],
-   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -971,20 +1073,6 @@
    ],
    "type": "markets",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "522115ee4ee6",
-   "title": "Stock futures rise following a losing week for traders: Live updates",
-   "link": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
-   "summary": "The 30-stock Dow dropped 3.5% last week, clocking its second straight weekly decline. The S&amp;P 500 also posted back-to-back weekly losses, sliding 3.2%.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-14T08:20:19+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -2500,20 +2588,6 @@
    "tickers": [],
    "type": "earnings",
    "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "87563c7b83c0",
-   "title": "Dollar advances as traders await slew of key central bank decisions",
-   "link": "https://www.investing.com/news/economy-news/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions-5084174",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-14T05:54:23+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -8848,78 +8922,6 @@
    "type": "stocks",
    "sentiment": "positive",
    "tag_v": 2
-  },
-  {
-   "id": "6fce6fc9f492",
-   "title": "Carter Bankshares president sells $32,556 in company stock",
-   "link": "https://www.investing.com/news/insider-trading-news/carter-bankshares-president-sells-32556-in-company-stock-93CH-5083936",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-13T11:31:00+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "cc796d309dc7",
-   "title": "Republicans win 2 Louisiana runoffs, the last House contests of the midterms",
-   "link": "https://www.cnbc.com/2026/12/13/republicans-louisiana-runoffs-midterms.html",
-   "summary": "The runoffs were triggered because no candidate won a majority of the vote in November, when candidates from all parties appeared on the same ballot.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-13T11:30:42+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "4c6c34bb7a63",
-   "title": "Here Are My 2 Scenarios for Nvidia’s Stock Price by the End of 2027.",
-   "link": "https://www.nasdaq.com/articles/here-are-my-2-scenarios-nvidias-stock-price-end-2027",
-   "summary": "Key PointsNvidia&rsquo;s stock price has tumbled amid turmoil linked to chief executive officer Jensen Huang.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-13T11:30:02+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "669175687b1c",
-   "title": "Associated Press News: Breaking News | Latest News Today - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiNkFVX3lxTE1JRTBkY0d6emFJTklfMk1FZkEtdnc2dmtQVGhJQUcxb3cxdVZNajFoUnMxbGx1UQ?oc=5",
-   "summary": "Associated Press News: Breaking News | Latest News Today&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-13T11:30:01+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "91396dbf879e",
-   "title": "Walmart has Swarovski hoop earrings that come in 3 colors",
-   "link": "https://www.thestreet.com/deals/cate-and-chloe-grace-swarovski-hoop-earrings-walmart-sale-december-2026",
-   "summary": "\"They really sparkle in the light and look very expensive.\"",
-   "source": "TheStreet",
-   "category": "stocks",
-   "domain": "thestreet.com",
-   "published": "2026-12-13T11:30:00+00:00",
-   "tickers": [
-    "WMT"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8933,6 +8935,7 @@
   "APO": "Apollo Global Management",
   "GS": "The Goldman Sachs Group",
   "CRSP": "CRISPR Therapeutics AG",
+  "RYTM": "Rhythm Pharmaceuticals",
   "VZ": "Verizon Communications",
   "ZBH": "Zimmer Biomet Holdings",
   "HALO": "Halozyme Therapeutics",
