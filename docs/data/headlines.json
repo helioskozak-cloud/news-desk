@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T17:31:17.098979+00:00",
+ "generated": "2026-12-14T17:36:11.798461+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -11,7 +11,7 @@
    "source": "CNBC Top",
    "category": "markets",
    "domain": "cnbc.com",
-   "published": "2026-12-14T17:29:37+00:00",
+   "published": "2026-12-14T17:35:01+00:00",
    "tickers": [],
    "type": "markets",
    "sentiment": "neutral",
@@ -19,15 +19,65 @@
   },
   {
    "id": "1fbd7d74704b",
-   "title": "Stocks making the biggest moves Monday: Anthropic, Costco, Principal Financial & more",
+   "title": "Stocks making the biggest moves midday: Stellantis, Skydance, Oracle, Chipotle & more",
    "link": "https://www.cnbc.com/2026/12/14/stocks-making-big-moves-today-live-updates.html",
    "summary": "Follow along as CNBC highlights the biggest stock moves of the day.",
    "source": "CNBC Top",
    "category": "markets",
    "domain": "cnbc.com",
-   "published": "2026-12-14T17:26:42+00:00",
+   "published": "2026-12-14T17:33:43+00:00",
    "tickers": [
-    "COST"
+    "STLA",
+    "CMG",
+    "ORCL"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "2839ae074b31",
+   "title": "Stellantis plans to idle nine North American plants to cut inventories, costs",
+   "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+   "summary": "Stellantis plans to idle North American assembly plants for varying periods of time as the company attempts to lower inventories and reduce costs.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-14T17:32:20+00:00",
+   "tickers": [
+    "STLA"
+   ],
+   "type": "markets",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "6cf19e55f2a9",
+   "title": "Partner Therapeutics Announces Phase 2 Data at ASH 2026: LEUKINE® (Sargramostim, rhu GM-CSF) After Haploidentical Transplant Met Safety and Engraftment Endpoints and Was Associated with Lower Relapse and Improved Survival",
+   "link": "https://www.prnewswire.com/news-releases/partner-therapeutics-announces-phase-2-data-at-ash-2026-leukine-sargramostim-rhu-gm-csf-after-haploidentical-transplant-met-safety-and-engraftment-endpoints-and-was-associated-with-lower-relapse-and-improved-survival-302966832.html",
+   "summary": "Three-year overall survival of 86% and relapse of 9% with sargramostim, versus 69% and 24% with G-CSF in a contemporaneous cohort Findings were consistent in patients with AML/MDS, with no observed increase in graft-versus-host disease or non-relapse mortality LEXINGTON, Mass., Dec. 14,...",
+   "source": "PR Newswire All",
+   "category": "press",
+   "domain": "prnewswire.com",
+   "published": "2026-12-14T17:32:00+00:00",
+   "tickers": [
+    "GM"
+   ],
+   "type": "fda",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "0ebc02f824fc",
+   "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+   "link": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+   "summary": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-14T17:31:30+00:00",
+   "tickers": [
+    "GOOGL"
    ],
    "type": "markets",
    "sentiment": "neutral",
@@ -64,22 +114,6 @@
    ],
    "type": "stocks",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "2839ae074b31",
-   "title": "Stellantis plans to idle nine North American plants to cut inventories, costs",
-   "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
-   "summary": "Stellantis plans to idle North American assembly plants for varying periods of time as the company attempts to lower inventories and reduce costs.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-14T17:23:06+00:00",
-   "tickers": [
-    "STLA"
-   ],
-   "type": "markets",
-   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -581,22 +615,6 @@
     "QQQ"
    ],
    "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "0ebc02f824fc",
-   "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-   "link": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
-   "summary": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-14T17:05:43+00:00",
-   "tickers": [
-    "GOOGL"
-   ],
-   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8996,20 +9014,6 @@
    ],
    "type": "markets",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "3f42e2c986bc",
-   "title": "Renting Beats Buying Right Now: Economist Explains the 2027 Housing Standoff",
-   "link": "https://www.thestreet.com/retirement/renting-beats-buying-right-now-economist-explains-the-2027-housing-standoff",
-   "summary": "Columbia Business School's Stijn Van Nieuwerburgh explains why 7% mortgage rates may last into 2027, and why renting could beat buying for retirees.",
-   "source": "TheStreet",
-   "category": "stocks",
-   "domain": "thestreet.com",
-   "published": "2026-12-14T13:00:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "positive",
    "tag_v": 2
   }
  ],
