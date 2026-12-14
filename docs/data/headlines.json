@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T01:51:32.629237+00:00",
+ "generated": "2026-12-14T01:56:33.255198+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -45,6 +45,34 @@
    ],
    "type": "stocks",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "f75179db3783",
+   "title": "Deportes - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBKSWFUbk02V3BrdWJEU1B4SnVtaS03Y3JDVlM1emM2LTdBbUJlQWZXbllpNnJHMXVhcEhCY3BaX2ZQSEFCY1E?oc=5",
+   "summary": "Deportes&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-14T01:39:41+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "d2de8f2e7628",
+   "title": "If Another Stock Market Crash Comes, History Says What Happens to Index Fund Dividends",
+   "link": "https://www.nasdaq.com/articles/if-another-stock-market-crash-comes-history-says-what-happens-index-fund-dividends",
+   "summary": "Key PointsThe oldest S&amp;P 500 ETF's yearly payout fell 20% in 2009, its only sharp drop in four crashes.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-14T01:39:02+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -743,20 +771,6 @@
    "published": "2026-12-13T23:43:01+00:00",
    "tickers": [],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "f75179db3783",
-   "title": "Deportes - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBKSWFUbk02V3BrdWJEU1B4SnVtaS03Y3JDVlM1emM2LTdBbUJlQWZXbllpNnJHMXVhcEhCY3BaX2ZQSEFCY1E?oc=5",
-   "summary": "Deportes&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-13T23:39:43+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8889,22 +8903,6 @@
    "type": "ma",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "8dee1179b5d0",
-   "title": "IonQ Is Up 50% Since Nov. 20. Is This End-of-Year Quantum Rally a Sign for 2027?",
-   "link": "https://www.nasdaq.com/articles/ionq-50-nov-20-end-year-quantum-rally-sign-2027",
-   "summary": "Key PointsIonQ's 256-qubit system launches in early 2027.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-12T17:20:02+00:00",
-   "tickers": [
-    "IONQ"
-   ],
-   "type": "markets",
-   "sentiment": "positive",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9043,7 +9041,6 @@
   "AFL": "Aflac",
   "INTC": "Intel",
   "RHHBY": "Roche",
-  "IONQ": "IonQ",
   "V": "Visa",
   "KLAC": "KLA"
  }
