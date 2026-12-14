@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-14T04:21:27.810411+00:00",
+ "generated": "2026-12-14T04:26:13.981418+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "c0aa19e5fa8f",
+   "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+   "link": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+   "summary": "Trump's remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-14T04:25:20+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "46f4d5a88541",
+   "title": "S&P Global Warns of Soft Issuance as Capital IQ Separation Remains Uncertain",
+   "link": "https://www.nasdaq.com/articles/sp-global-warns-soft-issuance-capital-iq-separation-remains-uncertain",
+   "summary": "S&amp;P Global (NYSE:SPGI) could approach the bottom of a key full-year guidance range if soft debt issuance persists through December, President and CEO Martina Cheung said, while cautioning that the company has not reached a transaction to separate its Capital IQ business. Speakin",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-14T04:12:11+00:00",
+   "tickers": [
+    "SPGI"
+   ],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
   {
    "id": "a4f450604fb2",
    "title": "OFS Credit earnings missed by $0.81, revenue fell short of estimates",
@@ -28,20 +58,6 @@
    "published": "2026-12-14T04:00:26+00:00",
    "tickers": [],
    "type": "guidance",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "c0aa19e5fa8f",
-   "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
-   "link": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
-   "summary": "Trump's remarks put the next phase of the war, now in its tenth month, at the center of a fight over the annual U.S. defense bill.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-14T03:58:22+00:00",
-   "tickers": [],
-   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8875,20 +8891,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "9c68703bd7ba",
-   "title": "Trump signs bill that keeps the government open and averts shutdown. The next deadline is in March - AP News",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYzBMTEh4MXFfMDVWODdHWDZkcnRQZGlZclU2VG9BV0RzNnFCMkUyNGV6TDVYeGtkWHZ3aE1GYmxMZlRfMERHbW9abFFpZ1RYZHUtWXlDNjJVNjlxUV9rZlZWLTJtVHNuX0VoaUltREFDZVkxNDhJUnlUdzZJSkZ3bmdPM2Q5eXRqSkVIZ2lxdkI4bF9PTUQzQ20xNExaZDFIRnFUYlFPLUQ2TFky?oc=5",
-   "summary": "Trump signs bill that keeps the government open and averts shutdown. The next deadline is in March&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-12T20:21:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8990,6 +8992,7 @@
   "DKNG": "DraftKings",
   "MCD": "McDonald's",
   "RKLB": "Rocket Lab",
+  "SPGI": "S&P Global",
   "MSFT": "Office 365",
   "APG": "APi Group",
   "BLK": "BlackRock",
