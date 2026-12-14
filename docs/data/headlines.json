@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T00:21:36.232591+00:00",
+ "generated": "2026-12-14T00:26:10.530193+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -13,6 +13,53 @@
    "domain": "thestreet.com",
    "published": "2026-12-14T00:17:00+00:00",
    "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "600110000925",
+   "title": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYkhEMExjX0ZTbTFOcjdiTUVQUGY5T0hUNU5qOHU0bkN2U0pmUnQ3Y0ZuNUNKWmhYaTZLdEtmdS1zekZ6NjRYZ2daOFpwaXE4NXBKZExVR09HRWFQbDdUX0Z6OTZPMFRpQlFOa3MycE1CbC1Ka3JOSTlJZUphSWdCa3BkdWxVVEZwcnRPblRsSHE4XzJiRnpyLU9YanU4dDJjWWc?oc=5",
+   "summary": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-14T00:16:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "ffdcc7b4a41b",
+   "title": "Stocks Rebound as Oil Prices Plunge",
+   "link": "https://www.nasdaq.com/articles/stocks-rebound-oil-prices-plunge",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) rose +0.29% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) fell -0.22%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) rose +1.15%. December E-mini S&amp;P futures (ESZ26 ) rose +0.19%, and December E-mini Nasdaq futures (NQZ26 ) roes...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-14T00:15:54+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "bf35f94e0668",
+   "title": "Wix.com Bets on Base44 AI Growth as Core Business Stays Flat",
+   "link": "https://www.nasdaq.com/articles/wixcom-bets-base44-ai-growth-core-business-stays-flat",
+   "summary": "Wix.com (NASDAQ:WIX) expects its core business to remain broadly flat in the short term while investing more heavily in AI application builder Base44 and other new products, Chief Financial Officer Lior Shemesh said at a conference in London. Shemesh said Base44 and Symphony, in",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-14T00:12:11+00:00",
+   "tickers": [
+    "WIX"
+   ],
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
@@ -272,23 +319,6 @@
    "tag_v": 2
   },
   {
-   "id": "ffdcc7b4a41b",
-   "title": "Stocks Rebound as Oil Prices Plunge",
-   "link": "https://www.nasdaq.com/articles/stocks-rebound-oil-prices-plunge",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) rose +0.29% on Friday, the Dow Jones Industrial Average ($DOWI ) (DIA ) fell -0.22%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) rose +1.15%. December E-mini S&amp;P futures (ESZ26 ) rose +0.19%, and December E-mini Nasdaq futures (NQZ26 ) roes...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-13T23:32:47+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "type": "stocks",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
    "id": "224641a65b7f",
    "title": "Crude Prices Plunge to 4-Month Low as Traders Assess 2027 Oil Surplus",
    "link": "https://www.nasdaq.com/articles/crude-prices-plunge-4-month-low-traders-assess-2027-oil-surplus",
@@ -427,20 +457,6 @@
     "CRSP"
    ],
    "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "600110000925",
-   "title": "Democratic socialist Nithya Raman to be sworn in as Los Angeles mayor - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYkhEMExjX0ZTbTFOcjdiTUVQUGY5T0hUNU5qOHU0bkN2U0pmUnQ3Y0ZuNUNKWmhYaTZLdEtmdS1zekZ6NjRYZ2daOFpwaXE4NXBKZExVR09HRWFQbDdUX0Z6OTZPMFRpQlFOa3MycE1CbC1Ka3JOSTlJZUphSWdCa3BkdWxVVEZwcnRPblRsSHE4XzJiRnpyLU9YanU4dDJjWWc?oc=5",
-   "summary": "Democratic socialist Nithya Raman to be sworn in as Los Angeles mayor&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-13T23:14:00+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -1303,7 +1319,7 @@
   },
   {
    "id": "a700b41869c1",
-   "title": "Dave Ramsey sends sobering warning on 401(k)s, IRAs",
+   "title": "Dave Ramsey sends strong message on 401(k), IRA warning",
    "link": "https://www.thestreet.com/retirement/dave-ramsey-sends-sobering-warning-on-401ks-iras",
    "summary": "Moving an old 401(k) into an IRA can expand investment choices, yet leaving rollover cash uninvested quietly stalls retirement growth.",
    "source": "TheStreet",
@@ -1312,7 +1328,7 @@
    "published": "2026-12-13T20:37:56+00:00",
    "tickers": [],
    "type": "stocks",
-   "sentiment": "negative",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -1741,6 +1757,20 @@
    "tag_v": 2
   },
   {
+   "id": "1926123fd402",
+   "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
+   "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-13T19:14:55+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "61b9dd2de284",
    "title": "Intercontinental Exchange CEO Sees Energy Growth as Markets Brace for a Risk-Filled 2027",
    "link": "https://www.nasdaq.com/articles/intercontinental-exchange-ceo-sees-energy-growth-markets-brace-risk-filled-2027",
@@ -2066,20 +2096,6 @@
    "published": "2026-12-13T18:05:01+00:00",
    "tickers": [],
    "type": "ma",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "1926123fd402",
-   "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
-   "summary": "NBA Scores & Daily News | NBA Stats, Scores & News Today&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-13T18:02:15+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -4562,6 +4578,20 @@
    "tag_v": 2
   },
   {
+   "id": "5ee346114a9f",
+   "title": "France’s Greens back Mélenchon in coalition deal for next presidential election - AP News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc3ZDc2s2NldyZkRVYndZc0VMZ3hnb0hMR01FNFVEZ1hETHl3MmZab2h2QXl4V1k3VXhGeDR3VmRWOXpFd29lU3B5ZjdoMk4wUG51Ym1UT1pnS0xXbUpqdEhXNTFDalJwdlg1ZkdGXy1MLVBYRjV3dGdHYnV2YjVnVzJrYjVlOFNrT0ljSFFFbzc4NU5RN01XckVCUkJYcnc?oc=5",
+   "summary": "France’s Greens back Mélenchon in coalition deal for next presidential election&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-13T11:24:50+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "53181b6f3533",
    "title": "Berkshire Hathaway CEO Greg Abel’s 5 Investment Criteria Are the Perfect Playbook for Investors in 2027 and Beyond",
    "link": "https://www.nasdaq.com/articles/berkshire-hathaway-ceo-greg-abels-5-investment-criteria-are-perfect-playbook-investors",
@@ -4858,20 +4888,6 @@
    "published": "2026-12-13T10:21:02+00:00",
    "tickers": [],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "5ee346114a9f",
-   "title": "France’s Greens back Mélenchon in coalition deal for next presidential election - AP News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPc3ZDc2s2NldyZkRVYndZc0VMZ3hnb0hMR01FNFVEZ1hETHl3MmZab2h2QXl4V1k3VXhGeDR3VmRWOXpFd29lU3B5ZjdoMk4wUG51Ym1UT1pnS0xXbUpqdEhXNTFDalJwdlg1ZkdGXy1MLVBYRjV3dGdHYnV2YjVnVzJrYjVlOFNrT0ljSFFFbzc4NU5RN01XckVCUkJYcnc?oc=5",
-   "summary": "France’s Greens back Mélenchon in coalition deal for next presidential election&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-13T10:15:00+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8886,22 +8902,6 @@
    "type": "macro",
    "sentiment": "positive",
    "tag_v": 2
-  },
-  {
-   "id": "495cf25c8b8d",
-   "title": "Week in review: Fed hikes rates, Tesla-SpaceX talks collapse, shutdown averted",
-   "link": "https://www.foxbusiness.com/economy/week-review-fed-hikes-rates-tesla-spacex-talks-collapse-shutdown-averted",
-   "summary": "From a last-minute Senate funding deal and Fed rate hike to Nvidia’s Capitol Hill grilling, collapsed Tesla-SpaceX merger talks and NYC tax plans, here’s the week’s news.",
-   "source": "Fox Business Econ",
-   "category": "macro",
-   "domain": "foxbusiness.com",
-   "published": "2026-12-12T16:13:50+00:00",
-   "tickers": [
-    "TSLA"
-   ],
-   "type": "macro",
-   "sentiment": "positive",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9023,6 +9023,7 @@
   "MRNA": "Moderna",
   "PEP": "PepsiCo",
   "SNDK": "Sandisk",
+  "WIX": "Wix.com",
   "WMT": "Walmart",
   "NFLX": "Netflix",
   "SPY": "SPY ETF",
