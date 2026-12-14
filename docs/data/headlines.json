@@ -1,20 +1,52 @@
 {
- "generated": "2026-12-14T17:46:12.648678+00:00",
+ "generated": "2026-12-14T17:51:38.738575+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
   {
-   "id": "522115ee4ee6",
-   "title": "Stocks’ comeback attempt fails as S&P 500 retreats with tech and banks lower: Live updates",
-   "link": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
-   "summary": "The 30-stock Dow dropped 3.5% last week, clocking its second straight weekly decline. The S&amp;P 500 also posted back-to-back weekly losses, sliding 3.2%.",
+   "id": "0ebc02f824fc",
+   "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+   "link": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+   "summary": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
    "source": "CNBC Top",
    "category": "markets",
    "domain": "cnbc.com",
-   "published": "2026-12-14T17:44:57+00:00",
+   "published": "2026-12-14T17:48:53+00:00",
+   "tickers": [
+    "GOOGL"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "522115ee4ee6",
+   "title": "Stocks’ comeback attempt fails as S&P 500 retreats with tech and banks lower: Live updates",
+   "link": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+   "summary": "Stocks lost steam on Monday, bogged down by financials and technology.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-14T17:47:33+00:00",
    "tickers": [],
    "type": "markets",
    "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "803a697e8950",
+   "title": "Humanoid Robots Could Go Mainstream in 2027: 2 Robotics ETFs to Watch as Factory Automation Takes Off",
+   "link": "https://www.benzinga.com/etfs/sector-etfs/26/12/64133042/humanoid-robots-could-go-mainstream-in-2027-2-robotics-etfs-to-watch-as-factory-automation-takes-off",
+   "summary": "The next big artificial intelligence (AI) trade may not involve another chipmaker or chatbot. It could involve robots clocking in for factory shifts. After years of demonstrations and proof-of-concept (POC) trials, the humanoid robotics industry is approaching a commercial turning point, with 2027 potentially marking the beginning of large-scale deployments. Read Also: Elon Musk Tells Tesla Shareholders Superintelligence Will &#039;Solve Essentially Every Human Disease&#039; in Any Benign Scenar",
+   "source": "Benzinga",
+   "category": "stocks",
+   "domain": "benzinga.com",
+   "published": "2026-12-14T17:46:24+00:00",
+   "tickers": [
+    "TSLA"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -50,6 +82,52 @@
    "tag_v": 2
   },
   {
+   "id": "4cc2c5f5f0fa",
+   "title": "Texas gave Musk’s companies $1.9 billion. Democrats have questions",
+   "link": "https://www.investing.com/news/stock-market-news/texas-gave-musks-companies-19-billion-democrats-have-questions-5085388",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-14T17:42:39+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "eff12804ed62",
+   "title": "BP’s US shale unit sells some natural gas assets to SOCAR",
+   "link": "https://www.investing.com/news/stock-market-news/bps-us-shale-unit-reaches-agreement-with-socar-for-natural-gas-assets-5084090",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-14T17:42:22+00:00",
+   "tickers": [
+    "BP"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "de7491951486",
+   "title": "Why is JPMorgan Chase stock sliding today?",
+   "link": "https://www.investing.com/news/stock-market-news/why-is-jpmorgan-chase-stock-sliding-today-93CH-5085720",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-14T17:42:10+00:00",
+   "tickers": [
+    "JPM"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "9f85358b1986",
    "title": "CHiQ präsentiert Smart-Home-Geräte beim FIS-Alpinski-Weltcup in Val d'Isère",
    "link": "https://www.prnewswire.com/news-releases/chiq-prasentiert-smart-home-gerate-beim-fis-alpinski-weltcup-in-val-disere-302966841.html",
@@ -63,6 +141,52 @@
     "VAL"
    ],
    "type": "press",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "6826c347c469",
+   "title": "Trump kicks off G20 summit of world leaders at his Florida club with trade and wars in focus - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkV6QVI0N1hVaVhGeGE3dlFtTjF1TVZUZjNobDNSWGsxVm5DeUNyWC0wMGJhOXhHZ3ZzcFI0TEZYTXVFY0k1QmFrYUoxWTd0dFRiczM1ekVjQld4eUFfNUs3YTZZUE5Db0pFUmdQRzh2SHBmMjdHZ2Vaa3FrSEg1S2paZExkbnBoR3FOZnBfbm1nMGFGbFBBbFNrQjdFNkw0bUE?oc=5",
+   "summary": "Trump kicks off G20 summit of world leaders at his Florida club with trade and wars in focus&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-14T17:42:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "989956ecca03",
+   "title": "Immix Biopharma reports 89% CR rate in CAR-T amyloidosis trial",
+   "link": "https://www.investing.com/news/company-news/immix-biopharma-reports-89-cr-rate-in-cart-amyloidosis-trial-93CH-5085719",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-14T17:40:35+00:00",
+   "tickers": [
+    "CR"
+   ],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "42ea4767a166",
+   "title": "Cisco at campus networking tech talk: ai and pqc drive refresh",
+   "link": "https://www.investing.com/news/transcripts/cisco-at-campus-networking-tech-talk-ai-and-pqc-drive-refresh-93CH-5085718",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-14T17:40:08+00:00",
+   "tickers": [
+    "CSCO"
+   ],
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -99,6 +223,20 @@
    "tag_v": 2
   },
   {
+   "id": "eeaa32a29bc6",
+   "title": "TSX drops as tech rebound stifled, Fed rate fears overshadow soft Canadian CPI",
+   "link": "https://www.investing.com/news/stock-market-news/tsx-futures-muted-amid-cautious-trade-ahead-of-jampacked-week-5085151",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-14T17:34:08+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
    "id": "2839ae074b31",
    "title": "Stellantis plans to idle nine North American plants to cut inventories, costs",
    "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
@@ -131,18 +269,110 @@
    "tag_v": 2
   },
   {
-   "id": "0ebc02f824fc",
-   "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-   "link": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
-   "summary": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
-   "source": "CNBC Top",
+   "id": "ffc314835e6b",
+   "title": "Top Massachusetts court bars Kalshi from allowing sports bets on prediction market",
+   "link": "https://www.investing.com/news/stock-market-news/top-massachusetts-court-bars-kalshi-from-allowing-sports-bets-on-prediction-market-5085586",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-14T17:31:28+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "0b1bf324fdec",
+   "title": "Oil edges higher from 4-month lows on worries about Middle East supply",
+   "link": "https://www.investing.com/news/commodities-news/oil-rebounds-from-fourmonth-lows-on-fear-of-more-houthi-attacks-5084180",
+   "summary": "",
+   "source": "Investing.com",
    "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-14T17:31:30+00:00",
-   "tickers": [
-    "GOOGL"
-   ],
+   "domain": "investing.com",
+   "published": "2026-12-14T17:30:55+00:00",
+   "tickers": [],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "a03a290ea282",
+   "title": "Jefferies reiterates Sarepta stock Buy rating on siRNA pipeline data",
+   "link": "https://www.investing.com/news/analyst-ratings/jefferies-reiterates-sarepta-stock-buy-rating-on-sirna-pipeline-data-93CH-5085715",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-14T17:30:49+00:00",
+   "tickers": [
+    "JEF",
+    "SRPT"
+   ],
+   "type": "analyst",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "8858f90254fc",
+   "title": "Trump White House plots to run out clock on Democratic investigations, sources say",
+   "link": "https://www.investing.com/news/economy-news/trump-white-house-plots-to-run-out-clock-on-democratic-investigations-sources-say-5084854",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-14T17:30:42+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "11e684b51215",
+   "title": "Disney, TikTok to bring short-form creator videos to Disney+ streaming service",
+   "link": "https://www.investing.com/news/stock-market-news/disney-tiktok-to-bring-shortform-creator-videos-to-disney-streaming-service-5085713",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-14T17:30:29+00:00",
+   "tickers": [
+    "DIS"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "db5996ed19ab",
+   "title": "Stellantis to cut production at nine North American plants in early 2027",
+   "link": "https://www.investing.com/news/stock-market-news/stellantis-to-cut-production-at-nine-north-american-plants-in-early-2027-5085639",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-14T17:25:22+00:00",
+   "tickers": [
+    "STLA"
+   ],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "df436d9fcdb0",
+   "title": "Boeing shares slide as GE engine fix raises fresh 777X delay fears",
+   "link": "https://www.investing.com/news/stock-market-news/boeing-shares-slide-as-ge-engine-fix-raises-fresh-777x-uncertainty-5085572",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-14T17:25:08+00:00",
+   "tickers": [
+    "BA",
+    "GE"
+   ],
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -555,20 +785,6 @@
     "COPX"
    ],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "6826c347c469",
-   "title": "Trump kicks off G20 summit of world leaders at his Florida club with trade and wars in focus - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkV6QVI0N1hVaVhGeGE3dlFtTjF1TVZUZjNobDNSWGsxVm5DeUNyWC0wMGJhOXhHZ3ZzcFI0TEZYTXVFY0k1QmFrYUoxWTd0dFRiczM1ekVjQld4eUFfNUs3YTZZUE5Db0pFUmdQRzh2SHBmMjdHZ2Vaa3FrSEg1S2paZExkbnBoR3FOZnBfbm1nMGFGbFBBbFNrQjdFNkw0bUE?oc=5",
-   "summary": "Trump kicks off G20 summit of world leaders at his Florida club with trade and wars in focus&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-14T17:12:00+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -1254,23 +1470,6 @@
    "tag_v": 2
   },
   {
-   "id": "df436d9fcdb0",
-   "title": "Boeing shares slide as GE engine fix raises fresh 777X delay fears",
-   "link": "https://www.investing.com/news/stock-market-news/boeing-shares-slide-as-ge-engine-fix-raises-fresh-777x-uncertainty-5085572",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-14T16:54:25+00:00",
-   "tickers": [
-    "BA",
-    "GE"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "192da5087560",
    "title": "Lode Gold Provides 2026 Year in Review - From Restructuring to Growth | LODFF Stock News",
    "link": "https://www.stocktitan.net/news/LODFF/lode-gold-provides-2026-year-in-review-from-restructuring-to-oufx8tagroys.html",
@@ -1469,20 +1668,6 @@
    "tag_v": 2
   },
   {
-   "id": "4cc2c5f5f0fa",
-   "title": "Texas gave Musk’s companies $1.9 billion. Democrats have questions",
-   "link": "https://www.investing.com/news/stock-market-news/texas-gave-musks-companies-19-billion-democrats-have-questions-5085388",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-14T16:48:18+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "4a0b41887d35",
    "title": "Why is Hims & Hers Health stock sliding today?",
    "link": "https://www.investing.com/news/stock-market-news/why-is-hims--hers-health-stock-sliding-today-93CH-5085668",
@@ -1612,20 +1797,6 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "ffc314835e6b",
-   "title": "Top Massachusetts court bars Kalshi from allowing sports bets on prediction market",
-   "link": "https://www.investing.com/news/stock-market-news/top-massachusetts-court-bars-kalshi-from-allowing-sports-bets-on-prediction-market-5085586",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-14T16:42:24+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -2281,22 +2452,6 @@
    ],
    "type": "stocks",
    "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "db5996ed19ab",
-   "title": "Stellantis to cut production at nine North American plants in early 2027",
-   "link": "https://www.investing.com/news/stock-market-news/stellantis-to-cut-production-at-nine-north-american-plants-in-early-2027-5085639",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-14T16:12:29+00:00",
-   "tickers": [
-    "STLA"
-   ],
-   "type": "stocks",
-   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -4329,20 +4484,6 @@
    "published": "2026-12-14T15:00:11+00:00",
    "tickers": [],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "eeaa32a29bc6",
-   "title": "TSX opens slightly higher amid mixed commodity trading, better-than-expected CPI",
-   "link": "https://www.investing.com/news/stock-market-news/tsx-futures-muted-amid-cautious-trade-ahead-of-jampacked-week-5085151",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-14T15:00:09+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8887,145 +9028,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "a3872ee72357",
-   "title": "Lincoln Financial Announces Max Brodén As Next CFO",
-   "link": "https://www.nasdaq.com/articles/lincoln-financial-announces-max-broden-next-cfo",
-   "summary": "(RTTNews) - Lincoln Financial (LNC) said on Monday that it will appoint Max Brod&eacute;n as chief financial officer with effect from March 1, 2027. Brod&eacute;n currently works as CFO of Aflac Incorporated (AFL). &nbsp;",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-14T13:05:49+00:00",
-   "tickers": [
-    "AFL",
-    "LNC"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "94c6af7d0150",
-   "title": "Has AI just created its own next major investment opportunity?",
-   "link": "https://www.nasdaq.com/articles/has-ai-just-created-its-own-next-major-investment-opportunity",
-   "summary": "Key PointsThe NSA and eight large technology companies urged organizations to upgrade encryption.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-14T13:05:02+00:00",
-   "tickers": [
-    "NSA"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "fa04b6bdd83d",
-   "title": "Nvidia vs. AMD: Which Is the Better AI Chip Stock to Own for 2027?",
-   "link": "https://www.nasdaq.com/articles/nvidia-vs-amd-which-better-ai-chip-stock-own-2027",
-   "summary": "Key PointsNvidia continues to see strong growth as it captures more revenue per gigawatt from its customers.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-14T13:05:02+00:00",
-   "tickers": [
-    "AMD"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "270856de06b2",
-   "title": "Is Anthropic Overvalued?",
-   "link": "https://www.nasdaq.com/articles/anthropic-overvalued",
-   "summary": "Key PointsAnthropic is the most popular AI tool for businesses, capturing 55% of enterprise LLM API spending.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-14T13:05:02+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "6607dbfa2fb2",
-   "title": "Delve Bio Joins Forces with Quest Diagnostics to Improve Diagnosis of Meningitis and Encephalitis | DGX Stock News",
-   "link": "https://www.stocktitan.net/news/DGX/delve-bio-joins-forces-with-quest-diagnostics-to-improve-diagnosis-43i0zzf0xgl3.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-14T13:05:00+00:00",
-   "tickers": [
-    "DGX"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "6787e188815b",
-   "title": "Stem Responds to NYSE Delisting Notice and Intends to Appeal | STEM Stock News",
-   "link": "https://www.stocktitan.net/news/STEM/stem-responds-to-nyse-delisting-notice-and-intends-to-qftajtuo0szy.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-14T13:05:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "2510f0724eda",
-   "title": "Precigen to Host R&D Day on January 6, 2027 | PGEN Stock News",
-   "link": "https://www.stocktitan.net/news/PGEN/precigen-to-host-r-d-day-on-january-6-qthyivzzishs.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-14T13:05:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "093c33495583",
-   "title": "Several major banks just initiated coverage of Anthropic. Why they say it's a buy",
-   "link": "https://www.cnbc.com/2026/12/14/anthropic-stock-analyst-ratings-price-targets.html",
-   "summary": "More than half a dozen major banks, including Citi, JPMorgan and Morgan Stanley, initiated coverage of Anthropic this week.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-14T13:04:39+00:00",
-   "tickers": [
-    "MS",
-    "JPM",
-    "C"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "be7a0208fd81",
-   "title": "Ace Green Holdings Announces Board of Directors Following Nasdaq Listing | AGXI Stock News",
-   "link": "https://www.stocktitan.net/news/AGXI/ace-green-holdings-announces-board-of-directors-following-nasdaq-hj8fc399khtf.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-14T13:04:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9053,6 +9055,7 @@
   "AMG": "Affiliated Managers Group",
   "ASM": "Avino Silver & Gold Mines",
   "ICE": "Intercontinental Exchange",
+  "JEF": "Jefferies Financial Group",
   "NLY": "Annaly Capital Management",
   "PFG": "Principal Financial Group",
   "REGN": "Regeneron Pharmaceuticals",
@@ -9098,7 +9101,6 @@
   "SCHW": "The Charles Schwab",
   "TYL": "Tyler Technologies",
   "CAR": "Avis Budget Group",
-  "DGX": "Quest Diagnostics",
   "EWBC": "East West Bancorp",
   "JNJ": "Johnson & Johnson",
   "LNTH": "Lantheus Holdings",
@@ -9115,7 +9117,6 @@
   "COST": "Costco Wholesale",
   "JPM": "JPMorgan Chase &",
   "LH": "Labcorp Holdings",
-  "LNC": "Lincoln National",
   "NSC": "Norfolk Southern",
   "RCAT": "Red Cat Holdings",
   "TFC": "Truist Financial",
@@ -9146,6 +9147,7 @@
   "UEC": "Uranium Energy",
   "USAR": "USA Rare Earth",
   "NET": "Cloudflare Inc",
+  "CSCO": "Cisco Systems",
   "EG": "Everest Group",
   "ESLT": "Elbit Systems",
   "KO": "The Coca-Cola",
@@ -9202,6 +9204,7 @@
   "AVGO": "Broadcom",
   "BBY": "Best Buy",
   "BCS": "Barclays",
+  "BP": "BP p.l.c",
   "DUOL": "Duolingo",
   "EVR": "Evercore",
   "GOOG": "Alphabet",
@@ -9227,7 +9230,6 @@
   "VSAT": "Viasat",
   "AA": "Alcoa",
   "ACM": "AECOM",
-  "AFL": "Aflac",
   "CHWY": "Chewy",
   "ETN": "Eaton",
   "FDX": "FedEx",
