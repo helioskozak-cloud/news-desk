@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T20:36:16.606623+00:00",
+ "generated": "2026-12-15T20:41:18.688566+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -32,6 +32,20 @@
    "tag_v": 2
   },
   {
+   "id": "9d65aacbb90e",
+   "title": "IRS staffing shortages limit in-person help for taxpayers, federal watchdog says",
+   "link": "https://www.cnbc.com/2026/12/15/irs-taxpayer-assistance-centers-staffing-shortages.html",
+   "summary": "IRS Taxpayer Assistance Centers have been \"consistently understaffed\" since at least fiscal year 2022, according to the Government Accountability Office.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-15T20:28:45+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "653326463aae",
    "title": "Mazda recalls 142,000 vehicles over airbag issue",
    "link": "https://www.cbsnews.com/news/mazda-recall-takata-airbag-rupture-nhtsa/",
@@ -43,6 +57,25 @@
    "tickers": [],
    "type": "macro",
    "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "7789504c5bf6",
+   "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
+   "link": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
+   "summary": "The platform has listed perpetual futures on 55 stocks, including JPMorgan, McDonald's, Berkshire Hathaway, Nvidia and Apple.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-15T20:25:57+00:00",
+   "tickers": [
+    "BRK-A",
+    "MCD",
+    "JPM",
+    "COIN"
+   ],
+   "type": "markets",
+   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -9003,36 +9036,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "d5f3ec6521e0",
-   "title": "Why is Acerinox stock rallying today?",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-acerinox-stock-rallying-today-93CH-5087687",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-15T14:18:22+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "5f90861bbe93",
-   "title": "State of Nebraska Renews Contract for Tyler Technologies’ Digital Government and Payments Solutions | TYL Stock News",
-   "link": "https://www.stocktitan.net/news/TYL/state-of-nebraska-renews-contract-for-tyler-technologies-digital-9ohr66i6n0rd.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-15T14:17:00+00:00",
-   "tickers": [
-    "TYL"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9091,7 +9094,6 @@
   "MRVL": "Marvell Technology",
   "NYT": "The New York Times",
   "PANW": "Palo Alto Networks",
-  "TYL": "Tyler Technologies",
   "RBLX": "Roblox Corporation",
   "BSX": "Boston Scientific",
   "MU": "Micron Technology",
@@ -9156,6 +9158,7 @@
   "CRM": "Salesforce",
   "F": "Ford Motor",
   "MA": "Mastercard",
+  "MCD": "McDonald's",
   "RKLB": "Rocket Lab",
   "RZLV": "Rezolve AI",
   "SPGI": "S&P Global",
