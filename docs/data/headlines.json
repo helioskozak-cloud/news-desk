@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T17:21:07.317354+00:00",
+ "generated": "2026-12-15T17:26:07.633669+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -32,6 +32,23 @@
     "TEL"
    ],
    "type": "ma",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "49507c2b8376",
+   "title": "JPMorgan adds Microsoft to favorite stocks list, saying it is cheap",
+   "link": "https://www.cnbc.com/2026/12/15/jpmorgan-adds-microsoft-to-favorite-stocks-list-says-it-is-cheap.html",
+   "summary": "Microsoft is looking cheap, so it may make a good addition to investors' portfolios, according to JPMorgan.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-15T17:15:44+00:00",
+   "tickers": [
+    "MSFT",
+    "JPM"
+   ],
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -109,6 +126,97 @@
    "tickers": [],
    "type": "dividend",
    "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "24c4d337381c",
+   "title": "Stocks Climb as Oracle Earnings Boost Market Sentiment",
+   "link": "https://www.nasdaq.com/articles/stocks-climb-oracle-earnings-boost-market-sentiment",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) is up +0.28% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.12%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +0.79%. December E-mini S&amp;P futures (ESZ26 ) are up +0.34%, and December E-mini Nasdaq futures...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-15T17:05:25+00:00",
+   "tickers": [
+    "ORCL",
+    "SPY",
+    "QQQ"
+   ],
+   "type": "earnings",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "21c091b76563",
+   "title": "Cotton Heading into Tuesday with Steady Trade",
+   "link": "https://www.nasdaq.com/articles/cotton-heading-tuesday-steady-trade",
+   "summary": "Cotton price actions is holding close to unchanged early on Tuesday with modestly mixed trade. Futures posted a Monday pullback of 17 to 140 points across the board. Crude oil was up 11 cents per barrel on the session to $77.31, with the US dollar index $0.412 higher on the...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-15T17:05:24+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "50be5b27b769",
+   "title": "Stocks End Lower as Chip Stocks Crumble",
+   "link": "https://www.nasdaq.com/articles/stocks-end-lower-chip-stocks-crumble",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) on Monday fell -1.15%, the Dow Jones Industrial Average ($DOWI ) (DIA ) fell -1.01%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) fell -1.37%. December E-mini S&amp;P futures (ESZ26 ) fell -0.95%, and December E-mini Nasdaq futures (NQZ26 ) fell...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-15T17:05:24+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "c85037c803c5",
+   "title": "Corn Starting Tuesday with a Modest Bounce as CONAB Trims Brazil Output",
+   "link": "https://www.nasdaq.com/articles/corn-starting-tuesday-modest-bounce-conab-trims-brazil-output",
+   "summary": "Corn prices are ticking higher on Tuesday morning, showing fractional to penny gains. Futures found some late session strength to shrug off midday losses, with front months fractionally to a penny higher and other contracts fractionally to 1 ½ cents lower. Modest new buying was noted, up 4,561 contracts. December...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-15T17:05:24+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "4cc7d80aa2a3",
+   "title": "Wheat Facing Early Tuesday Pressure",
+   "link": "https://www.nasdaq.com/articles/wheat-facing-early-tuesday-pressure",
+   "summary": "Wheat is falling on Tuesday morning with losses across the three exchanges. The wheat complex extended is showing weakness as the market pushes through the Monday session. Chicago SRW futures closed with losses of 3 ¾ to 6 cents. Open interest was up 6,840 contracts. There were 53 deliveries issued...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-15T17:05:24+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "063b139473b7",
+   "title": "Soybeans Extending Weakness to Tuesday",
+   "link": "https://www.nasdaq.com/articles/soybeans-extending-weakness-tuesday",
+   "summary": "Soybeans are showing early Tuesday losses of 7 to 9 ½ cents. Futures closed the Monday session with contracts down 4 to 10 ¾ cents at the final bell. Open interest was up just 1,337 contracts. The cmdtyView national average Cash Bean price was down 14 cents at $11.97 3/4....",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-15T17:05:24+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -313,69 +421,6 @@
    "tickers": [
     "ALHC"
    ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "21c091b76563",
-   "title": "Cotton Heading into Tuesday with Steady Trade",
-   "link": "https://www.nasdaq.com/articles/cotton-heading-tuesday-steady-trade",
-   "summary": "Cotton price actions is holding close to unchanged early on Tuesday with modestly mixed trade. Futures posted a Monday pullback of 17 to 140 points across the board. Crude oil was up 11 cents per barrel on the session to $77.31, with the US dollar index $0.412 higher on the...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-15T16:55:54+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "24c4d337381c",
-   "title": "Stocks Climb as Oracle Earnings Boost Market Sentiment",
-   "link": "https://www.nasdaq.com/articles/stocks-climb-oracle-earnings-boost-market-sentiment",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) is up +0.28% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.12%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +0.79%. December E-mini S&amp;P futures (ESZ26 ) are up +0.34%, and December E-mini Nasdaq futures...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-15T16:55:54+00:00",
-   "tickers": [
-    "ORCL",
-    "SPY",
-    "QQQ"
-   ],
-   "type": "earnings",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "50be5b27b769",
-   "title": "Stocks End Lower as Chip Stocks Crumble",
-   "link": "https://www.nasdaq.com/articles/stocks-end-lower-chip-stocks-crumble",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) on Monday fell -1.15%, the Dow Jones Industrial Average ($DOWI ) (DIA ) fell -1.01%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) fell -1.37%. December E-mini S&amp;P futures (ESZ26 ) fell -0.95%, and December E-mini Nasdaq futures (NQZ26 ) fell...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-15T16:55:53+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "type": "stocks",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "c85037c803c5",
-   "title": "Corn Starting Tuesday with a Modest Bounce as CONAB Trims Brazil Output",
-   "link": "https://www.nasdaq.com/articles/corn-starting-tuesday-modest-bounce-conab-trims-brazil-output",
-   "summary": "Corn prices are ticking higher on Tuesday morning, showing fractional to penny gains. Futures found some late session strength to shrug off midday losses, with front months fractionally to a penny higher and other contracts fractionally to 1 ½ cents lower. Modest new buying was noted, up 4,561 contracts. December...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-15T16:55:53+00:00",
-   "tickers": [],
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
@@ -890,20 +935,6 @@
    "tag_v": 2
   },
   {
-   "id": "4cc7d80aa2a3",
-   "title": "Wheat Facing Early Tuesday Pressure",
-   "link": "https://www.nasdaq.com/articles/wheat-facing-early-tuesday-pressure",
-   "summary": "Wheat is falling on Tuesday morning with losses across the three exchanges. The wheat complex extended is showing weakness as the market pushes through the Monday session. Chicago SRW futures closed with losses of 3 ¾ to 6 cents. Open interest was up 6,840 contracts. There were 53 deliveries issued...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-15T16:39:14+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "4db655afd43b",
    "title": "Senators press airlines over refunds for canceled flights",
    "link": "https://www.cbsnews.com/news/airlines-automatic-flight-refunds-warren/",
@@ -1145,20 +1176,6 @@
    "published": "2026-12-15T16:31:00+00:00",
    "tickers": [],
    "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "063b139473b7",
-   "title": "Soybeans Extending Weakness to Tuesday",
-   "link": "https://www.nasdaq.com/articles/soybeans-extending-weakness-tuesday",
-   "summary": "Soybeans are showing early Tuesday losses of 7 to 9 ½ cents. Futures closed the Monday session with contracts down 4 to 10 ¾ cents at the final bell. Open interest was up just 1,337 contracts. The cmdtyView national average Cash Bean price was down 14 cents at $11.97 3/4....",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-15T16:29:43+00:00",
-   "tickers": [],
-   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -1876,6 +1893,20 @@
    ],
    "type": "stocks",
    "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "98051b0c248c",
+   "title": "Producer prices dropped 0.1% last month on plunging energy prices, but inflation remains high - AP News",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR012Z3pOYV9lbTljdFNnZzR1Z3hRZ0lPa3ZKRG5uS3RkVkkxVTlnTjlraTFUZWVFYjRXdURhOWFYcGFYRVFVSC1HYlF2V25MUVI0RDQxcmMyY1p0SGxRcm5NeVZWd3Z5dUhEZFk4eWlibWxfZ00wWkdWbkVtbXlhbFN2R256M2RDSWdydkMzQklEQVdVZ0VPOA?oc=5",
+   "summary": "Producer prices dropped 0.1% last month on plunging energy prices, but inflation remains high&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-15T16:03:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -3059,6 +3090,20 @@
     "LNG"
    ],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "47f5807eb0ee",
+   "title": "Russia and Ukraine say a major prisoner swap is underway, exchanging 500 from each side - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcTRXUDJhNmJSZHJCMXpRQkdwcjlrU3BBLWdjdXR4YjVzVFFtVDZ0NmhsVWhtRUdmaTZqOHF1eTV1MHFLdFM5eVFGdm9vM0QtTlQwUVBtRnlLZUpMNFRVWVVNNWRqYThkUTQ1N2VaTTRySWtwZlVPZXBfc0drT0ljWHlqWTBINFRIdVp3eWdMb3R0TFBLT2ptOWZuaFBYN19SLWc?oc=5",
+   "summary": "Russia and Ukraine say a major prisoner swap is underway, exchanging 500 from each side&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-15T15:27:00+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -6901,20 +6946,6 @@
    "tag_v": 2
   },
   {
-   "id": "47f5807eb0ee",
-   "title": "The biggest prisoner swap of the Russia-Ukraine war is expected to take place in Belarus - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcTRXUDJhNmJSZHJCMXpRQkdwcjlrU3BBLWdjdXR4YjVzVFFtVDZ0NmhsVWhtRUdmaTZqOHF1eTV1MHFLdFM5eVFGdm9vM0QtTlQwUVBtRnlLZUpMNFRVWVVNNWRqYThkUTQ1N2VaTTRySWtwZlVPZXBfc0drT0ljWHlqWTBINFRIdVp3eWdMb3R0TFBLT2ptOWZuaFBYN19SLWc?oc=5",
-   "summary": "The biggest prisoner swap of the Russia-Ukraine war is expected to take place in Belarus&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-15T13:52:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "5dcec893f796",
    "title": "Zipline Caps Breakthrough Year of AI Innovation, Transforming How Frontline Work Gets Done",
    "link": "https://www.prnewswire.com/news-releases/zipline-caps-breakthrough-year-of-ai-innovation-transforming-how-frontline-work-gets-done-302967902.html",
@@ -7319,20 +7350,6 @@
    "tickers": [],
    "type": "dividend",
    "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "98051b0c248c",
-   "title": "Producer prices dropped 0.1% last month on plunging energy prices, but inflation remains high - AP News",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR012Z3pOYV9lbTljdFNnZzR1Z3hRZ0lPa3ZKRG5uS3RkVkkxVTlnTjlraTFUZWVFYjRXdURhOWFYcGFYRVFVSC1HYlF2V25MUVI0RDQxcmMyY1p0SGxRcm5NeVZWd3Z5dUhEZFk4eWlibWxfZ00wWkdWbkVtbXlhbFN2R256M2RDSWdydkMzQklEQVdVZ0VPOA?oc=5",
-   "summary": "Producer prices dropped 0.1% last month on plunging energy prices, but inflation remains high&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-15T13:42:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -8982,20 +8999,6 @@
    "tickers": [
     "AAPL"
    ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "53b3fbfe1515",
-   "title": "Wall Street Set To Bounce Back",
-   "link": "https://www.nasdaq.com/articles/wall-street-set-bounce-back",
-   "summary": "(RTTNews) - At the G20 summit, President Donald Trump hinted that there should be discussions on either side to end the Ukraine war. Tuesday, Trump signed a joint statement as a prelude to an interim bilateral trade agreement with India and Vietnam.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-15T13:14:08+00:00",
-   "tickers": [],
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
