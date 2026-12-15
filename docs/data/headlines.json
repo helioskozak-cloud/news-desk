@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-15T18:21:13.085055+00:00",
+ "generated": "2026-12-15T18:26:36.178898+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "b33bf9a75a11",
+   "title": "Dow falls 600 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
+   "link": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
+   "summary": "Stocks are coming off a losing session, with the Dow Industrials falling almost 500 points on Monday.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-15T18:23:44+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
   {
    "id": "66caf37f2ef8",
    "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
@@ -11,7 +25,7 @@
    "source": "CNBC Top",
    "category": "markets",
    "domain": "cnbc.com",
-   "published": "2026-12-15T18:20:12+00:00",
+   "published": "2026-12-15T18:22:44+00:00",
    "tickers": [],
    "type": "macro",
    "sentiment": "positive",
@@ -267,6 +281,38 @@
    "tag_v": 2
   },
   {
+   "id": "24c4d337381c",
+   "title": "Stocks Climb as Oracle Earnings Boost Market Sentiment",
+   "link": "https://www.nasdaq.com/articles/stocks-climb-oracle-earnings-boost-market-sentiment",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) is up +0.28% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.12%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +0.79%. December E-mini S&amp;P futures (ESZ26 ) are up +0.34%, and December E-mini Nasdaq futures...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-15T18:01:07+00:00",
+   "tickers": [
+    "ORCL",
+    "SPY",
+    "QQQ"
+   ],
+   "type": "earnings",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "4cc7d80aa2a3",
+   "title": "Wheat Facing Early Tuesday Pressure",
+   "link": "https://www.nasdaq.com/articles/wheat-facing-early-tuesday-pressure",
+   "summary": "Wheat is falling on Tuesday morning with losses across the three exchanges. The wheat complex extended is showing weakness as the market pushes through the Monday session. Chicago SRW futures closed with losses of 3 ¾ to 6 cents. Open interest was up 6,840 contracts. There were 53 deliveries issued...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-15T18:01:07+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "0bd005527b15",
    "title": "Bank of America, others to pay $408 million to US cities in municipal bonds case",
    "link": "https://www.investing.com/news/economy-news/bank-of-america-others-to-pay-408-million-to-us-cities-in-municipal-bonds-case-5088035",
@@ -432,6 +478,20 @@
    "tag_v": 2
   },
   {
+   "id": "063b139473b7",
+   "title": "Soybeans Extending Weakness to Tuesday",
+   "link": "https://www.nasdaq.com/articles/soybeans-extending-weakness-tuesday",
+   "summary": "Soybeans are showing early Tuesday losses of 7 to 9 ½ cents. Futures closed the Monday session with contracts down 4 to 10 ¾ cents at the final bell. Open interest was up just 1,337 contracts. The cmdtyView national average Cash Bean price was down 14 cents at $11.97 3/4....",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-15T17:55:42+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "3bf499ca26eb",
    "title": "Strategy Exec Says ‘We Did Over-Issue STRC’ as MSTR Hits Multi-Year Low",
    "link": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64176291/strategy-exec-says-we-did-over-issue-strc-as-mstr-hits-multi-year-low",
@@ -496,52 +556,6 @@
    "tag_v": 2
   },
   {
-   "id": "24c4d337381c",
-   "title": "Stocks Climb as Oracle Earnings Boost Market Sentiment",
-   "link": "https://www.nasdaq.com/articles/stocks-climb-oracle-earnings-boost-market-sentiment",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) is up +0.28% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -0.12%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +0.79%. December E-mini S&amp;P futures (ESZ26 ) are up +0.34%, and December E-mini Nasdaq futures...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-15T17:50:08+00:00",
-   "tickers": [
-    "ORCL",
-    "SPY",
-    "QQQ"
-   ],
-   "type": "earnings",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "4cc7d80aa2a3",
-   "title": "Wheat Facing Early Tuesday Pressure",
-   "link": "https://www.nasdaq.com/articles/wheat-facing-early-tuesday-pressure",
-   "summary": "Wheat is falling on Tuesday morning with losses across the three exchanges. The wheat complex extended is showing weakness as the market pushes through the Monday session. Chicago SRW futures closed with losses of 3 ¾ to 6 cents. Open interest was up 6,840 contracts. There were 53 deliveries issued...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-15T17:50:07+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "063b139473b7",
-   "title": "Soybeans Extending Weakness to Tuesday",
-   "link": "https://www.nasdaq.com/articles/soybeans-extending-weakness-tuesday",
-   "summary": "Soybeans are showing early Tuesday losses of 7 to 9 ½ cents. Futures closed the Monday session with contracts down 4 to 10 ¾ cents at the final bell. Open interest was up just 1,337 contracts. The cmdtyView national average Cash Bean price was down 14 cents at $11.97 3/4....",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-15T17:50:07+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "50be5b27b769",
    "title": "Stocks End Lower as Chip Stocks Crumble",
    "link": "https://www.nasdaq.com/articles/stocks-end-lower-chip-stocks-crumble",
@@ -586,20 +600,6 @@
    ],
    "type": "stocks",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "b33bf9a75a11",
-   "title": "Dow falls 600 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
-   "link": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html",
-   "summary": "Stocks are coming off a losing session, with the Dow Industrials falling almost 500 points on Monday.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-15T17:48:45+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -2519,20 +2519,6 @@
    "tickers": [],
    "type": "macro",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "d8cfb81f65ab",
-   "title": "Stocks waver on Wall Street as Big Tech remains unsteady following Monday’s slide - AP News",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcUk4ZHhfOGFCcG5ncmd5Yl8wcVA3cmZoOFVfcVlGa2lVVWlfTFN5UHZ0U3NGNTVDMDJtMlpad0FfZXJ4WUVZTnQxZ3J6WWQyajc0LUY3QVhCaWVCVHlvU3VVZFl0b09UY3BRT21FV2RjTE8tdEdncFhlUmk0WHZPaVdTZndNNXd0WDR3SC01Mm9paGs?oc=5",
-   "summary": "Stocks waver on Wall Street as Big Tech remains unsteady following Monday’s slide&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-15T16:26:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -9025,6 +9011,22 @@
     "JPM"
    ],
    "type": "press",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "224e009b7e7c",
+   "title": "What Is Going On With NVIDIA Stock on Tuesday?",
+   "link": "https://www.benzinga.com/markets/tech/26/12/64155673/what-is-going-on-with-nvidia-stock-on-tuesday-3",
+   "summary": "NVIDIA Corp. (NASDAQ:NVDA) stock gained less than 0.5% in Tuesday&#8217;s premarket trading as investors assessed the chipmaker&#8217;s growth outlook, regulatory scrutiny and leadership uncertainty following a prolonged stock selloff. S&amp;P 500 futures advanced 0.6%, providing a positive backdrop for technology shares ahead of the opening bell. NVIDIA Faces Pressure To Reset AI Growth Expectations Klay Group&#8217;s Aadil Ebrahim suggested NVIDIA may need to reduce its projected calendar 2027",
+   "source": "Benzinga",
+   "category": "stocks",
+   "domain": "benzinga.com",
+   "published": "2026-12-15T13:21:33+00:00",
+   "tickers": [
+    "NVDA"
+   ],
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   }
