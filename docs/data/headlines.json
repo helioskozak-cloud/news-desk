@@ -1,8 +1,25 @@
 {
- "generated": "2026-12-15T10:06:23.218750+00:00",
+ "generated": "2026-12-15T10:11:17.873045+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "5c81ff7c0e71",
+   "title": "Společnost CHiQ představuje chytré domácí spotřebiče na Světovém poháru FIS v alpském lyžování ve Val d'Isère",
+   "link": "https://www.prnewswire.com/news-releases/spolenost-chiq-pedstavuje-chytre-domaci-spotebie-na-svtovem-poharu-fis-v-alpskem-lyovani-ve-val-disere-302967684.html",
+   "summary": "VAL D'ISÈRE, Francie, 15. prosince 2026 /PRNewswire/ -- Jako oficiální datový partner Mezinárodní lyžařské a snowboardové federace (FIS) přivezla společnost CHiQ svou řadu chytrých domácích spotřebičů do francouzských Alp na Světový pohár FIS v alpském lyžování 2026–27 ve Val d'Isère,...",
+   "source": "PR Newswire All",
+   "category": "press",
+   "domain": "prnewswire.com",
+   "published": "2026-12-15T10:05:00+00:00",
+   "tickers": [
+    "FIS",
+    "VAL"
+   ],
+   "type": "press",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "f2bc7e75ca70",
    "title": "A Chinese SUV made a critic cry: Congress may keep it from you",
@@ -35,6 +52,36 @@
     "HEI"
    ],
    "type": "stocks",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "b2868677fcd4",
+   "title": "Volkswagen set for tense talks with workers over German cuts",
+   "link": "https://www.investing.com/news/stock-market-news/volkswagen-workers-set-for-tense-talks-as-german-plants-compete-for-future-5086458",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-15T10:00:21+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "bb8780c99d86",
+   "title": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
+   "link": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html",
+   "summary": "CNBC reviewed six oil companies’ replies to a Senate inquiry into Iran war profits. Exxon warned that an excessive windfall tax would raise fuel costs.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-15T10:00:01+00:00",
+   "tickers": [
+    "XOM"
+   ],
+   "type": "markets",
    "sentiment": "positive",
    "tag_v": 2
   },
@@ -161,6 +208,22 @@
    "tag_v": 2
   },
   {
+   "id": "e5a56f7ccc99",
+   "title": "U.S. stock futures advance as Oracle earnings beat underpins tech gains",
+   "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-advance-after-tech-losses-dent-wall-st-oracle-rises-5086091",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-15T09:55:16+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "type": "earnings",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
    "id": "29aeaafc31cb",
    "title": "The Federal Reserve Just Raised Rates For the Second Time in 2026, and It Expects 2 More Hikes in 2027. Here’s What History Says Happens Next.",
    "link": "https://www.nasdaq.com/articles/federal-reserve-just-raised-rates-second-time-2026-and-it-expects-2-more-hikes-2027-heres",
@@ -172,6 +235,124 @@
    "tickers": [],
    "type": "macro",
    "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "d884cf0527c3",
+   "title": "European shares retreat as AI doubts linger, dollar firms",
+   "link": "https://www.investing.com/news/economy-news/asia-stocks-near-3week-low-as-oracle-offers-little-relief-to-ai-worries-5086102",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-15T09:54:51+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "12823d82a759",
+   "title": "Factbox-Major deals involving US drugmakers and biotechs over the past decade",
+   "link": "https://www.investing.com/news/stock-market-news/factboxmajor-deals-involving-us-drugmakers-and-biotechs-over-the-past-decade-5086839",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-15T09:54:19+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "50be5b27b769",
+   "title": "Stocks End Lower as Chip Stocks Crumble",
+   "link": "https://www.nasdaq.com/articles/stocks-end-lower-chip-stocks-crumble",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) on Monday fell -1.15%, the Dow Jones Industrial Average ($DOWI ) (DIA ) fell -1.01%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) fell -1.37%. December E-mini S&amp;P futures (ESZ26 ) fell -0.95%, and December E-mini Nasdaq futures (NQZ26 ) fell...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-15T09:53:25+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "c9895acf63c5",
+   "title": "Cocoa Supported by Weak Ivory Coast Cocoa Deliveries",
+   "link": "https://www.nasdaq.com/articles/cocoa-supported-weak-ivory-coast-cocoa-deliveries-0",
+   "summary": "March ICE NY cocoa (CCH27 ) on Monday closed up +124 (+2.40%), and March ICE London cocoa #7 (CAH27 ) closed up +42 (+0.98%). Cocoa prices rallied on reduced cocoa shipments from the Ivory Coast. Ivory Coast government data, released on Monday, showed farmers delivered 71,448 MT of cocoa to...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-15T09:53:25+00:00",
+   "tickers": [
+    "ICE",
+    "MT"
+   ],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "6a3602a0d202",
+   "title": "Wheat Falls on Monday, as Dollar Adds Pressure",
+   "link": "https://www.nasdaq.com/articles/wheat-falls-monday-dollar-adds-pressure",
+   "summary": "The wheat complex extended is showing weakness as the market pushes through the Monday session. Chicago SRW futures closed with losses of 3 ¾ to 6 cents. KC wheat futures were 2 ½ to 4 ½ cents in the red at the close. MPLS Spring wheat futures were down 6...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-15T09:53:25+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "bfb95783c1cd",
+   "title": "Wheat Falling Lower on Monday",
+   "link": "https://www.nasdaq.com/articles/wheat-falling-lower-monday-3",
+   "summary": "The wheat complex extended is showing weakness as the market pushes through the Monday session. Chicago SRW futures re down 5 to 6 cents on the session. KC wheat futures are 4 to 5 cents in the red at midday. MPLS Spring wheat futures are down 7 to 8 cents....",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-15T09:53:24+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "41e310f24e46",
+   "title": "Corn Holding onto Fractional Losses at Monday’s Midday",
+   "link": "https://www.nasdaq.com/articles/corn-holding-fractional-losses-mondays-midday",
+   "summary": "Corn futures are fading lower on Monday, with contracts fractionally lower and December 2027 down 2 cents. December 2026 futures expire today. The CmdtyView national average Cash Corn price is steady at $4.07 3/4. FGIS Export Inspections data showed corn export shipments at 1.078 MMT (42.48 mbu) during the week...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-15T09:53:24+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "0d924c1b89db",
+   "title": "Cotton Fading Back Lower on Monday",
+   "link": "https://www.nasdaq.com/articles/cotton-fading-back-lower-monday-0",
+   "summary": "Cotton futures are falling 126 to 144 points so far on Monday. Crude oil is up 85 cents per barrel on the session to $78.05, with the US dollar index $0.296 higher on the day. Weekly CFTC data showed speculators within cotton futures and options adding back 12,325 contracts to...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-15T09:53:24+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -188,6 +369,22 @@
    ],
    "type": "press",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "35fdaa25d04a",
+   "title": "First Advantage stock rating upgraded by Jefferies on labor demand outlook",
+   "link": "https://www.investing.com/news/analyst-ratings/first-advantage-stock-rating-upgraded-by-jefferies-on-labor-demand-outlook-93CH-5086837",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-15T09:52:45+00:00",
+   "tickers": [
+    "JEF"
+   ],
+   "type": "upgrade",
+   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -221,6 +418,81 @@
    "tag_v": 2
   },
   {
+   "id": "16cdc1a1e96f",
+   "title": "Abivax holds NDA timeline steady as Q3 cash reserves reach €1.04 bln; shares gain",
+   "link": "https://www.investing.com/news/earnings/abivax-holds-nda-timeline-steady-as-q3-cash-reserves-reach-104-billion-5085939",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-15T09:48:12+00:00",
+   "tickers": [],
+   "type": "earnings",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "f6d87e105eb0",
+   "title": "European defence stocks: Morgan Stanley names winners and losers for 2027",
+   "link": "https://www.investing.com/news/analyst-ratings/european-defence-stocks-morgan-stanley-names-winners-and-losers-for-2027-5086833",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-15T09:47:08+00:00",
+   "tickers": [
+    "MS"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "b46c7d6a02a5",
+   "title": "Neonc Technologies CEO buys $22,430 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/neonc-technologies-ceo-buys-22430-in-company-stock-93CH-5086832",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-15T09:45:58+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "d9cbbdf962c2",
+   "title": "Mid Penn Bancorp director John E. Noone buys $65,978 in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/mid-penn-bancorp-director-john-e-noone-buys-65978-in-stock-93CH-5086831",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-15T09:45:48+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "cda272d60933",
+   "title": "Ovintiv stock rating cut to Neutral by Goldman Sachs, price target lowered to $61",
+   "link": "https://www.investing.com/news/analyst-ratings/ovintiv-stock-rating-cut-to-neutral-by-goldman-sachs-price-target-lowered-to-61-93CH-5086824",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-15T09:45:00+00:00",
+   "tickers": [
+    "GS",
+    "OVV"
+   ],
+   "type": "downgrade",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
    "id": "d4ef4aef23c5",
    "title": "Cisco Beat Its Dot-com Bubble High in 2026. Here's Why the Stock Is Still a Buying Opportunity.",
    "link": "https://www.nasdaq.com/articles/cisco-beat-its-dot-com-bubble-high-2026-heres-why-stock-still-buying-opportunity",
@@ -251,23 +523,6 @@
    "tag_v": 2
   },
   {
-   "id": "50be5b27b769",
-   "title": "Stocks End Lower as Chip Stocks Crumble",
-   "link": "https://www.nasdaq.com/articles/stocks-end-lower-chip-stocks-crumble",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) on Monday fell -1.15%, the Dow Jones Industrial Average ($DOWI ) (DIA ) fell -1.01%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) fell -1.37%. December E-mini S&amp;P futures (ESZ26 ) fell -0.95%, and December E-mini Nasdaq futures (NQZ26 ) fell...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-15T09:40:42+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "type": "stocks",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
    "id": "d7e475a9deeb",
    "title": "Dollar Rises on Hawkish Fed Comment and No US Government Shutdown",
    "link": "https://www.nasdaq.com/articles/dollar-rises-hawkish-fed-comment-and-no-us-government-shutdown",
@@ -279,20 +534,6 @@
    "tickers": [],
    "type": "macro",
    "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "bfb95783c1cd",
-   "title": "Wheat Falling Lower on Monday",
-   "link": "https://www.nasdaq.com/articles/wheat-falling-lower-monday-3",
-   "summary": "The wheat complex extended is showing weakness as the market pushes through the Monday session. Chicago SRW futures re down 5 to 6 cents on the session. KC wheat futures are 4 to 5 cents in the red at midday. MPLS Spring wheat futures are down 7 to 8 cents....",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-15T09:40:41+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -356,23 +597,6 @@
    "tag_v": 2
   },
   {
-   "id": "c9895acf63c5",
-   "title": "Cocoa Supported by Weak Ivory Coast Cocoa Deliveries",
-   "link": "https://www.nasdaq.com/articles/cocoa-supported-weak-ivory-coast-cocoa-deliveries-0",
-   "summary": "March ICE NY cocoa (CCH27 ) on Monday closed up +124 (+2.40%), and March ICE London cocoa #7 (CAH27 ) closed up +42 (+0.98%). Cocoa prices rallied on reduced cocoa shipments from the Ivory Coast. Ivory Coast government data, released on Monday, showed farmers delivered 71,448 MT of cocoa to...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-15T09:34:40+00:00",
-   "tickers": [
-    "ICE",
-    "MT"
-   ],
-   "type": "stocks",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
    "id": "697c4ee148c2",
    "title": "Soybeans Fading Lower on Monday",
    "link": "https://www.nasdaq.com/articles/soybeans-fading-lower-monday-0",
@@ -384,36 +608,6 @@
    "tickers": [],
    "type": "stocks",
    "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "41e310f24e46",
-   "title": "Corn Holding onto Fractional Losses at Monday’s Midday",
-   "link": "https://www.nasdaq.com/articles/corn-holding-fractional-losses-mondays-midday",
-   "summary": "Corn futures are fading lower on Monday, with contracts fractionally lower and December 2027 down 2 cents. December 2026 futures expire today. The CmdtyView national average Cash Corn price is steady at $4.07 3/4. FGIS Export Inspections data showed corn export shipments at 1.078 MMT (42.48 mbu) during the week...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-15T09:34:39+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "d884cf0527c3",
-   "title": "Asia stocks hit three-week low as Nvidia, Oracle add to AI worries",
-   "link": "https://www.investing.com/news/economy-news/asia-stocks-near-3week-low-as-oracle-offers-little-relief-to-ai-worries-5086102",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-15T09:30:57+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -546,20 +740,6 @@
    "tag_v": 2
   },
   {
-   "id": "6a3602a0d202",
-   "title": "Wheat Falls on Monday, as Dollar Adds Pressure",
-   "link": "https://www.nasdaq.com/articles/wheat-falls-monday-dollar-adds-pressure",
-   "summary": "The wheat complex extended is showing weakness as the market pushes through the Monday session. Chicago SRW futures closed with losses of 3 ¾ to 6 cents. KC wheat futures were 2 ½ to 4 ½ cents in the red at the close. MPLS Spring wheat futures were down 6...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-15T09:28:58+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
    "id": "44e6f3d5f952",
    "title": "Fed Chair Kevin Warsh Just Gave Wall Street an Unmistakable 6-Word Clue on the Future of Interest Rates",
    "link": "https://www.nasdaq.com/articles/fed-chair-kevin-warsh-just-gave-wall-street-unmistakable-6-word-clue-future-interest-rates",
@@ -601,20 +781,6 @@
    "tickers": [],
    "type": "macro",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "b2868677fcd4",
-   "title": "Volkswagen set for tense talks with workers over German cuts",
-   "link": "https://www.investing.com/news/stock-market-news/volkswagen-workers-set-for-tense-talks-as-german-plants-compete-for-future-5086458",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-15T09:24:55+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -1500,20 +1666,6 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "0d924c1b89db",
-   "title": "Cotton Fading Back Lower on Monday",
-   "link": "https://www.nasdaq.com/articles/cotton-fading-back-lower-monday-0",
-   "summary": "Cotton futures are falling 126 to 144 points so far on Monday. Crude oil is up 85 cents per barrel on the session to $78.05, with the US dollar index $0.296 higher on the day. Weekly CFTC data showed speculators within cotton futures and options adding back 12,325 contracts to...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-15T08:41:30+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -3781,6 +3933,20 @@
    "tag_v": 2
   },
   {
+   "id": "3c2b301704b8",
+   "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaEJaS0EyX0UzNTlyUU1nc09KZHJ4akF6b0FuTFlPR3JQTkM2d3J2WkpHTkZEOTNMcjRzN19uUGp2MkJHMjZRM1AzSlljM05lSHRlSGVGVWt0MHQ0MjNya0FpalhOclhjSXNfSjJ4WkpzS3JkUkExLTlpWkRMd2pIamZjTk1QNS1rNk9QaWQyWFdYNy1QRWp5aDNuUmhveDJ4a0NlZ204M2ZobWRqa2VxNWp2bF9JUTlES2tjV1AtX24?oc=5",
+   "summary": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-15T06:08:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
    "id": "2009729531dc",
    "title": "People displaced by deadly earthquake in northwest China face freezing temperatures - AP News",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWEhsQ1dSbkdYOE1GV0ZnVTZVcDUyd2RjcUsza3ZmMWJ5dG9Kd3N5c0FmdFdRNFBLV2NKbldXT3FBQ2lKWEgwaXVyazhtVDB1RDJJUTcxTTlPUE1yTzMwc25QR1Rra3drOGpLd2U2Nm56UUM0YW5EUkp4eEhzRkIyMm42MkNKVFZtcDNrT0RwT2tBZUZJ?oc=5",
@@ -4135,6 +4301,20 @@
    "tag_v": 2
   },
   {
+   "id": "644cb7f50d7d",
+   "title": "Syrian seafarers are being killed in Black Sea drone attacks off the coast of Ukraine’s neighbors - AP News",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVnRPZmI0bF9sOUR4cm1XRnc5VjlLZ3ZLZGNZTTl1VVFkemhteUJBSWJRVUZPRjBmX2VuTWtwY1dXRWdiMDBRWlR5OVZhbnpsVXlwWlhXMHB0WjVFSFlCeDdRNXZlR3NLdHRhaFJVVlJId0ZiQ3c2T1NOV0tSSjhsZmd6QkxaOU43TXpBQzY4Yi1kbU5PQVlXRkx4alloUUZObXhIZ3UzS2RJU1BzdXc?oc=5",
+   "summary": "Syrian seafarers are being killed in Black Sea drone attacks off the coast of Ukraine’s neighbors&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-15T05:37:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "eaac012d46a8",
    "title": "Jefferies names top European catering and hotels stocks",
    "link": "https://www.investing.com/news/stock-market-news/jefferies-names-top-european-catering-and-hotels-stocks-5086429",
@@ -4190,20 +4370,6 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "3c2b301704b8",
-   "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaEJaS0EyX0UzNTlyUU1nc09KZHJ4akF6b0FuTFlPR3JQTkM2d3J2WkpHTkZEOTNMcjRzN19uUGp2MkJHMjZRM1AzSlljM05lSHRlSGVGVWt0MHQ0MjNya0FpalhOclhjSXNfSjJ4WkpzS3JkUkExLTlpWkRMd2pIamZjTk1QNS1rNk9QaWQyWFdYNy1QRWp5aDNuUmhveDJ4a0NlZ204M2ZobWRqa2VxNWp2bF9JUTlES2tjV1AtX24?oc=5",
-   "summary": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-15T05:31:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -4531,20 +4697,6 @@
    "tickers": [],
    "type": "legal",
    "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "644cb7f50d7d",
-   "title": "Syrian seafarers are being killed in Black Sea drone attacks off the coast of Ukraine’s neighbors - AP News",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVnRPZmI0bF9sOUR4cm1XRnc5VjlLZ3ZLZGNZTTl1VVFkemhteUJBSWJRVUZPRjBmX2VuTWtwY1dXRWdiMDBRWlR5OVZhbnpsVXlwWlhXMHB0WjVFSFlCeDdRNXZlR3NLdHRhaFJVVlJId0ZiQ3c2T1NOV0tSSjhsZmd6QkxaOU43TXpBQzY4Yi1kbU5PQVlXRkx4alloUUZObXhIZ3UzS2RJU1BzdXc?oc=5",
-   "summary": "Syrian seafarers are being killed in Black Sea drone attacks off the coast of Ukraine’s neighbors&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-15T05:01:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -7932,22 +8084,6 @@
    "tag_v": 2
   },
   {
-   "id": "e5a56f7ccc99",
-   "title": "U.S. stock futures advance after tech losses dent Wall St; Oracle rises",
-   "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-advance-after-tech-losses-dent-wall-st-oracle-rises-5086091",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-15T00:20:18+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "782b3ac30ccb",
    "title": "‘Bank of Nvidia’ is closed and top analysts are finally noticing",
    "link": "https://www.thestreet.com/investing/stocks/bank-of-nvidia-is-closed-and-top-analysts-are-finally-noticing",
@@ -8746,140 +8882,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "40df7abffb4f",
-   "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
-   "link": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
-   "summary": "Shareholders of President Trump's media company approved a merger with nuclear fusion developer TAE that has has yet to develop a commercially viable reactor.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-14T23:29:10+00:00",
-   "tickers": [],
-   "type": "ma",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "16abb026ab19",
-   "title": "Everest Group, Ltd. Sued for Securities Law Violations - Contact the DJS Law Group to Discuss Your Rights - EG",
-   "link": "https://www.prnewswire.com/news-releases/everest-group-ltd-sued-for-securities-law-violations---contact-the-djs-law-group-to-discuss-your-rights--eg-302966227.html",
-   "summary": "NEW YORK, Dec. 14, 2026 /PRNewswire/ -- The DJS Law Group reminds investors of a class action lawsuit against Everest Group, Ltd. (\"Everest\" or \"the Company\") (NYSE: EG) for violations of §§10(b) and 20(a) of the Securities Exchange Act of 1934 and Rule 10b-5 promulgated thereunder by the...",
-   "source": "PR Newswire All",
-   "category": "press",
-   "domain": "prnewswire.com",
-   "published": "2026-12-14T23:29:00+00:00",
-   "tickers": [
-    "EG"
-   ],
-   "type": "legal",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "505cadfa6959",
-   "title": "nVent Increases Quarterly Dividend | NVT Stock News",
-   "link": "https://www.stocktitan.net/news/NVT/n-vent-increases-quarterly-endxz8fdhn86.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-14T23:28:00+00:00",
-   "tickers": [
-    "NVT"
-   ],
-   "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "67f9f06055d9",
-   "title": "Trump’s media firm shifts focus again, this time to nuclear fusion, after huge drop in stock - AP News",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR3RsSFRSSUs2b0hydDZmLWVfQTM1SGVkU2lPaTFxNjcxXzVTNkdNYkVhdkdXbHNpanhWSU9GLVB0S0V3djJQY3Zsa0ktT3NDRFN3LXVGNjNhaW1qUzVtWmNRN1lVaC1FMjdaNkxWYnlXNjJoNTF5S2pDcC0tT0VVbTN0UVV5Uzlzb1c1cnJQUFNvdmlTMGNRcC1CYlR3Q1ZpWVdFckRUdw?oc=5",
-   "summary": "Trump’s media firm shifts focus again, this time to nuclear fusion, after huge drop in stock&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-14T23:27:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "547c97e4e36b",
-   "title": "New England Realty Associates receives buyout proposal from investor group",
-   "link": "https://www.investing.com/news/sec-filings/new-england-realty-associates-receives-buyout-proposal-from-investor-group-93CH-5086075",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-14T23:26:39+00:00",
-   "tickers": [],
-   "type": "ma",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "d4096a2877cd",
-   "title": "EG Investors Have Opportunity to Lead Everest Group, Ltd. Securities Fraud Lawsuit with SBS Law",
-   "link": "https://www.prnewswire.com/news-releases/eg-investors-have-opportunity-to-lead-everest-group-ltd-securities-fraud-lawsuit-with-sbs-law-302966226.html",
-   "summary": "LOS ANGELES, Dec. 14, 2026 /PRNewswire/ -- Schall, Brown & Schwartz LLP (\"SBS\"), a national shareholder rights litigation firm, reminds investors of a class action lawsuit against Everest Group, Ltd. (\"Everest\" or \"the Company\") (NYSE: EG) for violations of §§10(b) and 20(a) of the...",
-   "source": "PR Newswire All",
-   "category": "press",
-   "domain": "prnewswire.com",
-   "published": "2026-12-14T23:26:00+00:00",
-   "tickers": [
-    "EG"
-   ],
-   "type": "legal",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "ed8d3fc7ed46",
-   "title": "Hackers exploited Microsoft flaw to target federal, state and local agencies, security firms say - AP News",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPckN2WGhhY29qZWkzSDMyWktFbTBabjhCV0hYeXlKc1N1VVhqTVg3NmJzRlJ1b3VPYnJ0bDVWYjVMWHdRT003VUkya2JPMTJ3MGJ1Mk5YTElQNFpZNi1rNFdjOHAyeDh6ZGlvRDlERWJ4aXFOdVpQdUtyNE9wdFI4SWVhd1AyanByNmNDSTFpV1FUc21nXzNmNUpZX3NOa2xBUXA4Wk1JXzBlaFlXNS0tazByRElrU2M?oc=5",
-   "summary": "Hackers exploited Microsoft flaw to target federal, state and local agencies, security firms say&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-14T23:25:00+00:00",
-   "tickers": [
-    "MSFT"
-   ],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "5b568909e5d6",
-   "title": "A 17-year-old charged in Brooklyn subway killing should be tried as an adult, judge says - AP News",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOHItbnVJdklycmdQQmh0UlB3YjlHVkx6VWxWSGtCODVyMHc4dklkVG4xN3RZcy1kZVoyaDhpc05EN1p4TkdZWDhleWZoWHpWNG04T2ZLWVBta2piZnFCQU44SWNOZFEwNEluSlZJb1ZfMW9OWTlrZi1TZDgtYndxTHhmM3BYc0Rqc1pfVGdRbFNieENkbHZTdC1Pc1pRZw?oc=5",
-   "summary": "A 17-year-old charged in Brooklyn subway killing should be tried as an adult, judge says&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-14T23:24:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "0354233082e4",
-   "title": "Kyntra Bio receives extension to regain Nasdaq listing compliance",
-   "link": "https://www.investing.com/news/sec-filings/kyntra-bio-receives-extension-to-regain-nasdaq-listing-compliance-93CH-5086073",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-14T23:22:46+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8937,12 +8939,10 @@
   "GM": "General Motors",
   "META": "Meta Platforms",
   "MS": "Morgan Stanley",
-  "NVT": "nVent Electric",
   "QBTS": "D-Wave Quantum",
   "STLD": "Steel Dynamics",
   "NET": "Cloudflare Inc",
   "CSCO": "Cisco Systems",
-  "EG": "Everest Group",
   "KO": "The Coca-Cola",
   "MT": "ArcelorMittal",
   "SMR": "NuScale Power",
@@ -8965,6 +8965,7 @@
   "NVS": "Novartis AG",
   "PSX": "Phillips 66",
   "S": "SentinelOne",
+  "XOM": "Exxon Mobil",
   "AAPL": "Apple Watch",
   "AMZN": "Whole Foods",
   "AZN": "AstraZeneca",
@@ -8997,6 +8998,7 @@
   "IVZ": "Invesco",
   "KVYO": "Klaviyo",
   "MCO": "Moody's",
+  "OVV": "Ovintiv",
   "WMT": "Walmart",
   "SPY": "SPY ETF",
   "LI": "Li Auto",
