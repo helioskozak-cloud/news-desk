@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-15T03:26:33.039946+00:00",
+ "generated": "2026-12-15T03:31:36.888219+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "0d3cccc432da",
+   "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
+   "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
+   "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
+   "source": "CNBC Economy",
+   "category": "macro",
+   "domain": "cnbc.com",
+   "published": "2026-12-15T03:30:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
   {
    "id": "dc08688f73cf",
    "title": "Billionaire Warren Buffett leaves money for his family and all the longtime employees at his HQ - AP News",
@@ -176,6 +190,34 @@
    "tag_v": 2
   },
   {
+   "id": "6a3602a0d202",
+   "title": "Wheat Falls on Monday, as Dollar Adds Pressure",
+   "link": "https://www.nasdaq.com/articles/wheat-falls-monday-dollar-adds-pressure",
+   "summary": "The wheat complex extended is showing weakness as the market pushes through the Monday session. Chicago SRW futures closed with losses of 3 ¾ to 6 cents. KC wheat futures were 2 ½ to 4 ½ cents in the red at the close. MPLS Spring wheat futures were down 6...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-15T03:07:52+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "7cc703346d36",
+   "title": "Soybeans Fall on Monday",
+   "link": "https://www.nasdaq.com/articles/soybeans-fall-monday-0",
+   "summary": "Soybeans closed the Monday session with contracts down 4 to 10 ¾ cents at the final bell. The cmdtyView national average Cash Bean price was down 14 cents at $11.97 3/4. Soymeal futures posted losses of 40 cents to $2.80 on the day, with Soy Oil futures down 99 to...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-15T03:07:51+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
    "id": "fc7523411cc1",
    "title": "Would you have sold at +189%? Our AI did. Last 3 days to see its picks at 55% off",
    "link": "https://www.investing.com/news/stock-market-news/would-you-have-sold-at-189-our-ai-did-last-3-days-to-see-its-picks-at-55-off-5086206",
@@ -204,17 +246,33 @@
    "tag_v": 2
   },
   {
-   "id": "0d3cccc432da",
-   "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
-   "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
-   "summary": "China's investment slump continued in November, with key economic indicators faring worse than expected in the world's second largest economy.",
-   "source": "CNBC Economy",
-   "category": "macro",
-   "domain": "cnbc.com",
-   "published": "2026-12-15T03:06:55+00:00",
+   "id": "c0d83d87d4d7",
+   "title": "Cattle Hold onto Monday Gains but Pulls Back from Highs",
+   "link": "https://www.nasdaq.com/articles/cattle-hold-monday-gains-pulls-back-highs",
+   "summary": "Live cattle futures were 15 to 87 cents across the board on Monday, closing well off the intraday highs. There were 14 deliveries issued against December live cattle, with 11 retendered at 1 cent. Cash trade from last week was near $212 in the North, with Southern sales at $216....",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-15T03:03:26+00:00",
    "tickers": [],
-   "type": "macro",
-   "sentiment": "negative",
+   "type": "stocks",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "84f576e6855e",
+   "title": "Cattle Rally Holding on Monday’s Midday",
+   "link": "https://www.nasdaq.com/articles/cattle-rally-holding-mondays-midday",
+   "summary": "Live cattle futures are up $1.15 to $1.60 across most contracts on Monday. Cash trade has been near $212 in the North, with Southern sales at $216 last week. Feeder Cattle futures are $2.25 to $2.50 higher at midday. The CME Feeder Cattle Index was down $1.39 on December 9...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-15T03:03:26+00:00",
+   "tickers": [
+    "CME"
+   ],
+   "type": "stocks",
+   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -332,36 +390,6 @@
    "tag_v": 2
   },
   {
-   "id": "c0d83d87d4d7",
-   "title": "Cattle Hold onto Monday Gains but Pulls Back from Highs",
-   "link": "https://www.nasdaq.com/articles/cattle-hold-monday-gains-pulls-back-highs",
-   "summary": "Live cattle futures were 15 to 87 cents across the board on Monday, closing well off the intraday highs. There were 14 deliveries issued against December live cattle, with 11 retendered at 1 cent. Cash trade from last week was near $212 in the North, with Southern sales at $216....",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-15T02:50:10+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "84f576e6855e",
-   "title": "Cattle Rally Holding on Monday’s Midday",
-   "link": "https://www.nasdaq.com/articles/cattle-rally-holding-mondays-midday",
-   "summary": "Live cattle futures are up $1.15 to $1.60 across most contracts on Monday. Cash trade has been near $212 in the North, with Southern sales at $216 last week. Feeder Cattle futures are $2.25 to $2.50 higher at midday. The CME Feeder Cattle Index was down $1.39 on December 9...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-15T02:50:10+00:00",
-   "tickers": [
-    "CME"
-   ],
-   "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
    "id": "cb8cea5ab925",
    "title": "Cotton Corrects Lower on Monday",
    "link": "https://www.nasdaq.com/articles/cotton-corrects-lower-monday",
@@ -447,34 +475,6 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "6a3602a0d202",
-   "title": "Wheat Falls on Monday, as Dollar Adds Pressure",
-   "link": "https://www.nasdaq.com/articles/wheat-falls-monday-dollar-adds-pressure",
-   "summary": "The wheat complex extended is showing weakness as the market pushes through the Monday session. Chicago SRW futures closed with losses of 3 ¾ to 6 cents. KC wheat futures were 2 ½ to 4 ½ cents in the red at the close. MPLS Spring wheat futures were down 6...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-15T02:43:34+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "7cc703346d36",
-   "title": "Soybeans Fall on Monday",
-   "link": "https://www.nasdaq.com/articles/soybeans-fall-monday-0",
-   "summary": "Soybeans closed the Monday session with contracts down 4 to 10 ¾ cents at the final bell. The cmdtyView national average Cash Bean price was down 14 cents at $11.97 3/4. Soymeal futures posted losses of 40 cents to $2.80 on the day, with Soy Oil futures down 99 to...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-15T02:43:33+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "negative",
    "tag_v": 2
   },
   {
