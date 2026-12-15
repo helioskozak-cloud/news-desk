@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T06:46:02.046950+00:00",
+ "generated": "2026-12-15T06:51:37.799666+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -120,6 +120,23 @@
    "published": "2026-12-15T06:38:33+00:00",
    "tickers": [],
    "type": "earnings",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "f19fb425f12c",
+   "title": "Hapag-Lloyd, Israel's FIMI Fund Issue Revised Takeover Offer For ZIM Integrated Shipping",
+   "link": "https://www.nasdaq.com/articles/hapag-lloyd-israels-fimi-fund-issue-revised-takeover-offer-zim-integrated-shipping",
+   "summary": "(RTTNews) - Hapag-Lloyd AG (HLAGF, HLAG.DE) announced a significantly improved takeover proposal for Israel-based ZIM Integrated Shipping Services Ltd. (ZIM), aiming to establish a new strong, independent Israeli shipping company.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-15T06:36:03+00:00",
+   "tickers": [
+    "ZIM",
+    "DE"
+   ],
+   "type": "ma",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -3690,6 +3707,20 @@
    "tag_v": 2
   },
   {
+   "id": "60c4217f14cd",
+   "title": "Venezuela releases some prisoners after Rodríguez announces pardons for more than 1,000 people - AP News",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObTl1MVdiYXFXdWxSeFdjSnAzb3pncTFzaVVSM1dKRHduT3hjMU9LYjAyQWE0MllYaHM5elY3QXZnal93TXdhdS00dzZVQllqR005eUgxcFhzTzBuWUhKZS1FbFEzSjY1eTc0emxRNlpGbDhnMVNyNUJ4Rll0YW1sM1NuMnkzaDJhNjA1NDB2cmVEa3ZRbjJ5LTZQOV9hOVpKOWpmOA?oc=5",
+   "summary": "Venezuela releases some prisoners after Rodríguez announces pardons for more than 1,000 people&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-15T01:58:28+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "897eedb58bad",
    "title": "What Does Innodata Inc.'s 25.32% Stock Drop Mean for Investors? The Law Offices of Howard G. Smith Outlines Securities Fraud Class Action Lead Plaintiff Deadline",
    "link": "https://www.prnewswire.com/news-releases/what-does-innodata-incs-25-32-stock-drop-mean-for-investors-the-law-offices-of-howard-g-smith-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302967070.html",
@@ -3965,20 +3996,6 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "60c4217f14cd",
-   "title": "Venezuela’s Delcy Rodríguez announces pardons for more than 1,000 people - AP News",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObTl1MVdiYXFXdWxSeFdjSnAzb3pncTFzaVVSM1dKRHduT3hjMU9LYjAyQWE0MllYaHM5elY3QXZnal93TXdhdS00dzZVQllqR005eUgxcFhzTzBuWUhKZS1FbFEzSjY1eTc0emxRNlpGbDhnMVNyNUJ4Rll0YW1sM1NuMnkzaDJhNjA1NDB2cmVEa3ZRbjJ5LTZQOV9hOVpKOWpmOA?oc=5",
-   "summary": "Venezuela’s Delcy Rodríguez announces pardons for more than 1,000 people&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-15T01:25:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -8862,22 +8879,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "603367c4644e",
-   "title": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
-   "link": "https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html",
-   "summary": "The audit was ordered by outgoing Republican Gov. Greg Abbott.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-14T21:28:44+00:00",
-   "tickers": [
-    "ABT"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8908,7 +8909,6 @@
   "BMY": "Bristol-Myers Squibb",
   "OXY": "Occidental Petroleum",
   "OTLK": "Outlook Therapeutics",
-  "ABT": "Abbott Laboratories",
   "IP": "International Paper",
   "LULU": "lululemon athletica",
   "BRK-A": "Berkshire Hathaway",
@@ -8983,6 +8983,7 @@
   "RIG": "Transocean",
   "STLA": "Stellantis",
   "MSFT": "Office 365",
+  "DE": "John Deere",
   "ACN": "Accenture",
   "BC": "Brunswick",
   "CME": "CME Group",
