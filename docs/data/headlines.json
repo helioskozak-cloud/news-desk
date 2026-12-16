@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-16T07:11:37.875210+00:00",
+ "generated": "2026-12-16T07:16:29.328370+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "551a921ba52e",
+   "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+   "link": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
+   "summary": "Trump and Xi agreed to cooperate on chips, without specifying which products or whether U.S. export rules would change, according to Xinhua.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-16T07:10:07+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "bd742d64b637",
    "title": "Nano One to Establish Development Company in the European Union To Advance LFP Cathode Production Project In Europe | NNOMF Stock News",
@@ -164,6 +178,20 @@
    "tag_v": 2
   },
   {
+   "id": "ddbac3c67030",
+   "title": "Genasys (GNSS) Q4 2026 Earnings Call Transcript",
+   "link": "https://www.nasdaq.com/articles/genasys-gnss-q4-2026-earnings-call-transcript",
+   "summary": "@media (max-width: 768px) { .image-container { width: 100% !important; float: none !important; margin: 0 0 1rem 0 !important; } } Image source: The Mo",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-16T06:58:12+00:00",
+   "tickers": [],
+   "type": "earnings",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "323bc40a947d",
    "title": "Thyssenkrupp nucera FY sales drop as hydrogen business slows",
    "link": "https://www.investing.com/news/stock-market-news/thyssenkrupp-nucera-fy-sales-drop-as-hydrogen-business-slows-93CH-5089052",
@@ -252,6 +280,22 @@
    "domain": "investing.com",
    "published": "2026-12-16T06:50:56+00:00",
    "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "4b7240b03638",
+   "title": "This S&P 500 ETF Has an Underrated Buy-the-Dip Strategy That Most Investors Don't Know Exists",
+   "link": "https://www.nasdaq.com/articles/sp-500-etf-has-underrated-buy-dip-strategy-most-investors-dont-know-exists",
+   "summary": "Key PointsThe Invesco S&amp;P 500 Equal Weight ETF resets every stock to about the same weight each quarter.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-16T06:50:02+00:00",
+   "tickers": [
+    "IVZ"
+   ],
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
@@ -8790,48 +8834,6 @@
    "type": "stocks",
    "sentiment": "negative",
    "tag_v": 2
-  },
-  {
-   "id": "632be840c894",
-   "title": "Ark (ARKR) Q4 2026 Earnings Call Transcript",
-   "link": "https://www.nasdaq.com/articles/ark-arkr-q4-2026-earnings-call-transcript",
-   "summary": "@media (max-width: 768px) { .image-container { width: 100% !important; float: none !important; margin: 0 0 1rem 0 !important; } } Image source: The Mo",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-15T21:30:27+00:00",
-   "tickers": [],
-   "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "08289581ff4d",
-   "title": "King Copper Discovery Names John Lewins As Non-Executive Chairman",
-   "link": "https://www.nasdaq.com/articles/king-copper-discovery-names-john-lewins-non-executive-chairman",
-   "summary": "(RTTNews) - On Tuesday, King Copper Discovery Corp. (TBXXF) appointed John Lewins as Non-Executive Chairman. Lewins is also Chairman of K92 Mining, a growing gold and copper producer in Papua New Guinea.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-15T21:30:21+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "7c7516b29405",
-   "title": "Canada stocks lower at close of trade; S&P/TSX Composite down 0.50%",
-   "link": "https://www.investing.com/news/stock-market-news/canada-stocks-lower-at-close-of-trade-sptsx-composite-down-050-5088320",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-15T21:30:04+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "negative",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8940,6 +8942,7 @@
   "EVR": "Evercore",
   "GOOG": "Alphabet",
   "AES": "The AES",
+  "IVZ": "Invesco",
   "MCO": "Moody's",
   "NDSN": "Nordson",
   "NTNX": "Nutanix",
