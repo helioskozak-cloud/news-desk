@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T04:55:58.222141+00:00",
+ "generated": "2026-12-16T05:01:37.014792+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -104,6 +104,20 @@
    "published": "2026-12-16T04:37:13+00:00",
    "tickers": [],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "887fb291fd57",
+   "title": "Indian Shares Retreat As Banks And IT Stocks Drag",
+   "link": "https://www.nasdaq.com/articles/indian-shares-retreat-banks-and-it-stocks-drag",
+   "summary": "(RTTNews) - Indian shares fell notably on Wednesday, mirroring weak cues from global markets amid concerns over tightening financial conditions in the U.S. and mounting risks to the AI investment cycle.",
+   "source": "NASDAQ Markets",
+   "category": "markets",
+   "domain": "nasdaq.com",
+   "published": "2026-12-16T04:36:00+00:00",
+   "tickers": [],
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -1582,20 +1596,6 @@
    "tag_v": 2
   },
   {
-   "id": "8924ec3ccac7",
-   "title": "An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis - AP News",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQi05SkFuN1l4NkJKSDZKY3RYWm1DWHFaRVJZOFhPRk9NMDhaZmF4VVdVWjQ0WXNzdEh6cTZUX3o5NFdpX3dfOFV6ZDhCVXNpcGxVcmJPX0pIOEwwdFhyWHNpMkNsQVBOeUthZDhobVgycnEwY3d0VERVTWNsOEFMTkNFOU9neVd0Qkd3T05zWVl1MXdHbEhHbE5vZw?oc=5",
-   "summary": "An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-16T02:26:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
    "id": "d7e4ae87ceae",
    "title": "OpenAI urged U.S. lawmakers to review AI data sales to China - Business Insider",
    "link": "https://www.investing.com/news/stock-market-news/openai-urged-us-lawmakers-to-review-ai-data-sales-to-china--business-insider-5088756",
@@ -2427,6 +2427,20 @@
    ],
    "type": "markets",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "8924ec3ccac7",
+   "title": "An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis - AP News",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQi05SkFuN1l4NkJKSDZKY3RYWm1DWHFaRVJZOFhPRk9NMDhaZmF4VVdVWjQ0WXNzdEh6cTZUX3o5NFdpX3dfOFV6ZDhCVXNpcGxVcmJPX0pIOEwwdFhyWHNpMkNsQVBOeUthZDhobVgycnEwY3d0VERVTWNsOEFMTkNFOU9neVd0Qkd3T05zWVl1MXdHbEhHbE5vZw?oc=5",
+   "summary": "An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-16T01:31:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -8826,22 +8840,6 @@
    "type": "earnings",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "d11af7c84a9a",
-   "title": "Krystal Biotech to Announce Clinical Results from HALITE-1 Study Evaluating KB111 in Patients with Hailey-Hailey Disease | KRYS Stock News",
-   "link": "https://www.stocktitan.net/news/KRYS/krystal-biotech-to-announce-clinical-results-from-halite-1-study-rpxd3ici8qlh.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-15T21:05:00+00:00",
-   "tickers": [
-    "KRYS"
-   ],
-   "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8900,7 +8898,6 @@
   "BZ": "Kanzhun Limited",
   "DIS": "The Walt Disney",
   "GH": "Guardant Health",
-  "KRYS": "Krystal Biotech",
   "THO": "THOR Industries",
   "VRNS": "Varonis Systems",
   "BTU": "Peabody Energy",
