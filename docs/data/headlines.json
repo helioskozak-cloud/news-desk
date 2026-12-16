@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T00:41:34.465589+00:00",
+ "generated": "2026-12-16T00:46:21.879604+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -11,7 +11,70 @@
    "source": "CNBC Top",
    "category": "markets",
    "domain": "cnbc.com",
-   "published": "2026-12-16T00:37:21+00:00",
+   "published": "2026-12-16T00:40:36+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "726948d82331",
+   "title": "Stocks Settle Lower on the Prospects of Higher Interest Rates",
+   "link": "https://www.nasdaq.com/articles/stocks-settle-lower-prospects-higher-interest-rates",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) closed down -1.30% on Tuesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -1.62%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -0.86%. December E-mini S&amp;P futures (ESZ26 ) fell -1.26%, and December E-mini Nasdaq futures...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-16T00:40:03+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
+   "type": "macro",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "01197416759b",
+   "title": "Stronger Brazil Output Undercuts Sugar Prices",
+   "link": "https://www.nasdaq.com/articles/stronger-brazil-output-undercuts-sugar-prices",
+   "summary": "March NY world sugar #11 (SBH27 ) closed down -0.32 (-1.80%) on Tuesday, and March London ICE white sugar #5 (SWH27 ) closed down -4.30 (-0.85%). Signs of stronger sugar production in Brazil weighed on prices Tuesday. Late Monday, Brazil’s Agriculture Ministry reported Brazil produced 1.86 MMT of sugar in...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-16T00:40:03+00:00",
+   "tickers": [
+    "ICE"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "6e6d29cd2b24",
+   "title": "Cocoa Prices Slip as ICE Inventories Build",
+   "link": "https://www.nasdaq.com/articles/cocoa-prices-slip-ice-inventories-build",
+   "summary": "March ICE NY cocoa (CCH27 ) closed down -114 (-2.16%) on Tuesday, and March ICE London cocoa #7 (CAH27 ) closed down -33 (-0.76%). Cocoa prices settled lower on Tuesday amid abundant cocoa inventories. ICE cocoa inventories have steadily increased since the start of the year, climbing to a 2.75-year...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-16T00:40:03+00:00",
+   "tickers": [
+    "ICE"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "c5df87af10c5",
+   "title": "Japan Dec manufacturing activity hits four-month high, PMI shows",
+   "link": "https://www.investing.com/news/economic-indicators/japan-dec-manufacturing-activity-hits-fourmonth-high-pmi-shows-5088654",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-16T00:36:44+00:00",
    "tickers": [],
    "type": "markets",
    "sentiment": "neutral",
@@ -34,6 +97,64 @@
    "tag_v": 2
   },
   {
+   "id": "bb98161fd5d0",
+   "title": "Liberty 77 Capital buys Flagstar Bank shares for $50.1 million",
+   "link": "https://www.investing.com/news/insider-trading-news/liberty-77-capital-buys-flagstar-bank-shares-for-501-million-93CH-5088649",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-16T00:31:25+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "6de230493f42",
+   "title": "Protagonist Therapeutics CEO sells $147k in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/protagonist-therapeutics-ceo-sells-147k-in-company-stock-93CH-5088648",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-16T00:31:14+00:00",
+   "tickers": [
+    "PTGX"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "8b33ff078f47",
+   "title": "Industrial Logistics Properties Trust director buys $887,014 in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/industrial-logistics-properties-trust-director-buys-887014-in-stock-93CH-5088647",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-16T00:31:04+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "66caf5baa72f",
+   "title": "LIS Technologies prices IPO at $6 per share on Nasdaq",
+   "link": "https://www.investing.com/news/stock-market-news/lis-technologies-prices-ipo-at-6-per-share-on-nasdaq-432SI-5088635",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-16T00:31:01+00:00",
+   "tickers": [],
+   "type": "offering",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "41774516a753",
    "title": "Better 2.0 Publishes Weekly Scorecard, Week 10: Lock Volume Growth Across DTC and Large Partners of 30% Month on Month | BETR Stock News",
    "link": "https://www.stocktitan.net/news/BETR/better-2-0-publishes-weekly-scorecard-week-10-lock-volume-growth-asacmgylxgx6.html",
@@ -42,6 +163,48 @@
    "category": "stocks",
    "domain": "stocktitan.net",
    "published": "2026-12-16T00:30:00+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "fe499837cffb",
+   "title": "Gelteq Limited Received Nasdaq Deficiency Notice Regarding Continued Listing Requirement",
+   "link": "https://www.nasdaq.com/articles/gelteq-limited-received-nasdaq-deficiency-notice-regarding-continued-listing-requirement",
+   "summary": "On December 9, 2026, Gelteq Limited received a letter from the Listing Qualifications Department of The Nasdaq Stock Market LLC indicating that the Company did not satisfy the continued listing requirement under Nasdaq Listing Rule 5550(b)(1). The rule requires listed companies t",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-16T00:29:39+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "75b871f2538a",
+   "title": "Annexon Announces Vonaprument Phase 3 ARCHER II Trial in Geographic Atrophy Continues to Month 24 Primary Endpoint",
+   "link": "https://www.nasdaq.com/articles/annexon-announces-vonaprument-phase-3-archer-ii-trial-geographic-atrophy-continues-month",
+   "summary": "Annexon, Inc. announced that its Phase 3 ARCHER II trial of vonaprument for the treatment of dry age-related macular degeneration with geographic atrophy will continue fully masked to Month 24 following a recommendation by the trial's independent Data Monitoring Committee. The tr",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-16T00:29:30+00:00",
+   "tickers": [],
+   "type": "fda",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "6f8e48f05dbb",
+   "title": "Ares Capital Corporation Completes Approximately $878.8 Million Term Debt Securitization",
+   "link": "https://www.nasdaq.com/articles/ares-capital-corporation-completes-approximately-8788-million-term-debt-securitization",
+   "summary": "On December 10, 2026, Ares Capital Corporation announced that its wholly owned, consolidated subsidiary, Ares Direct Lending CLO 11 LLC, completed an approximately $878.8 million term debt securitization known as the ADL CLO 11 Debt Securitization. The transaction involves the is",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-16T00:29:29+00:00",
    "tickers": [],
    "type": "stocks",
    "sentiment": "neutral",
@@ -58,6 +221,23 @@
    "published": "2026-12-16T00:28:45+00:00",
    "tickers": [],
    "type": "earnings",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "a4a0ef446680",
+   "title": "Stocks Turn Lower as Fed Angst Pushes Bond Yields Higher",
+   "link": "https://www.nasdaq.com/articles/stocks-turn-lower-fed-angst-pushes-bond-yields-higher",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) is down -0.51% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -1.00%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +0.31%. December E-mini S&amp;P futures (ESZ26 ) are down -0.46%, and December E-mini Nasdaq futures...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-16T00:28:00+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
+   "type": "macro",
    "sentiment": "negative",
    "tag_v": 2
   },
@@ -130,55 +310,6 @@
    "published": "2026-12-16T00:24:32+00:00",
    "tickers": [],
    "type": "offering",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "726948d82331",
-   "title": "Stocks Settle Lower on the Prospects of Higher Interest Rates",
-   "link": "https://www.nasdaq.com/articles/stocks-settle-lower-prospects-higher-interest-rates",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) closed down -1.30% on Tuesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed down -1.62%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed down -0.86%. December E-mini S&amp;P futures (ESZ26 ) fell -1.26%, and December E-mini Nasdaq futures...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-16T00:22:09+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "type": "macro",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "01197416759b",
-   "title": "Stronger Brazil Output Undercuts Sugar Prices",
-   "link": "https://www.nasdaq.com/articles/stronger-brazil-output-undercuts-sugar-prices",
-   "summary": "March NY world sugar #11 (SBH27 ) closed down -0.32 (-1.80%) on Tuesday, and March London ICE white sugar #5 (SWH27 ) closed down -4.30 (-0.85%). Signs of stronger sugar production in Brazil weighed on prices Tuesday. Late Monday, Brazil’s Agriculture Ministry reported Brazil produced 1.86 MMT of sugar in...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-16T00:22:09+00:00",
-   "tickers": [
-    "ICE"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "6e6d29cd2b24",
-   "title": "Cocoa Prices Slip as ICE Inventories Build",
-   "link": "https://www.nasdaq.com/articles/cocoa-prices-slip-ice-inventories-build",
-   "summary": "March ICE NY cocoa (CCH27 ) closed down -114 (-2.16%) on Tuesday, and March ICE London cocoa #7 (CAH27 ) closed down -33 (-0.76%). Cocoa prices settled lower on Tuesday amid abundant cocoa inventories. ICE cocoa inventories have steadily increased since the start of the year, climbing to a 2.75-year...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-16T00:22:08+00:00",
-   "tickers": [
-    "ICE"
-   ],
-   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -938,23 +1069,6 @@
    "tag_v": 2
   },
   {
-   "id": "a4a0ef446680",
-   "title": "Stocks Turn Lower as Fed Angst Pushes Bond Yields Higher",
-   "link": "https://www.nasdaq.com/articles/stocks-turn-lower-fed-angst-pushes-bond-yields-higher",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) is down -0.51% today, the Dow Jones Industrial Average ($DOWI ) (DIA ) is down -1.00%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) is up +0.31%. December E-mini S&amp;P futures (ESZ26 ) are down -0.46%, and December E-mini Nasdaq futures...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-15T23:31:53+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "type": "macro",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
    "id": "4ddcec70d31c",
    "title": "Losing Streak May Continue For Malaysia Stock Market",
    "link": "https://www.nasdaq.com/articles/losing-streak-may-continue-malaysia-stock-market-1",
@@ -1330,6 +1444,20 @@
    "category": "macro",
    "domain": "news.google.com",
    "published": "2026-12-15T23:15:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "56cb7b920426",
+   "title": "Ohio Democrat Sherrod Brown sworn into office, cutting the GOP's Senate majority in final days - AP News",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN295MFFfcXdDOGYxU2pGNk9rN1pJRENZWk9zbzVkVmNnZFlDaUFnN0JsWGVLbDlNY1dtRkV6YVpreFBXWGVRNGJIWXA5dGpDbkE2YlhGeUJWYTMyUGxmQ2tHUnJsblVBVHBZNmMtZHBFbUtreHJxNjdzQlZzM19tYlRKaFRaS0dINjdXbUJrRkRsc2hvdHgyc2kweHkzNVVlT2htUFJn?oc=5",
+   "summary": "Ohio Democrat Sherrod Brown sworn into office, cutting the GOP's Senate majority in final days&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-15T23:14:00+00:00",
    "tickers": [],
    "type": "macro",
    "sentiment": "neutral",
@@ -3768,20 +3896,6 @@
    "published": "2026-12-15T21:35:00+00:00",
    "tickers": [],
    "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "56cb7b920426",
-   "title": "Ohio Democrat Sherrod Brown sworn into office, cutting the GOP's Senate majority in final days - AP News",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN295MFFfcXdDOGYxU2pGNk9rN1pJRENZWk9zbzVkVmNnZFlDaUFnN0JsWGVLbDlNY1dtRkV6YVpreFBXWGVRNGJIWXA5dGpDbkE2YlhGeUJWYTMyUGxmQ2tHUnJsblVBVHBZNmMtZHBFbUtreHJxNjdzQlZzM19tYlRKaFRaS0dINjdXbUJrRkRsc2hvdHgyc2kweHkzNVVlT2htUFJn?oc=5",
-   "summary": "Ohio Democrat Sherrod Brown sworn into office, cutting the GOP's Senate majority in final days&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-15T21:34:00+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8791,130 +8905,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "498ede89373a",
-   "title": "REI has a plush 3-layer jacket that prevents water and snow from permeating the outside for 50% off",
-   "link": "https://www.thestreet.com/deals/free-country-supersoft-shell-flange-jacket-rei-sale",
-   "summary": "This jacket is ideal for everyday wear.",
-   "source": "TheStreet",
-   "category": "stocks",
-   "domain": "thestreet.com",
-   "published": "2026-12-15T18:45:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "a94a6e295665",
-   "title": "Charter to Hold Webcast to Discuss Fourth Quarter and Full Year 2026 Financial and Operating Results",
-   "link": "https://www.prnewswire.com/news-releases/charter-to-hold-webcast-to-discuss-fourth-quarter-and-full-year-2026-financial-and-operating-results-302968242.html",
-   "summary": "STAMFORD, Conn., Dec. 15, 2026 /PRNewswire/ -- Charter Communications, Inc. (NASDAQ: CHTR, CHTRP) (the \"Company\" or \"Charter\") will host a webcast on Friday, January 29, 2027 at 8:30 a.m. Eastern Time (ET) to discuss financial and operating results for the quarter and year ended December...",
-   "source": "PR Newswire All",
-   "category": "press",
-   "domain": "prnewswire.com",
-   "published": "2026-12-15T18:45:00+00:00",
-   "tickers": [
-    "CHTR"
-   ],
-   "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "80997515349c",
-   "title": "Charter to Hold Webcast to Discuss Fourth Quarter and Full Year 2026 Financial and Operating Results | CHTR Stock News",
-   "link": "https://www.stocktitan.net/news/CHTR/charter-to-hold-webcast-to-discuss-fourth-quarter-and-full-year-2026-2yxe9nhgls57.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-15T18:45:00+00:00",
-   "tickers": [
-    "CHTR"
-   ],
-   "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "4b5f737316de",
-   "title": "Nvidia Halts AI Chip Shipments To China Despite U.S. Export Compliance",
-   "link": "https://www.nasdaq.com/articles/nvidia-halts-ai-chip-shipments-china-despite-us-export-compliance",
-   "summary": "(RTTNews) - Nvidia Corp. (NVDA), a leading semiconductor and AI computing technology company, has reportedly suspended shipments to China of several artificial intelligence chips that comply with U.S. export restrictions, marking a reversal of its strategy to maintain sales in th",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-15T18:43:57+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "type": "markets",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "19b7f9230560",
-   "title": "Why Oracle Stock Is Up Today",
-   "link": "https://www.nasdaq.com/articles/why-oracle-stock-today-1",
-   "summary": "Key PointsOracle shares jumped Tuesday after the company reported fiscal second-quarter revenue of $22.1 billion, beating its own guidance by nearly $1 billion.",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-15T18:40:02+00:00",
-   "tickers": [
-    "ORCL"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "a852e48b5e36",
-   "title": "What Should FMC Corporation Investors Know After 30.53% Stock Drop? The Law Offices of Frank R. Cruz Outlines Securities Fraud Class Action Lead Plaintiff Deadline",
-   "link": "https://www.prnewswire.com/news-releases/what-should-fmc-corporation-investors-know-after-30-53-stock-drop-the-law-offices-of-frank-r-cruz-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302967582.html",
-   "summary": "Lawsuit alleges FMC Corporation made misleading statements to investors from February 4, 2026 to October 14, 2026; lead plaintiff motions are due January 19, 2027 LOS ANGELES, Dec. 15, 2026 /PRNewswire/ -- The Law Offices of Frank R. Cruz today announced a class action lawsuit against FMC...",
-   "source": "PR Newswire All",
-   "category": "press",
-   "domain": "prnewswire.com",
-   "published": "2026-12-15T18:40:00+00:00",
-   "tickers": [
-    "FMC"
-   ],
-   "type": "legal",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "bae853d5ee2a",
-   "title": "What Does Lululemon Athletica, Inc's 17.38% Stock Drop Mean for Investors? The Law Offices of Howard G. Smith Outlines Securities Fraud Class Action Lead Plaintiff Deadline",
-   "link": "https://www.prnewswire.com/news-releases/what-does-lululemon-athletica-incs-17-38-stock-drop-mean-for-investors-the-law-offices-of-howard-g-smith-outlines-securities-fraud-class-action-lead-plaintiff-deadline-302967592.html",
-   "summary": "Suit alleges Lululemon Athletica, Inc failed to disclose key facts to investors from March 18, 2026 through September 3, 2026; lead plaintiff deadline is January 4, 2027 BENSALEM TOWNSHIP, Pa., Dec. 15, 2026 /PRNewswire/ -- The Law Offices of Howard G. Smith today reported that a...",
-   "source": "PR Newswire All",
-   "category": "press",
-   "domain": "prnewswire.com",
-   "published": "2026-12-15T18:40:00+00:00",
-   "tickers": [
-    "LULU"
-   ],
-   "type": "legal",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "4a169ab59d15",
-   "title": "Volvo confirms talks with Geely over Belgium and China factories",
-   "link": "https://www.investing.com/news/stock-market-news/volvo-confirms-talks-with-geely-over-belgium-and-china-factories-5088071",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-15T18:39:32+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8935,6 +8925,7 @@
   "ICE": "Intercontinental Exchange",
   "PFG": "Principal Financial Group",
   "RXRX": "Recursion Pharmaceuticals",
+  "PTGX": "Protagonist Therapeutics",
   "ROLR": "High Roller Technologies",
   "AMD": "Advanced Micro Devices",
   "CAKE": "The Cheesecake Factory",
@@ -8951,7 +8942,6 @@
   "DAR": "Darling Ingredients",
   "FITB": "Fifth Third Bancorp",
   "IP": "International Paper",
-  "LULU": "lululemon athletica",
   "MGA": "Magna International",
   "PGY": "Pagaya Technologies",
   "TROW": "T. Rowe Price Group",
