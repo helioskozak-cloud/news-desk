@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-16T07:31:05.312443+00:00",
+ "generated": "2026-12-16T07:36:27.049519+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "231c52942685",
+   "title": "Starcore Reports Q2 Results | SHVLF Stock News",
+   "link": "https://www.stocktitan.net/news/SHVLF/starcore-reports-q2-g3qozxnvumnj.html",
+   "summary": "",
+   "source": "Stock Titan",
+   "category": "stocks",
+   "domain": "stocktitan.net",
+   "published": "2026-12-16T07:30:00+00:00",
+   "tickers": [],
+   "type": "earnings",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "9851fd348a4c",
    "title": "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
@@ -129,6 +143,22 @@
    "published": "2026-12-16T07:16:03+00:00",
    "tickers": [],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "81f841409c9b",
+   "title": "Canadian Imperial Bank of Commerce Targets 9% Annual EPS Growth, CAD 1.5B in Savings by 2030",
+   "link": "https://www.nasdaq.com/articles/canadian-imperial-bank-commerce-targets-9-annual-eps-growth-cad-15b-savings-2030",
+   "summary": "Bonds Are Paying 5% Again, and the Repricing Has Reached Every Corner of the MarketCanadian Imperial Bank of Commerce (NYSE:CM) outlined 2030 targets for earnings growth and profitability at its 2026 Investor Day, alongside plans to generate more than CAD 1.5 billion in efficienc",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-16T07:12:26+00:00",
+   "tickers": [
+    "CM"
+   ],
+   "type": "earnings",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8802,41 +8832,11 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "a7368c75b1a7",
-   "title": "Buy Alphabet & Micron? 5 stocks to watch after the AI sell-off",
-   "link": "https://www.thestreet.com/investing/buy-alphabet-micron-5-stocks-to-consider-after-the-ai-sell-off",
-   "summary": "Mark Gibbens, CIO of Gibbens Capital Management, sees opportunity in beaten-down AI stocks, though his choices carry different risks.",
-   "source": "TheStreet",
-   "category": "stocks",
-   "domain": "thestreet.com",
-   "published": "2026-12-15T21:31:54+00:00",
-   "tickers": [
-    "GOOG",
-    "MU"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "a63f744d16e4",
-   "title": "First Farmers Financial Corp. Declares Record Dividend | FFMR Stock News",
-   "link": "https://www.stocktitan.net/news/FFMR/first-farmers-financial-corp-declares-record-gccwisc22r6o.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-15T21:31:00+00:00",
-   "tickers": [],
-   "type": "dividend",
-   "sentiment": "positive",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
   "BTC": "Grayscale Bitcoin Mini Trust (BTC)",
+  "CM": "Canadian Imperial Bank of Commerce",
   "TSM": "Taiwan Semiconductor Manufacturing",
   "CHKP": "Check Point Software Technologies",
   "PNC": "The PNC Financial Services Group",
@@ -8936,7 +8936,6 @@
   "AVGO": "Broadcom",
   "ENB": "Enbridge",
   "EVR": "Evercore",
-  "GOOG": "Alphabet",
   "AES": "The AES",
   "IVZ": "Invesco",
   "MCO": "Moody's",
