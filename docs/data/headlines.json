@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T03:41:30.690690+00:00",
+ "generated": "2026-12-16T03:46:32.926285+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -11,11 +11,25 @@
    "source": "CNBC Top",
    "category": "markets",
    "domain": "cnbc.com",
-   "published": "2026-12-16T03:39:25+00:00",
+   "published": "2026-12-16T03:40:23+00:00",
    "tickers": [
     "WT"
    ],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "06b9c5a880e7",
+   "title": "Oruka Therapeutics Announces Pricing of Upsized $800 Million Underwritten Public Offering | ORKA Stock News",
+   "link": "https://www.stocktitan.net/news/ORKA/oruka-therapeutics-announces-pricing-of-upsized-800-million-suy7yd6r2sjm.html",
+   "summary": "",
+   "source": "Stock Titan",
+   "category": "stocks",
+   "domain": "stocktitan.net",
+   "published": "2026-12-16T03:40:00+00:00",
+   "tickers": [],
+   "type": "offering",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -996,20 +1010,6 @@
    "published": "2026-12-16T02:10:00+00:00",
    "tickers": [],
    "type": "offering",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "4d3440af3532",
-   "title": "Driver said he feared for his life before fatally shooting woman in San Francisco road rage incident - AP News",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVzBOckhRdDVBYXdSWkRCUWVCVjNBLTNHcHFtQUtXekZESjRyLTFLMjJHbFp6X0Z0XzI5M0MzM3NKOXFpLXljemlPbmxIcjVxQ2U1X0hERGdCNjliamlzdFU1b0V0UjlyZEMySDFmNzdQNVNIQXJzMG9pN3BwellpZy16SGVfcUFYai1zdmhDdFJkS1NRSkdwVldRN2NqNUNLZHdJUFdsR05feWFzSURjVA?oc=5",
-   "summary": "Driver said he feared for his life before fatally shooting woman in San Francisco road rage incident&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-16T02:09:00+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -3530,6 +3530,20 @@
    "published": "2026-12-15T23:18:25+00:00",
    "tickers": [],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "4d3440af3532",
+   "title": "Driver said he feared for his life before fatally shooting woman in San Francisco road rage incident - AP News",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVzBOckhRdDVBYXdSWkRCUWVCVjNBLTNHcHFtQUtXekZESjRyLTFLMjJHbFp6X0Z0XzI5M0MzM3NKOXFpLXljemlPbmxIcjVxQ2U1X0hERGdCNjliamlzdFU1b0V0UjlyZEMySDFmNzdQNVNIQXJzMG9pN3BwellpZy16SGVfcUFYai1zdmhDdFJkS1NRSkdwVldRN2NqNUNLZHdJUFdsR05feWFzSURjVA?oc=5",
+   "summary": "Driver said he feared for his life before fatally shooting woman in San Francisco road rage incident&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-15T23:18:00+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8836,24 +8850,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "8b9b215c26b8",
-   "title": "Are INSM, CART, RRC, CBNK Obtaining Fair Deals for their Shareholders?",
-   "link": "https://www.prnewswire.com/news-releases/are-insm-cart-rrc-cbnk-obtaining-fair-deals-for-their-shareholders-302968219.html",
-   "summary": "On behalf of shareholders, Halper Sadeh LLC may seek additional compensation, additional disclosures, or other relief and benefits. Insiders may stand to receive substantial financial benefits not available to ordinary shareholders. The proposed transactions may contain terms that could...",
-   "source": "PR Newswire All",
-   "category": "press",
-   "domain": "prnewswire.com",
-   "published": "2026-12-15T20:41:00+00:00",
-   "tickers": [
-    "INSM",
-    "CART",
-    "RRC"
-   ],
-   "type": "press",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8953,7 +8949,6 @@
   "DE": "John Deere",
   "BAP": "Credicorp",
   "BLK": "BlackRock",
-  "CART": "Maplebear",
   "CME": "CME Group",
   "DT": "Dynatrace",
   "FRO": "Frontline",
@@ -8976,7 +8971,6 @@
   "NFLX": "Netflix",
   "SPY": "SPY ETF",
   "ERAS": "Erasca",
-  "INSM": "Insmed",
   "NTRA": "Natera",
   "ORCL": "Oracle",
   "PCAR": "PACCAR",
