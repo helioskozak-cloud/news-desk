@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T19:47:05.155549+00:00",
+ "generated": "2026-12-17T19:52:03.501629+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -11,10 +11,26 @@
    "source": "CNBC Top",
    "category": "markets",
    "domain": "cnbc.com",
-   "published": "2026-12-17T19:44:52+00:00",
+   "published": "2026-12-17T19:47:04+00:00",
    "tickers": [],
    "type": "markets",
    "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "195ed57458db",
+   "title": "DoorDash wants to solve a frustrating restaurant problem",
+   "link": "https://www.thestreet.com/restaurants/doordash-wants-to-solve-a-frustrating-restaurant-reservation-problem",
+   "summary": "The delivery giant is expanding its AI-powered texting service to make dining out easier while offering customers rewards.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-17T19:47:00+00:00",
+   "tickers": [
+    "DASH"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -9000,22 +9016,6 @@
    "type": "macro",
    "sentiment": "positive",
    "tag_v": 2
-  },
-  {
-   "id": "b98b23976ffc",
-   "title": "Once Upon a Coconut Goes Coast to Coast in Select Whole Foods Market Stores",
-   "link": "https://www.prnewswire.com/news-releases/once-upon-a-coconut-goes-coast-to-coast-in-select-whole-foods-market-stores-302970187.html",
-   "summary": "Following a successful regional launch in 2024, the premium coconut water brand expands nationwide as consumer demand grows ORLANDO, Fla., Dec. 17, 2026 /PRNewswire/ -- Once Upon a Coconut, the rapidly growing premium coconut water brand, today announced its expansion into select Whole...",
-   "source": "PR Newswire All",
-   "category": "press",
-   "domain": "prnewswire.com",
-   "published": "2026-12-17T13:43:00+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "type": "press",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9148,6 +9148,7 @@
   "AVGO": "Broadcom",
   "CCL": "Carnival",
   "COHR": "Coherent",
+  "DASH": "DoorDash",
   "FAST": "Fastenal",
   "GOOG": "Alphabet",
   "INOD": "Innodata",
