@@ -1,8 +1,42 @@
 {
- "generated": "2026-12-17T17:31:59.663349+00:00",
+ "generated": "2026-12-17T17:36:34.906682+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "64de7ad15ae8",
+   "title": "Stocks making the biggest moves Thursday: Nvidia, Moderna, Broadcom, Lennar, MillerKnoll & more",
+   "link": "https://www.cnbc.com/2026/12/17/stocks-moving-the-most-today-live-updates.html",
+   "summary": "Follow along as CNBC highlights the biggest moves of the day.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-17T17:32:18+00:00",
+   "tickers": [
+    "AVGO",
+    "MRNA",
+    "LEN"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "434e43843263",
+   "title": "Micron reports after the closing bell. What Jim Cramer sees happening with the stock",
+   "link": "https://www.cnbc.com/investingclub/2026/12/17/micron-reports-after-the-closing-bell-what-jim-cramer-sees-happening-with-the-stock.html",
+   "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-17T17:32:09+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "812695d1ae31",
    "title": "Bitcoin Hits $45,000 as Dollar Hovers Near 21-Month High",
@@ -30,6 +64,22 @@
    "published": "2026-12-17T17:30:00+00:00",
    "tickers": [],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "592fad221657",
+   "title": "IDBS opens early access for Polar Nova: Enabling a new AI operating model to accelerate biopharmaceutical development",
+   "link": "https://www.prnewswire.com/news-releases/idbs-opens-early-access-for-polar-nova-enabling-a-new-ai-operating-model-to-accelerate-biopharmaceutical-development-302971073.html",
+   "summary": "WOKING, England, Dec. 17, 2026 /PRNewswire/ -- IDBS, a Danaher company and leading provider of cloud software for biopharma, today unveiled IDBS Polar Nova, a new AI-native scientific workflow and data platform. Designed to connect scientific execution, data and intelligence, Polar Nova...",
+   "source": "PR Newswire All",
+   "category": "press",
+   "domain": "prnewswire.com",
+   "published": "2026-12-17T17:30:00+00:00",
+   "tickers": [
+    "DHR"
+   ],
+   "type": "press",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -444,24 +494,6 @@
    ],
    "type": "markets",
    "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "64de7ad15ae8",
-   "title": "Stocks making the biggest moves Thursday: Nvidia, Moderna, Broadcom, Lennar, MillerKnoll & more",
-   "link": "https://www.cnbc.com/2026/12/17/stocks-moving-the-most-today-live-updates.html",
-   "summary": "Follow along as CNBC highlights the biggest moves of the day.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-17T17:08:00+00:00",
-   "tickers": [
-    "AVGO",
-    "MRNA",
-    "LEN"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -9006,37 +9038,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "198931a33ba9",
-   "title": "KMX vs CVNA: balance sheet and valuation comparison",
-   "link": "https://www.investing.com/news/stock-market-news/kmx-vs-cvna-balance-sheet-and-valuation-comparison-93CH-5092528",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-17T13:07:51+00:00",
-   "tickers": [
-    "KMX",
-    "CVNA"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "f19c23b97495",
-   "title": "Why your gas bill still stings, despite cheaper oil",
-   "link": "https://www.thestreet.com/investing/stocks/why-your-gas-bill-still-stings-despite-cheaper-oil",
-   "summary": "Oil prices have dropped since October, but one comparison shows why gas costs more.",
-   "source": "TheStreet",
-   "category": "stocks",
-   "domain": "thestreet.com",
-   "published": "2026-12-17T13:07:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9192,8 +9193,8 @@
   "FOX": "Fox Corp",
   "ARMK": "Aramark",
   "CNC": "Centene",
-  "CVNA": "Carvana",
   "CVX": "Chevron",
+  "DHR": "Danaher",
   "ETR": "Entergy",
   "MDLN": "Medline",
   "MRK": "Merck &",
