@@ -1,8 +1,57 @@
 {
- "generated": "2026-12-17T11:36:28.773909+00:00",
+ "generated": "2026-12-17T11:41:40.347948+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "cea66bc15f6f",
+   "title": "Stellantis hits fresh low as China competition bites, investors question turnaround plan",
+   "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
+   "summary": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-17T11:40:02+00:00",
+   "tickers": [
+    "STLA"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "c9b51cd14779",
+   "title": "Accenture Reports First-Quarter Fiscal 2027 Results | ACN Stock News",
+   "link": "https://www.stocktitan.net/news/ACN/accenture-reports-first-quarter-fiscal-2027-kqapbilzst2i.html",
+   "summary": "",
+   "source": "Stock Titan",
+   "category": "stocks",
+   "domain": "stocktitan.net",
+   "published": "2026-12-17T11:38:00+00:00",
+   "tickers": [
+    "ACN"
+   ],
+   "type": "earnings",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "60885a989560",
+   "title": "Chevron Moves to Tap One of the World's Biggest Oilfields",
+   "link": "https://www.benzinga.com/markets/large-cap/26/12/64238536/chevron-moves-to-tap-one-of-the-worlds-biggest-oilfields",
+   "summary": "Chevron Corporation (NYSE:CVX) stock rose nearly 1% in Thursday&rsquo;s premarket trading as investors weighed the oil giant&rsquo;s expansion plans in Iraq.Chevron Advances Major Oil Projects in IraqIraq&rsquo;s state-run Basra Oil Company signed preliminary agreements with Chevron and Exxon Mobil Corporation (NYSE:XOM) on Wednesday to develop major oilfields and expand the country&rsquo;s production and export capacity, Reuters reported.Chevron signed a term sheet outlining a framework for com",
+   "source": "Benzinga",
+   "category": "stocks",
+   "domain": "benzinga.com",
+   "published": "2026-12-17T11:35:02+00:00",
+   "tickers": [
+    "XOM",
+    "CVX"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "5aace093e76c",
    "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
@@ -709,22 +758,6 @@
    ],
    "type": "stocks",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "cea66bc15f6f",
-   "title": "Milan-listed Stellantis shares fall nearly 5% as investors question turnaround strategy",
-   "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
-   "summary": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-17T11:05:28+00:00",
-   "tickers": [
-    "STLA"
-   ],
-   "type": "markets",
-   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -8849,34 +8882,6 @@
    "type": "stocks",
    "sentiment": "positive",
    "tag_v": 2
-  },
-  {
-   "id": "39eb6b310b46",
-   "title": "Fox Factory Holding Corp. Reports Executive Retention Awards",
-   "link": "https://www.nasdaq.com/articles/fox-factory-holding-corp-reports-executive-retention-awards",
-   "summary": "On December 15, 2026, the Compensation Committee of the Board of Directors of Fox Factory Holding Corp. approved one-time retention awards of restricted stock units under the Company&rsquo;s 2022 Omnibus Plan, as amended, to certain of the Company&rsquo;s executive officers, incl",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-17T00:19:15+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "8d62c9f540c6",
-   "title": "US stocks rally, powered by tech shares",
-   "link": "https://www.investing.com/news/economy-news/us-stock-futures-rise-as-ai-trade-recovers-data-on-tap-5089522",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-17T00:18:39+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "positive",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8982,6 +8987,7 @@
   "WT": "WisdomTree",
   "MSFT": "Office 365",
   "DE": "John Deere",
+  "ACN": "Accenture",
   "C": "Citigroup",
   "CME": "CME Group",
   "RBA": "RB Global",
@@ -9000,6 +9006,7 @@
   "NGD": "New Gold",
   "RAL": "Ralliant",
   "WULF": "TeraWulf",
+  "CVX": "Chevron",
   "ETR": "Entergy",
   "HUBS": "HubSpot",
   "MET": "MetLife",
