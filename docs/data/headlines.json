@@ -1,8 +1,40 @@
 {
- "generated": "2026-12-17T09:51:14.584439+00:00",
+ "generated": "2026-12-17T09:56:11.281181+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "cea66bc15f6f",
+   "title": "Jeep maker Stellantis falls behind Renault in market cap as Chinese competition bites",
+   "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
+   "summary": "Jeep maker Stellantis plans to temporarily idle North American plants to reduce costs and inventories as Wall Street downgrades mount.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-17T09:54:49+00:00",
+   "tickers": [
+    "STLA"
+   ],
+   "type": "markets",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "0dfa84dcb321",
+   "title": "Klarna Investor Heartland A/S Acquires 9.2 Million Shares for $128 Million | KLAR Stock News",
+   "link": "https://www.stocktitan.net/news/KLAR/klarna-investor-heartland-a-s-acquires-9-2-million-shares-for-128-kmlxr4d3o1ow.html",
+   "summary": "",
+   "source": "Stock Titan",
+   "category": "stocks",
+   "domain": "stocktitan.net",
+   "published": "2026-12-17T09:53:00+00:00",
+   "tickers": [
+    "KLAR"
+   ],
+   "type": "ma",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "179604afd57b",
    "title": "FG Communities Holdings Provides Update on Its Common and Preferred Stock Repurchase Programs | FGC Stock News",
@@ -8846,34 +8878,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "64ff3a2cf124",
-   "title": "Rezolute stock rises after ersodetug hits Phase 3 endpoint",
-   "link": "https://www.investing.com/news/stock-market-news/rezolute-stock-rises-after-ersodetug-hits-phase-3-endpoint-5091186",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-16T22:28:56+00:00",
-   "tickers": [],
-   "type": "fda",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "f7d21cd5d5db",
-   "title": "Worthington (WOR) Q2 2027 Earnings Call Transcript",
-   "link": "https://www.nasdaq.com/articles/worthington-wor-q2-2027-earnings-call-transcript",
-   "summary": "@media (max-width: 768px) { .image-container { width: 100% !important; float: none !important; margin: 0 0 1rem 0 !important; } } Image source: The Mo",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-16T22:28:29+00:00",
-   "tickers": [],
-   "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8953,6 +8957,7 @@
   "PINS": "Pinterest Inc",
   "ASML": "ASML Holding",
   "HL": "Hecla Mining",
+  "KLAR": "Klarna Group",
   "MO": "Altria Group",
   "RBC": "RBC Bearings",
   "UBS": "UBS Group AG",
@@ -8970,6 +8975,7 @@
   "BA": "The Boeing",
   "GL": "Globe Life",
   "RKLB": "Rocket Lab",
+  "STLA": "Stellantis",
   "MSFT": "Office 365",
   "DE": "John Deere",
   "PARA": "Paramount+",
