@@ -1,22 +1,66 @@
 {
- "generated": "2026-12-17T21:21:42.782989+00:00",
+ "generated": "2026-12-17T21:26:53.145152+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "539c2ed1c6ab",
+   "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+   "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+   "summary": "Nike's second-quarter earnings and revenue misses come as the company carries out a turnaround under CEO Elliott Hill.",
+   "source": "CNBC Earnings",
+   "category": "earnings",
+   "domain": "cnbc.com",
+   "published": "2026-12-17T21:23:56+00:00",
+   "tickers": [],
+   "type": "earnings",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "0af09a7a6543",
+   "title": "NYC Council passes delivery bill that targets Amazon’s package network",
+   "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+   "summary": "Amazon has fiercely opposed the bill, threatening to levy a $5 surcharge and move operations out of the city, causing 5,000 employees to \"lose their jobs.\"",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-17T21:23:28+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "6538ced577b3",
    "title": "Micron beats on earnings as revenue more than quadruples",
    "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
    "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
-   "source": "CNBC Top",
-   "category": "markets",
+   "source": "CNBC Earnings",
+   "category": "earnings",
    "domain": "cnbc.com",
-   "published": "2026-12-17T21:19:43+00:00",
+   "published": "2026-12-17T21:22:37+00:00",
    "tickers": [
     "MU"
    ],
    "type": "earnings",
    "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "7d49f73ba336",
+   "title": "Forward Industries Reports Fiscal Fourth Quarter & Full Year 2026 Financial and Operating Results | FWDI Stock News",
+   "link": "https://www.stocktitan.net/news/FWDI/forward-industries-reports-fiscal-fourth-quarter-full-year-2026-q9co60yftjhj.html",
+   "summary": "",
+   "source": "Stock Titan",
+   "category": "stocks",
+   "domain": "stocktitan.net",
+   "published": "2026-12-17T21:22:00+00:00",
+   "tickers": [],
+   "type": "earnings",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -33,20 +77,6 @@
    ],
    "type": "stocks",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "539c2ed1c6ab",
-   "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
-   "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-   "summary": "",
-   "source": "CNBC Earnings",
-   "category": "earnings",
-   "domain": "cnbc.com",
-   "published": "2026-12-17T21:17:03+00:00",
-   "tickers": [],
-   "type": "earnings",
-   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -2018,6 +2048,20 @@
    "tag_v": 2
   },
   {
+   "id": "cd29449080f5",
+   "title": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing - AP News",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5",
+   "summary": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-17T20:35:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "0fdbae8ac1b8",
    "title": "H&R Block is paying millions for a costly tax filing controversy",
    "link": "https://www.thestreet.com/taxes/hr-block-free-file-settlement-tax-preparation",
@@ -3787,20 +3831,6 @@
     "TEL"
    ],
    "type": "press",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "cd29449080f5",
-   "title": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing - AP News",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5",
-   "summary": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-17T18:51:00+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8958,37 +8988,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "0b49c56e1411",
-   "title": "Why is Cipher Digital stock surging today?",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-cipher-digital-stock-surging-today-93CH-5092974",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-17T14:43:52+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "3122d7f9a36d",
-   "title": "Exxon, TotalEnergies, Santos approve $14 billion investment for Papua LNG project",
-   "link": "https://www.investing.com/news/stock-market-news/exxon-totalenergies-santosapprove-14-billion-investment-for-papua-lng-project-5092973",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-17T14:43:38+00:00",
-   "tickers": [
-    "XOM",
-    "LNG"
-   ],
-   "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9058,7 +9057,6 @@
   "ASTS": "AST SpaceMobile",
   "DIS": "The Walt Disney",
   "JBLU": "JetBlue Airways",
-  "LNG": "Cheniere Energy",
   "PYPL": "PayPal Holdings",
   "TEL": "TE Connectivity",
   "VIK": "Viking Holdings",
@@ -9096,7 +9094,6 @@
   "DUK": "Duke Energy",
   "NVS": "Novartis AG",
   "ULTA": "Ulta Beauty",
-  "XOM": "Exxon Mobil",
   "AAPL": "Apple Watch",
   "AMZN": "Whole Foods",
   "BA": "The Boeing",
