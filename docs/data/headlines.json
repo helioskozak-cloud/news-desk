@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T08:41:21.142769+00:00",
+ "generated": "2026-12-17T08:46:50.756550+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -41,6 +41,23 @@
    "domain": "investing.com",
    "published": "2026-12-17T08:23:06+00:00",
    "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "2f13543e5f35",
+   "title": "Stocks Finish Sharply Higher as AI Sentiment Improves",
+   "link": "https://www.nasdaq.com/articles/stocks-finish-sharply-higher-ai-sentiment-improves",
+   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) closed up +1.17% on Wednesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.43%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +2.04%. December E-mini S&amp;P futures (ESZ26 ) rose +1.15%, and December E-mini Nasdaq futures...",
+   "source": "NASDAQ Stocks",
+   "category": "stocks",
+   "domain": "nasdaq.com",
+   "published": "2026-12-17T08:19:48+00:00",
+   "tickers": [
+    "SPY",
+    "QQQ"
+   ],
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
@@ -2584,23 +2601,6 @@
    "published": "2026-12-17T04:24:01+00:00",
    "tickers": [],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "2f13543e5f35",
-   "title": "Stocks Finish Sharply Higher as AI Sentiment Improves",
-   "link": "https://www.nasdaq.com/articles/stocks-finish-sharply-higher-ai-sentiment-improves",
-   "summary": "The S&amp;P 500 Index ($SPX ) (SPY ) closed up +1.17% on Wednesday, the Dow Jones Industrial Average ($DOWI ) (DIA ) closed up +0.43%, and the Nasdaq 100 Index ($IUXX ) (QQQ ) closed up +2.04%. December E-mini S&amp;P futures (ESZ26 ) rose +1.15%, and December E-mini Nasdaq futures...",
-   "source": "NASDAQ Stocks",
-   "category": "stocks",
-   "domain": "nasdaq.com",
-   "published": "2026-12-17T04:23:21+00:00",
-   "tickers": [
-    "SPY",
-    "QQQ"
-   ],
-   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
