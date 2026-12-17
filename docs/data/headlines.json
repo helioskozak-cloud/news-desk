@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T00:21:46.512541+00:00",
+ "generated": "2026-12-17T00:26:22.947821+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -29,6 +29,22 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "432875b3783f",
+   "title": "State Department warned of \"industrial scale\" Nvidia chip smuggling earlier this year",
+   "link": "https://www.cbsnews.com/video/state-department-warned-of-industrial-scale-nvidia-chip-smuggling-earlier-this-year/",
+   "summary": "A State Department cable from six months ago, exclusively reviewed by CBS News, revealed that U.S. officials in Taiwan blamed the Commerce Department for failing to police runaway smuggling of AI chip exports to China. Jo Ling Kent has more.",
+   "source": "CBS MoneyWatch",
+   "category": "macro",
+   "domain": "cbsnews.com",
+   "published": "2026-12-17T00:15:52+00:00",
+   "tickers": [
+    "PARA"
+   ],
+   "type": "macro",
+   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -66,7 +82,7 @@
    "id": "ed1fbafda4e2",
    "title": "BCE reports results of Series AK and AL preferred share conversions",
    "link": "https://www.prnewswire.com/news-releases/bce-reports-results-of-series-ak-and-al-preferred-share-conversions-302969980.html",
-   "summary": "MONTREAL, Dec. 16, 2026 /PRNewswire/ -- BCE Inc. (TSX: BCE) (NYSE: BCE) today announced that all of its floating-rate Cumulative Redeemable First Preferred Shares, Series AL (\"Series AL Preferred Shares\") will be converted on December 31, 2026, on a one-for-one basis, into fixed-rate...",
+   "summary": "MONTREAL, Dec. 16, 2026 /CNW/ -- BCE Inc. (TSX: BCE) (NYSE: BCE) today announced that all of its floating-rate Cumulative Redeemable First Preferred Shares, Series AL (\"Series AL Preferred Shares\") will be converted on December 31, 2026, on a one-for-one basis, into fixed-rate Cumulative...",
    "source": "PR Newswire All",
    "category": "press",
    "domain": "prnewswire.com",
@@ -169,6 +185,20 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "932e4d6e56e7",
+   "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+   "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+   "summary": "Markets expect quarter-point hikes from the Bank of England and ECB on Thursday, taking their key rates to 4.25% and 2.75%, respectively.",
+   "source": "CNBC Economy",
+   "category": "macro",
+   "domain": "cnbc.com",
+   "published": "2026-12-17T00:01:01+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -814,7 +844,7 @@
    "title": "SS&C Technologies Holdings Set to Join S&P MidCap 400; KBR and Miami International Holdings to Join S&P SmallCap 600",
    "link": "https://www.prnewswire.com/news-releases/ssc-technologies-holdings-set-to-join-sp-midcap-400-kbr-and-miami-international-holdings-to-join-sp-smallcap-600-302969959.html",
    "summary": "NEW YORK, Dec. 16, 2026 /PRNewswire/ -- S&amp;P Dow Jones Indices will make the following changes to the S&amp;P MidCap 400 and S&amp;P SmallCap 600 effective prior to the opening of trading on Tuesday, December 22: SS&amp;C Technologies Holdings Inc. (NASD: SSNC) will replace KBR Inc. (NYSE: KBR) in the...",
-   "source": "PR Newswire All",
+   "source": "PR Newswire Fin",
    "category": "press",
    "domain": "prnewswire.com",
    "published": "2026-12-16T23:30:00+00:00",
@@ -2525,20 +2555,6 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "74654f006f8e",
-   "title": "Immigration - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBySVUtSnV5U1NPYXI2a2tlb1BidXFsSGNrOUdRUFo5b29xanY5RmtOYzZ6YXBDbk4yODJsTEd4ZC1kckdwLXdQa0h3?oc=5",
-   "summary": "Immigration&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-16T22:15:18+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -8618,6 +8634,20 @@
    "tag_v": 2
   },
   {
+   "id": "74654f006f8e",
+   "title": "Immigration - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBySVUtSnV5U1NPYXI2a2tlb1BidXFsSGNrOUdRUFo5b29xanY5RmtOYzZ6YXBDbk4yODJsTEd4ZC1kckdwLXdQa0h3?oc=5",
+   "summary": "Immigration&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-16T19:10:02+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "dc9685ba9167",
    "title": "Rapid7 Stock Is Cheap—But What's Standing in the Way of a Breakout?",
    "link": "https://www.nasdaq.com/articles/rapid7-stock-cheap-whats-standing-way-breakout",
@@ -8954,45 +8984,10 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "d1cfdd965d6d",
-   "title": "AI Stocks Without Dividends? Direxion’s New Amazon, Apple, Microsoft ETFs Target 20% Income",
-   "link": "https://www.benzinga.com/etfs/new-etfs/26/12/64223068/ai-stocks-without-dividends-direxions-new-amazon-apple-microsoft-etfs-target-20-income",
-   "summary": "The artificial intelligence boom has made Amazon.com Inc. (NASDAQ:AMZN), Apple Inc. (NASDAQ:AAPL) and Microsoft Corp. (NASDAQ:MSFT) some of the most closely watched stocks on Wall Street. Now, Direxion is giving investors another way to participate in their market movements, this time with an income-generating twist. • Amazon shares are consolidating. What&#8217;s the outlook for AMZN shares? The asset manager on Wednesday announced the launch of three single-stock ETFs: Direxion AMZN Defined In",
-   "source": "Benzinga",
-   "category": "stocks",
-   "domain": "benzinga.com",
-   "published": "2026-12-16T18:58:22+00:00",
-   "tickers": [
-    "AMZN",
-    "AAPL",
-    "MSFT"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "2470c8985d77",
-   "title": "Wednesday Sector Laggards: Defense, Precious Metals",
-   "link": "https://www.nasdaq.com/articles/wednesday-sector-laggards-defense-precious-metals",
-   "summary": "In trading on Wednesday, defense shares were relative laggards, down on the day by about 3.5%. Helping drag down the group were shares of Optex Systems Holdings, down about 13.1% and shares of Kratos Defense &amp; Security Solutions, down about 4.6% on the day. Also lagging th",
-   "source": "NASDAQ Markets",
-   "category": "markets",
-   "domain": "nasdaq.com",
-   "published": "2026-12-16T18:58:05+00:00",
-   "tickers": [
-    "KTOS"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
   "XLE": "State Street Energy Select Sector SPDR ETF",
-  "KTOS": "Kratos Defense & Security Solutions",
   "BTC": "Grayscale Bitcoin Mini Trust (BTC)",
   "TSM": "Taiwan Semiconductor Manufacturing",
   "SILJ": "Amplify Junior Silver Miners ETF",
@@ -9115,6 +9110,7 @@
   "MSFT": "Office 365",
   "QCOM": "Snapdragon",
   "DE": "John Deere",
+  "PARA": "Paramount+",
   "ACN": "Accenture",
   "AL": "Air Lease",
   "BC": "Brunswick",
