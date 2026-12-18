@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-18T01:36:56.983726+00:00",
+ "generated": "2026-12-18T01:41:32.276338+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "c40cf9c10c2f",
+   "title": "Breaking down Lutnick's claims from testimony on chip scandal",
+   "link": "https://www.cbsnews.com/news/breaking-down-lutnicks-claims-during-his-congressional-testimony-on-nvidia-chip-scandal/",
+   "summary": "There were fiery exchanges and competing claims over what happened inside Commerce Secretary Howard Lutnick's enforcement agency.",
+   "source": "CBS MoneyWatch",
+   "category": "macro",
+   "domain": "cbsnews.com",
+   "published": "2026-12-18T01:40:44+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "b8f46fdc1b03",
+   "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
+   "link": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
+   "summary": "Major indices were up big with the Nasdaq Composite gaining more than 4% on Thursday.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-18T01:39:40+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "type": "earnings",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
   {
    "id": "1ca2b64411b4",
    "title": "Elon Musk's 2-word answer changes the SpaceX and Broadcom story",
@@ -16,6 +46,36 @@
     "AVGO"
    ],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "a50a5cf1c77f",
+   "title": "NextNav officer sells $17,818 in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/nextnav-officer-sells-17818-in-common-stock-93CH-5094020",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-18T01:31:13+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "8bf1eb78c7fe",
+   "title": "Snowflake director Frank Slootman sells $2.3M in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/snowflake-director-frank-slootman-sells-23m-in-common-stock-93CH-5094021",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-18T01:31:13+00:00",
+   "tickers": [
+    "SNOW"
+   ],
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -36,22 +96,6 @@
    "tag_v": 2
   },
   {
-   "id": "b8f46fdc1b03",
-   "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
-   "link": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
-   "summary": "Major indices were up big with the Nasdaq Composite gaining more than 4% on Thursday.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-18T01:26:06+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "type": "earnings",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
    "id": "f0d10b6063ea",
    "title": "Morgan Stanley rethinks Nvidia stock after key filing",
    "link": "https://www.thestreet.com/investing/stocks/morgan-stanley-rethinks-nvidia-stock-after-key-filing",
@@ -64,6 +108,54 @@
     "MS"
    ],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "2278b9830b8a",
+   "title": "Japan Post sells $1.2M of Aflac shares",
+   "link": "https://www.investing.com/news/insider-trading-news/japan-post-sells-12m-of-aflac-shares-93CH-5094008",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-18T01:16:20+00:00",
+   "tickers": [
+    "AFL"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "39d5b7364db9",
+   "title": "SoundHound AI CFO sells $105,247 in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/soundhound-ai-cfo-sells-105247-in-common-stock-93CH-5094007",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-18T01:16:04+00:00",
+   "tickers": [
+    "SOUN"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "f1d2f7760505",
+   "title": "SoundHound AI chief accounting officer sells $1,533 in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/soundhound-ai-chief-accounting-officer-sells-1533-in-stock-93CH-5094006",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-18T01:15:50+00:00",
+   "tickers": [
+    "SOUN"
+   ],
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -334,20 +426,6 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "c40cf9c10c2f",
-   "title": "Breaking down Lutnick's claims from testimony on chip scandal",
-   "link": "https://www.cbsnews.com/news/breaking-down-lutnicks-claims-during-his-congressional-testimony-on-nvidia-chip-scandal/",
-   "summary": "There were fiery exchanges and competing claims over what happened inside Commerce Secretary Howard Lutnick's enforcement agency.",
-   "source": "CBS MoneyWatch",
-   "category": "macro",
-   "domain": "cbsnews.com",
-   "published": "2026-12-18T00:29:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -648,6 +726,20 @@
    "tickers": [],
    "type": "macro",
    "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "265bdfe04dba",
+   "title": "MLB, union don’t discuss key salary cap proposal in final bargaining of 2026 - AP News",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5BbjNKWDNrUFhZX3ZXOWFDMlRjOG5IY3FBOEphZWJubHhxa2htU1I4eWhHWEc4alJwbEF3NGlMMUYtZ3FnR25ueTNSbVBKdVFIUnl5WTJGTWpjMlVwSTBoQ1dTak5IbEZ3UlJieGppUGxsSXVwQXlVaFVGZw?oc=5",
+   "summary": "MLB, union don’t discuss key salary cap proposal in final bargaining of 2026&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-18T00:00:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -1641,6 +1733,20 @@
    "tag_v": 2
   },
   {
+   "id": "0ed95b92302c",
+   "title": "Donald Trump - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wVk5Dek1LUTk3V2t2cml3Q0lRWEhETXdYUzNTaUtrYW9ZYU5ybFVkbFduc3ZvV3VVTDVXMkl1NktRX3l6OU56M0h2MA?oc=5",
+   "summary": "Donald Trump&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-17T22:48:03+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "ef9dfcfeee98",
    "title": "Forward Industries Q4 FY26 slides: SOL gains fuel $390M profit",
    "link": "https://www.investing.com/news/company-news/forward-industries-q4-fy26-slides-sol-gains-fuel-390m-profit-93CH-5093849",
@@ -1977,20 +2083,6 @@
    "published": "2026-12-17T22:26:40+00:00",
    "tickers": [],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "0ed95b92302c",
-   "title": "Donald Trump - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wVk5Dek1LUTk3V2t2cml3Q0lRWEhETXdYUzNTaUtrYW9ZYU5ybFVkbFduc3ZvV3VVTDVXMkl1NktRX3l6OU56M0h2MA?oc=5",
-   "summary": "Donald Trump&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-17T22:25:06+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -5838,20 +5930,6 @@
    "tag_v": 2
   },
   {
-   "id": "265bdfe04dba",
-   "title": "MLB, union don’t discuss key salary cap proposal in final bargaining of 2026 - AP News",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5BbjNKWDNrUFhZX3ZXOWFDMlRjOG5IY3FBOEphZWJubHhxa2htU1I4eWhHWEc4alJwbEF3NGlMMUYtZ3FnR25ueTNSbVBKdVFIUnl5WTJGTWpjMlVwSTBoQ1dTak5IbEZ3UlJieGppUGxsSXVwQXlVaFVGZw?oc=5",
-   "summary": "MLB, union don’t discuss key salary cap proposal in final bargaining of 2026&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-17T20:24:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "a3c20e264233",
    "title": "NASB Financial, Inc. Announces Financial Results | NASB Stock News",
    "link": "https://www.stocktitan.net/news/NASB/nasb-financial-inc-announces-financial-p4972djo9cmo.html",
@@ -8795,82 +8873,6 @@
    "type": "earnings",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "9a224b9d9e6e",
-   "title": "WTO panel to examine additional US tariffs on Brazilian goods",
-   "link": "https://www.investing.com/news/stock-market-news/wto-panel-to-examine-additional-us-tariffs-on-brazilian-goods-5092351",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-17T17:19:39+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "5590b781624f",
-   "title": "Imperial Brands rejects latest $37 billion takeover bid",
-   "link": "https://www.investing.com/news/stock-market-news/imperial-brands-rejects-3674billion-takeover-bid-from-altria-japan-tobacco-5091796",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-17T17:19:10+00:00",
-   "tickers": [],
-   "type": "ma",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "0a376d28033a",
-   "title": "Earnings call transcript: Lennar misses Q4 2026 estimates as housing weakens",
-   "link": "https://www.investing.com/news/transcripts/earnings-call-transcript-lennar-misses-q4-2026-estimates-as-housing-weakens-93CH-5093217",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-17T17:18:28+00:00",
-   "tickers": [
-    "LEN"
-   ],
-   "type": "earnings",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "596a5e13c5bb",
-   "title": "Carolina Complete Health Partners with the Diaper Bank of North Carolina to Open New Distribution Hub in Raleigh",
-   "link": "https://www.prnewswire.com/news-releases/carolina-complete-health-partners-with-the-diaper-bank-of-north-carolina-to-open-new-distribution-hub-in-raleigh-302971059.html",
-   "summary": "RALEIGH, N.C., Dec. 17, 2026 /PRNewswire/ -- On Wednesday, Dec. 9, Carolina Complete Health, a subsidiary of Centene Corporation (NYSE: CNC) and the largest Medicaid plan in North Carolina, celebrated the opening of its Raleigh regional diaper bank distribution hub in partnership with the...",
-   "source": "PR Newswire Fin",
-   "category": "press",
-   "domain": "prnewswire.com",
-   "published": "2026-12-17T17:18:00+00:00",
-   "tickers": [
-    "CNC"
-   ],
-   "type": "press",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "453f23baee93",
-   "title": "Carolina Complete Health Partners with the Diaper Bank of North Carolina to Open New Distribution Hub in Raleigh | CNC Stock News",
-   "link": "https://www.stocktitan.net/news/CNC/carolina-complete-health-partners-with-the-diaper-bank-of-north-e67yfyl12nzk.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-17T17:18:00+00:00",
-   "tickers": [
-    "CNC"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8950,6 +8952,7 @@
   "LLY": "Eli Lilly and",
   "RITM": "Rithm Capital",
   "SMR": "NuScale Power",
+  "SOUN": "SoundHound AI",
   "IESC": "IES Holdings",
   "KGC": "Kinross Gold",
   "MP": "MP Materials",
@@ -8980,6 +8983,7 @@
   "C": "Citigroup",
   "CUBE": "CubeSmart",
   "HRB": "H&R Block",
+  "SNOW": "Snowflake",
   "SNX": "TD SYNNEX",
   "TE": "T1 Energy",
   "AVGO": "Broadcom",
@@ -8993,7 +8997,6 @@
   "TTC": "The Toro",
   "SQ": "Cash App",
   "CMCSA": "Comcast",
-  "CNC": "Centene",
   "DHR": "Danaher",
   "MDLN": "Medline",
   "MET": "MetLife",
