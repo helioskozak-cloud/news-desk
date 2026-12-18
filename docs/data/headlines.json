@@ -1,8 +1,24 @@
 {
- "generated": "2026-12-18T08:26:56.491501+00:00",
+ "generated": "2026-12-18T08:31:37.019972+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "b8f46fdc1b03",
+   "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
+   "link": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
+   "summary": "Major indices were up big with the Nasdaq Composite gaining more than 4% on Thursday.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-18T08:28:39+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "type": "earnings",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
   {
    "id": "c9b652dc5705",
    "title": "ECB rates are still ’very moderate’ after hikes, Moulin says",
@@ -29,22 +45,6 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "b8f46fdc1b03",
-   "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
-   "link": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
-   "summary": "Major indices were up big with the Nasdaq Composite gaining more than 4% on Thursday.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-18T08:06:02+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "type": "earnings",
-   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -1318,6 +1318,20 @@
    "published": "2026-12-18T05:01:01+00:00",
    "tickers": [],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "c79304fa9200",
+   "title": "Elizabeth Holmes seeks prison release by alleging the jury didn’t see everything related to her case - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLWgzeXNtcGhPOGdjaWYtZmFMaFM1YWtqRWZZLU9CVjd5YXZSWWFlVENXdzZVR2NjUVdRWkF0VDlUdXpPVVVQNW14ZEdTSEluMVZCcXRxa0JXdzg2a2NtUUZ5d01yNHlGTElvYnpBRFdKYk9Jc19id2Z2SHNUdm91R0lFM3plQ1VidlYtbmJmZHpyWHpiQTYtR2czTWU2WEJKOGlfbXdEb2dDcTcyOGt5emZkMA?oc=5",
+   "summary": "Elizabeth Holmes seeks prison release by alleging the jury didn’t see everything related to her case&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-18T05:01:00+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8830,20 +8844,6 @@
    "tickers": [],
    "type": "fx",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "55ccebdd3e81",
-   "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
-   "link": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-   "summary": "At least five tankers have come under attack in the Persian Gulf and Strait of Hormuz over the past day, according to maritime security agencies.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-17T19:47:04+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "positive",
    "tag_v": 2
   }
  ],
