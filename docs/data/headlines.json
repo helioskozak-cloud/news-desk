@@ -1,8 +1,36 @@
 {
- "generated": "2026-12-18T08:16:59.205081+00:00",
+ "generated": "2026-12-18T08:21:55.532347+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "c9b652dc5705",
+   "title": "ECB rates are still ’very moderate’ after hikes, Moulin says",
+   "link": "https://www.investing.com/news/economy-news/ecb-rates-are-still-very-moderate-after-hikes-moulin-says-5094376",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-18T08:12:19+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "fe917be23283",
+   "title": "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium",
+   "link": "https://www.investing.com/news/commodities-news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium-5094046",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-18T08:06:19+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
   {
    "id": "b8f46fdc1b03",
    "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
@@ -17,6 +45,36 @@
    ],
    "type": "earnings",
    "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "1a921f514288",
+   "title": "Is the ECB done hiking rates? Deutsche Bank sees rising hurdle for March move",
+   "link": "https://www.investing.com/news/economy-news/is-the-ecb-done-hiking-rates-deutsche-bank-sees-rising-hurdle-for-march-move-5094428",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-18T08:02:33+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "49f3f11174dd",
+   "title": "Walt Disney executive Brent Woodford sells $268,440 in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/walt-disney-executive-brent-woodford-sells-268440-in-stock-93CH-5094427",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-18T08:01:15+00:00",
+   "tickers": [
+    "DIS"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -1366,20 +1424,6 @@
     "MU"
    ],
    "type": "earnings",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "fe917be23283",
-   "title": "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium",
-   "link": "https://www.investing.com/news/commodities-news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium-5094046",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-18T04:36:21+00:00",
-   "tickers": [],
-   "type": "markets",
    "sentiment": "positive",
    "tag_v": 2
   },
@@ -8801,53 +8845,6 @@
    "type": "markets",
    "sentiment": "positive",
    "tag_v": 2
-  },
-  {
-   "id": "195ed57458db",
-   "title": "DoorDash wants to solve a frustrating restaurant problem",
-   "link": "https://www.thestreet.com/restaurants/doordash-wants-to-solve-a-frustrating-restaurant-reservation-problem",
-   "summary": "The delivery giant is expanding its AI-powered texting service to make dining out easier while offering customers rewards.",
-   "source": "TheStreet",
-   "category": "stocks",
-   "domain": "thestreet.com",
-   "published": "2026-12-17T19:47:00+00:00",
-   "tickers": [
-    "DASH"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "efbd90338564",
-   "title": "Norwood Financial director Ralph Matergia buys $30,570 in stock",
-   "link": "https://www.investing.com/news/insider-trading-news/norwood-financial-director-ralph-matergia-buys-30570-in-stock-93CH-5093357",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-17T19:46:05+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "59ca34de6b98",
-   "title": "NVDA vs AMD: valuation comparison after NVDA’s 37% pullback",
-   "link": "https://www.investing.com/news/stock-market-news/nvda-vs-amd-valuation-comparison-after-nvdas-37-pullback-93CH-5093356",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-17T19:45:28+00:00",
-   "tickers": [
-    "AMD",
-    "NVDA"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8866,7 +8863,6 @@
   "PTGX": "Protagonist Therapeutics",
   "GS": "The Goldman Sachs Group",
   "RJF": "Raymond James Financial",
-  "AMD": "Advanced Micro Devices",
   "CDNS": "Cadence Design Systems",
   "MAR": "Marriott International",
   "AJG": "Arthur J. Gallagher &",
@@ -8959,7 +8955,6 @@
   "SNX": "TD SYNNEX",
   "TE": "T1 Energy",
   "AVGO": "Broadcom",
-  "DASH": "DoorDash",
   "DOCU": "DocuSign",
   "FRPT": "Freshpet",
   "GOOG": "Alphabet",
