@@ -1,8 +1,56 @@
 {
- "generated": "2026-12-18T12:51:38.013055+00:00",
+ "generated": "2026-12-18T12:56:59.946543+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "37f89a9ddf64",
+   "title": "Darden Restaurants’ sales rise 6% as Olive Garden bounces back",
+   "link": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+   "summary": "Darden Restaurants reported same-store sales growth of 3% for its fiscal second quarter.",
+   "source": "CNBC Earnings",
+   "category": "earnings",
+   "domain": "cnbc.com",
+   "published": "2026-12-18T12:55:10+00:00",
+   "tickers": [
+    "DRI"
+   ],
+   "type": "earnings",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "7d60d1debb3c",
+   "title": "Sharon AI CEO Says AI Infrastructure Demand Continues to Outstrip Supply",
+   "link": "https://www.benzinga.com/markets/small-cap/26/12/64285642/sharon-ai-ceo-says-ai-infrastructure-demand-continues-to-outstrip-supply",
+   "summary": "SharonAI Holdings Inc. (NASDAQ:SHAZ) stock fell in Friday&#8217;s premarket trading despite the company securing $400 million in debt financing from Brookfield to support its artificial intelligence infrastructure expansion. The stock gave back some of Thursday&#8217;s gains, when a broader rally in semiconductor stocks lifted investor sentiment. Sharon AI Secures $400 Million in GPU-Backed Financing The company announced a $400 million committed senior secured debt facility through a special pu",
+   "source": "Benzinga",
+   "category": "stocks",
+   "domain": "benzinga.com",
+   "published": "2026-12-18T12:53:24+00:00",
+   "tickers": [
+    "BN"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "4c39fe93c142",
+   "title": "Voya Financial and Gallagher Expand Retirement Solutions for Business Owners | VOYA Stock News",
+   "link": "https://www.stocktitan.net/news/VOYA/voya-financial-and-gallagher-expand-retirement-solutions-for-adniib4aup5z.html",
+   "summary": "",
+   "source": "Stock Titan",
+   "category": "stocks",
+   "domain": "stocktitan.net",
+   "published": "2026-12-18T12:51:00+00:00",
+   "tickers": [
+    "VOYA"
+   ],
+   "type": "stocks",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
   {
    "id": "b834457ca379",
    "title": "Coinbase Is Now an 'Agentic Finance Company,' CEO Armstrong Says",
@@ -8846,50 +8894,6 @@
    "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "ee6580a48b4b",
-   "title": "Lightspeed Commerce Appoints Seasoned Technology and Business Executive Katya Laviolette to Board of Directors | LSPD Stock News",
-   "link": "https://www.stocktitan.net/news/LSPD/lightspeed-commerce-appoints-seasoned-technology-and-business-bxnbrmls3nal.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-17T22:00:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "d7cb05bc8eb9",
-   "title": "Ascend Wellness Holdings Repurchases Approximately 5.6% of Shares Outstanding Under New Share Buyback Program | AAWH Stock News",
-   "link": "https://www.stocktitan.net/news/AAWH/ascend-wellness-holdings-repurchases-approximately-5-6-of-shares-lisk3434g8aa.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-17T22:00:00+00:00",
-   "tickers": [],
-   "type": "dividend",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "c8e3c93620e6",
-   "title": "State Street Corporation Declares Common Stock Dividend | STT Stock News",
-   "link": "https://www.stocktitan.net/news/STT/state-street-corporation-declares-common-stock-0ir7yveurhir.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-17T22:00:00+00:00",
-   "tickers": [
-    "STT"
-   ],
-   "type": "dividend",
-   "sentiment": "positive",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8965,6 +8969,7 @@
   "LNT": "Alliant Energy",
   "META": "Meta Platforms",
   "MS": "Morgan Stanley",
+  "VOYA": "Voya Financial",
   "NET": "Cloudflare Inc",
   "DX": "Dynex Capital",
   "GIS": "General Mills",
@@ -8976,7 +8981,6 @@
   "IREN": "IREN Limited",
   "KGC": "Kinross Gold",
   "QS": "QuantumScape",
-  "STT": "State Street",
   "UBS": "UBS Group AG",
   "GOOGL": "Google Cloud",
   "TSLA": "Supercharger",
