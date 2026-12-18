@@ -1,8 +1,39 @@
 {
- "generated": "2026-12-18T16:27:00.632680+00:00",
+ "generated": "2026-12-18T16:31:57.255648+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "9fe487b66f8d",
+   "title": "Bank stocks get another upgrade after record losing streak makes them cheap",
+   "link": "https://www.cnbc.com/2026/12/18/bank-stocks-get-upgrade-after-record-losing-streak-makes-them-cheap.html",
+   "summary": "Oppenheimer upgraded Wells Fargo & Company and Citigroup to outperform, a new note from one of its analysts shows.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-18T16:28:51+00:00",
+   "tickers": [
+    "WFC",
+    "C"
+   ],
+   "type": "upgrade",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "857cadf71328",
+   "title": "Huachen AI Parking Management Technology Holding Co., Ltd. Announces Pricing of $4.0 Million Registered Direct Offering | HCAI Stock News",
+   "link": "https://www.stocktitan.net/news/HCAI/huachen-ai-parking-management-technology-holding-co-ltd-announces-7prikbbs6cab.html",
+   "summary": "",
+   "source": "Stock Titan",
+   "category": "stocks",
+   "domain": "stocktitan.net",
+   "published": "2026-12-18T16:27:00+00:00",
+   "tickers": [],
+   "type": "offering",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "012023259a42",
    "title": "Constellation Energy is more than an AI power play. Why I'm buying the stock",
@@ -142,6 +173,20 @@
    "category": "markets",
    "domain": "investing.com",
    "published": "2026-12-18T16:12:25+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "62eb4dcc62fa",
+   "title": "Senate passes farm bill, sending bipartisan legislation to Trump's desk",
+   "link": "https://www.cnbc.com/2026/12/18/senate-passes-farm-bill-sends-to-trumps-desk.html",
+   "summary": "The 88-9 vote ends years of partisan divide among lawmakers who had failed to negotiate a new farm bill since the prior one expired in 2023.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-18T16:11:14+00:00",
    "tickers": [],
    "type": "markets",
    "sentiment": "neutral",
@@ -8914,50 +8959,6 @@
    "type": "ma",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "d170b9f6b1c2",
-   "title": "Cintas Keeps Delivering—Can the Stock Reach New Highs Without UniFirst?",
-   "link": "https://www.marketbeat.com/articles/cintas-keeps-deliveringcan-the-stock-reach-new-highs-without-unifirst/",
-   "summary": "Cintas posted strong fiscal Q2 2027 revenue and margin growth, raised full-year guidance, and maintained healthy capital returns even as regulators move to block its UniFirst merger.",
-   "source": "MarketBeat",
-   "category": "stocks",
-   "domain": "marketbeat.com",
-   "published": "2026-12-18T08:55:00+00:00",
-   "tickers": [
-    "CTAS"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "69c32b1a9bd7",
-   "title": "Inflation-wary Germans keep wallets shut for Christmas in hit to retailers",
-   "link": "https://www.investing.com/news/economic-indicators/inflationwary-germans-keep-wallets-shut-for-christmas-in-hit-to-retailers-5094366",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-18T08:48:19+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "bfa1c709409a",
-   "title": "Why is Nexans stock rallying today?",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-nexans-stock-rallying-today-93CH-5094469",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-18T08:45:40+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9049,6 +9050,7 @@
   "SMR": "NuScale Power",
   "TLRY": "Tilray Brands",
   "TOL": "Toll Brothers",
+  "WFC": "Wells Fargo &",
   "MSTR": "MicroStrategy",
   "CSGP": "CoStar Group",
   "DVN": "Devon Energy",
@@ -9099,7 +9101,6 @@
   "W": "Wayfair",
   "WK": "Workiva",
   "WMT": "Walmart",
-  "CTAS": "Cintas",
   "DEO": "Diageo",
   "FISV": "Fiserv",
   "KMX": "CarMax",
