@@ -1,8 +1,24 @@
 {
- "generated": "2026-12-18T01:26:31.500330+00:00",
+ "generated": "2026-12-18T01:28:16.971849+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "b8f46fdc1b03",
+   "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
+   "link": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
+   "summary": "Major indices were up big with the Nasdaq Composite gaining more than 4% on Thursday.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-18T01:26:06+00:00",
+   "tickers": [
+    "MU"
+   ],
+   "type": "earnings",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
   {
    "id": "f0d10b6063ea",
    "title": "Morgan Stanley rethinks Nvidia stock after key filing",
@@ -126,22 +142,6 @@
    ],
    "type": "stocks",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "b8f46fdc1b03",
-   "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
-   "link": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
-   "summary": "Major indices were up big with the Nasdaq Composite gaining more than 4% on Thursday.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-18T00:59:05+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "type": "earnings",
-   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -1963,6 +1963,20 @@
    "tag_v": 2
   },
   {
+   "id": "0ed95b92302c",
+   "title": "Donald Trump - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9wVk5Dek1LUTk3V2t2cml3Q0lRWEhETXdYUzNTaUtrYW9ZYU5ybFVkbFduc3ZvV3VVTDVXMkl1NktRX3l6OU56M0h2MA?oc=5",
+   "summary": "Donald Trump&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-17T22:25:06+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "35ddcac3f7c6",
    "title": "New York City approves safety bill regulating Amazon package deliveries",
    "link": "https://www.investing.com/news/stock-market-news/new-york-city-due-to-pass-safety-bill-regulating-amazon-package-deliveries-5093218",
@@ -2854,20 +2868,6 @@
     "MU"
    ],
    "type": "earnings",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "2075507488b7",
-   "title": "S&P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3o0dlJNT3laN3dmUlZzcU5tQmtadE1qbHBwWFdWLU00RVljSE5zTENwSFFiV3JVR3A0U0J0dEF5NTNnV0FGWUdRWVcwaXFMSjBQUW1taEc0Y0FvZzFhNGIzcDlDWlFuMzVIRm1lX2lNenA1TXF6ZjhlX0dobWdPeGRnUzlQa0haMnhmYzJiT2g?oc=5",
-   "summary": "S&amp;P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-17T21:46:00+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "positive",
    "tag_v": 2
   },
