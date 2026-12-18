@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-18T14:46:54.831687+00:00",
+ "generated": "2026-12-18T14:52:03.135508+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "2334406d78b0",
+   "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+   "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-18T14:48:16+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "a1d6f6125c01",
+   "title": "Warren Buffett was worth billions, but let the stock market pick his McDonald’s breakfast every morning",
+   "link": "https://www.thestreet.com/investing/warren-buffett-was-worth-billions-but-let-the-stock-market-pick-his-mcdonalds-breakfast-every-morning",
+   "summary": "His breakfast followed one daily rule, but his \"very big mistake\" at McDonald's wasn't on the menu.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-18T14:47:00+00:00",
+   "tickers": [
+    "MCD"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "54739e3a0034",
    "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
@@ -197,20 +227,6 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "2334406d78b0",
-   "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-   "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-   "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-18T14:32:22+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -8913,22 +8929,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "d8ff619751e7",
-   "title": "Micron beats Wall Street estimates on revenue and earnings",
-   "link": "https://www.cnbc.com/video/2026/12/17/micron-beats-wall-street-estimates-on-revenue-and-earnings.html",
-   "summary": "CNBC’s MacKenzie Sigalos reports on Micron’s quarterly results, record free cash flow, and outlook for AI memory demand.",
-   "source": "CNBC Investing",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-18T04:44:49+00:00",
-   "tickers": [
-    "MU"
-   ],
-   "type": "earnings",
-   "sentiment": "positive",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9040,6 +9040,7 @@
   "BN": "Brookfield",
   "F": "Ford Motor",
   "FTI": "TechnipFMC",
+  "MCD": "McDonald's",
   "RKLB": "Rocket Lab",
   "RZLV": "Rezolve AI",
   "SN": "SharkNinja",
