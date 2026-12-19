@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-19T16:32:00.725663+00:00",
+ "generated": "2026-12-19T16:36:57.635860+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "fdf29b52b642",
+   "title": "Anthropic just turned up the volume on its OpenAI rivalry",
+   "link": "https://www.thestreet.com/investing/stocks/anthropic-claude-quick-write-voice-tools-openai-rivalry",
+   "summary": "Claude can now write emails and finish tasks by voice, three days after OpenAI's Skydive launch.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-19T16:33:00+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "144e5bfb0257",
+   "title": "Westinghouse Air Brake executive sells $1.67 million in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/westinghouse-air-brake-executive-sells-167-million-in-stock-93CH-5096532",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-19T16:30:53+00:00",
+   "tickers": [
+    "WAB"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "a786ff5d997c",
    "title": "Segway's top-rated electric scooter that travels 15.5 Mph is eligible for same-day delivery from Walmart",
@@ -30,6 +60,22 @@
    "published": "2026-12-19T16:17:03+00:00",
    "tickers": [],
    "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "4d96184dfd69",
+   "title": "Viavi Solutions EVP sells $104,061 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/viavi-solutions-evp-sells-104061-in-company-stock-93CH-5096530",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-19T16:16:03+00:00",
+   "tickers": [
+    "VIAV"
+   ],
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8821,56 +8867,11 @@
    "type": "dividend",
    "sentiment": "positive",
    "tag_v": 2
-  },
-  {
-   "id": "4df7d6c522ac",
-   "title": "Cintas Has Room to Run, but a Cooling Job Market Poses Risks: Analyst",
-   "link": "https://www.benzinga.com/analyst-stock-ratings/reiteration/26/12/64310566/cintas-has-room-to-run-but-a-cooling-job-market-poses-risks-analyst",
-   "summary": "Cintas Corporation (NASDAQ:CTAS) posted a strong beat-and-raise second quarter, supported by volume-driven organic growth, customer acquisition, cross-selling opportunities, and technology investments, RBC Capital said.RBC Capital analyst Ashish Sabadra reiterated a Sector Perform rating on Cintas on Thursday and set a price forecast of $243.Sabadra sees potential for further earnings beats and guidance increases, given Cintas&rsquo; history of conservative forecasts and strong operational execu",
-   "source": "Benzinga",
-   "category": "stocks",
-   "domain": "benzinga.com",
-   "published": "2026-12-18T18:33:46+00:00",
-   "tickers": [
-    "CTAS"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "e6517ae61756",
-   "title": "Provident Financial Services, Inc. Announces Authorization of New Stock Repurchase Program | PFS Stock News",
-   "link": "https://www.stocktitan.net/news/PFS/provident-financial-services-inc-announces-authorization-of-new-1d6unngjgcqs.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-18T18:32:00+00:00",
-   "tickers": [],
-   "type": "dividend",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "9e90b6e9b65b",
-   "title": "OptQC to Make Its CES Debut with Optical Quantum Computing Technology",
-   "link": "https://www.prnewswire.com/news-releases/optqc-to-make-its-ces-debut-with-optical-quantum-computing-technology-302971728.html",
-   "summary": "Japan-based quantum computing startup to showcase its optical quantum computing technology and share its roadmap toward scalable, fault-tolerant quantum computing at CES Foundry TOKYO, Dec. 18, 2026 /PRNewswire/ -- OptQC Corp. (OptQC), a Japan-based deep-tech startup developing optical...",
-   "source": "PR Newswire All",
-   "category": "press",
-   "domain": "prnewswire.com",
-   "published": "2026-12-18T18:30:00+00:00",
-   "tickers": [
-    "QUBT"
-   ],
-   "type": "press",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
   "DIA": "SPDR Dow Jones Industrial Average ETF",
+  "WAB": "Westinghouse Air Brake Technologies",
   "BTC": "Grayscale Bitcoin Mini Trust (BTC)",
   "HII": "Huntington Ingalls Industries",
   "BJ": "BJ's Wholesale Club Holdings",
@@ -8910,7 +8911,6 @@
   "HOOD": "Robinhood Markets",
   "MU": "Micron Technology",
   "POWL": "Powell Industries",
-  "QUBT": "Quantum Computing",
   "CLF": "Cleveland-Cliffs",
   "COST": "Costco Wholesale",
   "JPM": "JPMorgan Chase &",
@@ -8923,6 +8923,7 @@
   "DIS": "The Walt Disney",
   "LNG": "Cheniere Energy",
   "PL": "Planet Labs PBC",
+  "VIAV": "Viavi Solutions",
   "WGS": "GeneDx Holdings",
   "B": "Barrick Mining",
   "DOX": "Amdocs Limited",
@@ -8983,7 +8984,6 @@
   "NFLX": "Netflix",
   "SPY": "SPY ETF",
   "CPRT": "Copart",
-  "CTAS": "Cintas",
   "GTLB": "GitLab",
   "KMX": "CarMax",
   "LEN": "Lennar",
