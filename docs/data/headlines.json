@@ -1,8 +1,24 @@
 {
- "generated": "2026-12-20T03:51:55.243554+00:00",
+ "generated": "2026-12-20T03:56:26.184886+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "81a50d6f9471",
+   "title": "Maplebear chief accounting officer sells $169,826 in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/maplebear-chief-accounting-officer-sells-169826-in-stock-93CH-5096789",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-20T03:46:02+00:00",
+   "tickers": [
+    "CART"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "038a54af0b0a",
    "title": "DexCom officer Michael Jon Brown sells $132,294 in stock",
@@ -522,20 +538,6 @@
    "tag_v": 2
   },
   {
-   "id": "96c106e733e4",
-   "title": "Boise State QB Madsen leaves in 2nd quarter of CFP game against Texas after hard hit to the head - AP News",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN2Y3X0NoOUF3Mk8zekhEY3NaNGVzT2ltTnViOEdIdnMyYTR4Qjg3XzFnUndvVTZ4RExyY19FNjFRTk14RHF0YzlvZi1qUVAwTkZ5VEJ4YldrQm9pRXJVcDV4WTF3S2NvMXVkYllyQUVuVUVGSjJtQmdieGEwSU4ySkJjMHBpX3VhMm8tUDdtWllIdnRJaC1Val82dmkwUnVVd3lTZ2x3?oc=5",
-   "summary": "Boise State QB Madsen leaves in 2nd quarter of CFP game against Texas after hard hit to the head&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-19T23:14:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "95f1c87d0aee",
    "title": "Le coréalisateur d'Avengers : Doomsday, Joe Russo, se rend à Bahreïn pour célébrer la sortie du film, qui comporte des scènes tournées dans le royaume",
    "link": "https://www.prnewswire.com/news-releases/le-corealisateur-davengers--doomsday-joe-russo-se-rend-a-bahrein-pour-celebrer-la-sortie-du-film-qui-comporte-des-scenes-tournees-dans-le-royaume-302972263.html",
@@ -595,6 +597,20 @@
     "AVGO"
    ],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "96c106e733e4",
+   "title": "Boise State QB Madsen leaves in 2nd quarter of CFP game against Texas after hard hit to the head - AP News",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQN2Y3X0NoOUF3Mk8zekhEY3NaNGVzT2ltTnViOEdIdnMyYTR4Qjg3XzFnUndvVTZ4RExyY19FNjFRTk14RHF0YzlvZi1qUVAwTkZ5VEJ4YldrQm9pRXJVcDV4WTF3S2NvMXVkYllyQUVuVUVGSjJtQmdieGEwSU4ySkJjMHBpX3VhMm8tUDdtWllIdnRJaC1Val82dmkwUnVVd3lTZ2x3?oc=5",
+   "summary": "Boise State QB Madsen leaves in 2nd quarter of CFP game against Texas after hard hit to the head&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-19T23:02:36+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8811,20 +8827,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "cce475a3692c",
-   "title": "AI-fueled cyberattacks are overwhelming the experts who stop them",
-   "link": "https://www.cbsnews.com/news/ai-cyberattacks-cybersecurity-experts-overwhelmed/",
-   "summary": "Cybersecurity pros are overwhelmed by the rising volume of cyberattacks as AI enables hackers to work at machine speed.",
-   "source": "CBS MoneyWatch",
-   "category": "macro",
-   "domain": "cbsnews.com",
-   "published": "2026-12-18T20:27:21+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8923,6 +8925,7 @@
   "ACN": "Accenture",
   "BC": "Brunswick",
   "BLK": "BlackRock",
+  "CART": "Maplebear",
   "CRWV": "CoreWeave",
   "TEM": "Tempus AI",
   "AVGO": "Broadcom",
