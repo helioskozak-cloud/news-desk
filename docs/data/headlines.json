@@ -1,19 +1,35 @@
 {
- "generated": "2026-12-20T23:16:26.720861+00:00",
+ "generated": "2026-12-20T23:21:31.186163+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
   {
    "id": "b191e784ace1",
-   "title": "Stock futures are little changed after Wall Street posts winning week: Live updates",
+   "title": "Stock futures tick higher after Wall Street posts winning week: Live updates",
    "link": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
    "summary": "The moves come ahead of a holiday-shortened trading week after the three major averages posted weekly gains.",
    "source": "CNBC Top",
    "category": "markets",
    "domain": "cnbc.com",
-   "published": "2026-12-20T23:06:24+00:00",
+   "published": "2026-12-20T23:19:37+00:00",
    "tickers": [],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "321fbe93d6a2",
+   "title": "Netflix ‘paywalled’ World Cup is no different than sports airing on cable",
+   "link": "https://www.thestreet.com/retail/netflix-paywalled-world-cup-is-no-different-than-sports-airing-on-cable",
+   "summary": "People are angry that the 2030 and 2034 World Cups won't air on traditional television.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-20T23:17:00+00:00",
+   "tickers": [
+    "NFLX"
+   ],
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -26,6 +42,65 @@
    "category": "stocks",
    "domain": "thestreet.com",
    "published": "2026-12-20T23:03:00+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "4886a52e9724",
+   "title": "Grace Meng reports Alphabet buys and L3Harris stock sale",
+   "link": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-buys-and-l3harris-stock-sale-93CH-5097306",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-20T23:01:41+00:00",
+   "tickers": [
+    "GOOG",
+    "LHX"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "753ac5217e08",
+   "title": "Atlanta Braves Holdings CEO sells $331,486 in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/atlanta-braves-holdings-ceo-sells-331486-in-stock-93CH-5097305",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-20T23:01:21+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "f313018fd5a1",
+   "title": "Atlanta Braves Holdings officer sells $47,602 in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/atlanta-braves-holdings-officer-sells-47602-in-stock-93CH-5097304",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-20T23:01:11+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "b125d4faa89b",
+   "title": "Nike faces uphill battle in China to regain appeal in shifting sportswear market",
+   "link": "https://www.investing.com/news/stock-market-news/nike-faces-uphill-battle-in-china-to-regain-appeal-in-shifting-sportswear-market-5097303",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-20T23:00:22+00:00",
    "tickers": [],
    "type": "stocks",
    "sentiment": "neutral",
@@ -477,6 +552,20 @@
    "tag_v": 2
   },
   {
+   "id": "079dfd2eb7a9",
+   "title": "Senate declines to vote on Trump nominee who stirred controversy over pregnancy rights - AP News",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaHJBemRoeUkySFItelRNUGo5cHJlTGJkNHVtcEdVUUs2S1czUXF0Q255MG12LWZ2cmlnSHpwbWp4VUlNMjJFejZ1Rk4tR2lEdU5jcUxNN2ZYb3N0WEF3TmlPT1dMcFRndV9GeGgwUW5IRVI4R0ltTDVWWXAtaDhHd3J5MUgzYS1ieUdIM0JGTk9lclJVb0NLMGVBa3JXZENP?oc=5",
+   "summary": "Senate declines to vote on Trump nominee who stirred controversy over pregnancy rights&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-20T20:05:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "b104ced389cf",
    "title": "Congress rushes to tighten AI export controls in aftermath of Nvidia investigations - AP News",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNW5VN3ZqeTdXMGRSVzBwMV94VG55ZVVpWEZJZ3MxajZ1c2NmcjlVOVFzWktCb241Vm5UbXJZREk1aXhidWEwM29GRFAydUlZSVZvQzk3aUhMeklldjNabkZWRWZod1lhTlE2aHdWbF9oQzRxdTBZQVdLQktwdjUzR2dDUWItSlhhQ3FLM3RzUEZGRjVua1NWbnRVc3BYX1o0Y2loS1otVHc?oc=5",
@@ -646,20 +735,6 @@
    "category": "macro",
    "domain": "news.google.com",
    "published": "2026-12-20T18:55:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "079dfd2eb7a9",
-   "title": "Senate declines to vote on Trump nominee who stirred controversy over pregnancy rights - AP News",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaHJBemRoeUkySFItelRNUGo5cHJlTGJkNHVtcEdVUUs2S1czUXF0Q255MG12LWZ2cmlnSHpwbWp4VUlNMjJFejZ1Rk4tR2lEdU5jcUxNN2ZYb3N0WEF3TmlPT1dMcFRndV9GeGgwUW5IRVI4R0ltTDVWWXAtaDhHd3J5MUgzYS1ieUdIM0JGTk9lclJVb0NLMGVBa3JXZENP?oc=5",
-   "summary": "Senate declines to vote on Trump nominee who stirred controversy over pregnancy rights&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-20T18:52:00+00:00",
    "tickers": [],
    "type": "macro",
    "sentiment": "neutral",
@@ -893,6 +968,20 @@
    "category": "macro",
    "domain": "news.google.com",
    "published": "2026-12-20T17:57:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "3dad9b7da157",
+   "title": "Pakistan and India in diplomatic spat over border killing - AP News",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSTV5QWtXeGF5cXhIQVBfZGMxX243MTJRNGpoS1liU1o2Y0YxWFlCcVlvTlg4Y0g0N1hpUXpsYlI3di1Mek9QR1dPUFZHWWFPeXlNOTF1NXBUYnRQSlJhU2dTV0ltekkxTXdhd2FpbDZzTGFrU2ZkbmpKRmswU0RwTnN5a1VNZk9mM2RsbXotNElzN2dwUmpRcXBBcnQybVdrZE0tcGZMUENCQzZSVG5jUUV2Y1I?oc=5",
+   "summary": "Pakistan and India in diplomatic spat over border killing&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-20T17:55:42+00:00",
    "tickers": [],
    "type": "macro",
    "sentiment": "neutral",
@@ -2547,20 +2636,6 @@
    "tag_v": 2
   },
   {
-   "id": "3dad9b7da157",
-   "title": "Pakistan and India in diplomatic spat over border killing - AP News",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSTV5QWtXeGF5cXhIQVBfZGMxX243MTJRNGpoS1liU1o2Y0YxWFlCcVlvTlg4Y0g0N1hpUXpsYlI3di1Mek9QR1dPUFZHWWFPeXlNOTF1NXBUYnRQSlJhU2dTV0ltekkxTXdhd2FpbDZzTGFrU2ZkbmpKRmswU0RwTnN5a1VNZk9mM2RsbXotNElzN2dwUmpRcXBBcnQybVdrZE0tcGZMUENCQzZSVG5jUUV2Y1I?oc=5",
-   "summary": "Pakistan and India in diplomatic spat over border killing&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-20T10:44:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "d0b92c924e64",
    "title": "QuickLogic director Gary H. Tauss sells $14,120 in company stock",
    "link": "https://www.investing.com/news/insider-trading-news/quicklogic-director-gary-h-tauss-sells-14120-in-company-stock-93CH-5096967",
@@ -2586,6 +2661,20 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "74b756072b07",
+   "title": "What to know about the ‘Dune: Part Three’ cancellations and China’s political ‘red lines’ - AP News",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRzZhZ09JMHlFSUNOVTYwNExZR3BucmNMYmZNUEtiM3NoREhPOHpGNXA3TFgxSURkdm9pYzhsNGNKbHBOM08tQlZ6c3pzSmRmYk5qTEMzWjF0ZDdFbUtJNGIwNXNsLTJBd2U2YmttdDM3SV81THp3UlhZZGwtNGdaeVM1bURzZkVmaUttRjctbFZjQQ?oc=5",
+   "summary": "What to know about the ‘Dune: Part Three’ cancellations and China’s political ‘red lines’&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-20T10:20:32+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -2691,20 +2780,6 @@
    "published": "2026-12-20T09:45:42+00:00",
    "tickers": [],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "74b756072b07",
-   "title": "What to know about the ‘Dune: Part Three’ cancellations and China’s political ‘red lines’ - AP News",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRzZhZ09JMHlFSUNOVTYwNExZR3BucmNMYmZNUEtiM3NoREhPOHpGNXA3TFgxSURkdm9pYzhsNGNKbHBOM08tQlZ6c3pzSmRmYk5qTEMzWjF0ZDdFbUtJNGIwNXNsLTJBd2U2YmttdDM3SV81THp3UlhZZGwtNGdaeVM1bURzZkVmaUttRjctbFZjQQ?oc=5",
-   "summary": "What to know about the ‘Dune: Part Three’ cancellations and China’s political ‘red lines’&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-20T09:43:00+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8763,82 +8838,6 @@
    "type": "ma",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "0ee97f1493a2",
-   "title": "NextSource Materials NextSource Materials Announces Results of 2026 Annual General and Special Meeting of Shareholders | NSRCF Stock News",
-   "link": "https://www.stocktitan.net/news/NSRCF/next-source-materials-next-source-materials-announces-results-of-ln4yhjxqgffy.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-18T23:50:00+00:00",
-   "tickers": [],
-   "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "02e995d57eb1",
-   "title": "Cogent Biosciences legal chief sells $445,055 in company stock",
-   "link": "https://www.investing.com/news/insider-trading-news/cogent-biosciences-legal-chief-sells-445055-in-company-stock-93CH-5095934",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-18T23:49:20+00:00",
-   "tickers": [
-    "COGT"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "5ce81dce7faa",
-   "title": "Silence Therapeutics announces termination of collaboration agreement with AstraZeneca",
-   "link": "https://www.investing.com/news/sec-filings/silence-therapeutics-announces-termination-of-collaboration-agreement-with-astrazeneca-93CH-5095930",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-18T23:47:28+00:00",
-   "tickers": [
-    "AZN"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "8d9ffbbb08a2",
-   "title": "Reddit chief operating officer sells $5.79 million in company stock",
-   "link": "https://www.investing.com/news/insider-trading-news/reddit-chief-operating-officer-sells-579-million-in-company-stock-93CH-5095929",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-18T23:46:04+00:00",
-   "tickers": [
-    "RDDT"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "535ccf821776",
-   "title": "Ontario Teachers’ Pension Plan sells $1.15M in Traeger stock",
-   "link": "https://www.investing.com/news/insider-trading-news/ontario-teachers-pension-plan-sells-115m-in-traeger-stock-93CH-5095928",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-18T23:45:56+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8922,7 +8921,6 @@
   "YUM": "Yum! Brands",
   "AAPL": "Apple Watch",
   "AMZN": "Whole Foods",
-  "AZN": "AstraZeneca",
   "BA": "The Boeing",
   "BX": "Blackstone",
   "CVS": "CVS Health",
@@ -8949,10 +8947,10 @@
   "PEP": "PepsiCo",
   "TRMB": "Trimble",
   "WMT": "Walmart",
+  "NFLX": "Netflix",
   "DXCM": "DexCom",
   "GTLB": "GitLab",
   "ORCL": "Oracle",
-  "RDDT": "Reddit",
   "SRE": "Sempra",
   "VST": "Vistra",
   "CIEN": "Ciena",
