@@ -1,8 +1,25 @@
 {
- "generated": "2026-12-20T16:31:26.873722+00:00",
+ "generated": "2026-12-20T16:36:34.103953+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "ea16e2ff6df3",
+   "title": "Major bread maker recalls 36 products sold at Walmart, Costco, Aldi, Target",
+   "link": "https://www.thestreet.com/retail/major-bread-maker-recalls-36-products-sold-at-walmart-costco-aldi-target",
+   "summary": "The recall affects eight bread brands, including Dave’s Killer Bread.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-20T16:33:00+00:00",
+   "tickers": [
+    "WMT",
+    "COST"
+   ],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
   {
    "id": "0a792e45fc46",
    "title": "Berkshire Hathaway makes another move on airline stock down 15%",
@@ -720,6 +737,22 @@
    "tickers": [],
    "type": "macro",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "286e764828cc",
+   "title": "A water crisis in the Amazon tests Brazil’s reliance on hydropower as data centers expand - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVW5HdVhmTWJ6MmRwSGtWeWdNNjZHMDJUenQwazJUbWlVVUE4S2RDTjZpVlc0alk0R3ZkdGxnU1c1YWRyUk4weVVsbUxYWlFyM0lieE8zMWdfdFdfOWZlRUpwTlUzQVNpMWNiYk4ySkNEeHlXX192WnhZdUtPb3A0ZUNZUWpTYWZ0aF9wVnEyclVCMlBpT2JaUnVFZU5FaDFUc25sZ1hjbWlWMXNxUEdNX1N5aXNtRjZnb3p2d2pheTQ4VkFnd0VxeU1n?oc=5",
+   "summary": "A water crisis in the Amazon tests Brazil’s reliance on hydropower as data centers expand&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-20T14:00:00+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "type": "macro",
+   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -8794,38 +8827,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "8f66882af966",
-   "title": "A. O. Smith Applauds Congressional Passage of Healthy H2O Act",
-   "link": "https://www.prnewswire.com/news-releases/a-o-smith-applauds-congressional-passage-of-healthy-h2o-act-302972073.html",
-   "summary": "Bipartisan legislation will expand access to affordable drinking water testing and treatment for rural and underserved communities MILWAUKEE, Dec. 18, 2026 /PRNewswire/ -- Global water technology company A. O. Smith Corporation (NYSE: AOS) (the \"Company\") applauds Congress for passing the...",
-   "source": "PR Newswire All",
-   "category": "press",
-   "domain": "prnewswire.com",
-   "published": "2026-12-18T22:20:00+00:00",
-   "tickers": [
-    "AOS"
-   ],
-   "type": "press",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "96c12f4e7c9e",
-   "title": "Copart Announces $500 Million Upsize of Revolving Credit Facility and New $1.75 Billion Term Loan A | CPRT Stock News",
-   "link": "https://www.stocktitan.net/news/CPRT/copart-announces-500-million-upsize-of-revolving-credit-facility-and-dz1aheoeytt1.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-18T22:20:00+00:00",
-   "tickers": [
-    "CPRT"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8903,7 +8904,6 @@
   "WRBY": "Warby Parker",
   "GOOGL": "Google Cloud",
   "TSLA": "Supercharger",
-  "AOS": "A. O. Smith",
   "DLTR": "Dollar Tree",
   "PSX": "Phillips 66",
   "XOM": "Exxon Mobil",
