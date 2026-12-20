@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T18:11:45.975534+00:00",
+ "generated": "2026-12-20T18:16:54.181067+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -14,6 +14,22 @@
    "published": "2026-12-20T18:07:00+00:00",
    "tickers": [],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "2e50304cbb1c",
+   "title": "Deere chief people officer sells $68,036 in company stock",
+   "link": "https://www.investing.com/news/insider-trading-news/deere-chief-people-officer-sells-68036-in-company-stock-93CH-5097190",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-20T18:01:05+00:00",
+   "tickers": [
+    "DE"
+   ],
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8807,22 +8823,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "491c54cc38b0",
-   "title": "Morgan Stanley just picked a side in software's budget war",
-   "link": "https://www.thestreet.com/investing/crowdstrike-salesforce-servicenow-software-budget-war-morgan-stanley",
-   "summary": "Security bills are eating into money companies would otherwise spend on apps. One cyber name wins, and two big software stocks feel it.",
-   "source": "TheStreet",
-   "category": "stocks",
-   "domain": "thestreet.com",
-   "published": "2026-12-18T22:37:00+00:00",
-   "tickers": [
-    "MS"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8883,7 +8883,6 @@
   "GLXY": "Galaxy Digital",
   "GM": "General Motors",
   "META": "Meta Platforms",
-  "MS": "Morgan Stanley",
   "TMC": "TMC the metals",
   "CLH": "Clean Harbors",
   "EG": "Everest Group",
@@ -8916,6 +8915,7 @@
   "GEV": "GE Vernova",
   "RZLV": "Rezolve AI",
   "MSFT": "Office 365",
+  "DE": "John Deere",
   "ACN": "Accenture",
   "BLK": "BlackRock",
   "C": "Citigroup",
