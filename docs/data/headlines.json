@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-20T12:16:48.803536+00:00",
+ "generated": "2026-12-20T12:21:41.347053+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "c50658dc6e9e",
+   "title": "Michael Burry bets on Nvidia days after Cathie Wood sells $48M",
+   "link": "https://www.thestreet.com/investing/michael-burry-bets-on-nvidia-days-after-cathie-wood-sells-48m",
+   "summary": "Two famous investors studied the same selloff and placed opposite trades within 48 hours. Then the market had its say.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-20T12:17:00+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "8c082b85c3e8",
    "title": "Amazon’s pair of cordless table lamps with 3 color modes is $23 for Super Sunday",
@@ -16,6 +30,34 @@
     "AMZN"
    ],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "445e6ca38711",
+   "title": "OpenAI faces harsher demands from lenders, FT reports",
+   "link": "https://www.investing.com/news/stock-market-news/openai-faces-harsher-demands-from-lenders-ft-reports-5097012",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-20T12:06:23+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "807e681403b2",
+   "title": "Alexandria Real Estate co-coo sells $509,727 in common stock",
+   "link": "https://www.investing.com/news/insider-trading-news/alexandria-real-estate-cocoo-sells-509727-in-common-stock-93CH-5097010",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-20T12:01:01+00:00",
+   "tickers": [],
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8774,52 +8816,6 @@
    "type": "fda",
    "sentiment": "positive",
    "tag_v": 2
-  },
-  {
-   "id": "af83fce57b22",
-   "title": "Goldman Sachs warns 2027 oil prices face stubborn $7 gap",
-   "link": "https://www.thestreet.com/latest-news/goldman-sachs-7-dollar-catch-2027-oil-price-targets",
-   "summary": "One hidden shipping cost rattles the crude forecast.",
-   "source": "TheStreet",
-   "category": "stocks",
-   "domain": "thestreet.com",
-   "published": "2026-12-18T21:17:00+00:00",
-   "tickers": [
-    "GS"
-   ],
-   "type": "stocks",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "9caccec9826c",
-   "title": "US stocks rally to the finish of their best 3-day stretch since two Aprils ago - AP News",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVE51d2NHeHg3Q0lKM0pkdGd0eHBnXzZ0SDlxQi1LMk9nLUVrMVZKUll0OURHNTlRRl96dElNck01WHhYRGY2eHMyV0F5LTVhY0pqem9DTUFwRzRLckZhamgzSldrNEU2TTNTQ3ItNXpfRGpOR21mcVFNMk9uRmJIUjRHWjNiYUp5dDkxZUx1ajJfQlBoVUE?oc=5",
-   "summary": "US stocks rally to the finish of their best 3-day stretch since two Aprils ago&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-18T21:17:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "28cd0f37bd26",
-   "title": "Mosaic Announces Quarterly Dividend of $0.22 Per Share",
-   "link": "https://www.prnewswire.com/news-releases/mosaic-announces-quarterly-dividend-of-0-22-per-share-302971867.html",
-   "summary": "TAMPA, Fla., Dec. 18, 2026 /PRNewswire/ -- The Mosaic Company (NYSE: MOS) announced today that its Board of Directors declared a quarterly dividend of $0.22 per share on the Company's common stock. The dividend will be paid on March 18, 2027, to stockholders of record at the close of...",
-   "source": "PR Newswire All",
-   "category": "press",
-   "domain": "prnewswire.com",
-   "published": "2026-12-18T21:15:00+00:00",
-   "tickers": [
-    "MOS"
-   ],
-   "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8830,7 +8826,6 @@
   "ORI": "Old Republic International",
   "AFG": "American Financial Group",
   "CHRW": "C.H. Robinson Worldwide",
-  "GS": "The Goldman Sachs Group",
   "AMD": "Advanced Micro Devices",
   "MAR": "Marriott International",
   "VZ": "Verizon Communications",
@@ -8906,7 +8901,6 @@
   "DKNG": "DraftKings",
   "F": "Ford Motor",
   "FICO": "Fair Isaac",
-  "MOS": "The Mosaic",
   "RZLV": "Rezolve AI",
   "STLA": "Stellantis",
   "MSFT": "Office 365",
