@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-20T21:11:39.257173+00:00",
+ "generated": "2026-12-20T21:16:36.946084+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "9183e64656c7",
+   "title": "SpaceX postpones Starship test flight over launchpad issue",
+   "link": "https://www.investing.com/news/stock-market-news/spacex-postpones-starship-test-flight-over-launchpad-issue-5097251",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-20T21:12:24+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "6ea40d9736a0",
    "title": "SpaceX aborts test flight of Starship, largest rocket ever flown",
@@ -30,6 +44,23 @@
     "WMT"
    ],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "71b8849510e7",
+   "title": "Grace Meng reports Alphabet purchases and L3Harris sale",
+   "link": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-and-l3harris-sale-93CH-5097250",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-20T21:01:48+00:00",
+   "tickers": [
+    "GOOG",
+    "LHX"
+   ],
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8796,36 +8827,6 @@
    "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "6353cc8b8d70",
-   "title": "Cleveland-Cliffs amends and extends $4.3 billion revolving credit facility",
-   "link": "https://www.investing.com/news/sec-filings/clevelandcliffs-amends-and-extends-43-billion-revolving-credit-facility-93CH-5095895",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-18T23:27:18+00:00",
-   "tickers": [
-    "CLF"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "0d3cf625f766",
-   "title": "Telomir Pharmaceuticals receives Nasdaq notice for minimum bid price deficiency",
-   "link": "https://www.investing.com/news/sec-filings/telomir-pharmaceuticals-receives-nasdaq-notice-for-minimum-bid-price-deficiency-93CH-5095894",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-18T23:23:50+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8865,7 +8866,6 @@
   "MU": "Micron Technology",
   "PCTY": "Paylocity Holding",
   "POWL": "Powell Industries",
-  "CLF": "Cleveland-Cliffs",
   "COST": "Costco Wholesale",
   "JPM": "JPMorgan Chase &",
   "NVO": "Novo Nordisk A/S",
