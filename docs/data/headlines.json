@@ -1,8 +1,24 @@
 {
- "generated": "2026-12-20T20:46:53.094870+00:00",
+ "generated": "2026-12-20T20:56:52.635044+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "0f682fd630f1",
+   "title": "U.S. retirement savings has a diversification problem: Apollo’s Slok",
+   "link": "https://www.investing.com/news/economy-news/us-retirement-savings-has-a-diversification-problem-apollos-slok-5097244",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-20T20:48:15+00:00",
+   "tickers": [
+    "APO"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "6ea40d9736a0",
    "title": "SpaceX prepares to launch new test flight of Starship, largest rocket ever flown",
@@ -11,7 +27,7 @@
    "source": "CNBC Top",
    "category": "markets",
    "domain": "cnbc.com",
-   "published": "2026-12-20T20:24:42+00:00",
+   "published": "2026-12-20T20:45:23+00:00",
    "tickers": [],
    "type": "markets",
    "sentiment": "neutral",
@@ -8810,22 +8826,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "4c70cf9581e8",
-   "title": "CarMax explodes as turnaround delivers major surprise",
-   "link": "https://www.thestreet.com/investing/stocks/kmx-carmax-shares-jump-as-competitive-pricing-drives-earnings-and-revenue-beat",
-   "summary": "Stronger vehicle sales and competitive pricing are giving CarMax fresh momentum.",
-   "source": "TheStreet",
-   "category": "stocks",
-   "domain": "thestreet.com",
-   "published": "2026-12-18T23:17:00+00:00",
-   "tickers": [
-    "KMX"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8837,6 +8837,7 @@
   "BJ": "BJ's Wholesale Club Holdings",
   "BAH": "Booz Allen Hamilton Holding",
   "ORI": "Old Republic International",
+  "APO": "Apollo Global Management",
   "CHRW": "C.H. Robinson Worldwide",
   "AMD": "Advanced Micro Devices",
   "VZ": "Verizon Communications",
@@ -8937,7 +8938,6 @@
   "WMT": "Walmart",
   "DXCM": "DexCom",
   "GTLB": "GitLab",
-  "KMX": "CarMax",
   "ORCL": "Oracle",
   "RDDT": "Reddit",
   "SRE": "Sempra",
