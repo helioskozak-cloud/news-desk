@@ -1,8 +1,57 @@
 {
- "generated": "2026-12-20T03:11:57.605623+00:00",
+ "generated": "2026-12-20T03:16:31.805002+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "b24bec708972",
+   "title": "Grace Meng reports Alphabet purchases, L3Harris stock sale",
+   "link": "https://www.investing.com/news/company-news/grace-meng-reports-alphabet-purchases-l3harris-stock-sale-93CH-5096752",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-20T03:01:43+00:00",
+   "tickers": [
+    "GOOG",
+    "LHX"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "1c776a670a0e",
+   "title": "Blackstone Mortgage Trust CFO sells $8,858 in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/blackstone-mortgage-trust-cfo-sells-8858-in-stock-93CH-5096750",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-20T03:00:58+00:00",
+   "tickers": [
+    "BX"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "8cdeeab7db02",
+   "title": "Blackstone Mortgage Trust president sells $11,558 in stock",
+   "link": "https://www.investing.com/news/insider-trading-news/blackstone-mortgage-trust-president-sells-11558-in-stock-93CH-5096749",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-20T03:00:57+00:00",
+   "tickers": [
+    "BX"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "9082388db50a",
    "title": "ServiceTitan CFO David Sherry sells $81,368 in company stock",
@@ -8772,48 +8821,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "1d57b2718c76",
-   "title": "Loonie rises on better-than-expected retail sales, but set for a weekly loss",
-   "link": "https://www.investing.com/news/forex-news/loonie-rises-on-betterthanexpected-retail-sales-but-set-for-a-weekly-loss-5095545",
-   "summary": "",
-   "source": "Investing Forex",
-   "category": "fx",
-   "domain": "investing.com",
-   "published": "2026-12-18T20:18:14+00:00",
-   "tickers": [],
-   "type": "fx",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "4f2237e1707e",
-   "title": "House Ethics Committee refers GOP Rep. Cory Mills for criminal probe over $450,000 in cash deposits - AP News",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc3ZGR1dDUHBVUkJERUdKWkdxOVRXVUhFdkhTV05PZE1jeHlyUVFsV2RMQmx5SUJOalNqTTlQbFBzTXE3THJDY3FIUGJIeUZ3MDhlUlZ0RUhhRWNvWVhmRWxmcFM1ODRTcVRoa2VRUHo0cm9zZTc4clpWeVpndUV6cklZZU91aHA3VWItSTdoSWRLOUUyYlpKeEpOYUpjUzEtMVZkeHowaUJVUldfZDNYZFM1X3M?oc=5",
-   "summary": "House Ethics Committee refers GOP Rep. Cory Mills for criminal probe over $450,000 in cash deposits&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-18T20:18:00+00:00",
-   "tickers": [],
-   "type": "legal",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "cafc4010d96b",
-   "title": "Air traffic controller alleges FAA's AI rollout endangers flyers",
-   "link": "https://www.cbsnews.com/news/faa-whistleblower-ai-air-traffic-system-safety/",
-   "summary": "The system, rolled out nationwide in November, is meant to reduce flight delays. The FAA says it thoroughly investigates all safety reports.",
-   "source": "CBS MoneyWatch",
-   "category": "macro",
-   "domain": "cbsnews.com",
-   "published": "2026-12-18T20:17:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8900,6 +8907,7 @@
   "AMZN": "Whole Foods",
   "AZN": "AstraZeneca",
   "BA": "The Boeing",
+  "BX": "Blackstone",
   "DKNG": "DraftKings",
   "F": "Ford Motor",
   "FICO": "Fair Isaac",
