@@ -1,8 +1,55 @@
 {
- "generated": "2026-12-21T17:41:27.934683+00:00",
+ "generated": "2026-12-21T17:46:58.695804+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "b191e784ace1",
+   "title": "Stocks rise to start holiday week as tech shares continue comeback: Live updates",
+   "link": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
+   "summary": "The moves kicked off a holiday-shortened trading week after all the major averages rallied in the final three days of last week.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-21T17:44:48+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "2b9365bf1310",
+   "title": "What's Going On With Marvell Technology Stock Monday?",
+   "link": "https://www.benzinga.com/markets/tech/26/12/64351108/whats-going-on-with-marvell-technology-stock-monday-7",
+   "summary": "Marvell Technology Inc. (NASDAQ:MRVL) stock fell about 2% on Monday as broader technology weakness and growing scrutiny of artificial intelligence infrastructure spending pressured semiconductor shares. Marvell underperformed both its sector and the broader market. The Nasdaq slipped 0.41%, while the S&amp;P 500 gained 0.29%. The technology sector declined 0.36%. Export Restrictions and Financing Risks Weigh on Chipmakers Developments surrounding NVIDIA Corp. (NASDAQ:NVDA) continue to shape inve",
+   "source": "Benzinga",
+   "category": "stocks",
+   "domain": "benzinga.com",
+   "published": "2026-12-21T17:43:13+00:00",
+   "tickers": [
+    "MRVL",
+    "NVDA"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "059357d52c6a",
+   "title": "Why Is MasTec Stock Gaining Monday?",
+   "link": "https://www.benzinga.com/markets/buybacks/26/12/64350971/why-is-mastec-stock-gaining-monday",
+   "summary": "MasTec, Inc. (NYSE:MTZ) stock rose on Monday after the company announced completion of its existing common stock repurchase program and authorization of a new $250 million share repurchase plan.The North American infrastructure engineering and construction company is focused primarily on engineering, building, installation and maintenance of communications, energy and utility infrastructure. &bull; MasTec stock is gaining positive traction. What&rsquo;s driving MTZ shares up?Announces $250 Milli",
+   "source": "Benzinga",
+   "category": "stocks",
+   "domain": "benzinga.com",
+   "published": "2026-12-21T17:41:13+00:00",
+   "tickers": [
+    "MTZ"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "e4eb6a56d210",
    "title": "High Court of South Africa Dismisses Application to Set Aside Barbrook Business Rescue Plan, Removing the Legal Obstacle to the Acquisition of Barbrook | MTOPF Stock News",
@@ -135,20 +182,6 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "b191e784ace1",
-   "title": "S&P 500 rises slightly, Nasdaq turns negative as year-end comeback loses some steam: Live updates",
-   "link": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
-   "summary": "The moves kicked off a holiday-shortened trading week after all the major averages rallied in the final three days of last week.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-21T17:23:53+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -8864,38 +8897,6 @@
    "type": "fda",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "c52996f92224",
-   "title": "Blackstone Digital Infrastructure Trust Completes $5 Billion Acquisition of Stabilized Data Center Portfolio | BX Stock News",
-   "link": "https://www.stocktitan.net/news/BX/blackstone-digital-infrastructure-trust-completes-5-billion-hn72u6hs59aw.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-21T12:00:00+00:00",
-   "tickers": [
-    "BX"
-   ],
-   "type": "ma",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "9dcd293c13ba",
-   "title": "SS&C GlobeOp Forward Redemption Indicator | SSNC Stock News",
-   "link": "https://www.stocktitan.net/news/SSNC/ss-c-globe-op-forward-redemption-355i6b3lzqgj.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-21T12:00:00+00:00",
-   "tickers": [
-    "SSNC"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8912,7 +8913,6 @@
   "AMC": "AMC Entertainment Holdings",
   "GEHC": "GE HealthCare Technologies",
   "PRAX": "Praxis Precision Medicines",
-  "SSNC": "SS&C Technologies Holdings",
   "ADP": "Automatic Data Processing",
   "ASM": "Avino Silver & Gold Mines",
   "ICE": "Intercontinental Exchange",
@@ -9034,6 +9034,7 @@
   "ABBV": "AbbVie",
   "BRKR": "Bruker",
   "CTAS": "Cintas",
+  "MTZ": "MasTec",
   "NTRA": "Natera",
   "ORCL": "Oracle",
   "VST": "Vistra",
