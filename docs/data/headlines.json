@@ -1,8 +1,41 @@
 {
- "generated": "2026-12-21T14:56:42.596787+00:00",
+ "generated": "2026-12-21T14:58:46.921965+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "99ee36f539b4",
+   "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+   "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+   "summary": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-21T14:57:03+00:00",
+   "tickers": [
+    "AMZN"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "2a41df0087e7",
+   "title": "Bearish Pressure Hits Viking Therapeutics AbbVie Licenses Competing Obesity Drug",
+   "link": "https://www.benzinga.com/trading-ideas/movers/26/12/64338725/bearish-pressure-hits-viking-therapeutics-abbvie-licenses-competing-obesity-drug",
+   "summary": "Viking Therapeutics Inc. (NASDAQ:VKTX) stock is trading lower on Monday. The downward trend came as a reaction after AbbVie Inc. (NYSE:ABBV) inked a licensing agreement for an obesity drug.AbbVie Expands Its Obesity PipelineOn Monday, AbbVie entered into an exclusive licensing agreement with Guangdong Raynovent Biotech Co., Ltd. for its investigational peptide GLP-1/GIP dual receptor agonists, including RAY1225.Viking Therapeutics investors are debating whether AbbVie&rsquo;s licensing of Raynov",
+   "source": "Benzinga",
+   "category": "stocks",
+   "domain": "benzinga.com",
+   "published": "2026-12-21T14:56:42+00:00",
+   "tickers": [
+    "VKTX",
+    "ABBV"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "72f4f891b89b",
    "title": "Stocks making the biggest moves Monday: CoreWeave, Anthropic, Nike, Oracle & more",
@@ -47,22 +80,6 @@
     "CPT"
    ],
    "type": "press",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "99ee36f539b4",
-   "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-   "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-   "summary": "It marks a major reversal for Amazon, which has blocked all external AI agents from accessing its site.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-21T14:52:48+00:00",
-   "tickers": [
-    "AMZN"
-   ],
-   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8860,20 +8877,6 @@
    "type": "stocks",
    "sentiment": "positive",
    "tag_v": 2
-  },
-  {
-   "id": "c1670759caba",
-   "title": "Why is KWS SAAT stock plunging today?",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-kws-saat-stock-plunging-today-93CH-5097716",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-21T10:11:26+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8908,6 +8911,7 @@
   "SPHR": "Sphere Entertainment",
   "SRPT": "Sarepta Therapeutics",
   "IP": "International Paper",
+  "VKTX": "Viking Therapeutics",
   "ARRY": "Array Technologies",
   "CACI": "CACI International",
   "CNP": "CenterPoint Energy",
