@@ -1,20 +1,67 @@
 {
- "generated": "2026-12-21T15:11:34.923489+00:00",
+ "generated": "2026-12-21T15:16:46.522187+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
   {
    "id": "b191e784ace1",
-   "title": "Stocks jump to start holiday week as tech shares continue comeback: Live updates",
+   "title": "Stocks rise to start holiday week as tech shares continue comeback: Live updates",
    "link": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
    "summary": "The advance comes ahead of a holiday-shortened trading week after the three major averages posted weekly gains.",
    "source": "CNBC Top",
    "category": "markets",
    "domain": "cnbc.com",
-   "published": "2026-12-21T15:09:42+00:00",
+   "published": "2026-12-21T15:15:14+00:00",
    "tickers": [],
    "type": "markets",
    "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "3d2859efcb48",
+   "title": "/C O R R E C T I O N - Ingext Corp/",
+   "link": "https://www.prnewswire.com/news-releases/ingext-launches-the-ai-soc-that-responds-with-cloud-detection-and-response-for-microsoft-365-302970671.html",
+   "summary": "Ingext Corp. has updated its December 17, 2026 release, 'Ingext Launches the AI SOC That Responds, With Cloud Detection and Response for Microsoft 365,' to remove the section headed 'Cloud detection and response: Microsoft 365 accounts aren't an endpoint.' The rest of the release is...",
+   "source": "PR Newswire All",
+   "category": "press",
+   "domain": "prnewswire.com",
+   "published": "2026-12-21T15:14:00+00:00",
+   "tickers": [
+    "MSFT",
+    "SOC"
+   ],
+   "type": "press",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "4714b99ca3c8",
+   "title": "Capital One to Acquire Cars.com in $993 Million All-Cash Deal",
+   "link": "https://www.benzinga.com/m-a/26/12/64340393/capital-one-to-acquire-cars-com-in-993-million-all-cash-deal",
+   "summary": "Cars.com Inc. (NYSE:CARS) stock surged more than 32% in Monday&#8217;s premarket trading after Capital One Financial Corporation (NYSE:COF) announced plans to acquire the online automotive marketplace in an all-cash deal valued at approximately $993 million. Under the definitive agreement, Capital One will acquire Cars.com for $17 per share. The acquisition aims to combine Capital One&#8217;s digital auto financing capabilities with Cars.com&#8217;s extensive consumer marketplace and dealership ",
+   "source": "Benzinga",
+   "category": "stocks",
+   "domain": "benzinga.com",
+   "published": "2026-12-21T15:11:32+00:00",
+   "tickers": [
+    "COF"
+   ],
+   "type": "ma",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "5898980cc564",
+   "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
+   "link": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
+   "summary": "A trader who made $300 million timing the stock-market low in March is now sizing up another monster trade for a potential billion-dollar payoff.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-21T15:09:00+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -8829,50 +8876,6 @@
    "type": "ma",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "eec1966ba86c",
-   "title": "Magellan Copper and Gold Corp. Announce Initial Rock Sample Results from Blue Queen Copper-Gold Project in Nevada | MAGE Stock News",
-   "link": "https://www.stocktitan.net/news/MAGE/magellan-copper-and-gold-corp-announce-initial-rock-sample-results-kzwwrifkfcf9.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-21T11:00:00+00:00",
-   "tickers": [],
-   "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "ca7a28e8518e",
-   "title": "First Canadian Graphite Inc. Announces Closing of Flow Through Financing | GRAPF Stock News",
-   "link": "https://www.stocktitan.net/news/GRAPF/first-canadian-graphite-inc-announces-closing-of-flow-through-jkhbicpb9193.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-21T11:00:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "c08d9c1e67ee",
-   "title": "Update on the Tucumã Operation | ERO Stock News",
-   "link": "https://www.stocktitan.net/news/ERO/update-on-the-tucuma-yzag2shum5jw.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-21T11:00:00+00:00",
-   "tickers": [
-    "ERO"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8955,6 +8958,7 @@
   "NEE": "NextEra Energy",
   "PLNT": "Planet Fitness",
   "QBTS": "D-Wave Quantum",
+  "SOC": "Sable Offshore",
   "VOYA": "Voya Financial",
   "BTE": "Baytex Energy",
   "TLRY": "Tilray Brands",
@@ -8984,7 +8988,6 @@
   "BA": "The Boeing",
   "BX": "Blackstone",
   "CMS": "CMS Energy",
-  "ERO": "Ero Copper",
   "KR": "The Kroger",
   "MA": "Mastercard",
   "RKLB": "Rocket Lab",
