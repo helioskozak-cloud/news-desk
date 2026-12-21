@@ -1,8 +1,36 @@
 {
- "generated": "2026-12-21T01:41:41.495252+00:00",
+ "generated": "2026-12-21T01:46:49.292282+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "b191e784ace1",
+   "title": "Stock futures tick higher after Wall Street posts winning week: Live updates",
+   "link": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
+   "summary": "The moves come ahead of a holiday-shortened trading week after the three major averages posted weekly gains.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-21T01:41:42+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "5070dcf53654",
+   "title": "Oil prices rise on supply worries stoked by Middle East attacks",
+   "link": "https://www.investing.com/news/commodities-news/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks-5097399",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-21T01:36:36+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
   {
    "id": "2750840b52ac",
    "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
@@ -42,9 +70,25 @@
    "source": "Investing.com",
    "category": "markets",
    "domain": "investing.com",
-   "published": "2026-12-21T01:24:17+00:00",
+   "published": "2026-12-21T01:30:39+00:00",
    "tickers": [],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "3de782f8dfb6",
+   "title": "Brad Jacobs, CKX Lands near $1.5 bln fundraising deal, Bloomberg reports",
+   "link": "https://www.investing.com/news/stock-market-news/brad-jacobs-ckx-lands-near-15-bln-fundraising-deal-bloomberg-reports-5097396",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-21T01:26:46+00:00",
+   "tickers": [
+    "J"
+   ],
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -129,20 +173,6 @@
    "category": "markets",
    "domain": "investing.com",
    "published": "2026-12-21T01:15:54+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "b191e784ace1",
-   "title": "Stock futures tick higher after Wall Street posts winning week: Live updates",
-   "link": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
-   "summary": "The moves come ahead of a holiday-shortened trading week after the three major averages posted weekly gains.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-21T01:12:54+00:00",
    "tickers": [],
    "type": "markets",
    "sentiment": "neutral",
@@ -8805,34 +8835,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "bdbfe5c0fbcd",
-   "title": "OTTAWA BANCORP, INC. DECLARES SPECIAL DIVIDEND IN CONNECTION WITH PROPOSED MERGER WITH PONTIAC BANCORP, INC. | OTTW Stock News",
-   "link": "https://www.stocktitan.net/news/OTTW/ottawa-bancorp-inc-declares-special-dividend-in-connection-with-36cc7l5pot7h.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-19T00:58:00+00:00",
-   "tickers": [],
-   "type": "ma",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "56cda994bac2",
-   "title": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster in Venezuela - AP News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZEh6N2FFY0V4UFl6QloyVEFEZGRreWgxYzRwaWxKd3JqS1VlS1dZV2dvV29uSEkycjZZYWkxWlNhTWE2ZnNBbVJJRm1Eb1Y5aDZ5dHdOc0d4ZkVWYmttcDNPMnF3bDNsbHY0emEzR1huSlQ5WUtBZDV0a1dGay1jRk51dmJWcGJQX0otZUFLRlRtTGlaaVV1U3E4TzZOTWs?oc=5",
-   "summary": "US soldier convicted of wire fraud in case involving Polymarket bets on Maduro’s ouster in Venezuela&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-19T00:56:00+00:00",
-   "tickers": [],
-   "type": "legal",
-   "sentiment": "negative",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8870,6 +8872,7 @@
   "PCTY": "Paylocity Holding",
   "POWL": "Powell Industries",
   "COST": "Costco Wholesale",
+  "J": "Jacobs Solutions",
   "JPM": "JPMorgan Chase &",
   "NVO": "Novo Nordisk A/S",
   "RCAT": "Red Cat Holdings",
