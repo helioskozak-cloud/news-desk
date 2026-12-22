@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-22T08:11:58.121972+00:00",
+ "generated": "2026-12-22T08:16:57.854827+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "655d055f3329",
+   "title": "Stock futures mixed as investors assess the tech rally's staying power: Live updates",
+   "link": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+   "summary": "On Monday, the S&amp;P 500 posted its best four-day winning stretch since April 2025.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-22T08:15:06+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "f1c90b3ba984",
+   "title": "ASML shares fall around 3% after House passes bill tightening AI export controls",
+   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+   "summary": "ASML says U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-22T08:13:35+00:00",
+   "tickers": [
+    "ASML"
+   ],
+   "type": "markets",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
   {
    "id": "3d18d2c522ff",
    "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
@@ -100,19 +130,17 @@
    "tag_v": 2
   },
   {
-   "id": "f1c90b3ba984",
-   "title": "U.S. export curbs could exacerbate chip shortages, boost China’s push to build its own machines, ASML warns",
-   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "summary": "ASML says U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-22T07:57:16+00:00",
-   "tickers": [
-    "ASML"
-   ],
-   "type": "markets",
-   "sentiment": "negative",
+   "id": "602fb3b6c161",
+   "title": "SpaceX launches Starship in bid for first full spacecraft recovery",
+   "link": "https://www.investing.com/news/stock-market-news/spacex-launches-16th-starship-aiming-for-first-towercatch-of-entire-vehicle-5098905",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-22T08:00:20+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -188,6 +216,22 @@
    "tag_v": 2
   },
   {
+   "id": "7a6d88f93953",
+   "title": "Jefferies identifies key opportunities and risks for hardlines retailers in 2027",
+   "link": "https://www.investing.com/news/stock-market-news/jefferies-identifies-key-opportunities-and-risks-for-hardlines-retailers-in-2027-5099622",
+   "summary": "",
+   "source": "Investing Stock",
+   "category": "stocks",
+   "domain": "investing.com",
+   "published": "2026-12-22T07:43:02+00:00",
+   "tickers": [
+    "JEF"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "c82baf5abdf7",
    "title": "Inflation, AI and debt will test central bankers’ mettle in 2027",
    "link": "https://www.investing.com/news/economy-news/inflation-ai-and-debt-will-test-central-bankers-mettle-in-2027-5099495",
@@ -255,20 +299,6 @@
    "tickers": [],
    "type": "earnings",
    "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "655d055f3329",
-   "title": "Stock futures mixed as investors assess the tech rally's staying power: Live updates",
-   "link": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
-   "summary": "On Monday, the S&amp;P 500 posted its best four-day winning stretch since April 2025.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-22T07:39:58+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -1160,7 +1190,7 @@
   },
   {
    "id": "6946c0028d6a",
-   "title": "Asian currencies mixed as dollar holds near 21-month high; won reverses gains",
+   "title": "Asian FX steadies as dollar awaits U.S. inflation data, won pares rally",
    "link": "https://www.investing.com/news/forex-news/asian-currencies-mixed-as-dollar-holds-near-21month-high-won-reverses-gains-5099481",
    "summary": "",
    "source": "Investing Forex",
@@ -1168,7 +1198,7 @@
    "domain": "investing.com",
    "published": "2026-12-22T05:41:44+00:00",
    "tickers": [],
-   "type": "fx",
+   "type": "macro",
    "sentiment": "positive",
    "tag_v": 2
   },
@@ -4116,20 +4146,6 @@
    "tag_v": 2
   },
   {
-   "id": "602fb3b6c161",
-   "title": "SpaceX launches Starship in bid for first full spacecraft recovery",
-   "link": "https://www.investing.com/news/stock-market-news/spacex-launches-16th-starship-aiming-for-first-towercatch-of-entire-vehicle-5098905",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-21T22:42:19+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
    "id": "09687fe887c1",
    "title": "Kartoon Studios Acquisition Corp completes $115 million IPO on NYSE",
    "link": "https://www.investing.com/news/sec-filings/kartoon-studios-acquisition-corp-completes-115-million-ipo-on-nyse-93CH-5099099",
@@ -4620,6 +4636,20 @@
    "tickers": [],
    "type": "macro",
    "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "7a362868863c",
+   "title": "Death of beloved doctor on the Navajo Nation spurs fresh concerns about stray dogs - AP News",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdXRxZDFDYUFwUkJjQTJHcHJBVVJ0Qm9NLVI0VmRHYVBTaWFFaE8weG1DbldyeGlLRWlvTlhSdWtfT0hTZ1NKVC1RRkhSTWFxdkhqc1RESm5neGtHUFNTdFMxUUF1dG1yUFNNalYxVldJWXZfbUNIdFhhWmMzSUotUTgyMFp3WElEMVBVcjJQS2xUREtoMjZXdFZCY3Y0LUxq?oc=5",
+   "summary": "Death of beloved doctor on the Navajo Nation spurs fresh concerns about stray dogs&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-21T22:15:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -5627,6 +5657,20 @@
    ],
    "type": "press",
    "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "bb0915d1ceed",
+   "title": "How major US stock indexes fared Monday 12/21/2026 - AP News",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZnRMZV9zN2NVdWxJSFg0cTZhUG9Vem0zUmd5UU9wYzRFZzkteHF4M1lJSjBwUF9HeHhaaVJGend0d0VPZ0tBNkdZeWN4SWc1MURXd0NHX0NBNUFUcERUYUt1UGNTVzRObDFKb21mbXNYVWNuc0llWnp1SUVybjB5YzFJakx1NEQzMVJIWlhOVnNTMEk?oc=5",
+   "summary": "How major US stock indexes fared Monday 12/21/2026&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-21T21:18:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -7349,6 +7393,20 @@
    "tag_v": 2
   },
   {
+   "id": "f33d882899f3",
+   "title": "Chile’s president seeks sanctions against copper mining company over polluting key river - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeUoycmhzSXZ4dm5kVV92MGNQZU5wcC1FUFVhWWE2SXhsTHR4OVVYd25WWTk0aEhyUHI2SklVb2JyNzhZaGgtUlJjSllQS1Nla1diWGp2aGRMSWFZWlM1UlpVbVltNFpGNDNoQUNrVXVmMzhLM2tnTWZLbWpUcXNhc0owZ0paSTFIUlA3SzY2RTFBdEtuMElmc3ZPMEtObFdiV080SmFISUlpQQ?oc=5",
+   "summary": "Chile’s president seeks sanctions against copper mining company over polluting key river&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-21T20:03:16+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "ddcefb4eaa78",
    "title": "Canadian yields climb amid move to equities from bonds as 2026 winds down",
    "link": "https://www.investing.com/news/stock-market-news/canadian-yields-climb-amid-move-to-equities-from-bonds-as-2026-winds-down-5098776",
@@ -7448,20 +7506,6 @@
    "published": "2026-12-21T19:54:08+00:00",
    "tickers": [],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "7a362868863c",
-   "title": "Death of beloved doctor on the Navajo Nation spurs fresh concerns about stray dogs - AP News",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdXRxZDFDYUFwUkJjQTJHcHJBVVJ0Qm9NLVI0VmRHYVBTaWFFaE8weG1DbldyeGlLRWlvTlhSdWtfT0hTZ1NKVC1RRkhSTWFxdkhqc1RESm5neGtHUFNTdFMxUUF1dG1yUFNNalYxVldJWXZfbUNIdFhhWmMzSUotUTgyMFp3WElEMVBVcjJQS2xUREtoMjZXdFZCY3Y0LUxq?oc=5",
-   "summary": "Death of beloved doctor on the Navajo Nation spurs fresh concerns about stray dogs&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-21T19:53:05+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8361,20 +8405,6 @@
    "tag_v": 2
   },
   {
-   "id": "f33d882899f3",
-   "title": "Chile’s president seeks sanctions against copper mining company over polluting key river - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeUoycmhzSXZ4dm5kVV92MGNQZU5wcC1FUFVhWWE2SXhsTHR4OVVYd25WWTk0aEhyUHI2SklVb2JyNzhZaGgtUlJjSllQS1Nla1diWGp2aGRMSWFZWlM1UlpVbVltNFpGNDNoQUNrVXVmMzhLM2tnTWZLbWpUcXNhc0owZ0paSTFIUlA3SzY2RTFBdEtuMElmc3ZPMEtObFdiV080SmFISUlpQQ?oc=5",
-   "summary": "Chile’s president seeks sanctions against copper mining company over polluting key river&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-21T18:19:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "f8c16a2fa137",
    "title": "Cybersecurity hiring gains ground",
    "link": "https://www.cnbc.com/video/2026/12/21/cybersecurity-hiring-gains-ground.html",
@@ -8821,34 +8851,6 @@
     "NET"
    ],
    "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "9d4e8b910065",
-   "title": "Curis stock rating cut to Neutral by H.C. Wainwright on Nasdaq delisting, strategic review",
-   "link": "https://www.investing.com/news/analyst-ratings/curis-stock-rating-cut-to-neutral-by-hc-wainwright-on-nasdaq-delisting-strategic-review-93CH-5098690",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-21T17:24:56+00:00",
-   "tickers": [],
-   "type": "downgrade",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "a5a9b61191de",
-   "title": "ANI Pharmaceuticals closes Egetis tender offer at 92% acceptance",
-   "link": "https://www.investing.com/news/company-news/ani-pharmaceuticals-closes-egetis-tender-offer-at-92-acceptance-93CH-5098688",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-21T17:24:35+00:00",
-   "tickers": [],
-   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   }
