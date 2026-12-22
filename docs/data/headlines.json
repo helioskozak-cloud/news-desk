@@ -1,8 +1,25 @@
 {
- "generated": "2026-12-22T20:06:57.943884+00:00",
+ "generated": "2026-12-22T20:11:38.319236+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "7b6eabed6f70",
+   "title": "Bank of America flips bullish on a fallen tech stock for 2027",
+   "link": "https://www.thestreet.com/investing/bank-of-america-coherent-upgrade",
+   "summary": "Coherent's record revenue and nearly full order book changed the outlook.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-22T20:07:00+00:00",
+   "tickers": [
+    "BAC",
+    "COHR"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "928897054a0b",
    "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
@@ -3293,20 +3310,6 @@
    "tickers": [],
    "type": "offering",
    "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "641cadde0ae3",
-   "title": "Nike terminates relationship with Rockets star Kevin Durant after nearly 20 years together - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdHZDUGs3ZXptaG1PT0NPNmpiYnE2WFVaWXdmaFNVcjE5ckIxR0d5bzI2WjAtbDRqNWU4ZnFsZWxYOEZ5b3ljV3ZNTEJYdzczTzJfejJYcVlnaVQ1T0ltYkxmZ3NNOTFRbl83ektyLWk5bmRwclB0WXZnaWJhM1FMdy1hMFhUbHBFM1E?oc=5",
-   "summary": "Nike terminates relationship with Rockets star Kevin Durant after nearly 20 years together&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-22T15:56:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -9048,6 +9051,7 @@
   "APLD": "Applied Digital",
   "ARES": "Ares Management",
   "ASTS": "AST SpaceMobile",
+  "BAC": "Bank of America",
   "COIN": "Coinbase Global",
   "DAL": "Delta Air Lines",
   "DIS": "The Walt Disney",
@@ -9107,6 +9111,7 @@
   "SNOW": "Snowflake",
   "AVGO": "Broadcom",
   "CCL": "Carnival",
+  "COHR": "Coherent",
   "DASH": "DoorDash",
   "DOCU": "DocuSign",
   "GOOG": "Alphabet",
