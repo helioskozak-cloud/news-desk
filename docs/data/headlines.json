@@ -1,8 +1,39 @@
 {
- "generated": "2026-12-22T19:16:32.188427+00:00",
+ "generated": "2026-12-22T19:22:01.264462+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "ccc4fe842c77",
+   "title": "Would You Give Anthropic’s Claude Duet Your Credit Card To Do Your Christmas Shopping? Wall Street Is Betting On It",
+   "link": "https://www.benzinga.com/opinion/26/12/64388417/would-you-give-anthropic-claude-duet-your-credit-card-to-do-your-christmas-shopping-wall-street-is-betting-on-it",
+   "summary": "As the holiday shopping season winds down, more Americans are turning to artificial intelligence to help them shop. Sometimes it is to give them ideas, or to manage a wish list on retailer platforms like Wayfair. But the bigger picture scheme is for AI to do the work for it, including accessing your credit cards and making purchases. Anthropic (NASDAQ:ANT), which joined the Nasdaq 100 Index on Monday, has an AI agent called Claude Duet, supports purchases through Shopify&#8217;s Shop Pay. Custom",
+   "source": "Benzinga",
+   "category": "stocks",
+   "domain": "benzinga.com",
+   "published": "2026-12-22T19:17:53+00:00",
+   "tickers": [
+    "SHOP",
+    "W"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "655d055f3329",
+   "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
+   "link": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+   "summary": "On Monday, the S&amp;P 500 extended its largest four-day gain since April 2025.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-22T19:17:01+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
   {
    "id": "a112214eb40b",
    "title": "1919 Investment Counsel Recognized Among Forbes | Veritant's 2026 Top RIA Firms | SF Stock News",
@@ -15,6 +46,22 @@
    "tickers": [],
    "type": "stocks",
    "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "1e4a5d0d086c",
+   "title": "CMC Group to Present Knowledge Infrastructure for Manufacturing AI at CES 2027",
+   "link": "https://www.prnewswire.com/news-releases/cmc-group-to-present-knowledge-infrastructure-for-manufacturing-ai-at-ces-2027-302973826.html",
+   "summary": "Connecting technical documentation and operational knowledge to practical AI applications PLANO, Texas, Dec. 22, 2026 /PRNewswire/ -- CMC Group will exhibit at CES 2027 in Las Vegas from January 6 to 9, 2027. At Booth 41579 in LVCC, South Hall 3, the group will present its approach to...",
+   "source": "PR Newswire All",
+   "category": "press",
+   "domain": "prnewswire.com",
+   "published": "2026-12-22T19:15:00+00:00",
+   "tickers": [
+    "CMC"
+   ],
+   "type": "press",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -406,20 +453,6 @@
    "tickers": [],
    "type": "macro",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "655d055f3329",
-   "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
-   "link": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
-   "summary": "On Monday, the S&amp;P 500 extended its largest four-day gain since April 2025.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-22T18:39:28+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -8938,34 +8971,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "2d8f0a92875d",
-   "title": "Ardelyx to Present at the 45th Annual J.P. Morgan Healthcare Conference | ARDX Stock News",
-   "link": "https://www.stocktitan.net/news/ARDX/ardelyx-to-present-at-the-45th-annual-j-p-morgan-healthcare-q9kacv2r7f2s.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-22T12:30:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "15f26bf6ba61",
-   "title": "Avalon Announces Financing Facility of up to US$25 Million with U.S. Institutional Investor | AVLNF Stock News",
-   "link": "https://www.stocktitan.net/news/AVLNF/avalon-announces-financing-facility-of-up-to-us-25-million-with-u-s-ldlxxoumzgtp.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-22T12:30:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9014,6 +9019,7 @@
   "MRVL": "Marvell Technology",
   "MSI": "Motorola Solutions",
   "AMAT": "Applied Materials",
+  "CMC": "Commercial Metals",
   "FLY": "Firefly Aerospace",
   "LITE": "Lumentum Holdings",
   "MU": "Micron Technology",
@@ -9106,6 +9112,7 @@
   "MRNA": "Moderna",
   "PAYX": "Paychex",
   "PODD": "Insulet",
+  "W": "Wayfair",
   "WDAY": "Workday",
   "WMT": "Walmart",
   "NFLX": "Netflix",
