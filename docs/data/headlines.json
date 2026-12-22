@@ -1,8 +1,85 @@
 {
- "generated": "2026-12-22T17:36:35.209661+00:00",
+ "generated": "2026-12-22T17:41:37.367611+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "eaee604b691e",
+   "title": "Nvidia credit rating cut by S&P Global due to ‘potential export-control violations’ and ‘executive oversight’",
+   "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+   "summary": "Nvidia's financial fundamentals remain strong but \"potential export-control violations and ongoing investigations pose downside credit risks,\" S&amp;P said.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-22T17:40:13+00:00",
+   "tickers": [
+    "SPGI"
+   ],
+   "type": "markets",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "655d055f3329",
+   "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
+   "link": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+   "summary": "On Monday, the S&amp;P 500 extended its largest four-day gain since April 2025.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-22T17:39:55+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "33d51e267c65",
+   "title": "BitGo Erases 8% Rally Despite $100Mn Court Victory Against Galaxy Digital",
+   "link": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64384723/bitgo-erases-8-rally-despite-100mn-court-victory-against-galaxy-digital",
+   "summary": "BitGo (NASDAQ:BTGO) erased an 8% rally Tuesday while Galaxy Digital (NASDAQ:GLXY) slid more than 10%, a day after a Delaware judge ordered Galaxy to pay BitGo $100 million plus interest for scrapping their merger. Judge Rules Galaxy Wrongfully Ended the BitGo Deal Delaware Court of Chancery Chancellor Kathaleen McCormick ruled Monday that Galaxy &#8220;wrongfully repudiated&#8221; its $1.2 billion merger agreement with BitGo and awarded the $100 million contractual termination fee plus prejudgme",
+   "source": "Benzinga",
+   "category": "stocks",
+   "domain": "benzinga.com",
+   "published": "2026-12-22T17:39:26+00:00",
+   "tickers": [
+    "GLXY",
+    "BTGO"
+   ],
+   "type": "stocks",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "f1c90b3ba984",
+   "title": "Chip stocks fall after House passes bill tightening AI export controls",
+   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+   "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-22T17:37:19+00:00",
+   "tickers": [
+    "ASML"
+   ],
+   "type": "markets",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "e524154e1a27",
+   "title": "Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation",
+   "link": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+   "summary": "Congress passed a bill to tighten chip export controls. Limits on chipmaking tools could spur China to retaliate beyond tech in 2027.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-22T17:36:23+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "c28072b02531",
    "title": "Ford sued by families of students who died due to carbon monoxide leak",
@@ -16,20 +93,6 @@
     "F"
    ],
    "type": "legal",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "655d055f3329",
-   "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
-   "link": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
-   "summary": "On Monday, the S&amp;P 500 extended its largest four-day gain since April 2025.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-22T17:34:12+00:00",
-   "tickers": [],
-   "type": "markets",
    "sentiment": "negative",
    "tag_v": 2
   },
@@ -77,22 +140,6 @@
    ],
    "type": "markets",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "eaee604b691e",
-   "title": "Nvidia credit rating cut by S&P because of ‘potential export-control violations’ and ‘executive oversight’",
-   "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-   "summary": "\"NVIDIA's business and financial fundamentals remain strong but potential export-control violations and ongoing investigations pose downside credit risks,\" S&amp;P said in the report.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-22T17:24:14+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "type": "markets",
-   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -1708,22 +1755,6 @@
    "tag_v": 2
   },
   {
-   "id": "f1c90b3ba984",
-   "title": "Chip stocks fall after House passes bill tightening AI export controls",
-   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "summary": "ASML warned U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-22T15:58:51+00:00",
-   "tickers": [
-    "ASML"
-   ],
-   "type": "markets",
-   "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
    "id": "377f2b3860db",
    "title": "Binance.US Reaches CFTC Milestone as It Expands Its Regulated US Crypto Offering",
    "link": "https://www.investing.com/news/press-releases/binanceus-reaches-cftc-milestone-as-it-expands-its-regulated-us-crypto-offering-5100625",
@@ -2765,6 +2796,20 @@
    "published": "2026-12-22T15:02:00+00:00",
    "tickers": [],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "669175687b1c",
+   "title": "Associated Press News: Breaking News | Latest News Today - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiNkFVX3lxTE1JRTBkY0d6emFJTklfMk1FZkEtdnc2dmtQVGhJQUcxb3cxdVZNajFoUnMxbGx1UQ?oc=5",
+   "summary": "Associated Press News: Breaking News | Latest News Today&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-22T15:01:16+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -6540,20 +6585,6 @@
    "tag_v": 2
   },
   {
-   "id": "669175687b1c",
-   "title": "Associated Press News: Breaking News | Latest News Today - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiNkFVX3lxTE1JRTBkY0d6emFJTklfMk1FZkEtdnc2dmtQVGhJQUcxb3cxdVZNajFoUnMxbGx1UQ?oc=5",
-   "summary": "Associated Press News: Breaking News | Latest News Today&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-22T13:01:06+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "f2c83ed645ac",
    "title": "Jabil officer Francis McKay sells $3.02 million in company stock",
    "link": "https://www.investing.com/news/insider-trading-news/jabil-officer-francis-mckay-sells-302-million-in-company-stock-93CH-5100148",
@@ -8921,34 +8952,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "137b94830eda",
-   "title": "Searchlight Resources Announces Flow-Through Private Placement | SCLTF Stock News",
-   "link": "https://www.stocktitan.net/news/SCLTF/searchlight-resources-announces-flow-through-private-m3lf2ao9tsyw.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-22T12:00:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "3ec1cd7cacf8",
-   "title": "First Atlas Announces Seismic Survey Underway Matane Project, Quebec | BTKRF Stock News",
-   "link": "https://www.stocktitan.net/news/BTKRF/first-atlas-announces-seismic-survey-underway-matane-project-g85q6ab1y72t.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-22T12:00:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9022,6 +9025,7 @@
   "LNG": "Cheniere Energy",
   "VIK": "Viking Holdings",
   "WDC": "Western Digital",
+  "GLXY": "Galaxy Digital",
   "GM": "General Motors",
   "META": "Meta Platforms",
   "MS": "Morgan Stanley",
