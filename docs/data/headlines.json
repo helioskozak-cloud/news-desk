@@ -1,8 +1,24 @@
 {
- "generated": "2026-12-22T06:26:41.538137+00:00",
+ "generated": "2026-12-22T06:32:00.637263+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "1c39a689fa18",
+   "title": "Elliott Management Statement on Amrize Ltd",
+   "link": "https://www.prnewswire.com/news-releases/elliott-management-statement-on-amrize-ltd-302973406.html",
+   "summary": "WEST PALM BEACH, Fla., Dec. 22, 2026 /PRNewswire/ -- Elliott Investment Management L.P. (\"Elliott\"), which manages funds that together hold a significant investment in Amrize Ltd (\"Amrize\" or the \"Company\"), making Elliott one of the Company's largest investors, today issued the following...",
+   "source": "PR Newswire All",
+   "category": "press",
+   "domain": "prnewswire.com",
+   "published": "2026-12-22T06:30:00+00:00",
+   "tickers": [
+    "AMRZ"
+   ],
+   "type": "press",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "d9df31c6e91c",
    "title": "Skanska invests about SEK 730M in an office development project in central Stockholm, Sweden | SKBSY Stock News",
@@ -1520,6 +1536,22 @@
    "tickers": [],
    "type": "macro",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "5b7801bdcbd8",
+   "title": "Taco Bell revamps value menu, drops 3 items",
+   "link": "https://www.thestreet.com/restaurants/taco-bell-revamps-value-menu-drops-3-items",
+   "summary": "The fast-food giant is bringing some new surprises to its $3 value menu in January 2027.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-22T02:03:00+00:00",
+   "tickers": [
+    "YUM"
+   ],
+   "type": "stocks",
+   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -8821,36 +8853,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "02283ccffd2c",
-   "title": "AbbVie strikes up to $2.2 billion obesity drug deal with China’s Raynovent",
-   "link": "https://www.investing.com/news/stock-market-news/abbvie-signs-up-to-22-billion-deal-with-chinas-raynovent-for-obesity-drug-5098247",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-21T16:18:41+00:00",
-   "tickers": [
-    "ABBV"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "8a80625e4adc",
-   "title": "Supernus stock reaches all-time high at 33.22 USD",
-   "link": "https://www.investing.com/news/company-news/supernus-stock-reaches-alltime-high-at-3322-usd-93CH-5098630",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-21T16:17:35+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "positive",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8938,6 +8940,7 @@
   "BYD": "Boyd Gaming",
   "DUK": "Duke Energy",
   "PSX": "Phillips 66",
+  "YUM": "Yum! Brands",
   "AAPL": "Apple Watch",
   "AMZN": "Whole Foods",
   "TGT": "Target Corp",
@@ -8970,6 +8973,7 @@
   "W": "Wayfair",
   "WMT": "Walmart",
   "ABBV": "AbbVie",
+  "AMRZ": "Amrize",
   "INCY": "Incyte",
   "LEN": "Lennar",
   "M": "Macy's",
