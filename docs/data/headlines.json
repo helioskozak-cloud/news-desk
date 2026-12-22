@@ -1,8 +1,73 @@
 {
- "generated": "2026-12-22T19:31:46.939426+00:00",
+ "generated": "2026-12-22T19:36:44.584505+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "b31f00c5d000",
+   "title": "Stocks making the biggest moves Tuesday: Nvidia, Marvell, Cadence Design, ExxonMobil, SharkNinja & more",
+   "link": "https://www.cnbc.com/2026/12/22/stocks-making-the-biggest-moves-premarket-tuesday-nvidia-amd-qualcomm-fmc-amrize.html",
+   "summary": "Follow along as CNBC highlights the biggest moves of the day.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-22T19:34:30+00:00",
+   "tickers": [
+    "CDNS",
+    "SN",
+    "XOM",
+    "MRVL"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "c28072b02531",
+   "title": "Ford sued by families of students who died due to carbon monoxide leak",
+   "link": "https://www.cbsnews.com/news/ford-bronco-carbon-monoxide-lawsuits-recall/",
+   "summary": "The lawsuits follow a major recall Ford announced earlier this month of more than 700,000 vehicles due to the risk of a carbon monoxide leak.",
+   "source": "CBS MoneyWatch",
+   "category": "macro",
+   "domain": "cbsnews.com",
+   "published": "2026-12-22T19:34:11+00:00",
+   "tickers": [
+    "F"
+   ],
+   "type": "legal",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "7805633ecfd8",
+   "title": "Ford and Ram face a growing problem that could help buyers",
+   "link": "https://www.thestreet.com/automotive/ford-and-ram-face-a-growing-problem-that-could-help-buyers",
+   "summary": "Nearly 3 million new vehicles are sitting at American dealerships, potentially giving shoppers more negotiating power heading into 2027.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-22T19:33:00+00:00",
+   "tickers": [
+    "F"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "57551022b402",
+   "title": "Dogecoin Crosses 421M Transactions but Network Activity Down 54%",
+   "link": "https://www.benzinga.com/crypto/cryptocurrency/26/12/64388967/dogecoin-crosses-421m-transactions-but-network-activity-down-54",
+   "summary": "Dogecoin (CRYPTO: DOGE) is down about 14% over the past month, extending a recent pullback even as the network crossed 421 million lifetime transactions. Blockchair data compiled by BSCN shows Dogecoin reached 421.08 million transactions early Tuesday, though network usage has slowed sharply. Daily transactions averaged 26,872 between Dec. 15 and Dec. 21, down 54% from the 2025 daily average of 58,700. Nearly 70% of Dogecoin&#8217;s lifetime transactions — about 297 million — occurred in 2023 an",
+   "source": "Benzinga",
+   "category": "stocks",
+   "domain": "benzinga.com",
+   "published": "2026-12-22T19:32:06+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "a2177a5eb7e7",
    "title": "InventHelp Inventor Develops New Safety Pillow for Drivers (OSK-1058)",
@@ -211,25 +276,6 @@
    "domain": "cnbc.com",
    "published": "2026-12-22T19:14:19+00:00",
    "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "b31f00c5d000",
-   "title": "Stocks making the biggest moves Tuesday: Nvidia, Marvell, Cadence Design, ExxonMobil, FMC & more",
-   "link": "https://www.cnbc.com/2026/12/22/stocks-making-the-biggest-moves-premarket-tuesday-nvidia-amd-qualcomm-fmc-amrize.html",
-   "summary": "Follow along as CNBC highlights the biggest moves of the day.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-22T19:11:16+00:00",
-   "tickers": [
-    "CDNS",
-    "XOM",
-    "MRVL",
-    "FMC"
-   ],
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
@@ -937,22 +983,6 @@
    ],
    "type": "stocks",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "c28072b02531",
-   "title": "Ford sued by families of students who died due to carbon monoxide leak",
-   "link": "https://www.cbsnews.com/news/ford-bronco-carbon-monoxide-lawsuits-recall/",
-   "summary": "The lawsuits follow a major recall Ford announced earlier this month of more than 700,000 vehicles due to the risk of a carbon monoxide leak.",
-   "source": "CBS MoneyWatch",
-   "category": "macro",
-   "domain": "cbsnews.com",
-   "published": "2026-12-22T18:08:28+00:00",
-   "tickers": [
-    "F"
-   ],
-   "type": "legal",
-   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -2101,6 +2131,20 @@
    "tag_v": 2
   },
   {
+   "id": "31f956723400",
+   "title": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYzhPekZHOE9PeFdSX0JpbXFZYUtXaEd6aFJpY3U0U3NYd0Q2QzV0NVJrdXRUZ0FoV2ZISTNqV2dFeE5LdTFPWVBwMjRMcDJhSmNiSEJzMkRiSXpQVzNTZHkwOEVVS3c1QjV6ejQwYjYzSFZJS19KRTNDRk9xd2xvQVlLUHJUS2NSc2xuY0pOWE1IdkhyLXNobjNqcW5YalhmY3ZF?oc=5",
+   "summary": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-22T16:53:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "3dbd7814afc1",
    "title": "Arya Resources Reports 4.37% Copper, 0.83 g/t Gold and 12.4 g/t Silver in Surface Sampling at Main Zone, Wedge Lake Project, Saskatchewan | RBZFF Stock News",
    "link": "https://www.stocktitan.net/news/RBZFF/arya-resources-reports-4-37-copper-0-83-g-t-gold-and-12-4-g-t-silver-2k3838md3poh.html",
@@ -3007,6 +3051,20 @@
    "tickers": [],
    "type": "offering",
    "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "641cadde0ae3",
+   "title": "Nike terminates relationship with Rockets star Kevin Durant after nearly 20 years together - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdHZDUGs3ZXptaG1PT0NPNmpiYnE2WFVaWXdmaFNVcjE5ckIxR0d5bzI2WjAtbDRqNWU4ZnFsZWxYOEZ5b3ljV3ZNTEJYdzczTzJfejJYcVlnaVQ1T0ltYkxmZ3NNOTFRbl83ektyLWk5bmRwclB0WXZnaWJhM1FMdy1hMFhUbHBFM1E?oc=5",
+   "summary": "Nike terminates relationship with Rockets star Kevin Durant after nearly 20 years together&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-22T15:56:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -8925,64 +8983,6 @@
    "published": "2026-12-22T12:34:19+00:00",
    "tickers": [],
    "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "482c0ba8279a",
-   "title": "Why is Gilead Sciences stock surging today?",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-gilead-sciences-stock-surging-today-93CH-5100118",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-22T12:33:32+00:00",
-   "tickers": [
-    "GILD"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "5c5235d1d385",
-   "title": "SciSparc to Launch Its First Agentic AI-Powered Capital Markets Intelligence Product | SPRC Stock News",
-   "link": "https://www.stocktitan.net/news/SPRC/sci-sparc-to-launch-its-first-agentic-ai-powered-capital-markets-z18hmh3m6fah.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-22T12:32:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "f0b9688c4357",
-   "title": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans - AP News",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYUxhLVdBbnNZazliUHNtNzZjRmNITzFRTzZ2SXlPQWhKQnM4VVNNejUyZzVFVUNYXzRmM3I0MlAwaG1tLUJuTlBRWE9zbzJsUG9SVXM5VjRnakZYMGE0UEtoaWEza25UaU9aRDRGckozTFVNRlhuMmVCNXRSaE8tVDg3ZHZOVGpDZS0zMHdENnBtLWpMMG5vUg?oc=5",
-   "summary": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-22T12:32:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "86f350fb5bb7",
-   "title": "Qualcomm CFO Akash Palkhiwala sells $420,259 in company stock",
-   "link": "https://www.investing.com/news/insider-trading-news/qualcomm-cfo-akash-palkhiwala-sells-420259-in-company-stock-93CH-5100110",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-22T12:31:04+00:00",
-   "tickers": [],
-   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   }
