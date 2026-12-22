@@ -1,8 +1,24 @@
 {
- "generated": "2026-12-22T08:16:57.854827+00:00",
+ "generated": "2026-12-22T08:21:25.279592+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "f1c90b3ba984",
+   "title": "ASML shares fall around 3% after House passes bill tightening AI export controls",
+   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+   "summary": "ASML says U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-22T08:16:30+00:00",
+   "tickers": [
+    "ASML"
+   ],
+   "type": "markets",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
   {
    "id": "655d055f3329",
    "title": "Stock futures mixed as investors assess the tech rally's staying power: Live updates",
@@ -18,19 +34,20 @@
    "tag_v": 2
   },
   {
-   "id": "f1c90b3ba984",
-   "title": "ASML shares fall around 3% after House passes bill tightening AI export controls",
-   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "summary": "ASML says U.S. legislation could limit its ability to service chipmaking tools in China, worsen chip shortages and spur Chinese alternatives.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-22T08:13:35+00:00",
+   "id": "35ce29af0a06",
+   "title": "Bitmine Immersion Technologies (BMNR) gibt bekannt, dass sich der ETH-Bestand auf 6,116 Millionen Token beläuft und die Gesamtbestände an Kryptowährungen sowie an Barmitteln und marktfähigen Wertpapieren 9,8 Milliarden US-Dollar betragen",
+   "link": "https://www.prnewswire.com/news-releases/bitmine-immersion-technologies-bmnr-gibt-bekannt-dass-sich-der-eth-bestand-auf-6-116-millionen-token-belauft-und-die-gesamtbestande-an-kryptowahrungen-sowie-an-barmitteln-und-marktfahigen-wertpapieren-9-8-milliarden-us-dollar-b-302973470.html",
+   "summary": "Bitmine hält 5,00 % des gesamten ETH-Umlaufs von 122,3 Millionen; in nur 17 Monaten wurde das Ziel der „Alchemy of 5 %\" zu 100 % erreicht Bitmine hat in der vergangenen Woche 10.276 Aktien der Bitmine 9,5 %-ewigen Vorzugsaktie BMNP zu einem Durchschnittspreis von 94,51 US-Dollar...",
+   "source": "PR Newswire All",
+   "category": "press",
+   "domain": "prnewswire.com",
+   "published": "2026-12-22T08:15:00+00:00",
    "tickers": [
-    "ASML"
+    "BMNR",
+    "ETH"
    ],
-   "type": "markets",
-   "sentiment": "negative",
+   "type": "press",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -8837,28 +8854,14 @@
    "type": "press",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "a7bf5fdf1879",
-   "title": "Cloudflare Stock Hits 52-Week High — What's Going On?",
-   "link": "https://www.benzinga.com/trading-ideas/movers/26/12/64350240/cloudflare-stock-hits-52-week-high-whats-going-on",
-   "summary": "Cloudflare Inc. (NYSE:NET) stock surged more than 4% on Monday, hitting a new 52-week high as investors continued to weigh a multibillion-dollar artificial intelligence infrastructure agreement and recent analyst price forecast increases. The stock outperformed the broader technology sector, which fell 0.50%. Meanwhile, the Nasdaq slipped 0.54%, while the S&amp;P 500 gained 0.39%. Cloudflare Expands AI Infrastructure Business On Dec. 14, Cloudflare announced a seven-year agreement worth more tha",
-   "source": "Benzinga",
-   "category": "stocks",
-   "domain": "benzinga.com",
-   "published": "2026-12-21T17:26:51+00:00",
-   "tickers": [
-    "NET"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
+  "ETH": "Grayscale Ethereum Staking Mini ETF Shares",
   "VT": "Vanguard Total World Stock Index ETF",
   "BTC": "Grayscale Bitcoin Mini Trust (BTC)",
   "IFF": "International Flavors & Fragrances",
+  "BMNR": "Bitmine Immersion Technologies",
   "CTSH": "Cognizant Technology Solutions",
   "JBHT": "J.B. Hunt Transport Services",
   "SOLS": "Solstice Advanced Materials",
@@ -8916,7 +8919,6 @@
   "HD": "The Home Depot",
   "META": "Meta Platforms",
   "QBTS": "D-Wave Quantum",
-  "NET": "Cloudflare Inc",
   "CB": "Chubb Limited",
   "EG": "Everest Group",
   "KO": "The Coca-Cola",
