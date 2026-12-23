@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T00:16:50.862803+00:00",
+ "generated": "2026-12-23T00:21:38.685209+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -11,9 +11,25 @@
    "source": "CNBC Top",
    "category": "markets",
    "domain": "cnbc.com",
-   "published": "2026-12-23T00:14:45+00:00",
+   "published": "2026-12-23T00:20:15+00:00",
    "tickers": [],
    "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "a71b173f8545",
+   "title": "Michael Burry calls this stock's price tag 'laughable'",
+   "link": "https://www.thestreet.com/investing/michael-burry-shorts-palantir-again",
+   "summary": "Palantir is back among the \"Big Short\" investor's targets, and its CEO did not escape his attention either.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-23T00:17:00+00:00",
+   "tickers": [
+    "PLTR"
+   ],
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8849,20 +8865,6 @@
    "tickers": [],
    "type": "earnings",
    "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "f510ee0783ae",
-   "title": "Cosmos Health outlines DRS share registration option for shareholders",
-   "link": "https://www.investing.com/news/company-news/cosmos-health-outlines-drs-share-registration-option-for-shareholders-93CH-5100520",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-22T14:36:28+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
    "tag_v": 2
   }
  ],
