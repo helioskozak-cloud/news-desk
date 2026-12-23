@@ -1,8 +1,54 @@
 {
- "generated": "2026-12-23T17:12:00.902833+00:00",
+ "generated": "2026-12-23T17:16:35.967904+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "269abbf23ea5",
+   "title": "Jim Cramer sends blunt warning to Oracle stock bears",
+   "link": "https://www.thestreet.com/investing/stocks/jim-cramer-blunt-warning-oracle-stock-bears",
+   "summary": "Skeptics missed the biggest shift inside one rebound.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-23T17:13:00+00:00",
+   "tickers": [
+    "ORCL"
+   ],
+   "type": "stocks",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "32732ef3db6e",
+   "title": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
+   "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+   "summary": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-23T17:10:51+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "06a9d08627d2",
+   "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+   "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+   "summary": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-23T17:10:38+00:00",
+   "tickers": [
+    "ASML"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "8abf85d57495",
    "title": "Used Cybertruck prices jump as Tesla prepares to end production",
@@ -657,22 +703,6 @@
    "tag_v": 2
   },
   {
-   "id": "06a9d08627d2",
-   "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-   "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-   "summary": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-23T16:24:32+00:00",
-   "tickers": [
-    "ASML"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "7c7c6095118f",
    "title": "Why is FTAI Aviation stock surging today?",
    "link": "https://www.investing.com/news/stock-market-news/why-is-ftai-aviation-stock-surging-today-93CH-5102633",
@@ -982,20 +1012,6 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "32732ef3db6e",
-   "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
-   "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-   "summary": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-23T16:05:09+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -3367,6 +3383,20 @@
    "published": "2026-12-23T14:14:00+00:00",
    "tickers": [],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "cac3bb9863aa",
+   "title": "Pakistan carries out airstrikes in eastern Afghanistan, causing multiple casualties - AP News",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXFXX3A4ZGtHMmxLc0hhTHU1VVdzY25fN3EtMDVfMGFUajlnZXEtVUE2MEQtblNVUnZ2anFfRnF4ZWVFaVBWMzNrT1ljQlhQU05mem05VEpGdlBlZ2g3SjR4LXF3aEh1VVR4WHJSb0wtenp5akFUWHBoZDV0VFRVRE1qeHhLYUtBRUVXSVh6R1d4c3E5R3d4U1NsdFJLdw?oc=5",
+   "summary": "Pakistan carries out airstrikes in eastern Afghanistan, causing multiple casualties&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-23T14:14:00+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -5966,20 +5996,6 @@
    "tag_v": 2
   },
   {
-   "id": "cac3bb9863aa",
-   "title": "Pakistan carries out airstrikes in eastern Afghanistan, causing multiple casualties - AP News",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcXFXX3A4ZGtHMmxLc0hhTHU1VVdzY25fN3EtMDVfMGFUajlnZXEtVUE2MEQtblNVUnZ2anFfRnF4ZWVFaVBWMzNrT1ljQlhQU05mem05VEpGdlBlZ2g3SjR4LXF3aEh1VVR4WHJSb0wtenp5akFUWHBoZDV0VFRVRE1qeHhLYUtBRUVXSVh6R1d4c3E5R3d4U1NsdFJLdw?oc=5",
-   "summary": "Pakistan carries out airstrikes in eastern Afghanistan, causing multiple casualties&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-23T12:29:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "1c50094ca544",
    "title": "Why is Energy Fuels stock rallying today?",
    "link": "https://www.investing.com/news/stock-market-news/why-is-energy-fuels-stock-rallying-today-93CH-5102255",
@@ -7181,6 +7197,22 @@
    "tickers": [],
    "type": "stocks",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "39eeebaa9297",
+   "title": "Meta and SpaceX Just Scored Big Wins Against One of AI's Biggest Headwinds",
+   "link": "https://www.marketbeat.com/articles/meta-and-spacex-just-scored-big-wins-against-one-of-ais-biggest-headwinds/",
+   "summary": "Despite moratorium fears after Texas elections, Meta and SpaceX won regulatory approvals in Louisiana and Arizona for massive data center projects, signaling continued AI infrastructure growth.",
+   "source": "MarketBeat",
+   "category": "stocks",
+   "domain": "marketbeat.com",
+   "published": "2026-12-23T11:15:00+00:00",
+   "tickers": [
+    "META"
+   ],
+   "type": "stocks",
+   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -8818,34 +8850,6 @@
    "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "3fe732f6f262",
-   "title": "Philippine Congress swiftly confirms Sotto as new vice president after expelling Duterte - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNby1odC1aYVJPakNIdDQ4eGFUbjQwaXpEaHhNWERFREctdkNia3MtUGd3Sm5kN2dVSWtZUUNrS0lZMTM2cDJOanNUdTBmWlMxbG5wWlBLVU45SEhSX1ZPV0ctQ2E4NmxRUEtiVmgwVEdSODlUREhMX2JxVHI0QmNJT2dLQ3MxVExiV0lCbm1LXzBKMjViSWt1NjR1bmdQa29QQzFWRU1LSFVBTFN2bGh5Q2xjNGY2QURo?oc=5",
-   "summary": "Philippine Congress swiftly confirms Sotto as new vice president after expelling Duterte&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-23T07:32:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "c6ba07afae43",
-   "title": "Sweden PPI rises 2.7% in November, up 13.5% year-on-year",
-   "link": "https://www.investing.com/news/economic-indicators/sweden-ppi-rises-27-in-november-up-135-yearonyear-93CH-5102015",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-23T07:22:55+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "positive",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8976,6 +8980,7 @@
   "AMRZ": "Amrize",
   "LEN": "Lennar",
   "MTZ": "MasTec",
+  "ORCL": "Oracle",
   "PFE": "Pfizer",
   "AFL": "Aflac",
   "CHWY": "Chewy",
