@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-23T12:06:59.356952+00:00",
+ "generated": "2026-12-23T12:11:36.043230+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "fe4a9e412dcf",
+   "title": "Scott Bessent shares sunny outlook on U.S. economy",
+   "link": "https://www.thestreet.com/economy/scott-bessent-shares-sunny-positive-outlook-on-us-economy",
+   "summary": "The Treasury secretary sees a lasting boom. Your mortgage rate and grocery bill tell a more complicated story.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-23T12:07:00+00:00",
+   "tickers": [],
+   "type": "guidance",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "647160225b84",
    "title": "Why Is Palo Alto Networks Stock Gaining Wednesday?",
@@ -93,6 +107,38 @@
    ],
    "type": "markets",
    "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "d2ac453c31e2",
+   "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
+   "link": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
+   "summary": "J&amp;J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple myeloma.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-23T12:00:01+00:00",
+   "tickers": [
+    "JNJ"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "3ddc7446d8e9",
+   "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+   "link": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
+   "summary": "AI developers are betting they can convince users and businesses that their new voice capabilities are worth paying for.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-23T12:00:01+00:00",
+   "tickers": [
+    "META"
+   ],
+   "type": "markets",
+   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -8715,50 +8761,6 @@
    "type": "markets",
    "sentiment": "positive",
    "tag_v": 2
-  },
-  {
-   "id": "129fba8b6ccf",
-   "title": "Black Stone Minerals stock hits 52-week low at 12.67 USD",
-   "link": "https://www.investing.com/news/company-news/black-stone-minerals-stock-hits-52week-low-at-1267-usd-93CH-5100958",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-22T21:00:07+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "56d83dad6a9d",
-   "title": "Exclusive: Target's westernmost store has a unique Christmas story",
-   "link": "https://www.thestreet.com/retail/target-christmas-eve-hours-lihue-hawaii",
-   "summary": "Thousands of miles from Target's headquarters, a Hawaii store puts a tropical twist on holiday shopping and familiar Christmas traditions.",
-   "source": "TheStreet",
-   "category": "stocks",
-   "domain": "thestreet.com",
-   "published": "2026-12-22T21:00:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "68d0a3b6405c",
-   "title": "PROSPERITY BANCSHARES, INC.® INVITES YOU TO JOIN ITS FOURTH QUARTER 2026 EARNINGS CONFERENCE CALL",
-   "link": "https://www.prnewswire.com/news-releases/prosperity-bancshares-inc-invites-you-to-join-its-fourth-quarter-2026-earnings-conference-call-302972411.html",
-   "summary": "HOUSTON, Dec. 22, 2026 /PRNewswire/ -- In conjunction with Prosperity Bancshares, Inc.® (NYSE: PB) Fourth Quarter 2026 Earnings Announcement, scheduled before the market opens on Wednesday, January 27, 2027, you are invited to listen to its conference call at 11:30 AM, Eastern Time (10:30...",
-   "source": "PR Newswire Fin",
-   "category": "press",
-   "domain": "prnewswire.com",
-   "published": "2026-12-22T21:00:00+00:00",
-   "tickers": [
-    "PB"
-   ],
-   "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8782,7 +8784,6 @@
   "SH": "ProShares Short S&P500",
   "VZ": "Verizon Communications",
   "NVTS": "Navitas Semiconductor",
-  "PB": "Prosperity Bancshares",
   "PLTR": "Palantir Technologies",
   "ALHC": "Alignment Healthcare",
   "AWK": "American Water Works",
@@ -8797,6 +8798,7 @@
   "PANW": "Palo Alto Networks",
   "TPL": "Texas Pacific Land",
   "DELL": "Dell Technologies",
+  "JNJ": "Johnson & Johnson",
   "MU": "Micron Technology",
   "PRIM": "Primoris Services",
   "UBER": "Uber Technologies",
@@ -8815,6 +8817,7 @@
   "MRCY": "Mercury Systems",
   "PL": "Planet Labs PBC",
   "HPQ": "Hewlett-Packard",
+  "META": "Meta Platforms",
   "MS": "Morgan Stanley",
   "RPRX": "Royalty Pharma",
   "SOC": "Sable Offshore",
