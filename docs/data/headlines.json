@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T00:21:38.685209+00:00",
+ "generated": "2026-12-23T00:24:58.715360+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -30,6 +30,20 @@
     "PLTR"
    ],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "9df083232aee",
+   "title": "Wednesday's big stock stories: What’s likely to move the market in the next trading session",
+   "link": "https://www.cnbc.com/2026/12/22/wednesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+   "summary": "The S&amp;P 500 snapped a four-day rally on Tuesday as chip stocks sold off after Congress passed an AI chip export control measure.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-23T00:08:45+00:00",
+   "tickers": [],
+   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -220,6 +234,24 @@
    "tag_v": 2
   },
   {
+   "id": "b86a47e57c8f",
+   "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+   "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+   "summary": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-22T23:56:51+00:00",
+   "tickers": [
+    "LLY",
+    "AMZN",
+    "AAPL"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "e9f9f0c52c2c",
    "title": "MDLN SHAREHOLDER NOTICE: Medline Inc. Investors with Substantial Losses Have Opportunity to Lead the Medline Class Action Lawsuit",
    "link": "https://www.prnewswire.com/news-releases/mdln-shareholder-notice-medline-inc-investors-with-substantial-losses-have-opportunity-to-lead-the-medline-class-action-lawsuit-302973934.html",
@@ -233,6 +265,22 @@
    ],
    "type": "legal",
    "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "952160c1973f",
+   "title": "Cramer's lightning round: Buy IBM",
+   "link": "https://www.cnbc.com/2026/12/22/cramers-lightning-round-buy-ibm.html",
+   "summary": "\"Mad Money\" host Jim Cramer rings the lightning round bell, which means he's giving his answers to callers' stock questions at rapid speed.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-22T23:55:01+00:00",
+   "tickers": [
+    "IBM"
+   ],
+   "type": "markets",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -5643,20 +5691,6 @@
    "tag_v": 2
   },
   {
-   "id": "0bc528107558",
-   "title": "Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSWhuSGZWTV9JUVRpQ2JiczdtU0pDRFN3NWUzRVFZa0YtMF8weTJGUXYtbG43SUVHSndxM1M5Wk0zZ1RGU0s3ZVFBUVJobnhiWDNwMHJ5czRFcUs4WUYyaE9IdHZnQTYwVFpCZGJYbGlXTzJ6Z1luYjIxYU9PaHBXYnUwWUJYb3dtX2N0MU02c0FuSEMzMDNMdV9iQjYzZFJyUlZaVXlQR2Y?oc=5",
-   "summary": "Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-22T17:43:30+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "fd1713d1d3fe",
    "title": "Perma-Fix Environmental receives first Hanford waste task order valued at $5.3 million",
    "link": "https://www.investing.com/news/sec-filings/permafix-environmental-receives-first-hanford-waste-task-order-valued-at-53-million-93CH-5100738",
@@ -5731,6 +5765,20 @@
    ],
    "type": "markets",
    "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "0bc528107558",
+   "title": "Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSWhuSGZWTV9JUVRpQ2JiczdtU0pDRFN3NWUzRVFZa0YtMF8weTJGUXYtbG43SUVHSndxM1M5Wk0zZ1RGU0s3ZVFBUVJobnhiWDNwMHJ5czRFcUs4WUYyaE9IdHZnQTYwVFpCZGJYbGlXTzJ6Z1luYjIxYU9PaHBXYnUwWUJYb3dtX2N0MU02c0FuSEMzMDNMdV9iQjYzZFJyUlZaVXlQR2Y?oc=5",
+   "summary": "Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-22T17:38:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -6483,20 +6531,6 @@
    "published": "2026-12-22T16:54:39+00:00",
    "tickers": [],
    "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "31f956723400",
-   "title": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYzhPekZHOE9PeFdSX0JpbXFZYUtXaEd6aFJpY3U0U3NYd0Q2QzV0NVJrdXRUZ0FoV2ZISTNqV2dFeE5LdTFPWVBwMjRMcDJhSmNiSEJzMkRiSXpQVzNTZHkwOEVVS3c1QjV6ejQwYjYzSFZJS19KRTNDRk9xd2xvQVlLUHJUS2NSc2xuY0pOWE1IdkhyLXNobjNqcW5YalhmY3ZF?oc=5",
-   "summary": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-22T16:53:00+00:00",
-   "tickers": [],
-   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8836,36 +8870,6 @@
    "type": "ma",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "6bfe0de2267d",
-   "title": "MidOcean Energy, de EIG, adquiere a JERA una participación adicional en Gorgon LNG",
-   "link": "http://www.businesswire.com/news/home/20261217800588/es/?feedref=JjAwJuNHiystnCoBq_hl-Rc4vIAVcHHkbDcwJimU8QtrtlakeQ9hNboBqTAWIjTge3KWq9s9jif-UkBjBsFRyYAbRTSLTc1mgvhPlnaBA55M-oupQnbXnhKsYk8RmHF_kAy2gZikaX3QWV6xOvgFlA==",
-   "summary": "LONDRES Y WASHINGTON--(BUSINESS WIRE)--MidOcean Energy («MidOcean»), compañía de gas natural licuado (GNL) creada y gestionada por EIG, confirmó hoy que concretó la adquisición de JERA Gorgon Pty Ltd a JERA Co., Inc. («JERA»), anunciada previamente. La compañía adquirida tiene una participación del 0,417 % en el proyecto Gorgon LNG. MidOcean participa en el proyecto Gorgon LNG desde 2024. Con esta operación, su participación asciende al 1,417 %. La adquisición se enmarca en su estrategia de inv",
-   "source": "BusinessWire",
-   "category": "press",
-   "domain": "businesswire.com",
-   "published": "2026-12-22T14:39:00+00:00",
-   "tickers": [
-    "LNG"
-   ],
-   "type": "press",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "8994b46a89c6",
-   "title": "MHP Q3 2026 slides: EBITDA turns negative amid war pressures",
-   "link": "https://www.investing.com/news/company-news/mhp-q3-2026-slides-ebitda-turns-negative-amid-war-pressures-93CH-5100521",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-22T14:37:33+00:00",
-   "tickers": [],
-   "type": "earnings",
-   "sentiment": "negative",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8937,6 +8941,7 @@
   "RPRX": "Royalty Pharma",
   "EG": "Everest Group",
   "KO": "The Coca-Cola",
+  "LLY": "Eli Lilly and",
   "MT": "ArcelorMittal",
   "WFC": "Wells Fargo &",
   "WRB": "W. R. Berkley",
