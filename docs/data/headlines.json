@@ -1,8 +1,22 @@
 {
- "generated": "2026-12-23T19:32:01.256549+00:00",
+ "generated": "2026-12-23T19:36:52.607930+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "e87744321015",
+   "title": "SpaceX just delivered a Christmas surprise to 9 million kids",
+   "link": "https://www.thestreet.com/personal-finance/spacex-musk-shares-trump-accounts",
+   "summary": "Many families have until December 2028 to collect what's waiting.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-23T19:33:00+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "20835ae174fd",
    "title": "US weekly jobless claims unchanged at historically low levels",
@@ -5673,6 +5687,24 @@
    "tag_v": 2
   },
   {
+   "id": "015e19e3cfc9",
+   "title": "AST SpaceMobile Gets a Stronger Signal From America's Big 3 Carriers",
+   "link": "https://www.marketbeat.com/articles/ast-spacemobile-gets-a-stronger-signal-from-americas-big-3-carriers/",
+   "summary": "AST SpaceMobile stock rallied after AT&amp;T, Verizon, and T-Mobile named it their joint venture's first D2D satellite partner, though dilution, debt, and competition from Amazon and SpaceX remain risks.",
+   "source": "MarketBeat",
+   "category": "stocks",
+   "domain": "marketbeat.com",
+   "published": "2026-12-23T13:35:00+00:00",
+   "tickers": [
+    "ASTS",
+    "VZ",
+    "AMZN"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "1e0a34896cb8",
    "title": "Fed's favored inflation gauge remained elevated in November",
    "link": "https://www.foxbusiness.com/economy/november-2026-pce-inflation",
@@ -8841,34 +8873,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "d655ec902eb4",
-   "title": "Solidion Technology (NASDAQ: STI) Completes All-Cash Acquisition of Expion Energy's (NASDAQ: ENGY) Lithium Iron Phosphate Battery Business, Accelerating Commercialization Strategy | STI Stock News",
-   "link": "https://www.stocktitan.net/news/STI/solidion-technology-nasdaq-sti-completes-all-cash-acquisition-of-7clc7g8l2mdi.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-23T11:00:00+00:00",
-   "tickers": [],
-   "type": "ma",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "eb4701b82b55",
-   "title": "Emera, ATCO and Canadian Utilities Announce Filing of Joint Management Information Circular and Receipt of Interim Order | EMA Stock News",
-   "link": "https://www.stocktitan.net/news/EMA/emera-atco-and-canadian-utilities-announce-filing-of-joint-kzch1d9g548x.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-23T11:00:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8890,6 +8894,7 @@
   "AMD": "Advanced Micro Devices",
   "CASY": "Casey's General Stores",
   "CF": "CF Industries Holdings",
+  "VZ": "Verizon Communications",
   "PLTR": "Palantir Technologies",
   "CRWD": "CrowdStrike Holdings",
   "SMCI": "Super Micro Computer",
