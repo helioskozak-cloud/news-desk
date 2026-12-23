@@ -1,8 +1,55 @@
 {
- "generated": "2026-12-23T19:16:57.358042+00:00",
+ "generated": "2026-12-23T19:21:38.771619+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "e788e31f31f8",
+   "title": "S&P 500 gains, shaking off a hot inflation report, as markets look to continue year-end rebound: Live updates",
+   "link": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+   "summary": "The S&amp;P 500 rose on Wednesday as the year-end rally resumed, with investors looking past data showing a three-year high in core inflation.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-23T19:19:24+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "f57199ba9d5b",
+   "title": "Goldman Sachs Makes 3rd ETF Acquisition: $4.4B China ETF Is the Latest Prize",
+   "link": "https://www.benzinga.com/etfs/specialty-etfs/26/12/64417257/goldman-sachs-makes-3rd-etf-acquisition-4-4b-china-etf-is-the-latest-prize",
+   "summary": "Goldman Sachs is accelerating its ETF expansion, agreeing to acquire a suite of thematic ETFs from KraneShares in its third major ETF acquisition in roughly a year. The deal will bring KraneShares&#8217; funds focused on global growth themes and emerging technologies under Goldman Sachs Asset Management, adding to its $146 billion ETF platform as of Nov. 30. • KraneShares CSI China Internet ETF stock is trading near recent lows. What&#8217;s next for KWEB stock? Bloomberg senior ETF analyst Eric",
+   "source": "Benzinga",
+   "category": "stocks",
+   "domain": "benzinga.com",
+   "published": "2026-12-23T19:17:50+00:00",
+   "tickers": [
+    "KWEB",
+    "GS"
+   ],
+   "type": "ma",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "52ac331fa1a5",
+   "title": "Microsoft CEO flags a costly new threat facing businesses",
+   "link": "https://www.thestreet.com/technology/microsoft-ceo-flags-cybersecurity-ai-attacks",
+   "summary": "A new challenge is emerging for corporate America, and even the biggest technology companies are struggling to keep pace.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-23T19:17:00+00:00",
+   "tickers": [
+    "MSFT"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "8b2cd3333ed4",
    "title": "North Atlantic Titanium Corp. Closes $542,020 Non-Brokered Private Placement | NATQF Stock News",
@@ -45,20 +92,6 @@
    "tickers": [
     "TSLA"
    ],
-   "type": "macro",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "e788e31f31f8",
-   "title": "S&P 500 gains, shaking off a hot inflation report, as markets look to continue year-end rebound: Live updates",
-   "link": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
-   "summary": "The S&amp;P 500 rose on Wednesday as the year-end rally resumed, with investors looking past data showing a three-year high in core inflation.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-23T19:08:35+00:00",
-   "tickers": [],
    "type": "macro",
    "sentiment": "positive",
    "tag_v": 2
@@ -8833,34 +8866,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "91c63a715c9f",
-   "title": "Gunnison Copper Provides Operational Update and Outlines 2027 Strategic Priorities | GUNN Stock News",
-   "link": "https://www.stocktitan.net/news/GUNN/gunnison-copper-provides-operational-update-and-outlines-2027-manjd30pb691.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-23T11:00:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "f1919aec0f77",
-   "title": "Roscan Gold Announces Proposed Amendments to Convertible Notes | RCGCF Stock News",
-   "link": "https://www.stocktitan.net/news/RCGCF/roscan-gold-announces-proposed-amendments-to-convertible-nz608ii1gga8.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-23T11:00:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8868,6 +8873,7 @@
   "SMX": "SMX (Security Matters) Public Limited",
   "CP": "Canadian Pacific Kansas City Limited",
   "BTC": "Grayscale Bitcoin Mini Trust (BTC)",
+  "KWEB": "KraneShares CSI China Internet ETF",
   "BAH": "Booz Allen Hamilton Holding",
   "FXI": "iShares China Large-Cap ETF",
   "SIL": "Global X Silver Miners ETF",
