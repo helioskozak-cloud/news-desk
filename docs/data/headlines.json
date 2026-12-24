@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-24T16:31:54.100852+00:00",
+ "generated": "2026-12-24T16:36:51.256116+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "f85cf2a7c3f7",
+   "title": "Stocks rise as investors bet on Santa Claus rally in shortened session: Live updates",
+   "link": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+   "summary": "U.S. equities were higher on Thursday as investors bet a year-end comeback will continue during the few days known for a seasonal 'Santa Claus' rally.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-24T16:34:40+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "59c88db7c7a0",
+   "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+   "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+   "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-24T16:34:28+00:00",
+   "tickers": [
+    "ABNB"
+   ],
+   "type": "markets",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
   {
    "id": "d9eef21ce914",
    "title": "Amazon's $38 wall-mounted heater warms rooms without taking up floor space",
@@ -17,20 +47,6 @@
    ],
    "type": "stocks",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "f85cf2a7c3f7",
-   "title": "Stocks rise as investors bet on Santa Claus rally in shortened session: Live updates",
-   "link": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-   "summary": "U.S. equities were higher on Thursday as investors bet a year-end comeback will continue during the few days known for a seasonal 'Santa Claus' rally.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-24T16:26:00+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -8804,20 +8820,6 @@
    "type": "stocks",
    "sentiment": "negative",
    "tag_v": 2
-  },
-  {
-   "id": "b3a72ebaa1a0",
-   "title": "Faeth Therapeutics reprices employee stock options to $7.80 per share",
-   "link": "https://www.investing.com/news/sec-filings/faeth-therapeutics-reprices-employee-stock-options-to-780-per-share-93CH-5103032",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-23T21:40:36+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8945,6 +8947,7 @@
   "WDAY": "Workday",
   "WMT": "Walmart",
   "NFLX": "Netflix",
+  "ABNB": "Airbnb",
   "INCY": "Incyte",
   "LEN": "Lennar",
   "M": "Macy's",
