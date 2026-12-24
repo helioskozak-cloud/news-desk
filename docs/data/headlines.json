@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T13:51:36.198254+00:00",
+ "generated": "2026-12-24T13:56:28.581519+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -11,10 +11,40 @@
    "source": "CBS MoneyWatch",
    "category": "macro",
    "domain": "cbsnews.com",
-   "published": "2026-12-24T13:47:47+00:00",
+   "published": "2026-12-24T13:55:01+00:00",
    "tickers": [],
    "type": "legal",
    "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "e4202f7ff1f5",
+   "title": "Disc Medicine Takes Another Shot at FDA Approval With Promising Rare Blood Disorder Pill",
+   "link": "https://www.benzinga.com/news/fda/26/12/64428395/disc-medicine-takes-another-shot-at-fda-approval-with-promising-rare-blood-disorder-pill",
+   "summary": "Disc Medicine, Inc. (NASDAQ:IRON) said Wednesday it resubmitted its New Drug Application (NDA) to the U.S. Food and Drug Administration for bitopertin, an experimental oral drug targeting two rare blood disorders that cause severe pain after sunlight exposure. The company seeks traditional approval from the Food and Drug Administration to treat erythropoietic protoporphyria (EPP) and X-linked protoporphyria (XLP) in patients aged 12 and older. The resubmission includes new data from the pivotal ",
+   "source": "Benzinga",
+   "category": "stocks",
+   "domain": "benzinga.com",
+   "published": "2026-12-24T13:53:03+00:00",
+   "tickers": [
+    "XLP"
+   ],
+   "type": "fda",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "f85cf2a7c3f7",
+   "title": "Stock futures gain as investors bet on Santa rally in shortened session: Live updates",
+   "link": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+   "summary": "Investors are encouraged by the extended trade truce, which is a small thaw in increasingly chilly conditions between the U.S.-China chip trade.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-24T13:50:39+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -268,20 +298,6 @@
    "tickers": [],
    "type": "stocks",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "f85cf2a7c3f7",
-   "title": "Stock futures gain as investors bet on Santa rally in shortened session: Live updates",
-   "link": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-   "summary": "Investors are encouraged by the extended trade truce, which is a small thaw in increasingly chilly conditions between the U.S.-China chip trade.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-24T13:31:34+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -865,6 +881,20 @@
    "tickers": [],
    "type": "stocks",
    "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "669175687b1c",
+   "title": "Associated Press News: Breaking News | Latest News Today - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiNkFVX3lxTE1JRTBkY0d6emFJTklfMk1FZkEtdnc2dmtQVGhJQUcxb3cxdVZNajFoUnMxbGx1UQ?oc=5",
+   "summary": "Associated Press News: Breaking News | Latest News Today&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-24T12:47:46+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -8725,39 +8755,10 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "454fac62fc2e",
-   "title": "Chile’s mining regulator extends Anglo American’s copper mine shutdown",
-   "link": "https://www.investing.com/news/stock-market-news/chiles-mining-regulator-extends-anglo-americans-copper-mine-shutdown-5102763",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-23T19:08:03+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "b2cc94f617b6",
-   "title": "NVIDIA stock trades reported by Lucia McBath",
-   "link": "https://www.investing.com/news/company-news/nvidia-stock-trades-reported-by-lucia-mcbath-93CH-5102762",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-23T19:06:21+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
+  "XLP": "State Street Consumer Staples Select Sector SPDR ETF",
   "BTC": "Grayscale Bitcoin Mini Trust (BTC)",
   "KWEB": "KraneShares CSI China Internet ETF",
   "CRDO": "Credo Technology Group Holding",
