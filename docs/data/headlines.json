@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T21:16:36.507096+00:00",
+ "generated": "2026-12-24T21:21:26.813122+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -92,6 +92,20 @@
    "tag_v": 2
   },
   {
+   "id": "a80c7a393c9f",
+   "title": "Police officer shot responding to an emergency at a home in Davidson, North Carolina - AP News",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZG5BcHdzekFhTzJGbmQ1WVVOb2lGdzlabUZwUTI4R0hSQjJlM2NOdmVtd2psVk1JbjdQZEdZU01MR1JqUDV4NWN0c2NZWFd6MDQxS2JfODBJTGN0bVhKTjR4VkplZWlnblVPZVFwRDd4dE1nOGNleTd1SzJDMnF3MVBaVGtKd2w4M3Fnaw?oc=5",
+   "summary": "Police officer shot responding to an emergency at a home in Davidson, North Carolina&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-24T20:37:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "7ed8e33c9128",
    "title": "Megaspeed to face criminal charges in Singapore",
    "link": "https://www.cbsnews.com/news/megaspeed-criminal-charges-singapore-chip-smuggling-probe/",
@@ -161,6 +175,22 @@
    "domain": "news.google.com",
    "published": "2026-12-24T20:16:00+00:00",
    "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "4cd25fd50180",
+   "title": "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated when detained - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWDBVdzdDY1hWS0laeUNNRFFVMVpMTWVMMUpoVzN3d1QwaDQwZUdTdHl1Mm1iRnlwS3JCbENlVlFjVlgyLVlYY1BBaXlESjRoeV9jWWpQc2FraUoxMHpTdFEwV21hNEVZSTI0OEk0V0YtVDR2WlVONTJ4NlI3eU5NQlQ0MUVwWDhtVmh3cmhKVDN6amNJcENNZkxJZnJkcFU3SGc?oc=5",
+   "summary": "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated when detained&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-24T20:16:00+00:00",
+   "tickers": [
+    "ICE"
+   ],
    "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
@@ -8833,36 +8863,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "2d979a3898b4",
-   "title": "Liberty Media director sells $100,052 in company stock",
-   "link": "https://www.investing.com/news/insider-trading-news/liberty-media-director-sells-100052-in-company-stock-93CH-5103340",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-23T23:30:41+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "9147c0717915",
-   "title": "Walmart has a 2-pack of cordless lamps with dimmable, 3-tone lights for $24",
-   "link": "https://www.thestreet.com/deals/coliware-cordless-dimmable-touch-lamps-walmart-sale",
-   "summary": "The LED lights have a stepless dimmer, so you can make adjustments with ease.",
-   "source": "TheStreet",
-   "category": "stocks",
-   "domain": "thestreet.com",
-   "published": "2026-12-23T23:30:00+00:00",
-   "tickers": [
-    "WMT"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8874,6 +8874,7 @@
   "VIG": "Vanguard Div Appreciation ETF",
   "AMC": "AMC Entertainment Holdings",
   "PRAX": "Praxis Precision Medicines",
+  "ICE": "Intercontinental Exchange",
   "LYV": "Live Nation Entertainment",
   "APO": "Apollo Global Management",
   "SMH": "VanEck Semiconductor ETF",
