@@ -1,8 +1,54 @@
 {
- "generated": "2026-12-24T14:31:51.306592+00:00",
+ "generated": "2026-12-24T14:36:58.153935+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "f85cf2a7c3f7",
+   "title": "Stocks rise as investors bet on Santa Claus rally in shortened session: Live updates",
+   "link": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+   "summary": "Investors are encouraged by the extended trade truce, which is a small thaw in increasingly chilly conditions between the U.S.-China chip trade.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-24T14:34:54+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
+  {
+   "id": "52057ec04be6",
+   "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
+   "link": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
+   "summary": "A Dutch court on Thursday ordered Meta to immediately halt sales of its smart glasses in the Netherlands, ruling that the devices posed a threat to privacy.",
+   "source": "CNBC Top",
+   "category": "markets",
+   "domain": "cnbc.com",
+   "published": "2026-12-24T14:33:56+00:00",
+   "tickers": [
+    "META"
+   ],
+   "type": "markets",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "65441a107168",
+   "title": "Netflix World Cup deal sparks 'paywall' backlash in Washington",
+   "link": "https://www.thestreet.com/entertainment/netflix-world-cup-paywall-backlash-washington",
+   "summary": "Netflix already has a plan for fans who don't subscribe. Lawmakers want something far more valuable.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-24T14:33:00+00:00",
+   "tickers": [
+    "NFLX"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "27a39d63729c",
    "title": "Inlif Announces Update to Its Investor Relations Website | INLF Stock News",
@@ -366,20 +412,6 @@
    "tickers": [],
    "type": "stocks",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "f85cf2a7c3f7",
-   "title": "Stock futures gain as investors bet on Santa rally in shortened session: Live updates",
-   "link": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-   "summary": "Investors are encouraged by the extended trade truce, which is a small thaw in increasingly chilly conditions between the U.S.-China chip trade.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-24T14:01:10+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "positive",
    "tag_v": 2
   },
   {
@@ -1510,22 +1542,6 @@
    ],
    "type": "stocks",
    "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "52057ec04be6",
-   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-   "link": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
-   "summary": "A Dutch court on Thursday ordered Meta to immediately halt sales of its smart glasses in the Netherlands, ruling that the devices posed a threat to privacy.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-24T12:42:58+00:00",
-   "tickers": [
-    "META"
-   ],
-   "type": "markets",
-   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -8724,20 +8740,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "fccacb5cd5a7",
-   "title": "KB Homes earnings analysis: questions answered and next catalysts",
-   "link": "https://www.investing.com/news/stock-market-news/kb-homes-earnings-analysis-questions-answered-and-next-catalysts-93CH-5102822",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-23T20:24:28+00:00",
-   "tickers": [],
-   "type": "earnings",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8840,6 +8842,7 @@
   "SYK": "Stryker",
   "WDAY": "Workday",
   "WMT": "Walmart",
+  "NFLX": "Netflix",
   "INCY": "Incyte",
   "M": "Macy's",
   "PI": "Impinj",
