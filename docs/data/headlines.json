@@ -1,8 +1,40 @@
 {
- "generated": "2026-12-24T12:11:38.940048+00:00",
+ "generated": "2026-12-24T12:16:56.414279+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "b9486629c05c",
+   "title": "Walmart's 26-piece stackable organizer bin set is $12",
+   "link": "https://www.thestreet.com/deals/sindcom-26-pack-plastic-stackabale-organizer-bins-walmart-sale-december-2026",
+   "summary": "The stackable organizer bins are $12 for a 26-pack.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-24T12:15:00+00:00",
+   "tickers": [
+    "WMT"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "419ffc8d90bf",
+   "title": "Roblox Strikes $75 Million Texas Settlement, Faces Sweeping Child Safety Overhaul",
+   "link": "https://www.benzinga.com/news/legal/26/12/64427410/roblox-strikes-75-million-texas-settlement-faces-sweeping-child-safety-overhaul",
+   "summary": "Roblox Corporation (NYSE:RBLX) stock edged higher in Thursday&rsquo;s premarket trading after the company agreed to pay $75 million to settle a lawsuit brought by Texas Attorney General Ken Paxton, with the online gaming platform committing to sweeping child safety reforms and enhanced parental controls.The settlement, announced Wednesday, would resolve a lawsuit filed in November 2025 alleging that Roblox violated the Texas Deceptive Trade Practices Act. Roblox denied the allegations, and the a",
+   "source": "Benzinga",
+   "category": "stocks",
+   "domain": "benzinga.com",
+   "published": "2026-12-24T12:13:16+00:00",
+   "tickers": [
+    "RBLX"
+   ],
+   "type": "legal",
+   "sentiment": "negative",
+   "tag_v": 2
+  },
   {
    "id": "af1da846dcf3",
    "title": "Powell: Jeff Levine on Why Adjusted Gross Income Matters More Than Your Tax Bracket 8. T",
@@ -8713,36 +8745,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "32732ef3db6e",
-   "title": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
-   "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-   "summary": "Investors assessed the Federal Reserve's preferred inflation gauge that came in hotter than expected.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-23T17:10:51+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "06a9d08627d2",
-   "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-   "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-   "summary": "ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chipmaking machines in China.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-23T17:10:38+00:00",
-   "tickers": [
-    "ASML"
-   ],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8775,6 +8777,7 @@
   "CACI": "CACI International",
   "PANW": "Palo Alto Networks",
   "SCHW": "The Charles Schwab",
+  "RBLX": "Roblox Corporation",
   "ATEC": "Alphatec Holdings",
   "CVLT": "Commvault Systems",
   "DELL": "Dell Technologies",
@@ -8808,7 +8811,6 @@
   "SOUN": "SoundHound AI",
   "WFC": "Wells Fargo &",
   "MSTR": "MicroStrategy",
-  "ASML": "ASML Holding",
   "CYTK": "Cytokinetics",
   "MO": "Altria Group",
   "MP": "MP Materials",
