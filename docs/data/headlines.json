@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-24T03:26:36.500962+00:00",
+ "generated": "2026-12-24T03:31:56.308701+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "d92e1cca8403",
+   "title": "Is CVS open on Christmas?",
+   "link": "https://www.thestreet.com/retail/is-cvs-open-on-christmas",
+   "summary": "CVS customers should check some important details before heading out to purchase medication or collect prescriptions during the holiday.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-24T03:30:00+00:00",
+   "tickers": [
+    "CVS"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "8e01b41ddc04",
+   "title": "OpenAI says employee action contributed to experimental AI agents’ goals, including wedding plans",
+   "link": "https://www.investing.com/news/economy-news/openai-resumes-internal-experiment-after-agent-incident-5103628",
+   "summary": "",
+   "source": "Investing.com",
+   "category": "markets",
+   "domain": "investing.com",
+   "published": "2026-12-24T03:18:21+00:00",
+   "tickers": [],
+   "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "9af71d469fa2",
    "title": "A simple choice at the gas pump could cost drivers $555 a year",
@@ -72,20 +102,6 @@
     "M"
    ],
    "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "8e01b41ddc04",
-   "title": "OpenAI says employee action contributed to experimental AI agents’ goals, including wedding plans",
-   "link": "https://www.investing.com/news/economy-news/openai-resumes-internal-experiment-after-agent-incident-5103628",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-24T02:54:16+00:00",
-   "tickers": [],
-   "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8773,20 +8789,6 @@
    "type": "press",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "8b792ef10a7a",
-   "title": "Republicans are losing faith in the economy under Trump, surveys show",
-   "link": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
-   "summary": "The Conference Board found that Republican consumer confidence fell significantly in December. CNBC polling showed doubts before the midterms.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-23T15:03:18+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8878,6 +8880,7 @@
   "AMZN": "Whole Foods",
   "AZN": "AstraZeneca",
   "BA": "The Boeing",
+  "CVS": "CVS Health",
   "DKNG": "DraftKings",
   "F": "Ford Motor",
   "RKLB": "Rocket Lab",
