@@ -1,8 +1,38 @@
 {
- "generated": "2026-12-24T17:36:54.508078+00:00",
+ "generated": "2026-12-24T17:41:11.765705+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "8ffb7094eda8",
+   "title": "British Airways exits entire market after 15 years",
+   "link": "https://www.thestreet.com/travel/british-airways-exits-entire-market-after-15-years",
+   "summary": "The national airline is canceling all flights to a city it entered in 2012.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-24T17:39:22+00:00",
+   "tickers": [],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "8f2634ee840e",
+   "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of UiPath, Inc. - PATH",
+   "link": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-uipath-inc---path-302974883.html",
+   "summary": "NEW YORK, Dec. 24, 2026 /PRNewswire/ -- Pomerantz LLP is investigating claims on behalf of investors of UiPath, Inc. (\"UiPath\" or the \"Company\") (NYSE: PATH). Such investors are advised to contact Danielle Peyton at newaction@pomlaw.com or 646-581-9980, ext. 7980. The investigation...",
+   "source": "PR Newswire All",
+   "category": "press",
+   "domain": "prnewswire.com",
+   "published": "2026-12-24T17:35:00+00:00",
+   "tickers": [
+    "PATH"
+   ],
+   "type": "press",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "f85cf2a7c3f7",
    "title": "Stocks rise as investors bet on Santa Claus rally in shortened session: Live updates",
@@ -772,7 +802,7 @@
    "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Beyond Meat, Inc. - BYND",
    "link": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-beyond-meat-inc---bynd-302974857.html",
    "summary": "NEW YORK, Dec. 24, 2026 /PRNewswire/ -- Pomerantz LLP is investigating claims on behalf of investors of Beyond Meat, Inc. (\"Beyond Meat\" or the \"Company\") (NASDAQ: BYND). Such investors are advised to contact Danielle Peyton at newaction@pomlaw.com or 646-581-9980, ext. 7980. The...",
-   "source": "PR Newswire All",
+   "source": "PR Newswire Fin",
    "category": "press",
    "domain": "prnewswire.com",
    "published": "2026-12-24T16:20:00+00:00",
@@ -818,7 +848,7 @@
    "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Albemarle Corporation - ALB",
    "link": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-albemarle-corporation---alb-302974850.html",
    "summary": "NEW YORK, Dec. 24, 2026 /PRNewswire/ -- Pomerantz LLP is investigating claims on behalf of investors of Albemarle Corporation (\"Albemarle\" or the \"Company\") (NYSE: ALB). Such investors are advised to contact Danielle Peyton at newaction@pomlaw.com or 646-581-9980, ext. 7980. The...",
-   "source": "PR Newswire All",
+   "source": "PR Newswire Fin",
    "category": "press",
    "domain": "prnewswire.com",
    "published": "2026-12-24T16:15:00+00:00",
@@ -8830,34 +8860,6 @@
    "type": "ma",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "199a788880d7",
-   "title": "Can-Am and Josh Allen Surprise Buffalo Bills' Offensive Linemen with Can-Am Defender Side-by-Side Holiday Gift | DOO Stock News",
-   "link": "https://www.stocktitan.net/news/DOO/can-am-and-josh-allen-surprise-buffalo-bills-offensive-linemen-with-8t1gdwj6sfyq.html",
-   "summary": "",
-   "source": "Stock Titan",
-   "category": "stocks",
-   "domain": "stocktitan.net",
-   "published": "2026-12-23T22:15:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "d4b95ca0b2a4",
-   "title": "US stocks rise in their last full day of trading for the week - AP News",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPeEt3UlVJVExRVFVzTHp1Vi0tZUMtZDNnUm53ZktfRWlNOUwxVTFLTnJjVm1qUWMtNHR2YWJCam85eFg4Y01vdnh5aXUxcGRES2Y1ZnBCZDBzaW9xc2lNTEppaDJRclR6b3JVVldYRzdvREpMSkN2ZmwtN3o2LWVpZEJzN2lZWWtGd1hhVldxZzdkTzVLbFZScm1Iaw?oc=5",
-   "summary": "US stocks rise in their last full day of trading for the week&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-23T22:15:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "positive",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -9001,6 +9003,7 @@
   "M": "Macy's",
   "MAT": "Mattel",
   "ORCL": "Oracle",
+  "PATH": "UiPath",
   "PI": "Impinj",
   "AA": "Alcoa",
   "INTC": "Intel",
