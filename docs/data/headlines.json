@@ -1,8 +1,27 @@
 {
- "generated": "2026-12-25T13:06:34.693772+00:00",
+ "generated": "2026-12-25T13:11:33.414213+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "4135de4bfa70",
+   "title": "Everything you need to know before returning a Christmas gift",
+   "link": "https://www.thestreet.com/retail/everything-you-need-to-know-before-returning-a-christmas-gift",
+   "summary": "Amazon, Walmart, Costco, and Best Buy all have rules that could cost you money if you don't know them.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2026-12-25T13:07:00+00:00",
+   "tickers": [
+    "BBY",
+    "WMT",
+    "AMZN",
+    "COST"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "44628f5beb57",
    "title": "Playtika Brings Marilyn Monroe to Its Slots Games in a Landmark Collaboration Celebrating Her 100th Birthday | PLTK Stock News",
@@ -396,6 +415,20 @@
    "category": "macro",
    "domain": "news.google.com",
    "published": "2026-12-25T08:11:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "a920e6ecb89f",
+   "title": "Trump says he will sign a bill curbing China’s access to advanced US computing chips - AP News",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPek9vODFCTnNNb2FWZndmMFdiVGVpUm53R084UmxVenREaXNLZlQ3TDF4ODlIOVVhck5UNU95c2dRWUdNcmNNYTZLclU2aGxKSEtCVmhwczJoSDVjUENpekRwLXY3SWtRenRmbUcxSVpOWDRoSnFhQjJiYTFzVEFhdlY3ZnkzVzNnUVpXMUxKdWxOUnVyRUtTVnhQVHVIZw?oc=5",
+   "summary": "Trump says he will sign a bill curbing China’s access to advanced US computing chips&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-25T08:08:00+00:00",
    "tickers": [],
    "type": "macro",
    "sentiment": "neutral",
@@ -1560,20 +1593,6 @@
    "tickers": [],
    "type": "stocks",
    "sentiment": "negative",
-   "tag_v": 2
-  },
-  {
-   "id": "a920e6ecb89f",
-   "title": "Trump says he will sign a bill curbing China’s access to advanced US computing chips - AP News",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPek9vODFCTnNNb2FWZndmMFdiVGVpUm53R084UmxVenREaXNLZlQ3TDF4ODlIOVVhck5UNU95c2dRWUdNcmNNYTZLclU2aGxKSEtCVmhwczJoSDVjUENpekRwLXY3SWtRenRmbUcxSVpOWDRoSnFhQjJiYTFzVEFhdlY3ZnkzVzNnUVpXMUxKdWxOUnVyRUtTVnhQVHVIZw?oc=5",
-   "summary": "Trump says he will sign a bill curbing China’s access to advanced US computing chips&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-24T21:19:57+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -8818,20 +8837,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "9af71d469fa2",
-   "title": "A simple choice at the gas pump could cost drivers $555 a year",
-   "link": "https://www.thestreet.com/automotive/premium-vs-regular-gasoline-price-difference-for-holidays",
-   "summary": "Premium gasoline costs nearly $1 more per gallon as 108 million Americans prepare to hit the road for the holidays.",
-   "source": "TheStreet",
-   "category": "stocks",
-   "domain": "thestreet.com",
-   "published": "2026-12-24T03:07:00+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8947,6 +8952,7 @@
   "CRWV": "CoreWeave",
   "SBUX": "Starbucks",
   "TEM": "Tempus AI",
+  "BBY": "Best Buy",
   "BP": "BP p.l.c",
   "CCL": "Carnival",
   "EVR": "Evercore",
