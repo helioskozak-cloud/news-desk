@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T00:06:52.782924+00:00",
+ "generated": "2026-12-25T00:11:59.661677+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -552,16 +552,20 @@
   },
   {
    "id": "59d6449054ab",
-   "title": "New AI law forces companies to let you talk to a human",
+   "title": "Amazon, Walmart, Netflix forced to drop endless AI customer calls",
    "link": "https://www.thestreet.com/retail/amazon-walmart-netflix-face-15-minute-customer-service-deadline-ai-chatbot",
-   "summary": "A new law is forcing large companies to fix a massive customer pain point.",
+   "summary": "A new law could end the endless loop of unhelpful AI customer service.",
    "source": "TheStreet",
    "category": "stocks",
    "domain": "thestreet.com",
    "published": "2026-12-24T21:00:00+00:00",
-   "tickers": [],
+   "tickers": [
+    "WMT",
+    "NFLX",
+    "AMZN"
+   ],
    "type": "stocks",
-   "sentiment": "neutral",
+   "sentiment": "negative",
    "tag_v": 2
   },
   {
@@ -7502,20 +7506,6 @@
    "tag_v": 2
   },
   {
-   "id": "dd4bfa767eb8",
-   "title": "3 killed, 3 injured in Texas after warehouse under construction collapses - AP News",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaGtndEhpSjdkNnFtWHZlb2J5MVk3a3ZBWmtoemVsUjVFbFdxV0JWY1d3dGtvTWtUeEN2Qm9YU1llTGU5ZmlOMmNULWZMODFWTlBaSW8wT09YU3VLTXBCUWM1LVlXcDVkbHlKRVRtU3J5YUhHZmVLOUVYMkozRW1IVHNib2Utd2Q2V0p2RQ?oc=5",
-   "summary": "3 killed, 3 injured in Texas after warehouse under construction collapses&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-24T05:52:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "0b00d6fc78e9",
    "title": "Citius Oncology earnings beat by $0.08, revenue fell short of estimates",
    "link": "https://www.investing.com/news/earnings/citius-oncology-earnings-beat-by-008-revenue-fell-short-of-estimates-5103665",
@@ -8146,6 +8136,20 @@
    "category": "macro",
    "domain": "cbsnews.com",
    "published": "2026-12-24T01:50:06+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "dd4bfa767eb8",
+   "title": "3 killed, 3 injured in Texas after warehouse under construction collapses - AP News",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaGtndEhpSjdkNnFtWHZlb2J5MVk3a3ZBWmtoemVsUjVFbFdxV0JWY1d3dGtvTWtUeEN2Qm9YU1llTGU5ZmlOMmNULWZMODFWTlBaSW8wT09YU3VLTXBCUWM1LVlXcDVkbHlKRVRtU3J5YUhHZmVLOUVYMkozRW1IVHNib2Utd2Q2V0p2RQ?oc=5",
+   "summary": "3 killed, 3 injured in Texas after warehouse under construction collapses&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-24T01:36:51+00:00",
    "tickers": [],
    "type": "macro",
    "sentiment": "neutral",
