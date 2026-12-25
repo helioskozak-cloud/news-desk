@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T16:06:53.973764+00:00",
+ "generated": "2026-12-25T16:11:49.238066+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -560,6 +560,23 @@
    "published": "2026-12-25T10:18:56+00:00",
    "tickers": [],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "d817ee8762e0",
+   "title": "3 Overlooked Stocks to Buy and Hold in 2027 and Beyond",
+   "link": "https://www.marketbeat.com/articles/3-overlooked-stocks-to-buy-and-hold-in-2027-and-beyond/",
+   "summary": "SailPoint, Qnity Electronics, and Veeva Systems show strong revenue growth and analyst support heading into 2027, spanning cybersecurity, semiconductor technology, and life sciences software.",
+   "source": "MarketBeat",
+   "category": "stocks",
+   "domain": "marketbeat.com",
+   "published": "2026-12-25T10:10:00+00:00",
+   "tickers": [
+    "VEEV",
+    "Q"
+   ],
+   "type": "ma",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8834,22 +8851,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "93630befdd39",
-   "title": "Starbucks makes a Christmas decision that could affect holiday plans",
-   "link": "https://www.thestreet.com/retail/starbucks-christmas-eve-christmas-day-hours",
-   "summary": "The coffee chain will keep some locations open on Christmas, but customers should check one thing before heading out for their favorite holiday drink.",
-   "source": "TheStreet",
-   "category": "stocks",
-   "domain": "thestreet.com",
-   "published": "2026-12-24T05:30:00+00:00",
-   "tickers": [
-    "SBUX"
-   ],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8893,6 +8894,7 @@
   "DELL": "Dell Technologies",
   "HOOD": "Robinhood Markets",
   "POWL": "Powell Industries",
+  "Q": "Qnity Electronics",
   "UBER": "Uber Technologies",
   "BMO": "Bank of Montreal",
   "COST": "Costco Wholesale",
@@ -8924,6 +8926,7 @@
   "VG": "Venture Global",
   "EG": "Everest Group",
   "SMR": "NuScale Power",
+  "VEEV": "Veeva Systems",
   "WFC": "Wells Fargo &",
   "MSTR": "MicroStrategy",
   "CYTK": "Cytokinetics",
