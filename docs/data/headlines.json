@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T13:36:24.687007+00:00",
+ "generated": "2026-12-25T13:41:55.476806+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -96,6 +96,20 @@
    "published": "2026-12-25T12:30:23+00:00",
    "tickers": [],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "d0189d03b45e",
+   "title": "Israel says soldier likely killed by Israeli strikes after abducted by Hamas, and other Mideast news - AP News",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y?oc=5",
+   "summary": "Israel says soldier likely killed by Israeli strikes after abducted by Hamas, and other Mideast news&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-25T12:27:00+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -386,20 +400,6 @@
    "tag_v": 2
   },
   {
-   "id": "d0189d03b45e",
-   "title": "Israel says soldier likely killed by Israeli strikes after abducted by Hamas, and other Mideast news - AP News",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y?oc=5",
-   "summary": "Israel says soldier likely killed by Israeli strikes after abducted by Hamas, and other Mideast news&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-25T09:46:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "15acdaec07bf",
    "title": "Trump questions suspected Russian sabotage behind Serbia blasts - AP News",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNelhQeDBTSDlTNl9xd2F6TTVaY0VrUEtLRWVHT0VFRF9zRm9kc3VCWFN2aTd1bS1xUlNfbkNQbEYtRTh4RmlTU3ZUZnA1a1RjLWxsR21Cajc5cUR1alEwOVhCa1FKNURtTmJtaUxGY1lKOTNtdjlCNW82UGE0enZ3bjhOaW5kQ2RvZUdhTzVLTTRCdWVVeTlzc1hDZGNTekV3Nkh0Tl9Cd2R5dw?oc=5",
@@ -494,6 +494,22 @@
    "published": "2026-12-25T08:07:09+00:00",
    "tickers": [],
    "type": "fx",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "3e02c29fafa5",
+   "title": "What's Under Wall Street's Tree? 3 Stocks With Unanimous Buy Ratings",
+   "link": "https://www.marketbeat.com/articles/whats-under-wall-streets-tree-3-stocks-with-unanimous-buy-ratings/",
+   "summary": "Korro Bio, Damora Therapeutics and SiTime hold unanimous analyst Buy ratings heading into 2027, backed by clinical pipeline progress and SiTime's strong revenue growth in precision timing technology.",
+   "source": "MarketBeat",
+   "category": "stocks",
+   "domain": "marketbeat.com",
+   "published": "2026-12-25T07:40:00+00:00",
+   "tickers": [
+    "SITM"
+   ],
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8828,20 +8844,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "4779a1b9a894",
-   "title": "Why is Fortescue stock surging today?",
-   "link": "https://www.investing.com/news/stock-market-news/why-is-fortescue-stock-surging-today-93CH-5103652",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-24T03:45:30+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8979,6 +8981,7 @@
   "MAT": "Mattel",
   "ORCL": "Oracle",
   "PATH": "UiPath",
+  "SITM": "SiTime",
   "AA": "Alcoa",
   "INTC": "Intel",
   "MAS": "Masco",
