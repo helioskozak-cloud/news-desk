@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T13:36:46.620137+00:00",
+ "generated": "2026-12-26T13:41:49.867143+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -732,6 +732,24 @@
    "published": "2026-12-26T07:46:33+00:00",
    "tickers": [],
    "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "833e7be90ecc",
+   "title": "Forget the Charts: These 3 Drone Stocks Are Quietly Growing by Double Digits",
+   "link": "https://www.marketbeat.com/articles/forget-the-charts-these-3-drone-stocks-are-quietly-growing-by-double-digits/",
+   "summary": "Drone stocks slid after funding stalled in Congress, but AeroVironment, Kratos Defense, and Elbit Systems keep posting double-digit growth ahead of budget talks.",
+   "source": "MarketBeat",
+   "category": "stocks",
+   "domain": "marketbeat.com",
+   "published": "2026-12-26T07:40:00+00:00",
+   "tickers": [
+    "ESLT",
+    "AVAV",
+    "KTOS"
+   ],
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8813,25 +8831,12 @@
    "type": "analyst",
    "sentiment": "positive",
    "tag_v": 2
-  },
-  {
-   "id": "d12223949a98",
-   "title": "Premarket movers: Rare earth stocks fall on U.S.-China trade truce",
-   "link": "https://www.investing.com/news/stock-market-news/premarket-movers-rare-earth-stocks-fall-on-uschina-trade-truce-5103801",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-24T12:17:23+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "negative",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
   "XLP": "State Street Consumer Staples Select Sector SPDR ETF",
   "ETH": "Grayscale Ethereum Staking Mini ETF Shares",
+  "KTOS": "Kratos Defense & Security Solutions",
   "SGOV": "iShares 0-3 Month Treasury Bond ETF",
   "UCO": "ProShares Ultra Bloomberg Crude Oil",
   "BTC": "Grayscale Bitcoin Mini Trust (BTC)",
@@ -8891,7 +8896,9 @@
   "META": "Meta Platforms",
   "MS": "Morgan Stanley",
   "SOC": "Sable Offshore",
+  "AVAV": "AeroVironment",
   "EG": "Everest Group",
+  "ESLT": "Elbit Systems",
   "GXO": "GXO Logistics",
   "SMR": "NuScale Power",
   "VEEV": "Veeva Systems",
