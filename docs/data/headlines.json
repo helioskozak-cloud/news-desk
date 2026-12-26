@@ -1,17 +1,31 @@
 {
- "generated": "2026-12-26T10:21:41.892873+00:00",
+ "generated": "2026-12-26T10:26:40.257021+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
   {
-   "id": "de1e24ab73ee",
-   "title": "Gadi Eisenkot - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8waVFqdTFFcXdmTlBoY0RNTWsxbzZ1M21XWFVVdHdxSkRhUnhiRTVOemh5TzlYT1NqZkc3bFA1Y1JNQWVqdjdHazRiRE8?oc=5",
-   "summary": "Gadi Eisenkot&nbsp;&nbsp;AP News",
+   "id": "f75179db3783",
+   "title": "Deportes - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBKSWFUbk02V3BrdWJEU1B4SnVtaS03Y3JDVlM1emM2LTdBbUJlQWZXbllpNnJHMXVhcEhCY3BaX2ZQSEFCY1E?oc=5",
+   "summary": "Deportes&nbsp;&nbsp;AP News",
    "source": "AP Business",
    "category": "macro",
    "domain": "news.google.com",
-   "published": "2026-12-26T10:14:45+00:00",
+   "published": "2026-12-26T10:18:35+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "d782a23f1a33",
+   "title": "Latest news - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VTmszLTZ2Z0NXaUtTRlVld2thUHQ0OXRaYXV0cGlMNGE1b1EyN3JoajJfeWR6ZEVESG5sLWd1dFpjZXZiUzlqb0ln?oc=5",
+   "summary": "Latest news&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-26T10:18:33+00:00",
    "tickers": [],
    "type": "macro",
    "sentiment": "neutral",
@@ -60,20 +74,6 @@
    "tag_v": 2
   },
   {
-   "id": "d782a23f1a33",
-   "title": "Latest news - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VTmszLTZ2Z0NXaUtTRlVld2thUHQ0OXRaYXV0cGlMNGE1b1EyN3JoajJfeWR6ZEVESG5sLWd1dFpjZXZiUzlqb0ln?oc=5",
-   "summary": "Latest news&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-26T09:19:49+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "b481ab7e56b1",
    "title": "Colorado - AP News",
    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE55NzRWcFFacl9yS3lkM2R2SjRkYlZqa2E1QUYzOGdQU0V5US1OdlA5c1U3RmZyM0kzOGswNkVzNjhCem9OX1E?oc=5",
@@ -88,14 +88,14 @@
    "tag_v": 2
   },
   {
-   "id": "f75179db3783",
-   "title": "Deportes - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBKSWFUbk02V3BrdWJEU1B4SnVtaS03Y3JDVlM1emM2LTdBbUJlQWZXbllpNnJHMXVhcEhCY3BaX2ZQSEFCY1E?oc=5",
-   "summary": "Deportes&nbsp;&nbsp;AP News",
+   "id": "485a1b91ce9c",
+   "title": "Soccer - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBfZHpFVUZWQUc5bHNGTFMxVF9QSkh2RUlzRVRMMEFSR3diQjdYWjIzMUllOHRFWGJ6SmVNZzNCaWFPUFk?oc=5",
+   "summary": "Soccer&nbsp;&nbsp;AP News",
    "source": "AP Business",
    "category": "macro",
    "domain": "news.google.com",
-   "published": "2026-12-26T09:19:47+00:00",
+   "published": "2026-12-26T09:15:53+00:00",
    "tickers": [],
    "type": "macro",
    "sentiment": "neutral",
@@ -470,6 +470,20 @@
    "category": "macro",
    "domain": "news.google.com",
    "published": "2026-12-26T05:00:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "de1e24ab73ee",
+   "title": "Gadi Eisenkot - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8waVFqdTFFcXdmTlBoY0RNTWsxbzZ1M21XWFVVdHdxSkRhUnhiRTVOemh5TzlYT1NqZkc3bFA1Y1JNQWVqdjdHazRiRE8?oc=5",
+   "summary": "Gadi Eisenkot&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-26T04:55:37+00:00",
    "tickers": [],
    "type": "macro",
    "sentiment": "neutral",
@@ -8811,22 +8825,6 @@
     "CHDN"
    ],
    "type": "analyst",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
-   "id": "d883d91f3636",
-   "title": "What's Going On With NVIDIA Stock Thursday?",
-   "link": "https://www.benzinga.com/trading-ideas/movers/26/12/64427199/whats-going-on-with-nvidia-stock-thursday-8",
-   "summary": "NVIDIA Corporation (NASDAQ:NVDA) stock edged lower in Thursday&#8217;s premarket trading after surging 4.36% on Wednesday, as investors weighed a report that SpaceX could buy about $250 billion of NVIDIA chips in 2027, along with mounting export concerns. Meanwhile, Nasdaq futures rose 0.34%, while S&amp;P 500 futures gained 0.27%. The Nasdaq and New York Stock Exchange will close three hours early at 1 p.m. ET on Christmas Eve. U.S. markets will remain closed Friday for Christmas Day. SpaceX Ey",
-   "source": "Benzinga",
-   "category": "stocks",
-   "domain": "benzinga.com",
-   "published": "2026-12-24T11:54:16+00:00",
-   "tickers": [
-    "NVDA"
-   ],
-   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   }
