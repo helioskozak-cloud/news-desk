@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T14:26:45.466020+00:00",
+ "generated": "2026-12-26T14:31:37.531555+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -246,6 +246,20 @@
    "published": "2026-12-26T12:47:35+00:00",
    "tickers": [],
    "type": "markets",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "18bb4bec68f1",
+   "title": "A Boko Haram raid kills 56 Chadian soldiers - AP News",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeF9GdmtLYUpONlBfUkVMb05raUZsQjRNMmZrTWRCdVhsRHVIcHhPQWc3dFpFZmtNNWdsemlxWG5DN01lVnZYOTk5QWk2VzFyWXZGQ3d2SW9kRFo5LWx2cEt5TEh2Z1E5dnZmc251RTd6d3FRMmhCaDdZVHMzM2k2MVRlRVZoM3ZkVXdidDhnMmJQUHlvQlE?oc=5",
+   "summary": "A Boko Haram raid kills 56 Chadian soldiers&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-26T12:45:00+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -584,20 +598,6 @@
    "tag_v": 2
   },
   {
-   "id": "18bb4bec68f1",
-   "title": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died - AP News",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeF9GdmtLYUpONlBfUkVMb05raUZsQjRNMmZrTWRCdVhsRHVIcHhPQWc3dFpFZmtNNWdsemlxWG5DN01lVnZYOTk5QWk2VzFyWXZGQ3d2SW9kRFo5LWx2cEt5TEh2Z1E5dnZmc251RTd6d3FRMmhCaDdZVHMzM2k2MVRlRVZoM3ZkVXdidDhnMmJQUHlvQlE?oc=5",
-   "summary": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-26T10:33:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "d782a23f1a33",
    "title": "Latest news - AP News",
    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VTmszLTZ2Z0NXaUtTRlVld2thUHQ0OXRaYXV0cGlMNGE1b1EyN3JoajJfeWR6ZEVESG5sLWd1dFpjZXZiUzlqb0ln?oc=5",
@@ -779,6 +779,24 @@
    "tickers": [],
    "type": "markets",
    "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "2a16fd4a21c9",
+   "title": "3 Space Supplier Stocks to Watch in 2027 as AI Data Centers Start Moving Into Orbit",
+   "link": "https://www.marketbeat.com/articles/3-space-supplier-stocks-positioned-for-ais-move-into-orbit/",
+   "summary": "Rocket Lab, Viasat and CACI International supply power, spectrum and security to orbital AI data center builders as local opposition stalls projects on Earth.",
+   "source": "MarketBeat",
+   "category": "stocks",
+   "domain": "marketbeat.com",
+   "published": "2026-12-26T08:30:00+00:00",
+   "tickers": [
+    "CACI",
+    "RKLB",
+    "VSAT"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -8821,20 +8839,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "4f1cc94a15c9",
-   "title": "Disc Medicine stock rating reiterated by Leerink on bitopertin NDA resubmission",
-   "link": "https://www.investing.com/news/analyst-ratings/disc-medicine-stock-rating-reiterated-by-leerink-on-bitopertin-nda-resubmission-93CH-5103817",
-   "summary": "",
-   "source": "Investing.com",
-   "category": "markets",
-   "domain": "investing.com",
-   "published": "2026-12-24T12:32:55+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8865,6 +8869,7 @@
   "LULU": "lululemon athletica",
   "VKTX": "Viking Therapeutics",
   "BRK-A": "Berkshire Hathaway",
+  "CACI": "CACI International",
   "COGT": "Cogent Biosciences",
   "PANW": "Palo Alto Networks",
   "SCHW": "The Charles Schwab",
@@ -8968,6 +8973,7 @@
   "ORCL": "Oracle",
   "PATH": "UiPath",
   "SITM": "SiTime",
+  "VSAT": "Viasat",
   "AA": "Alcoa",
   "CIEN": "Ciena",
   "FDX": "FedEx",
