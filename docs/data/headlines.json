@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T15:16:54.209224+00:00",
+ "generated": "2026-12-26T15:21:32.426791+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -82,6 +82,20 @@
    ],
    "type": "legal",
    "sentiment": "negative",
+   "tag_v": 2
+  },
+  {
+   "id": "0b7374e7b287",
+   "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news - AP News",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPanhYNmVoWjRDUFJFQ0dtNElFZFRjM3ZzenNiN1RwN2NwWXpFb3B5UXpYY19WLS1iYlNpVGRzOGVTWG1Hbm5mbDhzTk9ZeHIxdzFvY2VrNlpYWDdBTzBERU05NlVnMFVLVmhITC1vTU55UEpGV1NnbnVmUE95eG40R2s1aXBBWTlpajlsbk8zM2RLWmdWaFJlbVlWd0lyNFlwQkZaN2JULU9XQmh2bDZJTEhSVQ?oc=5",
+   "summary": "Israeli fire kills at least 4 people in Gaza, and other Mideast news&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2026-12-26T14:50:00+00:00",
+   "tickers": [],
+   "type": "macro",
+   "sentiment": "neutral",
    "tag_v": 2
   },
   {
@@ -649,20 +663,6 @@
    "tag_v": 2
   },
   {
-   "id": "0b7374e7b287",
-   "title": "Israeli fire kills at least four people in Gaza, and other Mideast news - AP News",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPanhYNmVoWjRDUFJFQ0dtNElFZFRjM3ZzenNiN1RwN2NwWXpFb3B5UXpYY19WLS1iYlNpVGRzOGVTWG1Hbm5mbDhzTk9ZeHIxdzFvY2VrNlpYWDdBTzBERU05NlVnMFVLVmhITC1vTU55UEpGV1NnbnVmUE95eG40R2s1aXBBWTlpajlsbk8zM2RLWmdWaFJlbVlWd0lyNFlwQkZaN2JULU9XQmh2bDZJTEhSVQ?oc=5",
-   "summary": "Israeli fire kills at least four people in Gaza, and other Mideast news&nbsp;&nbsp;AP News",
-   "source": "AP Business",
-   "category": "macro",
-   "domain": "news.google.com",
-   "published": "2026-12-26T11:03:00+00:00",
-   "tickers": [],
-   "type": "macro",
-   "sentiment": "neutral",
-   "tag_v": 2
-  },
-  {
    "id": "f4efbcb5ff92",
    "title": "InvestingPro’s Fair Value called Ciena’s 43% drop six months early",
    "link": "https://www.investing.com/news/investment-ideas/investingpros-fair-value-called-cienas-43-drop-six-months-early-93CH-5104141",
@@ -759,6 +759,22 @@
    "published": "2026-12-26T09:34:30+00:00",
    "tickers": [],
    "type": "macro",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "e3f155607ae5",
+   "title": "3 Ways to Invest in the Industrials Sector’s Next Wave of Growth",
+   "link": "https://www.marketbeat.com/articles/3-ways-to-invest-in-the-industrials-sectors-next-wave-of-growth/",
+   "summary": "Park-Ohio, Trane Technologies, and Canadian Pacific Kansas City show distinct 2026 performances but share growth drivers like data center demand heading into 2027, per earnings and analyst data.",
+   "source": "MarketBeat",
+   "category": "stocks",
+   "domain": "marketbeat.com",
+   "published": "2026-12-26T09:20:00+00:00",
+   "tickers": [
+    "TT"
+   ],
+   "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8830,20 +8846,6 @@
    "type": "stocks",
    "sentiment": "negative",
    "tag_v": 2
-  },
-  {
-   "id": "35f20ed198be",
-   "title": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.09%",
-   "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-009-5103822",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-24T12:45:04+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "negative",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8879,6 +8881,7 @@
   "PANW": "Palo Alto Networks",
   "SCHW": "The Charles Schwab",
   "SPOT": "Spotify Technology",
+  "TT": "Trane Technologies",
   "AUR": "Aurora Innovation",
   "CG": "The Carlyle Group",
   "DD": "DuPont de Nemours",
