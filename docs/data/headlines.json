@@ -1,8 +1,22 @@
 {
- "generated": "2027-01-02T15:16:29.209179+00:00",
+ "generated": "2027-01-02T15:21:27.876343+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "43eb43ed93e5",
+   "title": "Starcloud wins FCC approval, but Elon Musk may hold the key",
+   "link": "https://www.thestreet.com/technology/starcloud-needs-spacex-rocket-after-fcc-win",
+   "summary": "Nvidia-backed Starcloud has permission to build in orbit. Getting there could mean leaning on the one company it can least afford to need.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2027-01-02T15:17:00+00:00",
+   "tickers": [],
+   "type": "fda",
+   "sentiment": "positive",
+   "tag_v": 2
+  },
   {
    "id": "8c4d294c4b9e",
    "title": "Air travel chaos deepens in Middle East after renewed US-Iran hostilities",
@@ -604,6 +618,22 @@
    "tag_v": 2
   },
   {
+   "id": "1803093897eb",
+   "title": "KB Home Is Building for a Recovery That Has Yet to Arrive—Why It Pays to Wait",
+   "link": "https://www.marketbeat.com/articles/kb-home-is-building-for-a-recovery-that-has-yet-to-arrivewhy-it-pays-to-wait/",
+   "summary": "KB Home posted weak Q4 results and guidance, with falling orders, rising cancellations, slowing buybacks, and analyst downgrades pointing to further downside for KBH stock.",
+   "source": "MarketBeat",
+   "category": "stocks",
+   "domain": "marketbeat.com",
+   "published": "2027-01-02T09:20:00+00:00",
+   "tickers": [
+    "KBH"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
    "id": "c24c0e009b4f",
    "title": "North Korean economy supported by Russia and China ties, but gains are uneven",
    "link": "https://www.investing.com/news/economy-news/north-korean-economy-supported-by-russia-and-china-ties-but-gains-are-uneven-5109729",
@@ -936,7 +966,7 @@
    "source": "AP Business",
    "category": "macro",
    "domain": "news.google.com",
-   "published": "2027-01-02T02:31:08+00:00",
+   "published": "2027-01-02T02:27:00+00:00",
    "tickers": [],
    "type": "macro",
    "sentiment": "negative",
@@ -8703,39 +8733,6 @@
    "type": "markets",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "563ddf7c94cc",
-   "title": "Copper miners rise as Trump announces tariffs on refined copper imports",
-   "link": "https://www.investing.com/news/stock-market-news/copper-miners-rise-as-trump-announces-tariffs-on-refined-copper-imports-5108582",
-   "summary": "",
-   "source": "Investing Stock",
-   "category": "stocks",
-   "domain": "investing.com",
-   "published": "2026-12-31T15:54:23+00:00",
-   "tickers": [],
-   "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
-  },
-  {
-   "id": "cbe0ab5cad05",
-   "title": "Palantir Stock Pulls Back From Record High Despite Cybersecurity Rally",
-   "link": "https://www.benzinga.com/markets/tech/26/12/64531845/palantir-stock-pulls-back-from-record-high-despite-cybersecurity-rally",
-   "summary": "Palantir Technologies Inc. (NASDAQ:PLTR) shares edged lower Thursday, reversing premarket gains a day after the AI software company hit a record high amid heightened cybersecurity concerns.The stock declined alongside the Invesco QQQ Trust (NASDAQ:QQQ), which fell 0.74%, and the SPDR S&amp;P 500 ETF Trust (NYSE:SPY), which slipped 0.57%.Palantir Diverges From Cybersecurity StocksPalantir gained Wednesday amid renewed cybersecurity concerns after Alphabet Inc. (NASDAQ:GOOG) (NASDAQ:GOOGL) Google ",
-   "source": "Benzinga",
-   "category": "stocks",
-   "domain": "benzinga.com",
-   "published": "2026-12-31T15:53:33+00:00",
-   "tickers": [
-    "PLTR",
-    "GOOG",
-    "GOOGL",
-    "QQQ"
-   ],
-   "type": "stocks",
-   "sentiment": "positive",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8745,12 +8742,10 @@
   "FAS": "Direxion Financial Bull 3X Shares",
   "NCLH": "Norwegian Cruise Line Holdings",
   "EWY": "iShares MSCI South Korea ETF",
-  "QQQ": "Invesco QQQ Trust, Series 1",
   "APO": "Apollo Global Management",
   "GS": "The Goldman Sachs Group",
   "VZ": "Verizon Communications",
   "OPEN": "Opendoor Technologies",
-  "PLTR": "Palantir Technologies",
   "ALHC": "Alignment Healthcare",
   "ASB": "Associated Banc-Corp",
   "AWK": "American Water Works",
@@ -8825,6 +8820,7 @@
   "NI": "NiSource",
   "TER": "Teradyne",
   "GKOS": "Glaukos",
+  "KBH": "KB Home",
   "MDLN": "Medline",
   "MRNA": "Moderna",
   "SNDK": "Sandisk",
