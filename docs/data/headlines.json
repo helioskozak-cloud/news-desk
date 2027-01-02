@@ -1,8 +1,25 @@
 {
- "generated": "2027-01-02T16:31:28.703288+00:00",
+ "generated": "2027-01-02T16:36:30.023492+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
+  {
+   "id": "29f856c630cb",
+   "title": "Ozempic maker Novo Nordisk gets a sobering 2027 forecast",
+   "link": "https://www.thestreet.com/investing/stocks/ozempic-maker-novo-nordisk-sobering-2027-forecast-cheaper-semaglutide-generics",
+   "summary": "Wegovy's sticker price drops by half on Jan. 1, and Citi sees trouble for Novo's sales.",
+   "source": "TheStreet",
+   "category": "stocks",
+   "domain": "thestreet.com",
+   "published": "2027-01-02T16:33:00+00:00",
+   "tickers": [
+    "NVO",
+    "C"
+   ],
+   "type": "guidance",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
   {
    "id": "6e7c9e666247",
    "title": "McDonald's new Happy Meal isn't just for kids",
@@ -8719,20 +8736,6 @@
    "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "930498628c9b",
-   "title": "Forget AI. This ETF that tracks oil shipping costs was the best trade of 2026",
-   "link": "https://www.cnbc.com/2026/12/31/bwet-oil-tanker-etf-hormuz-freight-rates-2026.html",
-   "summary": "Freight rates from the Persian Gulf to Asia exploded to more than $1 million per day in the fall as Iran escalated attacks on tankers transiting Hormuz.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-31T16:06:09+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8769,6 +8772,7 @@
   "FCX": "Freeport-McMoRan",
   "JPM": "JPMorgan Chase &",
   "NSC": "Norfolk Southern",
+  "NVO": "Novo Nordisk A/S",
   "ASTS": "AST SpaceMobile",
   "BAC": "Bank of America",
   "COIN": "Coinbase Global",
