@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T06:21:44.286592+00:00",
+ "generated": "2027-01-02T06:26:27.597487+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -72,6 +72,20 @@
    "published": "2027-01-02T05:24:17+00:00",
    "tickers": [],
    "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "b79aa215c5c4",
+   "title": "Congress is getting younger after Democratic victories, AP analysis shows - AP News",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPckVPWU11alNCUzVyaFdZVVQxM2hwOEZmeTVwTG93SjlVVFNFZ1AwRElBTmxZbVpIbC1UYmhQNC1RUWpSVWhDUUVNcHNEblBhMjZkdjZ2LVBpZGt4SzgybUxGNkdnc0tOV3Rwc0Y0c3hmSy1XU25KVjQwMG1NM1dPTkRFN2MtbGQ3WEc1Z2FURS1iVVFEZVREb0R3?oc=5",
+   "summary": "Congress is getting younger after Democratic victories, AP analysis shows&nbsp;&nbsp;AP News",
+   "source": "AP Business",
+   "category": "macro",
+   "domain": "news.google.com",
+   "published": "2027-01-02T05:15:00+00:00",
+   "tickers": [],
+   "type": "macro",
    "sentiment": "neutral",
    "tag_v": 2
   },
@@ -8740,22 +8754,6 @@
    "type": "legal",
    "sentiment": "negative",
    "tag_v": 2
-  },
-  {
-   "id": "8192873c4ad2",
-   "title": "PG&E Electric and Natural Gas Prices Decreasing in January 2027",
-   "link": "https://www.prnewswire.com/news-releases/pge-electric-and-natural-gas-prices-decreasing-in-january-2027-302976729.html",
-   "summary": "Monthly electric bills down $27 over last three years, helping to lower energy costs for customers OAKLAND, Calif., Dec. 31, 2026 /PRNewswire/ -- Pacific Gas and Electric Company (PG&amp;E) announced today that residential energy rates will decrease in January 2027, building on significant...",
-   "source": "PR Newswire All",
-   "category": "press",
-   "domain": "prnewswire.com",
-   "published": "2026-12-31T15:00:00+00:00",
-   "tickers": [
-    "PCG"
-   ],
-   "type": "press",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8870,7 +8868,6 @@
   "VICR": "Vicor",
   "MSCI": "MSCI",
   "OKTA": "Okta",
-  "PCG": "PG&E",
   "T": "AT&T"
  }
 }
