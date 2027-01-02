@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T12:46:21.469704+00:00",
+ "generated": "2027-01-02T12:51:40.561999+00:00",
  "feed_count": 22,
  "ticker_universe_size": 1752,
  "headlines": [
@@ -278,6 +278,25 @@
    "published": "2027-01-02T09:00:00+00:00",
    "tickers": [
     "AMZN"
+   ],
+   "type": "stocks",
+   "sentiment": "neutral",
+   "tag_v": 2
+  },
+  {
+   "id": "9ff8dfd70bd0",
+   "title": "The Jan. 3 Clock Is Ticking: 5 Stocks to Watch Before the New Congress Arrives",
+   "link": "https://www.marketbeat.com/articles/the-jan-3-clock-is-ticking-5-stocks-to-watch-before-the-new-congress-arrives/",
+   "summary": "Royalty Pharma, Palo Alto Networks, Vistra, and Shopify sit in sectors a divided Congress could back in 2027: drug development, cybersecurity, energy and retail.",
+   "source": "MarketBeat",
+   "category": "stocks",
+   "domain": "marketbeat.com",
+   "published": "2027-01-02T06:50:00+00:00",
+   "tickers": [
+    "PANW",
+    "RPRX",
+    "SHOP",
+    "VST"
    ],
    "type": "stocks",
    "sentiment": "neutral",
@@ -8726,20 +8745,6 @@
    "type": "stocks",
    "sentiment": "neutral",
    "tag_v": 2
-  },
-  {
-   "id": "59031103dcc8",
-   "title": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
-   "link": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
-   "summary": "Your boss could put up to $5,400 toward your student loans in 2027. And if you borrowed for your child’s degree, your loan payments could earn a 401(k) match.",
-   "source": "CNBC Top",
-   "category": "markets",
-   "domain": "cnbc.com",
-   "published": "2026-12-31T15:23:57+00:00",
-   "tickers": [],
-   "type": "markets",
-   "sentiment": "neutral",
-   "tag_v": 2
   }
  ],
  "ticker_names": {
@@ -8769,6 +8774,7 @@
   "ISRG": "Intuitive Surgical",
   "LUNR": "Intuitive Machines",
   "NYT": "The New York Times",
+  "PANW": "Palo Alto Networks",
   "SCHW": "The Charles Schwab",
   "BSX": "Boston Scientific",
   "GFL": "GFL Environmental",
@@ -8788,6 +8794,7 @@
   "META": "Meta Platforms",
   "MS": "Morgan Stanley",
   "PLNT": "Planet Fitness",
+  "RPRX": "Royalty Pharma",
   "USAR": "USA Rare Earth",
   "AVAV": "AeroVironment",
   "CSCO": "Cisco Systems",
@@ -8844,6 +8851,7 @@
   "NIO": "NIO Inc",
   "LI": "Li Auto",
   "ORCL": "Oracle",
+  "VST": "Vistra",
   "CHWY": "Chewy",
   "ETN": "Eaton",
   "INTC": "Intel",
